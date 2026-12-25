@@ -140,6 +140,11 @@
         (idx[cid] || []).forEach(function (row) { MKURLS[cid + '|' + row[0]] = row[3]; });
       });
     })();
+    var mkEsc = function (t) {
+      return String(t == null ? '' : t).replace(/[&<>"']/g, function (ch) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch];
+      });
+    };
     var mkDay = function (iso) {
       var d = new Date(iso || 0); d.setHours(0, 0, 0, 0);
       var t = new Date(); t.setHours(0, 0, 0, 0);
@@ -166,11 +171,13 @@
           var m = r.m, dd = mkDay(m.due);
           var when = dd <= 0 ? 'مستحق النهاردة' : ('بعد ' + dd + ' يوم');
           var url = MKURLS[cid + '|' + m.l] || ('/courses/' + cid + '.html');
+          var picked = (m.o && m.p >= 0 && m.o[m.p] != null) ? m.o[m.p] : 'محدش اتجاوب';
+          var right = (m.o && m.o[m.a] != null) ? m.o[m.a] : '—';
           html += '<article class="mkcard">' +
-            '<div class="mkq">' + m.q + '</div>' +
-            '<div class="mkans"><div class="bad"><b>إجابتك</b>' + (m.o[m.p] || '—') + '</div>' +
-            '<div class="ok"><b>الصح</b>' + (m.o[m.a] || '—') + '</div></div>' +
-            (m.why ? '<div class="mkwhy"><b>ليه؟</b> ' + m.why + '</div>' : '') +
+            '<div class="mkq">' + mkEsc(m.q) + '</div>' +
+            '<div class="mkans"><div class="bad"><b>إجابتك</b>' + mkEsc(picked) + '</div>' +
+            '<div class="ok"><b>الصح</b>' + mkEsc(right) + '</div></div>' +
+            (m.why ? '<div class="mkwhy"><b>ليه؟</b> ' + mkEsc(m.why) + '</div>' : '') +
             '<div class="mkfoot"><span class="mktag' + (dd <= 0 ? ' due' : '') + '">' + when + '</span>' +
             '<a href="' + url + '">افتح الدرس</a>' +
             '<button class="btn ghost sm" data-mk-drop="' + r.k + '">فهمتها ✓</button>' +
