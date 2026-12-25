@@ -82,6 +82,52 @@
     }).join('');
   }
 
+
+  /* ---------- أخطائي: كل سؤال غلط بيتسجل ويرجع للمراجعة ---------- */
+  var MK = (function () {
+    var KEY = 'bh-mistakes';
+    function all() { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; } }
+    function save(o) { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} }
+    function key(c, l, qid) { return c + '|' + l + '|' + qid; }
+    function add(rec) {
+      var o = all(), k = key(rec.c, rec.l, rec.qid), old = o[k];
+      rec.at = new Date().toISOString();
+      rec.n = old ? (old.n || 1) + 1 : 1;
+      rec.due = new Date(Date.now() + 86400000).toISOString();
+      o[k] = rec; save(o);
+      return rec;
+    }
+    function drop(k) { var o = all(); delete o[k]; save(o); }
+    function later(k, days) {
+      var o = all(); if (!o[k]) return;
+      o[k].due = new Date(Date.now() + days * 86400000).toISOString();
+      o[k].seen = (o[k].seen || 0) + 1; save(o);
+    }
+    return { all: all, add: add, drop: drop, later: later, key: key };
+  })();
+  window.BH_MISTAKES = MK;
+
+  function qText(q) {
+    var h = q.querySelector('h4');
+    return h ? h.textContent.trim() : '';
+  }
+  function qOpts(q) {
+    return [].slice.call(q.querySelectorAll('.opt')).map(function (o) { return o.textContent.trim(); });
+  }
+  function qWhy(q) {
+    var w = q.querySelector('.qwhy');
+    return w ? w.textContent.replace(/^\s*ليه\s*:?\s*/, '').trim() : '';
+  }
+  function recMistake(course, lesson, q, pick) {
+    try {
+      MK.add({
+        c: course || 'html', l: lesson || 0, qid: q.dataset.qid || ('q' + Date.now()),
+        q: qText(q), o: qOpts(q), a: parseInt(q.dataset.a, 10) || 0, p: pick,
+        why: qWhy(q)
+      });
+    } catch (e) {}
+  }
+
   /* ---------- الكويز ---------- */
   document.querySelectorAll('.quizq').forEach(function (q) {
     var answered = false;
@@ -97,13 +143,18 @@
         });
         var why = q.querySelector('.qwhy');
         if (why) why.classList.add('show');
+        if (pick !== correct) {
+          var lmx = document.getElementById('lessonMain');
+          recMistake(lmx ? lmx.dataset.course : (q.dataset.course || ''), lmx ? parseInt(lmx.dataset.lesson, 10) : 0, q, pick);
+        }
         var box = document.getElementById('quizResult');
         if (box) {
           var right = q.querySelectorAll('.opt.ok').length ? (pick === correct) : false;
           var score = parseInt(box.dataset.score || '0', 10) + (right ? 1 : 0);
           box.dataset.score = score;
           var total = parseInt(box.dataset.total || '0', 10);
-          box.textContent = 'نتيجتك في الكويز: ' + arN(score) + ' من ' + arN(total);
+          box.innerHTML = 'نتيجتك في الكويز: ' + arN(score) + ' من ' + arN(total) +
+            (score < total ? ' <a href="/mistakes.html" style="color:inherit;text-decoration:underline">شوف أخطائي</a>' : '');
           box.style.display = 'block';
           try {
             var lm = document.getElementById('lessonMain');
@@ -1108,6 +1159,10 @@
           c.querySelectorAll('.opt').forEach(function (o, i) {
             if (w ? (i === w.right) : true) o.classList.add('ok');
           });
+          if (w) {
+            var picked = c.querySelector('input:checked');
+            recMistake(exCourse, 0, c, picked ? parseInt(picked.value, 10) : -1);
+          }
         });
         if (answered) BH.activity.bump('quiz', answered);
         if (r.passed) {
@@ -1563,6 +1618,104 @@
         }
         settle();
       }).catch(settle);
+    });
+  }
+
+
+  /* ---------- صفحة «أخطائي» ---------- */
+  var mkRoot = document.getElementById('mistakesRoot');
+  if (mkRoot) {
+    var MKNAMES = window.BH_COURSE_NAMES || {};
+    var MKURLS = {};
+    (function () {
+      var idx = window.BH_LESSON_INDEX || {};
+      Object.keys(idx).forEach(function (cid) {
+        (idx[cid] || []).forEach(function (row) { MKURLS[cid + '|' + row[0]] = row[3]; });
+      });
+    })();
+    var mkDay = function (iso) {
+      var d = new Date(iso || 0); d.setHours(0, 0, 0, 0);
+      var t = new Date(); t.setHours(0, 0, 0, 0);
+      return Math.round((d - t) / 86400000);
+    };
+    var mkRender = function () {
+      var all = MK.all(), keys = Object.keys(all);
+      if (!keys.length) {
+        mkRoot.innerHTML = '<div class="mkempty"><b>مفيش أخطاء مسجّلة ✓</b>' +
+          '<p>أي سؤال تغلط فيه في كويز درس أو في الامتحان النهائي بيتسجل هنا تلقائيًا ويرجعلك للمراجعة.</p>' +
+          '<a class="btn gold" href="/courses.html">روح للكورسات</a></div>';
+        return;
+      }
+      var dueNow = keys.filter(function (k) { return mkDay(all[k].due) <= 0; }).length;
+      var byCourse = {};
+      keys.forEach(function (k) { (byCourse[all[k].c] = byCourse[all[k].c] || []).push({ k: k, m: all[k] }); });
+      var html = '<div class="mkbar"><div><b>' + dueNow + '</b><span>مستحق مراجعة النهاردة</span></div>' +
+        '<div><b>' + (keys.length - dueNow) + '</b><span>مجدول بعد كده</span></div>' +
+        '<div><b>' + keys.length + '</b><span>إجمالي الأخطاء</span></div></div>';
+      Object.keys(byCourse).forEach(function (cid) {
+        var rows = byCourse[cid].sort(function (x, y) { return String(x.m.due || '').localeCompare(String(y.m.due || '')); });
+        html += '<h2 class="mkh">' + (MKNAMES[cid] || cid.toUpperCase()) + ' <span>' + rows.length + '</span></h2>';
+        rows.forEach(function (r) {
+          var m = r.m, dd = mkDay(m.due);
+          var when = dd <= 0 ? 'مستحق النهاردة' : ('بعد ' + dd + ' يوم');
+          var url = MKURLS[cid + '|' + m.l] || ('/courses/' + cid + '.html');
+          html += '<article class="mkcard">' +
+            '<div class="mkq">' + m.q + '</div>' +
+            '<div class="mkans"><div class="bad"><b>إجابتك</b>' + (m.o[m.p] || '—') + '</div>' +
+            '<div class="ok"><b>الصح</b>' + (m.o[m.a] || '—') + '</div></div>' +
+            (m.why ? '<div class="mkwhy"><b>ليه؟</b> ' + m.why + '</div>' : '') +
+            '<div class="mkfoot"><span class="mktag' + (dd <= 0 ? ' due' : '') + '">' + when + '</span>' +
+            '<a href="' + url + '">افتح الدرس</a>' +
+            '<button class="btn ghost sm" data-mk-drop="' + r.k + '">فهمتها ✓</button>' +
+            '<button class="btn ghost sm" data-mk-later="' + r.k + '" data-days="3">راجعها بعد ٣ أيام</button>' +
+            '</div></article>';
+        });
+      });
+      mkRoot.innerHTML = html;
+      mkRoot.querySelectorAll('[data-mk-drop]').forEach(function (b) {
+        b.addEventListener('click', function () { MK.drop(b.getAttribute('data-mk-drop')); mkRender(); });
+      });
+      mkRoot.querySelectorAll('[data-mk-later]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          MK.later(b.getAttribute('data-mk-later'), parseInt(b.getAttribute('data-days'), 10) || 3); mkRender();
+        });
+      });
+    };
+    mkRender();
+  }
+
+
+  /* ---------- معايير المشروع + التقييم الذاتي ---------- */
+  var prjCrit = document.getElementById('prjCriteria');
+  if (prjCrit) {
+    var slug = prjCrit.dataset.slug || 'prj';
+    var key = 'bh-prj-check-' + slug;
+    var boxes = [].slice.call(prjCrit.querySelectorAll('input[type=checkbox]'));
+    var scoreEl = document.getElementById('prjScore');
+    function loadChecks() {
+      var saved = {};
+      try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) { saved = {}; }
+      boxes.forEach(function (b) { b.checked = !!saved[b.value]; });
+    }
+    function paintScore() {
+      var done = boxes.filter(function (b) { return b.checked; }).length;
+      if (scoreEl) {
+        scoreEl.textContent = 'عدّيت ' + done + ' من ' + boxes.length + ' معيار';
+        scoreEl.className = 'prjscore' + (done === boxes.length ? ' done' : '');
+      }
+      if (done === boxes.length && scoreEl) {
+        scoreEl.textContent = 'المشروع جاهز للتسليم ✓ — عدّيت كل المعايير';
+      }
+    }
+    function saveChecks() {
+      var saved = {};
+      boxes.forEach(function (b) { if (b.checked) saved[b.value] = 1; });
+      try { localStorage.setItem(key, JSON.stringify(saved)); } catch (e) {}
+    }
+    loadChecks();
+    paintScore();
+    boxes.forEach(function (b) {
+      b.addEventListener('change', function () { saveChecks(); paintScore(); });
     });
   }
 
