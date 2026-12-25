@@ -1699,14 +1699,17 @@
       try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) { saved = {}; }
       boxes.forEach(function (b) { b.checked = !!saved[b.value]; });
     }
+    function arD(n) {
+      return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
+    }
     function paintScore() {
       var done = boxes.filter(function (b) { return b.checked; }).length;
       if (scoreEl) {
-        scoreEl.textContent = 'عدّيت ' + done + ' من ' + boxes.length + ' معيار';
+        scoreEl.textContent = 'المعايير المكتملة: ' + arD(done) + ' من ' + arD(boxes.length);
         scoreEl.className = 'prjscore' + (done === boxes.length ? ' done' : '');
       }
       if (done === boxes.length && scoreEl) {
-        scoreEl.textContent = 'المشروع جاهز للتسليم ✓ — عدّيت كل المعايير';
+        scoreEl.textContent = 'المشروع جاهز للتسليم ✓ — كل المعايير عدّت';
       }
     }
     function saveChecks() {
