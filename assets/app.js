@@ -1766,6 +1766,12 @@
         var rec = bhDailyRecords()[bhDayKey(new Date())];
         dsEl.textContent = rec ? ('خلصته النهاردة: ' + bhAr(rec.score) + ' من ' + bhAr(rec.total) + ' ✓') : 'لسه مبدأتوش النهاردة';
       }
+      var offLine = document.getElementById('offLine');
+      if (offLine) {
+        bhCachedCount().then(function (st) {
+          offLine.textContent = st.cached ? ('محمّل ' + bhAr(st.cached) + ' درس أوفلاين ✓') : 'التعلّم أوفلاين: حمّل الدروس';
+        }).catch(function () {});
+      }
     } catch (e) {}
   }
   if (document.readyState === 'loading') {
