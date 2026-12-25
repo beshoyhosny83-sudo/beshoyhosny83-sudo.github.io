@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدرس ٣٥: مشروع: عد كلمات ملف — كورس C</title>
+<meta name="description" content="برنامج بيقرا ملف ويعد الكلمات والأسطر. مشروع بيجمع الملفات والنصوص والحلقات والعد.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 35: مشروع: عد كلمات ملف", "description": "برنامج بيقرا ملف ويعد الكلمات والأسطر. مشروع بيجمع الملفات والنصوص والحلقات والعد.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT15M", "learningResourceType": "lesson"}</script>
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/c/35.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="الدرس ٣٥: مشروع: عد كلمات ملف — كورس C">
+<meta property="og:description" content="برنامج بيقرا ملف ويعد الكلمات والأسطر. مشروع بيجمع الملفات والنصوص والحلقات والعد.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/c/35.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html" class="on">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+    </nav>
+    <div class="navcta">
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="lessonMain" data-course="c" data-lesson="35" data-total="40">
+  <div class="crumb"><a href="/">الرئيسية</a> / <a href="/courses/c.html">C</a> / <span>الدرس ٣٥</span></div>
+
+  <div class="signupbar" id="signupBar">
+    <div><b>تقدّمك بيتحفظ لما تعمل حساب مجاني</b><span>الدروس اللي خلصتها، درجات الكويزات، وشهادتك — كلها بتتحفظ في حسابك.</span></div>
+    <div class="sbcta"><a class="btn gold" href="/register.html">اعمل حساب مجاني وابدأ</a><a class="btn ghost" href="/login.html">سجّل دخول</a></div>
+  </div>
+
+  <div class="lwrap">
+    <div>
+      <div class="player" style="display:grid;place-items:center;text-align:center;padding:24px">
+        <div>
+          <b style="display:block;font-size:15px;margin-bottom:6px">فيديو الدرس</b>
+          <span class="small">هيتضاف هنا من يوتيوب أول ما ينزل على القناة. الشرح المكتوب تحت كامل.</span>
+        </div>
+      </div>
+
+      <h1 class="ltitle">الدرس ٣٥: مشروع: عد كلمات ملف</h1>
+      <div class="lsub">المشاريع &#183; ١٥ دقيقة</div>
+
+      <div class="acts">
+        <span class="act">&#128077; أعجبني</span>
+        <span class="act">سهل</span>
+        <span class="act">صعب</span>
+        <a class="act" href="/library.html">&#128278; المكتبة</a>
+        <span class="act" id="lessonState"></span>
+      </div>
+
+      <div class="body">
+        <p>برنامج بيقرا ملف ويعد الكلمات والأسطر. مشروع بيجمع الملفات والنصوص والحلقات والعد.</p>
+        <h3>القراءة والعد</h3>
+        <div class="codewrap">
+          <div class="cb"><span>count.c</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    FILE *f = fopen("notes.txt", "r");
+    if (f == NULL) {
+        perror("fopen");
+        return 1;
+    }
+
+    int lines = 0;
+    int words = 0;
+    int in_word = 0;
+    int ch = 0;
+
+    while ((ch = fgetc(f)) != EOF) {
+        if (ch == '\n') {
+            lines++;
+        }
+        if (ch == ' ' || ch == '\n' || ch == '\t') {
+            in_word = 0;
+        } else if (!in_word) {
+            in_word = 1;
+            words++;
+        }
+    }
+
+    fclose(f);
+    printf("أسطر: %d، كلمات: %d\n", lines, words);
+    return 0;
+}</code></pre>
+        </div>
+        <p><span class="ltr">fgetc</span> بتقرا حرف واحد وبترجع <span class="ltr">EOF</span> في الآخر. متغير <span class="ltr">in_word</span> بيمنع عد نفس الكلمة أكتر من مرة.</p>
+        <h3>عد الحروف</h3>
+        <div class="codewrap">
+          <div class="cb"><span>chars.c</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    FILE *f = fopen("notes.txt", "r");
+    if (f == NULL) {
+        return 1;
+    }
+
+    int chars = 0;
+    int ch = 0;
+    while ((ch = fgetc(f)) != EOF) {
+        chars++;
+    }
+
+    fclose(f);
+    printf("حروف: %d\n", chars);
+    return 0;
+}</code></pre>
+        </div>
+        <h3>عدّاد كلمات كامل بدالة</h3>
+        <div class="codewrap">
+          <div class="cb"><span>words.c</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>#include &lt;stdio.h&gt;
+
+int count_words(FILE *f) {
+    int words = 0;
+    int in_word = 0;
+    int ch = 0;
+
+    while ((ch = fgetc(f)) != EOF) {
+        if (ch == ' ' || ch == '\n' || ch == '\t') {
+            in_word = 0;
+        } else if (!in_word) {
+            in_word = 1;
+            words++;
+        }
+    }
+
+    return words;
+}</code></pre>
+        </div>
+        <h3>المدخلات</h3>
+        <div class="codewrap">
+          <div class="cb"><span>open.c</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    const char *path = "notes.txt";
+    FILE *f = fopen(path, "r");
+
+    if (f == NULL) {
+        printf("مش قادر أفتح %s\n", path);
+        return 1;
+    }
+
+    fclose(f);
+    return 0;
+}</code></pre>
+        </div>
+        <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اقرا الملف حرف حرف لو محتاج تتبع الحالة (جوه كلمة أو لأ). استخدم <span class="ltr">fgets</span> لو الشغل على مستوى السطر.</span></div>
+        <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">char</span> ممكن تكون موقّعة، فمقارنتها بـ<span class="ltr">EOF</span> ممكن تفشل. استخدم <span class="ltr">int</span> لمتغير الحرف مع <span class="ltr">fgetc</span>.</span></div>
+
+        <h3>كويز الدرس</h3>
+        <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
+        <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
+        <div class="quizcard quizq" data-a="0" style="margin-top:12px">
+          <h4>إيه نوع متغير الحرف مع fgetc؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> int</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> char</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> unsigned char</div>
+          <div class="opt" data-i="3"><span class="k">د</span> short</div>
+          <p class="qwhy"><b>السبب:</b> لازم int عشان يقبل EOF.</p>
+        </div>
+        <div class="quizcard quizq" data-a="0" style="margin-top:12px">
+          <h4>إيه وظيفة in_word؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> منع عد نفس الكلمة مرتين</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> عد الحروف</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> فتح الملف</div>
+          <div class="opt" data-i="3"><span class="k">د</span> إغلاق الملف</div>
+          <p class="qwhy"><b>السبب:</b> بيتتبع بداية الكلمة.</p>
+        </div>
+        <div class="quizcard quizq" data-a="0" style="margin-top:12px">
+          <h4>إيه اللي بترجعه fgetc في نهاية الملف؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> EOF</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> NULL</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> 0</div>
+          <div class="opt" data-i="3"><span class="k">د</span> سطر فاضي</div>
+          <p class="qwhy"><b>السبب:</b> EOF بيعني نهاية الملف.</p>
+        </div>
+
+      </div>
+
+      <div class="lnav">
+        <a class="btn ghost" href="/learn/c/34.html">&#8594; الدرس السابق</a>
+        <button class="btn gold" id="doneBtn" type="button">خلصت الدرس</button>
+        <a class="btn gold" href="/learn/c/36.html">الدرس الجاي &#8592;</a>
+      </div>
+      <div class="lnav" style="margin-top:10px">
+        <span class="small">الدرس ٣٥ من ٤٠</span>
+        <span class="small" id="lessonProgressText">تقدمك: ٠ من ٤٠</span>
+      </div>
+
+      
+      <div class="exercise" id="lessonEx" data-course="c" data-lesson="35">
+        <b>تمرين الدرس: اكتب الكود بنفسك</b>
+        <p class="small">اكتب دالة count_words بتاخد FILE * وبترجع عدد الكلمات باستخدام in_word، وmain بيفتح الملف ويتحقق من NULL ويطبع النتيجة ويقفل.</p>
+        <div class="chsplit">
+          <div>
+            <div class="chlabel">الكود</div>
+            <textarea id="exCode" dir="ltr" spellcheck="false" rows="12">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;تمريني&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;pre id="out"&gt;&lt;/pre&gt;
+  &lt;script type="text/plain"&gt;
+
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+            <div class="chactions">
+              <button class="btn gold" id="exRun" type="button">شغّل الكود</button>
+              <button class="btn ghost" id="exCheck" type="button">تحقق من الحل</button>
+              <button class="btn ghost" id="exHint" type="button">تلميح</button>
+              <button class="btn ghost" id="exReset" type="button">رجّع الكود</button>
+            </div>
+          </div>
+          <div>
+            <div class="chlabel">النتيجة</div>
+            <iframe id="exPrev" sandbox="allow-scripts" title="نتيجة الكود"></iframe>
+            <div id="exTests" class="chtests"></div>
+            <div id="exHintBox" class="exhint" hidden></div>
+          </div>
+        </div>
+      </div>
+      <script>window.BH_EX=[{"t": "فيه دالة على FILE *", "js": "return /int count_words\\(FILE \\*f\\)/.test(code);"}, {"t": "فيه in_word وحلقة fgetc", "js": "return /in_word/.test(code)&&/fgetc\\(f\\)/.test(code)&&/!= EOF/.test(code);"}, {"t": "main بيفحص NULL ويقفل", "js": "return /f == NULL/.test(code)&&/fclose\\(f\\)/.test(code);"}];</script>
+
+      <div class="exercise" id="lessonSandbox" data-course="c" data-lesson="35">
+        <b>جرّب بنفسك</b>
+        <p class="small">صندوق حر: اكتب أي HTML أو CSS أو JavaScript وشوف النتيجة على طول. الكود بيتحفظ على جهازك وبيرجعلك لما تفتح الدرس تاني.</p>
+        <div class="chsplit">
+          <div>
+            <div class="chlabel">الكود</div>
+            <textarea id="sbCode" dir="ltr" spellcheck="false" rows="14">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;style&gt;
+    body{font-family:sans-serif;padding:12px}
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+            <div class="chactions">
+              <button class="btn gold" id="sbRun" type="button">شغّل</button>
+              <button class="btn ghost" id="sbReset" type="button">رجّع الفاضي</button>
+            </div>
+          </div>
+          <div>
+            <div class="chlabel">النتيجة</div>
+            <iframe id="sbPrev" sandbox="allow-scripts allow-modals" title="نتيجة تجربتك"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="askbox" id="askLesson" data-course="c" data-lesson="الدرس ٣٥: مشروع: عد كلمات ملف">
+        <b>مش فاهم حاجة في الدرس؟</b>
+        <p class="small">اسأل عن أي نقطة في الدرس ده، والمساعد هيشرحها لك ببساطة.</p>
+        <div class="askrow">
+          <input id="askQ" type="text" placeholder="اكتب سؤالك…" autocomplete="off">
+          <button class="btn gold" id="askBtn" type="button">اسأل</button>
+        </div>
+        <div class="askans" id="askA" style="display:none"></div>
+      </div>
+    </div>
+
+    <aside class="side">
+      <div class="panel">
+        <div class="ring">
+          <div class="circ"><span id="ringVal">٠٪</span></div>
+          <div><b style="font-size:14.5px">تقدمك في كورس C</b><br><span class="small">٤٠ درس &#183; اختبار نهائي</span></div>
+        </div>
+        <div class="hr"></div>
+        <b style="font-size:13.5px">دروس الكورس</b>
+        <ul class="llist">
+          <li data-l="1"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/01.html">C إيه وليه لسه بتتعلم</a><span class="d">١٢ د</span></li>
+          <li data-l="2"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/02.html">المتغيرات والأنواع في C</a><span class="d">١٣ د</span></li>
+          <li data-l="3"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/03.html">printf وscanf: الكلام مع المستخدم</a><span class="d">١٣ د</span></li>
+          <li data-l="4"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/04.html">العمليات الحسابية في C</a><span class="d">١٢ د</span></li>
+          <li data-l="5"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/05.html">الشروط: if وelse وswitch</a><span class="d">١٣ د</span></li>
+          <li data-l="6"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/06.html">حلقة for</a><span class="d">١٣ د</span></li>
+          <li data-l="7"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/07.html">while وdo-while</a><span class="d">١٣ د</span></li>
+          <li data-l="8"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/08.html">break وcontinue</a><span class="d">١٢ د</span></li>
+          <li data-l="9"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/09.html">المصفوفات: تخزين مجموعة قيم</a><span class="d">١٣ د</span></li>
+          <li data-l="10"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/10.html">النصوص وstrlen وstrcpy</a><span class="d">١٤ د</span></li>
+          <li data-l="11"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/11.html">الدوال: تقسيم البرنامج</a><span class="d">١٣ د</span></li>
+          <li data-l="12"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/12.html">العناوين و&amp; و*</a><span class="d">١٣ د</span></li>
+          <li data-l="13"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/13.html">المؤشرات والمصفوفات</a><span class="d">١٣ د</span></li>
+          <li data-l="14"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/14.html">النصوص كمؤشرات</a><span class="d">١٣ د</span></li>
+          <li data-l="15"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/15.html">مؤشرات لدوال ومصفوفات مؤشرات</a><span class="d">١٣ د</span></li>
+          <li data-l="16"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/16.html">struct: نوع بيجمع حقول</a><span class="d">١٣ د</span></li>
+          <li data-l="17"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/17.html">typedef وتهيئة البنى</a><span class="d">١٢ د</span></li>
+          <li data-l="18"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/18.html">enum وunion</a><span class="d">١٢ د</span></li>
+          <li data-l="19"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/19.html">قراءة وكتابة الملفات</a><span class="d">١٣ د</span></li>
+          <li data-l="20"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/20.html">مشروع صغير: سجل دروس بسيط</a><span class="d">١٤ د</span></li>
+          <li data-l="21"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/21.html">malloc وfree: ذاكرة بتطلبها بنفسك</a><span class="d">١٤ د</span></li>
+          <li data-l="22"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/22.html">calloc وrealloc: مصفوفة بتكبر</a><span class="d">١٣ د</span></li>
+          <li data-l="23"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/23.html">أخطاء الذاكرة اللي بتوقّع البرامج</a><span class="d">١٣ د</span></li>
+          <li data-l="24"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/24.html">const وstatic والنطاق</a><span class="d">١٣ د</span></li>
+          <li data-l="25"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/25.html">البتات وعمليات bitwise</a><span class="d">١٣ د</span></li>
+          <li data-l="26"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/26.html">sizeof وحدود الأنواع</a><span class="d">١٣ د</span></li>
+          <li data-l="27"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/27.html">المعالج الأولي و#define</a><span class="d">١٣ د</span></li>
+          <li data-l="28"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/28.html">تقسيم المشروع لملفات</a><span class="d">١٣ د</span></li>
+          <li data-l="29"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/29.html">خيارات gcc اللي بتوفر وقت</a><span class="d">١٣ د</span></li>
+          <li data-l="30"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/30.html">make: بناء المشروع بأمر واحد</a><span class="d">١٣ د</span></li>
+          <li data-l="31"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/31.html">gdb: تشغيل البرنامج خطوة بخطوة</a><span class="d">١٣ د</span></li>
+          <li data-l="32"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/32.html">valgrind وAddressSanitizer</a><span class="d">١٣ د</span></li>
+          <li data-l="33"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/33.html">التصحيح المنهجي وassert</a><span class="d">١٣ د</span></li>
+          <li data-l="34"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/34.html">مشروع: حاسبة سطر أوامر</a><span class="d">١٥ د</span></li>
+          <li data-l="35" class="cur"><span class="st">&#9654;</span> <a class="tx" href="/learn/c/35.html">مشروع: عد كلمات ملف</a><span class="d">١٥ د</span></li>
+          <li data-l="36"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/36.html">مشروع: سجل طلاب بملف</a><span class="d">١٥ د</span></li>
+          <li data-l="37"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/37.html">مشروع: قائمة مرتبطة</a><span class="d">١٦ د</span></li>
+          <li data-l="38"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/38.html">مشروع: مكتبة صغيرة قابلة لإعادة الاستخدام</a><span class="d">١٤ د</span></li>
+          <li data-l="39"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/39.html">اختبار الدوال في C</a><span class="d">١٤ د</span></li>
+          <li data-l="40"><span class="st">&#9675;</span> <a class="tx" href="/learn/c/40.html">خطة اللي بعده بعد C</a><span class="d">١٤ د</span></li>
+        </ul>
+        <div class="hr"></div>
+        <a class="btn ghost wide" href="/courses/c.html">كل دروس الكورس</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js"></script>
+<script src="/assets/lesson-index.js"></script>
+<script src="/assets/config.js"></script>
+<script src="/assets/auth.js"></script>
+<script src="/assets/app.js"></script>
+</body>
+</html>

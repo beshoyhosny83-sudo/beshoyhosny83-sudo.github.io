@@ -1,0 +1,2 @@
+/* مفاتيح Supabase — بتتولد وقت البناء من src/supabase.json */
+window.BH_CONFIG = {"supabaseUrl": "https://pyylvoprrpdydlwntrym.supabase.co", "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB5eWx2b3BycnBkeWRsd250cnltIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgwNTEyNzcsImV4cCI6MjExMzYyNzI3N30.6rx8IU9WuZwHsRIU-T4-XsQzJrRaYQ98o7BjQMyB5bk", "newsletterEndpoint": "", "botsBase": "https://bh-bots.beshoyhosny83.workers.dev"};

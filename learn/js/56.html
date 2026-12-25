@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدرس ٥٦: JSON وبناء روابط الطلب بأمان — كورس JavaScript</title>
+<meta name="description" content="البيانات بتيجي من السيرفر كنص JSON، وبتتحول لكائن بـ`res.json()`. والطلب نفسه بيتبني من معاملات: بحث، صفحة، ترتيب.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 56: JSON وبناء روابط الطلب بأمان", "description": "البيانات بتيجي من السيرفر كنص JSON، وبتتحول لكائن بـ`res.json()`. والطلب نفسه بيتبني من معاملات: بحث، صفحة، ترتيب.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/56.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="الدرس ٥٦: JSON وبناء روابط الطلب بأمان — كورس JavaScript">
+<meta property="og:description" content="البيانات بتيجي من السيرفر كنص JSON، وبتتحول لكائن بـ`res.json()`. والطلب نفسه بيتبني من معاملات: بحث، صفحة، ترتيب.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/56.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html" class="on">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+    </nav>
+    <div class="navcta">
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="lessonMain" data-course="js" data-lesson="56" data-total="60">
+  <div class="crumb"><a href="/">الرئيسية</a> / <a href="/courses/js.html">JavaScript</a> / <span>الدرس ٥٦</span></div>
+
+  <div class="signupbar" id="signupBar">
+    <div><b>تقدّمك بيتحفظ لما تعمل حساب مجاني</b><span>الدروس اللي خلصتها، درجات الكويزات، وشهادتك — كلها بتتحفظ في حسابك.</span></div>
+    <div class="sbcta"><a class="btn gold" href="/register.html">اعمل حساب مجاني وابدأ</a><a class="btn ghost" href="/login.html">سجّل دخول</a></div>
+  </div>
+
+  <div class="lwrap">
+    <div>
+      <div class="player" style="display:grid;place-items:center;text-align:center;padding:24px">
+        <div>
+          <b style="display:block;font-size:15px;margin-bottom:6px">فيديو الدرس</b>
+          <span class="small">هيتضاف هنا من يوتيوب أول ما ينزل على القناة. الشرح المكتوب تحت كامل.</span>
+        </div>
+      </div>
+
+      <h1 class="ltitle">الدرس ٥٦: JSON وبناء روابط الطلب بأمان</h1>
+      <div class="lsub">الشبكة والوحدات &#183; ١٣ دقيقة</div>
+
+      <div class="acts">
+        <span class="act">&#128077; أعجبني</span>
+        <span class="act">سهل</span>
+        <span class="act">صعب</span>
+        <a class="act" href="/library.html">&#128278; المكتبة</a>
+        <span class="act" id="lessonState"></span>
+      </div>
+
+      <div class="body">
+        <p>البيانات بتيجي من السيرفر كنص JSON، وبتتحول لكائن بـ<span class="ltr">res.json()</span>. والطلب نفسه بيتبني من معاملات: بحث، صفحة، ترتيب.</p>
+        <h3>قراءة JSON بأمان</h3>
+        <div class="codewrap">
+          <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>function safeParse(text) {
+  try {
+    return JSON.parse(text);
+  } catch (e) {
+    return null;
+  }
+}</code></pre>
+        </div>
+        <div class="tryit" data-lang="js" data-code="function safeParse(text) {
+  try {
+    return JSON.parse(text);
+  } catch (e) {
+    return null;
+  }
+}">
+          <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
+          <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
+        </div>
+        <p>أي نص جاي من خارج الكود ممكن يكون تالف. <span class="ltr">try/catch</span> بتمنع الخطأ من إنه يوقف الصفحة كلها.</p>
+        <h3>بناء رابط البحث</h3>
+        <div class="codewrap">
+          <div class="cb"><span>api.js</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>function buildQuery(params) {
+  const search = new URLSearchParams();
+  Object.entries(params).forEach(([key, value]) =&gt; {
+    if (value !== '' &amp;&amp; value !== null &amp;&amp; value !== undefined) {
+      search.set(key, value);
+    }
+  });
+  const qs = search.toString();
+  return qs ? '?' + qs : '';
+}</code></pre>
+        </div>
+        <p><span class="ltr">URLSearchParams</span> بتشفّر القيم لوحدها: المسافة والرموز العربية بتتحول لصيغة صحيحة. لو جمعت الرابط بـ<span class="ltr">+</span> هتكسر الطلب عند أول قيمة فيها مسافة.</p>
+        <div class="codewrap">
+          <div class="cb"><span>api.js</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>const qs = buildQuery({ search: 'دوال', page: 2 });
+const url = 'https://api.example.com/lessons' + qs;</code></pre>
+        </div>
+        <h3>إلغاء طلب قديم</h3>
+        <p>لو المستخدم بيكتب بسرعة، كل حرف بيعمل طلب. <span class="ltr">AbortController</span> بيلغي الطلب القديم قبل ما يوصل، فالنتيجة القديمة ما بتكتبش فوق الجديدة.</p>
+        <div class="codewrap">
+          <div class="cb"><span>api.js</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>let controller;
+
+function search(term) {
+  if (controller) controller.abort();
+  controller = new AbortController();
+  return fetch('/api/search' + buildQuery({ q: term }), { signal: controller.signal })
+    .then((res) =&gt; res.json())
+    .catch((err) =&gt; {
+      if (err.name === 'AbortError') return null;
+      throw err;
+    });
+}</code></pre>
+        </div>
+        <h3>قراءة رد مش JSON</h3>
+        <p>مش كل الردود JSON: ممكن تكون صفحة خطأ HTML. افحص <span class="ltr">res.headers.get('content-type')</span> قبل <span class="ltr">res.json()</span>، أو استخدم <span class="ltr">res.text()</span> واعمل <span class="ltr">safeParse</span>.</p>
+        <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي بناء الرابط في دالة واحدة تاخد كائن وتاخد منه القيم. كل الطلبات هتتبني بنفس الطريقة، ومفيش رابط هيتجمع بالغلط.</span></div>
+        <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش قيم المستخدم في رابط من غير تشفير. <span class="ltr">URLSearchParams</span> هي الحد الأدنى، والتحقق على السيرفر مكمل مش بديل.</span></div>
+
+        <h3>كويز الدرس</h3>
+        <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
+        <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
+        <div class="quizcard quizq" data-a="1" style="margin-top:12px">
+          <h4>إيه فايدة URLSearchParams؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> بتسرّع الطلب</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> بتشفّر القيم وتبني الاستعلام صح</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> بتخزن البيانات</div>
+          <div class="opt" data-i="3"><span class="k">د</span> بتفرز النتائج</div>
+          <p class="qwhy"><b>السبب:</b> بتمنع كسر الرابط عند المسافات والرموز.</p>
+        </div>
+        <div class="quizcard quizq" data-a="0" style="margin-top:12px">
+          <h4>إيه وظيفة AbortController؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> تلغي طلب قديم</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> تكرر الطلب</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> تحفظ الرد</div>
+          <div class="opt" data-i="3"><span class="k">د</span> تغيّر الرابط</div>
+          <p class="qwhy"><b>السبب:</b> بتمنع نتيجة قديمة من إنها تكتب فوق الأحدث.</p>
+        </div>
+        <div class="quizcard quizq" data-a="1" style="margin-top:12px">
+          <h4>لو الرد نص تالف، إيه الصح؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> JSON.parse عادي</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> try/catch وترجع قيمة آمنة</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> تجاهل الخطأ</div>
+          <div class="opt" data-i="3"><span class="k">د</span> إعادة تحميل الصفحة</div>
+          <p class="qwhy"><b>السبب:</b> الخطأ غير المتوقع بيوقف باقي السكربت.</p>
+        </div>
+
+      </div>
+
+      <div class="lnav">
+        <a class="btn ghost" href="/learn/js/55.html">&#8594; الدرس السابق</a>
+        <button class="btn gold" id="doneBtn" type="button">خلصت الدرس</button>
+        <a class="btn gold" href="/learn/js/57.html">الدرس الجاي &#8592;</a>
+      </div>
+      <div class="lnav" style="margin-top:10px">
+        <span class="small">الدرس ٥٦ من ٦٠</span>
+        <span class="small" id="lessonProgressText">تقدمك: ٠ من ٦٠</span>
+      </div>
+
+      
+      <div class="exercise" id="lessonEx" data-course="js" data-lesson="56">
+        <b>تمرين الدرس: اكتب الكود بنفسك</b>
+        <p class="small">اعمل دالة buildQuery(params) تبني نص الاستعلام بـURLSearchParams وتتجاهل القيم الفاضية، ودالة safeParse(text) ترجع الكائن أو null لو النص تالف.</p>
+        <div class="chsplit">
+          <div>
+            <div class="chlabel">الكود</div>
+            <textarea id="exCode" dir="ltr" spellcheck="false" rows="12">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;تمريني&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;p id="out"&gt;&lt;/p&gt;
+  &lt;script&gt;
+
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+            <div class="chactions">
+              <button class="btn gold" id="exRun" type="button">شغّل الكود</button>
+              <button class="btn ghost" id="exCheck" type="button">تحقق من الحل</button>
+              <button class="btn ghost" id="exHint" type="button">تلميح</button>
+              <button class="btn ghost" id="exReset" type="button">رجّع الكود</button>
+            </div>
+          </div>
+          <div>
+            <div class="chlabel">النتيجة</div>
+            <iframe id="exPrev" sandbox="allow-scripts" title="نتيجة الكود"></iframe>
+            <div id="exTests" class="chtests"></div>
+            <div id="exHintBox" class="exhint" hidden></div>
+          </div>
+        </div>
+      </div>
+      <script>window.BH_EX=[{"t": "فيه دالة buildQuery", "js": "return /function\\s+buildQuery/.test(code);"}, {"t": "الاستعلام بيبدأ بعلامة استفهام وبيتجاهل الفاضي", "js": "var w=doc.defaultView;if(typeof w.buildQuery!=='function')return false;var q=w.buildQuery({page:2,q:'دوال',level:''});return q.charAt(0)==='?'&&q.indexOf('level')<0&&q.indexOf('page=2')>-1;"}, {"t": "النص التالف بيرجع null", "js": "var w=doc.defaultView;if(typeof w.safeParse!=='function')return false;return w.safeParse('{تالف')===null&&w.safeParse('{\"a\":1}').a===1;"}];</script>
+
+      <div class="exercise" id="lessonSandbox" data-course="js" data-lesson="56">
+        <b>جرّب بنفسك</b>
+        <p class="small">صندوق حر: اكتب أي HTML أو CSS أو JavaScript وشوف النتيجة على طول. الكود بيتحفظ على جهازك وبيرجعلك لما تفتح الدرس تاني.</p>
+        <div class="chsplit">
+          <div>
+            <div class="chlabel">الكود</div>
+            <textarea id="sbCode" dir="ltr" spellcheck="false" rows="14">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;style&gt;
+    body{font-family:sans-serif;padding:12px}
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+            <div class="chactions">
+              <button class="btn gold" id="sbRun" type="button">شغّل</button>
+              <button class="btn ghost" id="sbReset" type="button">رجّع الفاضي</button>
+            </div>
+          </div>
+          <div>
+            <div class="chlabel">النتيجة</div>
+            <iframe id="sbPrev" sandbox="allow-scripts allow-modals" title="نتيجة تجربتك"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="askbox" id="askLesson" data-course="js" data-lesson="الدرس ٥٦: JSON وبناء روابط الطلب بأمان">
+        <b>مش فاهم حاجة في الدرس؟</b>
+        <p class="small">اسأل عن أي نقطة في الدرس ده، والمساعد هيشرحها لك ببساطة.</p>
+        <div class="askrow">
+          <input id="askQ" type="text" placeholder="اكتب سؤالك…" autocomplete="off">
+          <button class="btn gold" id="askBtn" type="button">اسأل</button>
+        </div>
+        <div class="askans" id="askA" style="display:none"></div>
+      </div>
+    </div>
+
+    <aside class="side">
+      <div class="panel">
+        <div class="ring">
+          <div class="circ"><span id="ringVal">٠٪</span></div>
+          <div><b style="font-size:14.5px">تقدمك في كورس JavaScript</b><br><span class="small">٦٠ درس &#183; اختبار نهائي</span></div>
+        </div>
+        <div class="hr"></div>
+        <b style="font-size:13.5px">دروس الكورس</b>
+        <ul class="llist">
+          <li data-l="1"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/01.html">إيه هي JavaScript وفين بتشتغل</a><span class="d">١١ د</span></li>
+          <li data-l="2"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/02.html">console وربط الكود بالصفحة</a><span class="d">١٢ د</span></li>
+          <li data-l="3"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/03.html">المتغيرات: let وconst</a><span class="d">١٢ د</span></li>
+          <li data-l="4"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/04.html">الأنواع: نص ورقم وبوليَن</a><span class="d">١٢ د</span></li>
+          <li data-l="5"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/05.html">العمليات الحسابية والمقارنات</a><span class="d">١٢ د</span></li>
+          <li data-l="6"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/06.html">الشروط: if و else</a><span class="d">١٣ د</span></li>
+          <li data-l="7"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/07.html">حلقة for: كرّر من غير تكرار</a><span class="d">١٢ د</span></li>
+          <li data-l="8"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/08.html">while و do...while</a><span class="d">١١ د</span></li>
+          <li data-l="9"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/09.html">الدوال: كود بتسميه وتستدعيه</a><span class="d">١٢ د</span></li>
+          <li data-l="10"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/10.html">المعاملات والقيم الافتراضية</a><span class="d">١٢ د</span></li>
+          <li data-l="11"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/11.html">النطاق (scope): المتغير بيتشاف فين</a><span class="d">١٢ د</span></li>
+          <li data-l="12"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/12.html">المصفوفات: تخزين قايمة قيم</a><span class="d">١٣ د</span></li>
+          <li data-l="13"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/13.html">الكائنات: بيانات ليها أسماء</a><span class="d">١٣ د</span></li>
+          <li data-l="14"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/14.html">map و filter و reduce</a><span class="d">١٤ د</span></li>
+          <li data-l="15"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/15.html">النصوص: دوال بتشتغل معاك</a><span class="d">١٢ د</span></li>
+          <li data-l="16"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/16.html">DOM: تقرا الصفحة وتغيّرها</a><span class="d">١٤ د</span></li>
+          <li data-l="17"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/17.html">الأحداث: رد فعل على المستخدم</a><span class="d">١٣ د</span></li>
+          <li data-l="18"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/18.html">التحقق من الفورم خطوة بخطوة</a><span class="d">١٤ د</span></li>
+          <li data-l="19"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/19.html">localStorage: تفتكر المستخدم</a><span class="d">١٢ د</span></li>
+          <li data-l="20"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/20.html">JSON: الصيغة اللي بتتكلم بيها الخدمات</a><span class="d">١٢ د</span></li>
+          <li data-l="21"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/21.html">الأخطاء: try وcatch</a><span class="d">١٢ د</span></li>
+          <li data-l="22"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/22.html">Math و Date: أدوات جاهزة</a><span class="d">١١ د</span></li>
+          <li data-l="23"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/23.html">setTimeout و setInterval</a><span class="d">١١ د</span></li>
+          <li data-l="24"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/24.html">fetch: تجيب بيانات من خدمة</a><span class="d">١٥ د</span></li>
+          <li data-l="25"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/25.html">قوالب النصوص (template literals)</a><span class="d">١٢ د</span></li>
+          <li data-l="26"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/26.html">sort وترتيب المصفوفات</a><span class="d">١٢ د</span></li>
+          <li data-l="27"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/27.html">Spread و Rest: النقط التلاتة</a><span class="d">١٢ د</span></li>
+          <li data-l="28"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/28.html">Destructuring: تفكيك البيانات</a><span class="d">١٢ د</span></li>
+          <li data-l="29"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/29.html">Map و Set</a><span class="d">١٢ د</span></li>
+          <li data-l="30"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/30.html">المصفوفات المتداخلة: بناء بيانات حقيقية</a><span class="d">١٣ د</span></li>
+          <li data-l="31"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/31.html">الدوال السهمية وthis</a><span class="d">١٢ د</span></li>
+          <li data-l="32"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/32.html">الفئات (classes): قوالب للكائنات</a><span class="d">١٣ د</span></li>
+          <li data-l="33"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/33.html">Promise: وعد بنتيجة بعدين</a><span class="d">١٤ د</span></li>
+          <li data-l="34"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/34.html">async و await بالتفصيل</a><span class="d">١٣ د</span></li>
+          <li data-l="35"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/35.html">إرسال بيانات: fetch مع POST</a><span class="d">١٤ د</span></li>
+          <li data-l="36"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/36.html">DOM: التنقل بين العناصر</a><span class="d">١٢ د</span></li>
+          <li data-l="37"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/37.html">تفويض الأحداث: مستمع واحد لقايمة كاملة</a><span class="d">١٢ د</span></li>
+          <li data-l="38"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/38.html">قراءة الفورم: FormData والقيم</a><span class="d">١٢ د</span></li>
+          <li data-l="39"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/39.html">sessionStorage و الكوكيز</a><span class="d">١١ د</span></li>
+          <li data-l="40"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/40.html">debounce و throttle: تهدئة الأحداث</a><span class="d">١٢ د</span></li>
+          <li data-l="41"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/41.html">تصحيح الأخطاء بأدوات المتصفح</a><span class="d">١٢ د</span></li>
+          <li data-l="42"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/42.html">تنظيم المشروع: ملفات ودوال</a><span class="d">١٣ د</span></li>
+          <li data-l="43"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/43.html">دالة تبني كارت من بيانات</a><span class="d">١٣ د</span></li>
+          <li data-l="44"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/44.html">تبويبات ومودال: تغيير الحالة</a><span class="d">١٣ د</span></li>
+          <li data-l="45"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/45.html">حالات الواجهة: تحميل ونجاح وخطأ</a><span class="d">١٢ د</span></li>
+          <li data-l="46"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/46.html">الوصولية في JavaScript</a><span class="d">١٢ د</span></li>
+          <li data-l="47"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/47.html">أداء الواجهة: شغل أقل ونتیجه أسرع</a><span class="d">١٢ د</span></li>
+          <li data-l="48"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/48.html">قايمة مراجعة قبل ما تسلّم أي كود</a><span class="d">١٢ د</span></li>
+          <li data-l="49"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/49.html">مشروع: قايمة مهام بتتحفظ في المتصفح</a><span class="d">١٤ د</span></li>
+          <li data-l="50"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/50.html">مشروع: بحث فوري وفلترة نتائج</a><span class="d">١٣ د</span></li>
+          <li data-l="51"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/51.html">مشروع: فورم على خطوتين مع تحقق</a><span class="d">١٤ د</span></li>
+          <li data-l="52"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/52.html">مشروع: سلة مشتريات وحساب الإجمالي</a><span class="d">١٤ د</span></li>
+          <li data-l="53"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/53.html">مشروع: اختبار قصير بمؤقت وحفظ النتيجة</a><span class="d">١٤ د</span></li>
+          <li data-l="54"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/54.html">مشروع: لوحة إحصائيات بأشرطة نسبية</a><span class="d">١٢ د</span></li>
+          <li data-l="55"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/55.html">جلب بيانات من API بـfetch والحالات التلاتة</a><span class="d">١٤ د</span></li>
+          <li data-l="56" class="cur"><span class="st">&#9654;</span> <a class="tx" href="/learn/js/56.html">JSON وبناء روابط الطلب بأمان</a><span class="d">١٣ د</span></li>
+          <li data-l="57"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/57.html">async وawait وPromise.all</a><span class="d">١٤ د</span></li>
+          <li data-l="58"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/58.html">تقسيم الكود لملفات ووحدات</a><span class="d">١٣ د</span></li>
+          <li data-l="59"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/59.html">أدوات الجودة: فحص وتنسيق قبل النشر</a><span class="d">١٣ د</span></li>
+          <li data-l="60"><span class="st">&#9675;</span> <a class="tx" href="/learn/js/60.html">مشروع نهائي وخطة اللي بعده</a><span class="d">١٤ د</span></li>
+        </ul>
+        <div class="hr"></div>
+        <a class="btn ghost wide" href="/courses/js.html">كل دروس الكورس</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js"></script>
+<script src="/assets/lesson-index.js"></script>
+<script src="/assets/config.js"></script>
+<script src="/assets/auth.js"></script>
+<script src="/assets/app.js"></script>
+</body>
+</html>

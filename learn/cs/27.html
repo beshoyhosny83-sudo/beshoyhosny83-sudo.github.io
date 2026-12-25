@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدرس ٢٧: Delegates والأحداث (events) — كورس C#</title>
+<meta name="description" content="الـdelegate نوع بيمثل إشارة لدالة. الـevent هو delegate محمي: الفئة بتنشر الحدث، وغيرها بيشترك فيه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 27: Delegates والأحداث (events)", "description": "الـdelegate نوع بيمثل إشارة لدالة. الـevent هو delegate محمي: الفئة بتنشر الحدث، وغيرها بيشترك فيه.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/27.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="الدرس ٢٧: Delegates والأحداث (events) — كورس C#">
+<meta property="og:description" content="الـdelegate نوع بيمثل إشارة لدالة. الـevent هو delegate محمي: الفئة بتنشر الحدث، وغيرها بيشترك فيه.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/27.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html" class="on">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+    </nav>
+    <div class="navcta">
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="lessonMain" data-course="cs" data-lesson="27" data-total="40">
+  <div class="crumb"><a href="/">الرئيسية</a> / <a href="/courses/cs.html">C#</a> / <span>الدرس ٢٧</span></div>
+
+  <div class="signupbar" id="signupBar">
+    <div><b>تقدّمك بيتحفظ لما تعمل حساب مجاني</b><span>الدروس اللي خلصتها، درجات الكويزات، وشهادتك — كلها بتتحفظ في حسابك.</span></div>
+    <div class="sbcta"><a class="btn gold" href="/register.html">اعمل حساب مجاني وابدأ</a><a class="btn ghost" href="/login.html">سجّل دخول</a></div>
+  </div>
+
+  <div class="lwrap">
+    <div>
+      <div class="player" style="display:grid;place-items:center;text-align:center;padding:24px">
+        <div>
+          <b style="display:block;font-size:15px;margin-bottom:6px">فيديو الدرس</b>
+          <span class="small">هيتضاف هنا من يوتيوب أول ما ينزل على القناة. الشرح المكتوب تحت كامل.</span>
+        </div>
+      </div>
+
+      <h1 class="ltitle">الدرس ٢٧: Delegates والأحداث (events)</h1>
+      <div class="lsub">المتقدم &#183; ١٤ دقيقة</div>
+
+      <div class="acts">
+        <span class="act">&#128077; أعجبني</span>
+        <span class="act">سهل</span>
+        <span class="act">صعب</span>
+        <a class="act" href="/library.html">&#128278; المكتبة</a>
+        <span class="act" id="lessonState"></span>
+      </div>
+
+      <div class="body">
+        <p>الـdelegate نوع بيمثل إشارة لدالة. الـevent هو delegate محمي: الفئة بتنشر الحدث، وغيرها بيشترك فيه.</p>
+        <h3>delegate</h3>
+        <div class="codewrap">
+          <div class="cb"><span>Delegate.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>using System;
+
+delegate int Operation(int a, int b);
+
+class Program
+{
+    static int Add(int a, int b)
+    {
+        return a + b;
+    }
+
+    static void Main()
+    {
+        Operation op = Add;
+
+        Console.WriteLine(op(2, 3));
+
+        op = (a, b) =&gt; a * b;
+        Console.WriteLine(op(2, 3));
+    }
+}</code></pre>
+        </div>
+        <p>المتغير <span class="ltr">op</span> بيشير لدالة، وتقدر تغيّره وقت التشغيل. ده أساس الـcallbacks والـevents.</p>
+        <h3>event</h3>
+        <div class="codewrap">
+          <div class="cb"><span>Events.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>using System;
+
+delegate void Notifier(string message);
+
+class Publisher
+{
+    public event Notifier? OnPublish;
+
+    public void Publish(string message)
+    {
+        OnPublish?.Invoke(message);
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Publisher publisher = new Publisher();
+
+        publisher.OnPublish += message =&gt; Console.WriteLine($"سجل: {message}");
+        publisher.OnPublish += message =&gt; Console.WriteLine($"إشعار: {message}");
+
+        publisher.Publish("درس جديد");
+    }
+}</code></pre>
+        </div>
+        <p><span class="ltr">+=</span> بتشترك، و<span class="ltr">-=</span> بتلغي الاشتراك. <span class="ltr">?.Invoke</span> بتتأكد إن فيه مشتركين قبل النداء. الحدث مقفول: بره الفئة تقدر تشترك بس، مش تطلقه.</p>
+        <h3>EventHandler</h3>
+        <div class="codewrap">
+          <div class="cb"><span>EventArgs.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>using System;
+
+class LessonFinishedEventArgs : EventArgs
+{
+    public LessonFinishedEventArgs(string title)
+    {
+        Title = title;
+    }
+
+    public string Title { get; }
+}
+
+class Course
+{
+    public event EventHandler&lt;LessonFinishedEventArgs&gt;? LessonFinished;
+
+    public void Finish(string title)
+    {
+        LessonFinished?.Invoke(this, new LessonFinishedEventArgs(title));
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Course course = new Course();
+        course.LessonFinished += (sender, args) =&gt; Console.WriteLine($"خلص: {args.Title}");
+
+        course.Finish("المتغيرات");
+    }
+}</code></pre>
+        </div>
+        <p>النمط الرسمي في .NET: <span class="ltr">EventHandler&lt;T&gt;</span> مع <span class="ltr">EventArgs</span>. الفئة المستقبلة بتاخد <span class="ltr">sender</span> و<span class="ltr">args</span>.</p>
+        <h3>قواعد</h3>
+        <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
+          <li><span class="lbl">الحدث مينفعش يتنادى من بره الفئة.</span></li>
+          <li><span class="lbl">الاشتراك بـ<span class="ltr">+=</span> والإلغاء بـ<span class="ltr">-=</span>.</span></li>
+          <li><span class="lbl">الاشتراك بدون إلغاء في كائنات طويلة العمر = تسريب ذاكرة.</span></li>
+          <li><span class="lbl">متستخدمش event لمجرد استدعاء دالة داخلية؛ استخدم معامل delegate أو واجهة.</span></li>
+        </ul>
+        <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو محتاج إشعار من طبقة داخلية لطبقة أعلى، الحدث أنضف من تمرير مراجع. لكن لو الاتجاه واحد ومحدد، دالة بسيطة تكفي.</span></div>
+        <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الحدث اللي بيتسجل ومش بيتشال بيمسك مرجع للكائن المشترك، فبيمنع جمع القمامة. الغِ الاشتراك في نهاية العمر (<span class="ltr">Dispose</span>).</span></div>
+
+        <h3>كويز الدرس</h3>
+        <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
+        <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
+        <div class="quizcard quizq" data-a="0" style="margin-top:12px">
+          <h4>إيه الـdelegate؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> نوع بيمثل إشارة لدالة</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> فئة مجردة</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> إنترفيس</div>
+          <div class="opt" data-i="3"><span class="k">د</span> حقل ثابت</div>
+          <p class="qwhy"><b>السبب:</b> بيمرر الدوال كقيم.</p>
+        </div>
+        <div class="quizcard quizq" data-a="0" style="margin-top:12px">
+          <h4>إيه فايدة event عن delegate عادي؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> بيسمح بالاشتراك من بره ويمنع الإطلاق</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> أسرع</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> بيمنع null</div>
+          <div class="opt" data-i="3"><span class="k">د</span> بيحول النوع</div>
+          <p class="qwhy"><b>السبب:</b> بيحمي نقطة الإطلاق.</p>
+        </div>
+        <div class="quizcard quizq" data-a="0" style="margin-top:12px">
+          <h4>إيه اللي بيلغي الاشتراك في حدث؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> -=</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> ++</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> --</div>
+          <div class="opt" data-i="3"><span class="k">د</span> reset</div>
+          <p class="qwhy"><b>السبب:</b> الإلغاء بيتم بالمعامل -=</p>
+        </div>
+
+      </div>
+
+      <div class="lnav">
+        <a class="btn ghost" href="/learn/cs/26.html">&#8594; الدرس السابق</a>
+        <button class="btn gold" id="doneBtn" type="button">خلصت الدرس</button>
+        <a class="btn gold" href="/learn/cs/28.html">الدرس الجاي &#8592;</a>
+      </div>
+      <div class="lnav" style="margin-top:10px">
+        <span class="small">الدرس ٢٧ من ٤٠</span>
+        <span class="small" id="lessonProgressText">تقدمك: ٠ من ٤٠</span>
+      </div>
+
+      
+      <div class="exercise" id="lessonEx" data-course="cs" data-lesson="27">
+        <b>تمرين الدرس: اكتب الكود بنفسك</b>
+        <p class="small">اعمل delegate Notifier، وفئة Publisher فيها event OnPublish ودالة Publish، واشترك في الحدث بمشتركين اتنين واطلع رسالتين.</p>
+        <div class="chsplit">
+          <div>
+            <div class="chlabel">الكود</div>
+            <textarea id="exCode" dir="ltr" spellcheck="false" rows="12">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;تمريني&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;pre id="out"&gt;&lt;/pre&gt;
+  &lt;script type="text/plain"&gt;
+
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+            <div class="chactions">
+              <button class="btn gold" id="exRun" type="button">شغّل الكود</button>
+              <button class="btn ghost" id="exCheck" type="button">تحقق من الحل</button>
+              <button class="btn ghost" id="exHint" type="button">تلميح</button>
+              <button class="btn ghost" id="exReset" type="button">رجّع الكود</button>
+            </div>
+          </div>
+          <div>
+            <div class="chlabel">النتيجة</div>
+            <iframe id="exPrev" sandbox="allow-scripts" title="نتيجة الكود"></iframe>
+            <div id="exTests" class="chtests"></div>
+            <div id="exHintBox" class="exhint" hidden></div>
+          </div>
+        </div>
+      </div>
+      <script>window.BH_EX=[{"t": "فيه delegate Notifier", "js": "return /delegate void Notifier\\(string message\\)/.test(code);"}, {"t": "فيه event وInvoke", "js": "return /public event Notifier\\? OnPublish;/.test(code)&&/OnPublish\\?\\.Invoke\\(message\\)/.test(code);"}, {"t": "فيه اشتراك بـ+=", "js": "return /publisher\\.OnPublish \\+=/.test(code);"}];</script>
+
+      <div class="exercise" id="lessonSandbox" data-course="cs" data-lesson="27">
+        <b>جرّب بنفسك</b>
+        <p class="small">صندوق حر: اكتب أي HTML أو CSS أو JavaScript وشوف النتيجة على طول. الكود بيتحفظ على جهازك وبيرجعلك لما تفتح الدرس تاني.</p>
+        <div class="chsplit">
+          <div>
+            <div class="chlabel">الكود</div>
+            <textarea id="sbCode" dir="ltr" spellcheck="false" rows="14">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;style&gt;
+    body{font-family:sans-serif;padding:12px}
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+            <div class="chactions">
+              <button class="btn gold" id="sbRun" type="button">شغّل</button>
+              <button class="btn ghost" id="sbReset" type="button">رجّع الفاضي</button>
+            </div>
+          </div>
+          <div>
+            <div class="chlabel">النتيجة</div>
+            <iframe id="sbPrev" sandbox="allow-scripts allow-modals" title="نتيجة تجربتك"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="askbox" id="askLesson" data-course="cs" data-lesson="الدرس ٢٧: Delegates والأحداث (events)">
+        <b>مش فاهم حاجة في الدرس؟</b>
+        <p class="small">اسأل عن أي نقطة في الدرس ده، والمساعد هيشرحها لك ببساطة.</p>
+        <div class="askrow">
+          <input id="askQ" type="text" placeholder="اكتب سؤالك…" autocomplete="off">
+          <button class="btn gold" id="askBtn" type="button">اسأل</button>
+        </div>
+        <div class="askans" id="askA" style="display:none"></div>
+      </div>
+    </div>
+
+    <aside class="side">
+      <div class="panel">
+        <div class="ring">
+          <div class="circ"><span id="ringVal">٠٪</span></div>
+          <div><b style="font-size:14.5px">تقدمك في كورس C#</b><br><span class="small">٤٠ درس &#183; اختبار نهائي</span></div>
+        </div>
+        <div class="hr"></div>
+        <b style="font-size:13.5px">دروس الكورس</b>
+        <ul class="llist">
+          <li data-l="1"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/01.html">C# إيه و.NET إيه</a><span class="d">١٢ د</span></li>
+          <li data-l="2"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/02.html">المتغيرات والأنواع وvar</a><span class="d">١٣ د</span></li>
+          <li data-l="3"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/03.html">النصوص وstring interpolation</a><span class="d">١٣ د</span></li>
+          <li data-l="4"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/04.html">التحويلات: Parse وTryParse وConvert</a><span class="d">١٣ د</span></li>
+          <li data-l="5"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/05.html">الشروط وswitch</a><span class="d">١٣ د</span></li>
+          <li data-l="6"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/06.html">الحلقات: for وwhile وforeach</a><span class="d">١٣ د</span></li>
+          <li data-l="7"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/07.html">المصفوفات وList&lt;T&gt;</a><span class="d">١٤ د</span></li>
+          <li data-l="8"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/08.html">Dictionary وHashSet</a><span class="d">١٤ د</span></li>
+          <li data-l="9"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/09.html">الدوال والمعاملات: ref وout وparams</a><span class="d">١٤ د</span></li>
+          <li data-l="10"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/10.html">overloading والقيم الافتراضية</a><span class="d">١٣ د</span></li>
+          <li data-l="11"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/11.html">الفئات والخصائص (properties)</a><span class="d">١٤ د</span></li>
+          <li data-l="12"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/12.html">الـconstructor والـstatic</a><span class="d">١٤ د</span></li>
+          <li data-l="13"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/13.html">الوراثة وvirtual وoverride</a><span class="d">١٤ د</span></li>
+          <li data-l="14"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/14.html">الفئات المجردة والإنترفيسز</a><span class="d">١٥ د</span></li>
+          <li data-l="15"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/15.html">struct وrecord والفرق بينهم</a><span class="d">١٤ د</span></li>
+          <li data-l="16"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/16.html">nullable: القيمة اللي ممكن تكون فاضية</a><span class="d">١٤ د</span></li>
+          <li data-l="17"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/17.html">enums: قيم محددة بأسماء</a><span class="d">١٣ د</span></li>
+          <li data-l="18"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/18.html">الاستثناءات: try وcatch وfinally</a><span class="d">١٤ د</span></li>
+          <li data-l="19"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/19.html">LINQ: استعلام على أي مجموعة</a><span class="d">١٥ د</span></li>
+          <li data-l="20"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/20.html">LINQ متقدم: تجميع وربط</a><span class="d">١٥ د</span></li>
+          <li data-l="21"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/21.html">الملفات: قراءة وكتابة بـFile</a><span class="d">١٤ د</span></li>
+          <li data-l="22"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/22.html">JSON بـSystem.Text.Json</a><span class="d">١٤ د</span></li>
+          <li data-l="23"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/23.html">async وawait: كود غير معطّل</a><span class="d">١٥ د</span></li>
+          <li data-l="24"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/24.html">Task وWhenAll وإلغاء العمل</a><span class="d">١٤ د</span></li>
+          <li data-l="25"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/25.html">HttpClient: كلام مع API</a><span class="d">١٥ د</span></li>
+          <li data-l="26"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/26.html">Generics: كود لكل الأنواع</a><span class="d">١٤ د</span></li>
+          <li data-l="27" class="cur"><span class="st">&#9654;</span> <a class="tx" href="/learn/cs/27.html">Delegates والأحداث (events)</a><span class="d">١٤ د</span></li>
+          <li data-l="28"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/28.html">Lambdas وFunc وAction</a><span class="d">١٣ د</span></li>
+          <li data-l="29"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/29.html">pattern matching: فحص ذكي للأنواع</a><span class="d">١٤ د</span></li>
+          <li data-l="30"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/30.html">IDisposable وusing: تنظيف مضمون</a><span class="d">١٤ د</span></li>
+          <li data-l="31"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/31.html">DateTime وTimeSpan</a><span class="d">١٣ د</span></li>
+          <li data-l="32"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/32.html">StringBuilder: نصوص بتتبني بسرعة</a><span class="d">١٣ د</span></li>
+          <li data-l="33"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/33.html">مجموعات متقدمة: Queue وStack وLinkedList</a><span class="d">١٣ د</span></li>
+          <li data-l="34"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/34.html">Equals وGetHashCode: المساواة الصح</a><span class="d">١٤ د</span></li>
+          <li data-l="35"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/35.html">الاختبارات: تأكيدات بسيطة قبل المكتبات</a><span class="d">١٤ د</span></li>
+          <li data-l="36"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/36.html">Dependency Injection: كود قابل للتبديل</a><span class="d">١٥ د</span></li>
+          <li data-l="37"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/37.html">الإعدادات: ملف ومتغيرات بيئة</a><span class="d">١٤ د</span></li>
+          <li data-l="38"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/38.html">التسجيل (logging) بمستويات</a><span class="d">١٤ د</span></li>
+          <li data-l="39"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/39.html">مشروع 1: مدير درجات بحفظ JSON</a><span class="d">١٧ د</span></li>
+          <li data-l="40"><span class="st">&#9675;</span> <a class="tx" href="/learn/cs/40.html">المشروع النهائي: تطبيق كامل بـasync وJSON</a><span class="d">١٨ د</span></li>
+        </ul>
+        <div class="hr"></div>
+        <a class="btn ghost wide" href="/courses/cs.html">كل دروس الكورس</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js"></script>
+<script src="/assets/lesson-index.js"></script>
+<script src="/assets/config.js"></script>
+<script src="/assets/auth.js"></script>
+<script src="/assets/app.js"></script>
+</body>
+</html>

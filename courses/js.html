@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كورس JavaScript بالعربي — من الأساسيات للتفاعل مع الصفحة</title>
+<meta name="description" content="كورس JavaScript بالعربي مجانًا: المتغيرات والشروط والحلقات والدوال، التعامل مع الصفحة والأحداث، التخزين المحلي، وطلبات الـ API.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="كورس JavaScript بالعربي — من الأساسيات للتفاعل مع الصفحة">
+<meta property="og:description" content="كورس JavaScript بالعربي مجانًا: المتغيرات والشروط والحلقات والدوال، التعامل مع الصفحة والأحداث، التخزين المحلي، وطلبات الـ API.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html" class="on">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+    </nav>
+    <div class="navcta">
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="courseMain" data-course="js" data-total="60">
+  <div class="crumb"><a href="/">الرئيسية</a> / <a href="/courses.html">الكورسات</a> / <span>كورس JavaScript</span></div>
+
+  <section class="hero hero-course" style="padding:34px 0 10px">
+    <div>
+      <span class="eyebrow">&#9670; كورس 3 &#183; متوسط</span>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 2px"><span class="badge ready">كامل</span><span class="small">60 درس جاهز</span></div>
+      <h1>كورس <em>JavaScript</em> كامل بالعربي</h1>
+      <p>JavaScript هي اللغة اللي بتخلّي الصفحة تتحرك وتفكر. في الكورس ده هتبدأ من أول سطر كود، وتوصل لإنك تبني تفاعل حقيقي: أزرار شغالة، نماذج بتتحقق، بيانات بتتحفظ، وصفحة بتجيب معلومات من الإنترنت.</p>
+      <div class="cprog">
+        <div class="pbar" style="flex:1"><i id="courseBar" style="width:0%"></i></div>
+        <b id="coursePct" style="font-size:13px;color:var(--gold-l)">٠٪</b>
+      </div>
+      <p class="small" id="courseDone" style="margin-bottom:16px">0 من 60 درس</p>
+      <div class="herocta">
+        <a class="btn gold" id="continueBtn" href="/learn/js/01.html">ابدأ الدرس الأول</a>
+        <a class="btn ghost" href="/exam/js.html">الاختبار النهائي</a>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="ring">
+        <div class="circ"><span id="ringVal">٠٪</span></div>
+        <div><b style="font-size:14.5px">كورس JavaScript</b><br><span class="small">60 درس &#183; 14 مراحل &#183; اختبار نهائي</span></div>
+      </div>
+      <div class="hr"></div>
+      <p class="small" style="line-height:1.9">    <section style="margin-bottom:26px">
+      <h2 style="font-size:20px;margin-bottom:10px">البداية</h2>
+      <ul class="llist" style="max-height:none">
+      <li data-l="1"><span class="st">١</span> <a class="tx" href="/learn/js/01.html">إيه هي JavaScript وفين بتشتغل</a><span class="d">١١ د</span></li>
+      <li data-l="2"><span class="st">٢</span> <a class="tx" href="/learn/js/02.html">console وربط الكود بالصفحة</a><span class="d">١٢ د</span></li>
+      </ul>
+    </section>
+    <section style="margin-bottom:26px">
+      <h2 style="font-size:20px;margin-bottom:10px">الأساسيات</h2>
+      <ul class="llist" style="max-height:none">
+      <li data-l="3"><span class="st">٣</span> <a class="tx" href="/learn/js/03.html">المتغيرات: let وconst</a><span class="d">١٢ د</span></li>
+      <li data-l="4"><span class="st">٤</span> <a class="tx" href="/learn/js/04.html">الأنواع: نص ورقم وبوليَن</a><span class="d">١٢ د</span></li>
+      <li data-l="5"><span class="st">٥</span> <a class="tx" href="/learn/js/05.html">العمليات الحسابية والمقارنات</a><span class="d">١٢ د</span></li>
+      <li data-l="6"><span class="st">٦</span> <a class="tx" href="/learn/js/06.html">الشروط: if و else</a><span class="d">١٣ د</span></li>
+      <li data-l="7"><span class="st">٧</span> <a class="tx" href="/learn/js/07.html">حلقة for: كرّر من غير تكرار</a><span class="d">١٢ د</span></li>
+      <li data-l="8"><span class="st">٨</span> <a class="tx" href="/learn/js/08.html">while و do...while</a><span class="d">١١ د</span></li>
+      </ul>
+    </section>
+    <section style="margin-bottom:26px">
+      <h2 style="font-size:20px;margin-bottom:10px">الدوال</h2>
+      <ul class="llist" style="max-height:none">
+      <li data-l="9"><span class="st">٩</span> <a class="tx" href="/learn/js/09.html">الدوال: كود بتسميه وتستدعيه</a><span class="d">١٢ د</span></li>
+      <li data-l="10"><span class="st">١٠</span> <a class="tx" href="/learn/js/10.html">المعاملات والقيم الافتراضية</a><span class="d">١٢ د</span></li>
+      <li data-l="11"><span class="st">١١</span> <a class="tx" href="/learn/js/11.html">النطاق (scope): المتغير بيتشاف فين</a><span class="d">١٢ د</span></li>
+      </ul>
+    </section>
+    <section style="margin-bottom:26px">
+      <h2 style="font-size:20px;margin-bottom:10px">المصفوفات والكائنات</h2>
+      <ul class="llist" style="max-height:none">
+      <li data-l="12"><span class="st">١٢</span> <a class="tx" href="/learn/js/12.html">المصفوفات: تخزين قايمة قيم</a><span class="d">١٣ د</span></li>
+      <li data-l="13"><span class="st">١٣</span> <a class="tx" href="/learn/js/13.html">الكائنات: بيانات ليها أسماء</a><span class="d">١٣ د</span></li>
+      <li data-l="14"><span class="st">١٤</span> <a class="tx" href="/learn/js/14.html">map و filter و reduce</a><span class="d">١٤ د</span></li>
+      <li data-l="15"><span class="st">١٥</span> <a class="tx" href="/learn/js/15.html">النصوص: دوال بتشتغل معاك</a><span class="d">١٢ د</span></li>
+      </ul>
+    </section>
+    <section style="margin-bottom:26px">
+      <h2 style="font-size:20px;margin-bottom:10px">الصفحة والأحداث</h2>
+      <ul class="llist" style="max-height:none">
+      <li data-l="16"><span class="st">١٦</span> <a class="tx" href="/learn/js/16.html">DOM: تقرا الصفحة وتغيّرها</a><span class="d">١٤ د</span></li>
+      <li data-l="17"><span class="st">١٧</span> <a class="tx" href="/learn/js/17.html">الأحداث: رد فعل على المستخدم</a><span class="d">١٣ د</span></li>
+      <li data-l="18"><span class="st">١٨</span> <a class="tx" href="/learn/js/18.html">التحقق من الفورم خطوة بخطوة</a><span class="d">١٤ د</span></li>
+      </ul>
+    </section>
+    <section style="margin-bottom:26px">
+      <h2 style="font-size:20px;margin-bottom:10px">التخزين والبيانات</h2>
+      <ul class="llist" style="max-height:none">
+      <li data-l="19"><span class="st">١٩</span> <a class="tx" href="/learn/js/19.html">localStorage: تفتكر المستخدم</a><span class="d">١٢ د</span></li>
+      <li data-l="20"><span class="st">٢٠</span> <a class="tx" href="/learn/js/20.html">JSON: الصيغة اللي بتتكلم بيها الخدمات</a><span class="d">١٢ د</span></li>
+      <li data-l="21"><span class="st">٢١</span> <a class="tx" href="/learn/js/21.html">الأخطاء: try وcatch</a><span class="d">١٢ د</span></li>
+      <li data-l="22"><span class="st">٢٢</span> <a class="tx" href="/learn/js/22.html">Math و Date: أدوات جاهزة</a><span class="d">١١ د</span></li>
+      <li data-l="23"><span class="st">٢٣</span> <a class="tx" href="/learn/js/23.html">setTimeout و setInterval</a><span class="d">١١ د</span></li>
+      <li data-l="24"><span class="st">٢٤</span> <a class="tx" href="/learn/js/24.html">fetch: تجيب بيانات من خدمة</a><span class="d">١٥ د</span></li>
+      </ul>
+    </section>
+    <section style="margin-bottom:26px">
+      <h2 style="font-size:20px;margin-bottom:10px">النصوص والقوالب</h2>
+      <ul class="llist" style="max-height:none">
+      <li data-l="25"><span class="st">٢٥</span> <a class="tx" href="/learn/js/25.html">قوالب النصوص (template literals)</a><span class="d">١٢ د</span></li>
+      </ul>
+    </section>
+    <section style="margin-bottom:26px">
+      <h2 style="font-size:20px;margin-bottom:10px">البيانات المتقدمة</h2>
+      <ul class="llist" style="max-height:none">
+      <li data-l="26"><span class="st">٢٦</span> <a class="tx" href="/learn/js/26.html">sort وترتيب المصفوفات</a><span class="d">١٢ د</span></li>
+      <li data-l="27"><span class="st">٢٧</span> <a class="tx" href="/learn/js/27.html">Spread و Rest: النقط التلاتة</a><span class="d">١٢ د</span></li>
+      <li data-l="28"><span class="st">٢٨</span> <a class="tx" href="/learn/js/28.html">Destructuring: تفكيك البيانات</a><span class="d">١٢ د</span></li>
+      <li data-l="29"><span class="st">٢٩</span> <a class="tx" href="/learn/js/29.html">Map و Set</a><span class="d">١٢ د</span></li>
+      <li data-l="30"><span class="st">٣٠</span> <a class="tx" href="/learn/js/30.html">المصفوفات المتداخلة: بناء بيانات حقيقية</a><span class="d">١٣ د</span></li>
+      </ul>
+    </section>
+    <section style="margin-bottom:26px">
+      <h2 style="font-size:20px;margin-bottom:10px">الدوال المتقدمة</h2>
+      <ul class="llist" style="max-height:none">
+      <li data-l="31"><span class="st">٣١</span> <a class="tx" href="/learn/js/31.html">الدوال السهمية وthis</a><span class="d">١٢ د</span></li>
+      <li data-l="32"><span class="st">٣٢</span> <a class="tx" href="/learn/js/32.html">الفئات (classes): قوالب للكائنات</a><span class="d">١٣ د</span></li>
+      <li data-l="33"><span class="st">٣٣</span> <a class="tx" href="/learn/js/33.html">Promise: وعد بنتيجة بعدين</a><span class="d">١٤ د</span></li>
+      <li data-l="34"><span class="st">٣٤</span> <a class="tx" href="/learn/js/34.html">async و await بالتفصيل</a><span class="d">١٣ د</span></li>
+      <li data-l="35"><span class="st">٣٥</span> <a class="tx" href="/learn/js/35.html">إرسال بيانات: fetch مع POST</a><span class="d">١٤ د</span></li>
+      </ul>
+    </section>
+    <section style="margin-bottom:26px">
+      <h2 style="font-size:20px;margin-bottom:10px">الصفحة المتقدمة</h2>
+      <ul class="llist" style="max-height:none">
+      <li data-l="36"><span class="st">٣٦</span> <a class="tx" href="/learn/js/36.html">DOM: التنقل بين العناصر</a><span class="d">١٢ د</span></li>
+      <li data-l="37"><span class="st">٣٧</span> <a class="tx" href="/learn/js/37.html">تفويض الأحداث: مستمع واحد لقايمة كاملة</a><span class="d">١٢ د</span></li>
+      <li data-l="38"><span class="st">٣٨</span> <a class="tx" href="/learn/js/38.html">قراءة الفورم: FormData والقيم</a><span class="d">١٢ د</span></li>
+      <li data-l="39"><span class="st">٣٩</span> <a class="tx" href="/learn/js/39.html">sessionStorage و الكوكيز</a><span class="d">١١ د</span></li>
+      <li data-l="40"><span class="st">٤٠</span> <a class="tx" href="/learn/js/40.html">debounce و throttle: تهدئة الأحداث</a><span class="d">١٢ د</span></li>
+      </ul>
+    </section>
+    <section style="margin-bottom:26px">
+      <h2 style="font-size:20px;margin-bottom:10px">التصحيح والتنظيم</h2>
+      <ul class="llist" style="max-height:none">
+      <li data-l="41"><span class="st">٤١</span> <a class="tx" href="/learn/js/41.html">تصحيح الأخطاء بأدوات المتصفح</a><span class="d">١٢ د</span></li>
+      <li data-l="42"><span class="st">٤٢</span> <a class="tx" href="/learn/js/42.html">تنظيم المشروع: ملفات ودوال</a><span class="d">١٣ د</span></li>
+      </ul>
+    </section>
+    <section style="margin-bottom:26px">
+      <h2 style="font-size:20px;margin-bottom:10px">بناء الواجهات</h2>
+      <ul class="llist" style="max-height:none">
+      <li data-l="43"><span class="st">٤٣</span> <a class="tx" href="/learn/js/43.html">دالة تبني كارت من بيانات</a><span class="d">١٣ د</span></li>
+      <li data-l="44"><span class="st">٤٤</span> <a class="tx" href="/learn/js/44.html">تبويبات ومودال: تغيير الحالة</a><span class="d">١٣ د</span></li>
+      <li data-l="45"><span class="st">٤٥</span> <a class="tx" href="/learn/js/45.html">حالات الواجهة: تحميل ونجاح وخطأ</a><span class="d">١٢ د</span></li>
+      <li data-l="46"><span class="st">٤٦</span> <a class="tx" href="/learn/js/46.html">الوصولية في JavaScript</a><span class="d">١٢ د</span></li>
+      <li data-l="47"><span class="st">٤٧</span> <a class="tx" href="/learn/js/47.html">أداء الواجهة: شغل أقل ونتیجه أسرع</a><span class="d">١٢ د</span></li>
+      <li data-l="48"><span class="st">٤٨</span> <a class="tx" href="/learn/js/48.html">قايمة مراجعة قبل ما تسلّم أي كود</a><span class="d">١٢ د</span></li>
+      <li data-l="49"><span class="st">٤٩</span> <a class="tx" href="/learn/js/49.html">مشروع: قايمة مهام بتتحفظ في المتصفح</a><span class="d">١٤ د</span></li>
+      <li data-l="50"><span class="st">٥٠</span> <a class="tx" href="/learn/js/50.html">مشروع: بحث فوري وفلترة نتائج</a><span class="d">١٣ د</span></li>
+      <li data-l="51"><span class="st">٥١</span> <a class="tx" href="/learn/js/51.html">مشروع: فورم على خطوتين مع تحقق</a><span class="d">١٤ د</span></li>
+      <li data-l="52"><span class="st">٥٢</span> <a class="tx" href="/learn/js/52.html">مشروع: سلة مشتريات وحساب الإجمالي</a><span class="d">١٤ د</span></li>
+      <li data-l="53"><span class="st">٥٣</span> <a class="tx" href="/learn/js/53.html">مشروع: اختبار قصير بمؤقت وحفظ النتيجة</a><span class="d">١٤ د</span></li>
+      <li data-l="54"><span class="st">٥٤</span> <a class="tx" href="/learn/js/54.html">مشروع: لوحة إحصائيات بأشرطة نسبية</a><span class="d">١٢ د</span></li>
+      </ul>
+    </section>
+    <section style="margin-bottom:26px">
+      <h2 style="font-size:20px;margin-bottom:10px">الشبكة والوحدات</h2>
+      <ul class="llist" style="max-height:none">
+      <li data-l="55"><span class="st">٥٥</span> <a class="tx" href="/learn/js/55.html">جلب بيانات من API بـfetch والحالات التلاتة</a><span class="d">١٤ د</span></li>
+      <li data-l="56"><span class="st">٥٦</span> <a class="tx" href="/learn/js/56.html">JSON وبناء روابط الطلب بأمان</a><span class="d">١٣ د</span></li>
+      <li data-l="57"><span class="st">٥٧</span> <a class="tx" href="/learn/js/57.html">async وawait وPromise.all</a><span class="d">١٤ د</span></li>
+      <li data-l="58"><span class="st">٥٨</span> <a class="tx" href="/learn/js/58.html">تقسيم الكود لملفات ووحدات</a><span class="d">١٣ د</span></li>
+      </ul>
+    </section>
+    <section style="margin-bottom:26px">
+      <h2 style="font-size:20px;margin-bottom:10px">الإطلاق والاستمرار</h2>
+      <ul class="llist" style="max-height:none">
+      <li data-l="59"><span class="st">٥٩</span> <a class="tx" href="/learn/js/59.html">أدوات الجودة: فحص وتنسيق قبل النشر</a><span class="d">١٣ د</span></li>
+      <li data-l="60"><span class="st">٦٠</span> <a class="tx" href="/learn/js/60.html">مشروع نهائي وخطة اللي بعده</a><span class="d">١٤ د</span></li>
+      </ul>
+    </section></p>
+    </div>
+  </section>
+
+البداية: ٢ درس (من ١ لـ ٢)<br>الأساسيات: ٦ درس (من ٣ لـ ٨)<br>الدوال: ٣ درس (من ٩ لـ ١١)<br>المصفوفات والكائنات: ٤ درس (من ١٢ لـ ١٥)<br>الصفحة والأحداث: ٣ درس (من ١٦ لـ ١٨)<br>التخزين والبيانات: ٦ درس (من ١٩ لـ ٢٤)<br>النصوص والقوالب: ١ درس (من ٢٥ لـ ٢٥)<br>البيانات المتقدمة: ٥ درس (من ٢٦ لـ ٣٠)<br>الدوال المتقدمة: ٥ درس (من ٣١ لـ ٣٥)<br>الصفحة المتقدمة: ٥ درس (من ٣٦ لـ ٤٠)<br>التصحيح والتنظيم: ٢ درس (من ٤١ لـ ٤٢)<br>بناء الواجهات: ١٢ درس (من ٤٣ لـ ٥٤)<br>الشبكة والوحدات: ٤ درس (من ٥٥ لـ ٥٨)<br>الإطلاق والاستمرار: ٢ درس (من ٥٩ لـ ٦٠)<br>
+
+  <section style="margin:10px 0 70px">
+    <div class="panel" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+      <div><b style="font-size:16px">الاختبار النهائي</b><br><span class="small">٢٥ سؤال، لازم تجيب ٧٠٪ عشان تستلم شهادة إتمام الكورس.</span></div>
+      <a class="btn gold" href="/exam/js.html">ابدأ الاختبار</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js"></script>
+<script src="/assets/lesson-index.js"></script>
+<script src="/assets/config.js"></script>
+<script src="/assets/auth.js"></script>
+<script src="/assets/app.js"></script>
+</body>
+</html>

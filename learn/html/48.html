@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدرس ٤٨: مشروع ٢: صفحة سيرة ذاتية (CV) — كورس HTML</title>
+<meta name="description" content="صفحة سيرة ذاتية على النت بتفرق عن ملف PDF: اللينك بتاعها بيتفتح في أي مكان، وبتتحدث في ثانية، وجوجل بيقراها. في المشروع ده هتعملها HTML نضيف من غير أي">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 49: مشروع ٢: صفحة سيرة ذاتية (CV)", "description": "صفحة سيرة ذاتية على النت بتفرق عن ملف PDF: اللينك بتاعها بيتفتح في أي مكان، وبتتحدث في ثانية، وجوجل بيقراها. في المشروع ده هتعملها HTML نضيف من غير أي مكتبة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT15M", "learningResourceType": "lesson"}</script>
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/48.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="الدرس ٤٨: مشروع ٢: صفحة سيرة ذاتية (CV) — كورس HTML">
+<meta property="og:description" content="صفحة سيرة ذاتية على النت بتفرق عن ملف PDF: اللينك بتاعها بيتفتح في أي مكان، وبتتحدث في ثانية، وجوجل بيقراها. في المشروع ده هتعملها HTML نضيف من غير أي">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/48.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html" class="on">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+    </nav>
+    <div class="navcta">
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="lessonMain" data-course="html" data-lesson="49" data-total="50">
+  <div class="crumb"><a href="/">الرئيسية</a> / <a href="/courses/html.html">HTML</a> / <span>الدرس ٤٨</span></div>
+
+  <div class="signupbar" id="signupBar">
+    <div><b>تقدّمك بيتحفظ لما تعمل حساب مجاني</b><span>الدروس اللي خلصتها، درجات الكويزات، وشهادتك — كلها بتتحفظ في حسابك.</span></div>
+    <div class="sbcta"><a class="btn gold" href="/register.html">اعمل حساب مجاني وابدأ</a><a class="btn ghost" href="/login.html">سجّل دخول</a></div>
+  </div>
+
+  <div class="lwrap">
+    <div>
+      <div class="player" style="display:grid;place-items:center;text-align:center;padding:24px">
+        <div>
+          <b style="display:block;font-size:15px;margin-bottom:6px">فيديو الدرس</b>
+          <span class="small">هيتضاف هنا من يوتيوب أول ما ينزل على القناة. الشرح المكتوب تحت كامل.</span>
+        </div>
+      </div>
+
+      <h1 class="ltitle">الدرس ٤٨: مشروع ٢: صفحة سيرة ذاتية (CV)</h1>
+      <div class="lsub">المشاريع &#183; ١٥ دقيقة</div>
+
+      <div class="acts">
+        <span class="act">&#128077; أعجبني</span>
+        <span class="act">سهل</span>
+        <span class="act">صعب</span>
+        <a class="act" href="/library.html">&#128278; المكتبة</a>
+        <span class="act" id="lessonState"></span>
+      </div>
+
+      <div class="body">
+        <p>صفحة سيرة ذاتية على النت بتفرق عن ملف PDF: اللينك بتاعها بيتفتح في أي مكان، وبتتحدث في ثانية، وجوجل بيقراها. في المشروع ده هتعملها HTML نضيف من غير أي مكتبة.</p>
+        <h3>الهيكل</h3>
+        <p>الهيدر: اسمك ومسمّاك وطرق التواصل. بعدين ملخص قصير، ثم الخبرات، ثم المهارات، ثم التعليم. كل قسم <span class="ltr">section</span> بعنوان <span class="ltr">h2</span>، وكل وظيفة <span class="ltr">article</span> بعنوان <span class="ltr">h3</span> وتواريخها.</p>
+        <div class="codewrap">
+          <div class="cb"><span>cv.html</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>&lt;header&gt;
+  &lt;h1&gt;بيشوي حسني&lt;/h1&gt;
+  &lt;p&gt;مطوّر واجهات أمامية&lt;/p&gt;
+  &lt;ul class="contact"&gt;
+    &lt;li&gt;&lt;a href="mailto:beshoyhosny83@gmail.com"&gt;beshoyhosny83@gmail.com&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="tel:+201551454381"&gt;+20 155 145 4381&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/header&gt;</code></pre>
+        </div>
+        <div class="tryit" data-lang="html" data-code="&lt;header&gt;
+  &lt;h1&gt;بيشوي حسني&lt;/h1&gt;
+  &lt;p&gt;مطوّر واجهات أمامية&lt;/p&gt;
+  &lt;ul class=&quot;contact&quot;&gt;
+    &lt;li&gt;&lt;a href=&quot;mailto:beshoyhosny83@gmail.com&quot;&gt;beshoyhosny83@gmail.com&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href=&quot;tel:+201551454381&quot;&gt;+20 155 145 4381&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/header&gt;">
+          <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
+          <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
+        </div>
+        <h3>الخبرات</h3>
+        <p>لكل وظيفة: المسمّى، الشركة، الفترة، وبعدين ٢–٣ نقاط بإنجازات محددة. «طوّرت ٥ مواقع ورفعت سرعة التحميل ٤٠٪» أقوى من «كنت مسؤول عن تطوير المواقع».</p>
+        <div class="codewrap">
+          <div class="cb"><span>cv.html</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>&lt;section&gt;
+  &lt;h2&gt;الخبرات&lt;/h2&gt;
+  &lt;article&gt;
+    &lt;h3&gt;مطوّر واجهات — عمل حر&lt;/h3&gt;
+    &lt;p&gt;&lt;time datetime="2024-01"&gt;يناير ٢٠٢٤&lt;/time&gt; — الآن&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;بنيت ٨ مواقع تعليمية بالعربي تعمل أوفلاين.&lt;/li&gt;
+      &lt;li&gt;حسّنت سرعة التحميل بنسبة ٤٠٪.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/article&gt;
+&lt;/section&gt;</code></pre>
+        </div>
+        <h3>المهارات</h3>
+        <p>قائمة <span class="ltr">ul</span> بسيطة، مقسّمة لو أردت: لغات، أدوات، ومهارات ناعمة. متكتبش شريط تقدم ٩٠٪ من غير مصدر — الناس بقت بتضحك عليها. اكتب المهارة، وخلاص.</p>
+        <h3>حاجات بتبوّظ السيرة</h3>
+        <p>صورة كبيرة بتاخد نص الصفحة، جدول لتنسيق الأعمدة (استخدم CSS)، ملف PDF بس من غير صفحة HTML، وإيميل مكتوب كنص مش لينك. الحاجات دي بتبعد اللي بيقرا.</p>
+        <h3>النشر</h3>
+        <p>ارفع الصفحة على Vercel أو GitHub Pages، وخلّي اللينك في السيرة اللي بتبعتها. ولما تحدّثها، اللينك بيفضل واحد. وحط <span class="ltr">&lt;meta name="description"&gt;</span> باسمك ومجالك عشان تظهر بشكل محترم في البحث.</p>
+        <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قبل ما تنشر، افتح الصفحة على الموبايل. معظم اللي بيقرا السيرة بيفتحها من اللينك اللي في رسالة واتساب، يعني من الموبايل.</span></div>
+        <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متحطش رقم تليفونك وعنوانك بالتفصيل لو الصفحة مفهرسة ومتاحة للكل. الإيميل كفاية، ورقم التليفون اختياري حسب استخدامك.</span></div>
+
+        <h3>كويز الدرس</h3>
+        <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
+        <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
+        <div class="quizcard quizq" data-a="1" style="margin-top:12px">
+          <h4>إيه الصح لتنظيم أعمدة السيرة؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> جدول</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> أقسام section وCSS للترتيب</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> صور</div>
+          <div class="opt" data-i="3"><span class="k">د</span> div متداخلة كتير</div>
+          <p class="qwhy"><b>السبب:</b> الجداول للبيانات، والترتيب بـCSS.</p>
+        </div>
+        <div class="quizcard quizq" data-a="1" style="margin-top:12px">
+          <h4>إزاي تكتب الإيميل في السيرة؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> نص عادي</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> لينك mailto</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> صورة</div>
+          <div class="opt" data-i="3"><span class="k">د</span> في التعليقات</div>
+          <p class="qwhy"><b>السبب:</b> لينك mailto بيسهّل التواصل بضغطة.</p>
+        </div>
+        <div class="quizcard quizq" data-a="1" style="margin-top:12px">
+          <h4>أقوى صياغة للإنجاز؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> كنت مسؤول عن التطوير</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> طوّرت ٥ مواقع ورفعت السرعة ٤٠٪</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> شغلت في شركة</div>
+          <div class="opt" data-i="3"><span class="k">د</span> مهارات متعددة</div>
+          <p class="qwhy"><b>السبب:</b> الأرقام المحددة أقوى من الوصف العام.</p>
+        </div>
+
+      </div>
+
+      <div class="lnav">
+        <a class="btn ghost" href="/learn/html/47.html">&#8594; الدرس السابق</a>
+        <button class="btn gold" id="doneBtn" type="button">خلصت الدرس</button>
+        <a class="btn gold" href="/learn/html/49.html">الدرس الجاي &#8592;</a>
+      </div>
+      <div class="lnav" style="margin-top:10px">
+        <span class="small">الدرس ٤٨ من ٥٠</span>
+        <span class="small" id="lessonProgressText">تقدمك: ٠ من ٥٠</span>
+      </div>
+
+      
+      <div class="exercise" id="lessonEx" data-course="html" data-lesson="49">
+        <b>تمرين الدرس: اكتب الكود بنفسك</b>
+        <p class="small">اعمل سيرة ذاتية: h1 بالاسم، وقسم خبرات فيه article فيه h3 وتواريخ بـtime، وقسم مهارات فيه ul، ولينك mailto.</p>
+        <div class="chsplit">
+          <div>
+            <div class="chlabel">الكود</div>
+            <textarea id="exCode" dir="ltr" spellcheck="false" rows="12">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;السيرة الذاتية&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+            <div class="chactions">
+              <button class="btn gold" id="exRun" type="button">شغّل الكود</button>
+              <button class="btn ghost" id="exCheck" type="button">تحقق من الحل</button>
+              <button class="btn ghost" id="exHint" type="button">تلميح</button>
+              <button class="btn ghost" id="exReset" type="button">رجّع الكود</button>
+            </div>
+          </div>
+          <div>
+            <div class="chlabel">النتيجة</div>
+            <iframe id="exPrev" sandbox="allow-scripts" title="نتيجة الكود"></iframe>
+            <div id="exTests" class="chtests"></div>
+            <div id="exHintBox" class="exhint" hidden></div>
+          </div>
+        </div>
+      </div>
+      <script>window.BH_EX=[{"t": "فيه h1 واحد بالاسم", "js": "return doc.querySelectorAll('h1').length===1;"}, {"t": "فيه article فيه h3 جوه section عنوانه h2", "js": "return !!doc.querySelector('section h2')&&!!doc.querySelector('section article h3');"}, {"t": "فيه time بتاريخ", "js": "var t=doc.querySelector('time[datetime]');return !!t;"}, {"t": "فيه لينك mailto", "js": "return Array.prototype.some.call(doc.querySelectorAll('a'),function(a){return /^mailto:/.test(a.getAttribute('href')||'')});"}, {"t": "فيه قائمة مهارات ul", "js": "return doc.querySelectorAll('section ul li').length>=2;"}];</script>
+
+      <div class="exercise" id="lessonSandbox" data-course="html" data-lesson="49">
+        <b>جرّب بنفسك</b>
+        <p class="small">صندوق حر: اكتب أي HTML أو CSS أو JavaScript وشوف النتيجة على طول. الكود بيتحفظ على جهازك وبيرجعلك لما تفتح الدرس تاني.</p>
+        <div class="chsplit">
+          <div>
+            <div class="chlabel">الكود</div>
+            <textarea id="sbCode" dir="ltr" spellcheck="false" rows="14">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;style&gt;
+    body{font-family:sans-serif;padding:12px}
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+            <div class="chactions">
+              <button class="btn gold" id="sbRun" type="button">شغّل</button>
+              <button class="btn ghost" id="sbReset" type="button">رجّع الفاضي</button>
+            </div>
+          </div>
+          <div>
+            <div class="chlabel">النتيجة</div>
+            <iframe id="sbPrev" sandbox="allow-scripts allow-modals" title="نتيجة تجربتك"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="askbox" id="askLesson" data-course="html" data-lesson="الدرس ٤٨: مشروع ٢: صفحة سيرة ذاتية (CV)">
+        <b>مش فاهم حاجة في الدرس؟</b>
+        <p class="small">اسأل عن أي نقطة في الدرس ده، والمساعد هيشرحها لك ببساطة.</p>
+        <div class="askrow">
+          <input id="askQ" type="text" placeholder="اكتب سؤالك…" autocomplete="off">
+          <button class="btn gold" id="askBtn" type="button">اسأل</button>
+        </div>
+        <div class="askans" id="askA" style="display:none"></div>
+      </div>
+    </div>
+
+    <aside class="side">
+      <div class="panel">
+        <div class="ring">
+          <div class="circ"><span id="ringVal">٠٪</span></div>
+          <div><b style="font-size:14.5px">تقدمك في كورس HTML</b><br><span class="small">٥٠ درس &#183; اختبار نهائي</span></div>
+        </div>
+        <div class="hr"></div>
+        <b style="font-size:13.5px">دروس الكورس</b>
+        <ul class="llist">
+          <li data-l="1"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/01.html">إيه هي HTML وإزاي المتصفح بيعرض الصفحة</a><span class="d">١٢ د</span></li>
+          <li data-l="29"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/02.html">بيئة العمل: المحرر، المجلد، والملفات</a><span class="d">١٢ د</span></li>
+          <li data-l="2"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/03.html">هيكل المستند: كل سطر في أول صفحة ليه معنى</a><span class="d">١١ د</span></li>
+          <li data-l="3"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/04.html">العناوين: h1 لحد h6 بالترتيب الصح</a><span class="d">١٠ د</span></li>
+          <li data-l="4"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/05.html">الفقرات والنصوص: p و br و hr</a><span class="d">١١ د</span></li>
+          <li data-l="5"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/06.html">تنسيق النص: strong و em والمعنى ورا كل وسم</a><span class="d">١٢ د</span></li>
+          <li data-l="30"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/07.html">br و hr: السطر الجديد والخط الفاصل</a><span class="d">١٠ د</span></li>
+          <li data-l="31"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/08.html">الاقتباسات: blockquote و cite و q</a><span class="d">١٢ د</span></li>
+          <li data-l="32"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/09.html">عرض الكود صح: pre بالتفصيل و samp و var</a><span class="d">١٣ د</span></li>
+          <li data-l="33"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/10.html">الرموز (entities): إزاي تكتب حروف خاصة</a><span class="d">١٢ د</span></li>
+          <li data-l="34"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/11.html">التعليقات ومسافات الكود: إزاي تنظم ملفك</a><span class="d">٩ د</span></li>
+          <li data-l="6"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/12.html">القوائم: ul و ol و dl</a><span class="d">١٢ د</span></li>
+          <li data-l="7"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/13.html">الروابط: a و href وكل أنواع اللينكات</a><span class="d">١٤ د</span></li>
+          <li data-l="8"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/14.html">المسارات: إزاي المتصفح بيلاقي ملفك</a><span class="d">١٠ د</span></li>
+          <li data-l="35"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/15.html">لينكات الإيميل والتليفون: mailto و tel</a><span class="d">١١ د</span></li>
+          <li data-l="36"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/16.html">target و rel: اللينك يفتح فين وأمانه</a><span class="d">١٢ د</span></li>
+          <li data-l="9"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/17.html">الصور: img و alt والتفاصيل اللي بتفرق</a><span class="d">١٣ د</span></li>
+          <li data-l="10"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/18.html">صور لكل الشاشات: picture و srcset و lazy loading</a><span class="d">١٢ د</span></li>
+          <li data-l="37"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/19.html">figure و figcaption: صورة بتعليق</a><span class="d">١٠ د</span></li>
+          <li data-l="11"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/20.html">الصوت والفيديو: audio و video</a><span class="d">١٣ د</span></li>
+          <li data-l="12"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/21.html">iframe: تحط فيديو يوتيوب أو خريطة جوه صفحتك</a><span class="d">١١ د</span></li>
+          <li data-l="27"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/22.html">SVG و Canvas: رسم جوه الصفحة</a><span class="d">١٣ د</span></li>
+          <li data-l="15"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/23.html">العناصر الدلالية: header و nav و main و section و article</a><span class="d">١٣ د</span></li>
+          <li data-l="38"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/24.html">section و article و aside: إمتى تستخدم مين</a><span class="d">١٢ د</span></li>
+          <li data-l="16"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/25.html">div و span: الصندوق العام والنص العام</a><span class="d">٩ د</span></li>
+          <li data-l="39"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/26.html">ترتيب العناوين: الهيكل اللي محرك البحث بيقراه</a><span class="d">١١ د</span></li>
+          <li data-l="40"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/27.html">الـlandmarks: خريطة الصفحة للتنقل السريع</a><span class="d">١١ د</span></li>
+          <li data-l="21"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/28.html">الخصائص العامة: id و class و style و data</a><span class="d">١٣ د</span></li>
+          <li data-l="13"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/29.html">الجداول: table و tr و td و th</a><span class="d">١٣ د</span></li>
+          <li data-l="41"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/30.html">الجداول الصح: thead و tbody و caption</a><span class="d">١٢ د</span></li>
+          <li data-l="14"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/31.html">جداول أكتر تقدماً: دمج الخلايا وربط العناوين</a><span class="d">١٢ د</span></li>
+          <li data-l="17"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/32.html">الفورمات: form و input و label و button</a><span class="d">١٤ د</span></li>
+          <li data-l="18"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/33.html">أنواع input: من نص لكلمة سر لتاريخ وملف</a><span class="d">١٤ د</span></li>
+          <li data-l="20"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/34.html">التحقق من الفورم قبل الإرسال</a><span class="d">١٣ د</span></li>
+          <li data-l="42"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/35.html">pattern و min و max: تحقق دقيق من الإدخال</a><span class="d">١٢ د</span></li>
+          <li data-l="19"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/36.html">textarea و select و fieldset وباقي عناصر الفورم</a><span class="d">١٣ د</span></li>
+          <li data-l="43"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/37.html">fieldset و legend: تنظيم الفورم الكبير</a><span class="d">١١ د</span></li>
+          <li data-l="44"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/38.html">GET و POST: البيانات بتوصل إزاي</a><span class="d">١٢ د</span></li>
+          <li data-l="26"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/39.html">عناصر جاهزة: details و dialog و progress و meter</a><span class="d">١٢ د</span></li>
+          <li data-l="22"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/40.html">رأس الصفحة: title و meta و favicon</a><span class="d">١٢ د</span></li>
+          <li data-l="23"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/41.html">أساسيات SEO: إزاي تخلي صفحتك تتفهم</a><span class="d">١٣ د</span></li>
+          <li data-l="45"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/42.html">canonical و robots و sitemap: تحكم في الفهرسة</a><span class="d">١٢ د</span></li>
+          <li data-l="24"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/43.html">العربي و RTL: إزاي تخلي صفحتك عربية صح</a><span class="d">١٢ د</span></li>
+          <li data-l="25"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/44.html">إمكانية الوصول: صفحة يقدر يستخدمها أي حد</a><span class="d">١٣ د</span></li>
+          <li data-l="46"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/45.html">ARIA: لما HTML لوحدها مش كفاية</a><span class="d">١٢ د</span></li>
+          <li data-l="47"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/46.html">الكيبورد والتباين: اختبار الصفحة بعين تانية</a><span class="d">١٢ د</span></li>
+          <li data-l="48"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/47.html">مشروع ١: موقع من تلات صفحات مترابطة</a><span class="d">١٥ د</span></li>
+          <li data-l="49" class="cur"><span class="st">&#9654;</span> <a class="tx" href="/learn/html/48.html">مشروع ٢: صفحة سيرة ذاتية (CV)</a><span class="d">١٥ د</span></li>
+          <li data-l="50"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/49.html">مشروع ٣: صفحة مطعم كاملة</a><span class="d">١٦ د</span></li>
+          <li data-l="28"><span class="st">&#9675;</span> <a class="tx" href="/learn/html/50.html">المشروع النهائي: صفحة شخصية كاملة + مراجعة الكورس</a><span class="d">١٨ د</span></li>
+        </ul>
+        <div class="hr"></div>
+        <a class="btn ghost wide" href="/courses/html.html">كل دروس الكورس</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js"></script>
+<script src="/assets/lesson-index.js"></script>
+<script src="/assets/config.js"></script>
+<script src="/assets/auth.js"></script>
+<script src="/assets/app.js"></script>
+</body>
+</html>

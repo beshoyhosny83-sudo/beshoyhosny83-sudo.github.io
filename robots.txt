@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beshoy-platform-beshoyhosny83-4121.vercel.app/sitemap.xml

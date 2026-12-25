@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدرس ٢٣: position: relative و absolute و fixed و sticky — كورس CSS</title>
+<meta name="description" content="`position` بتخرج العنصر من التدفق العادي للصفحة أو بتعدّل مكانه. فيه خمس قيم، وكل واحدة ليها استخدام واضح.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 23: position: relative و absolute و fixed و sticky", "description": "`position` بتخرج العنصر من التدفق العادي للصفحة أو بتعدّل مكانه. فيه خمس قيم، وكل واحدة ليها استخدام واضح.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/23.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="الدرس ٢٣: position: relative و absolute و fixed و sticky — كورس CSS">
+<meta property="og:description" content="`position` بتخرج العنصر من التدفق العادي للصفحة أو بتعدّل مكانه. فيه خمس قيم، وكل واحدة ليها استخدام واضح.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/23.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html" class="on">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+    </nav>
+    <div class="navcta">
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="lessonMain" data-course="css" data-lesson="23" data-total="50">
+  <div class="crumb"><a href="/">الرئيسية</a> / <a href="/courses/css.html">CSS</a> / <span>الدرس ٢٣</span></div>
+
+  <div class="signupbar" id="signupBar">
+    <div><b>تقدّمك بيتحفظ لما تعمل حساب مجاني</b><span>الدروس اللي خلصتها، درجات الكويزات، وشهادتك — كلها بتتحفظ في حسابك.</span></div>
+    <div class="sbcta"><a class="btn gold" href="/register.html">اعمل حساب مجاني وابدأ</a><a class="btn ghost" href="/login.html">سجّل دخول</a></div>
+  </div>
+
+  <div class="lwrap">
+    <div>
+      <div class="player" style="display:grid;place-items:center;text-align:center;padding:24px">
+        <div>
+          <b style="display:block;font-size:15px;margin-bottom:6px">فيديو الدرس</b>
+          <span class="small">هيتضاف هنا من يوتيوب أول ما ينزل على القناة. الشرح المكتوب تحت كامل.</span>
+        </div>
+      </div>
+
+      <h1 class="ltitle">الدرس ٢٣: position: relative و absolute و fixed و sticky</h1>
+      <div class="lsub">ترتيب العناصر &#183; ١٤ دقيقة</div>
+
+      <div class="acts">
+        <span class="act">&#128077; أعجبني</span>
+        <span class="act">سهل</span>
+        <span class="act">صعب</span>
+        <a class="act" href="/library.html">&#128278; المكتبة</a>
+        <span class="act" id="lessonState"></span>
+      </div>
+
+      <div class="body">
+        <p><span class="ltr">position</span> بتخرج العنصر من التدفق العادي للصفحة أو بتعدّل مكانه. فيه خمس قيم، وكل واحدة ليها استخدام واضح.</p>
+        <h3>static: الافتراضي</h3>
+        <p>كل عنصر في الصفحة <span class="ltr">static</span> من غير ما تكتب حاجة. معناها إنه بيمشي في التدفق الطبيعي، و<span class="ltr">top</span> و<span class="ltr">left</span> و<span class="ltr">right</span> و<span class="ltr">bottom</span> مش بيأثروا عليه خالص.</p>
+        <h3>relative</h3>
+        <p><span class="ltr">relative</span> بيسيب مكان العنصر في التدفق زي ما هو، وبيتحرك هو ظاهريًا بـ<span class="ltr">top</span> و<span class="ltr">left</span> من مكانه الأصلي. العناصر التانية مش بتتأثر بحركته، فمكانه القديم بيفضل محجوز. وأهم استخدام له: إنه يبقى «مرجع» للعناصر <span class="ltr">absolute</span> اللي جواه.</p>
+        <h3>absolute</h3>
+        <p><span class="ltr">absolute</span> بيخرج العنصر من التدفق خالص (مش بياخد مساحة)، وبيتحدد مكانه بالنسبة لأقرب أب عنده <span class="ltr">position</span> غير <span class="ltr">static</span>. لو مفيش أب كده، بيتحدد بالنسبة للصفحة كلها. ده أساس أي عنصر متراكب: شارة على صورة، قايمة منسدلة، أيقونة جوه زرار.</p>
+        <div class="codewrap">
+          <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>&lt;div class="card"&gt;
+  &lt;img src="cover.jpg" alt="غلاف"&gt;
+  &lt;span class="badge"&gt;جديد&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+        </div>
+        <div class="tryit" data-lang="html" data-code="&lt;div class=&quot;card&quot;&gt;
+  &lt;img src=&quot;cover.jpg&quot; alt=&quot;غلاف&quot;&gt;
+  &lt;span class=&quot;badge&quot;&gt;جديد&lt;/span&gt;
+&lt;/div&gt;">
+          <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
+          <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
+        </div>
+        <div class="codewrap">
+          <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>.card { position: relative; }
+.badge {
+  position: absolute;
+  top: 10px;
+  inset-inline-start: 10px;
+  background: #D4AF37;
+  color: #111;
+  padding: 4px 10px;
+  border-radius: 8px;
+}</code></pre>
+        </div>
+        <p>لاحظ <span class="ltr">inset-inline-start</span>: نفس فكرة <span class="ltr">left</span> لكن بتحترم اتجاه الصفحة. في صفحة عربية (RTL) بتبقى على اليمين، وفي صفحة إنجليزية على الشمال. استخدمها بدل <span class="ltr">left</span> و<span class="ltr">right</span> في أي موقع عربي.</p>
+        <h3>fixed</h3>
+        <p><span class="ltr">fixed</span> بيخرج من التدفق وبيتثبت بالنسبة لنافذة المتصفح، فبيفضل في مكانه وانت بتنزل في الصفحة. الهيدر الثابت والزرار العائم بيستخدموه. خد بالك: لو فيه أب عنده <span class="ltr">transform</span> أو <span class="ltr">filter</span> أو <span class="ltr">perspective</span>، العنصر الـ<span class="ltr">fixed</span> بيتثبت بالنسبة للأب ده مش للشاشة، وده بيلخبط ناس كتير.</p>
+        <div class="codewrap">
+          <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>.back-to-top {
+  position: fixed;
+  inset-block-end: 24px;
+  inset-inline-end: 24px;
+}</code></pre>
+        </div>
+        <h3>sticky</h3>
+        <p><span class="ltr">sticky</span> خليط: العنصر بيتصرف عادي في التدفق، ولما توصل نقطة معينة في السكرول بيتثبت. لازم تحدد له <span class="ltr">top</span> (أو <span class="ltr">bottom</span>) عشان تعرف امتى يثبت. وعشان يشتغل، لازم محدش في الآباء يكون عنده <span class="ltr">overflow: hidden</span>.</p>
+        <div class="codewrap">
+          <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
+          <pre class="code"><code>.sidenote {
+  position: sticky;
+  top: 20px;
+}</code></pre>
+        </div>
+        <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> القاعدة العملية: <span class="ltr">relative</span> للأب اللي عايز تحدد جواه حاجة، و<span class="ltr">absolute</span> للحاجة نفسها، و<span class="ltr">sticky</span> للعناوين اللي تفضل باينة وانت بتنزل.</span></div>
+        <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو <span class="ltr">absolute</span> مش راضي يتحرك صح، السبب غالبًا إن مفيش أب عنده <span class="ltr">position: relative</span>، فالعنصر بيتحدد بالنسبة للصفحة كلها وبيطلع في مكان غريب.</span></div>
+
+        <h3>كويز الدرس</h3>
+        <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
+        <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
+        <div class="quizcard quizq" data-a="1" style="margin-top:12px">
+          <h4>عنصر absolute بيتحدد مكانه بالنسبة لإيه؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> الصفحة دايمًا</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> أقرب أب عنده position غير static</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> العنصر اللي قبله</div>
+          <div class="opt" data-i="3"><span class="k">د</span> الشاشة</div>
+          <p class="qwhy"><b>السبب:</b> أقرب أب بـ<span class="ltr">position</span> غير <span class="ltr">static</span>، ولو مفيش فالصفحة.</p>
+        </div>
+        <div class="quizcard quizq" data-a="0" style="margin-top:12px">
+          <h4>ليه بنحط position: relative على الأب؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> عشان يبقى مرجع للابن absolute</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> عشان يتحرك</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> عشان يبقى sticky</div>
+          <div class="opt" data-i="3"><span class="k">د</span> مش لازم</div>
+          <p class="qwhy"><b>السبب:</b> الأب بـ<span class="ltr">relative</span> بيبقى نقطة القياس للابن <span class="ltr">absolute</span>.</p>
+        </div>
+        <div class="quizcard quizq" data-a="1" style="margin-top:12px">
+          <h4>إيه اللي لازم يتحدد مع position: sticky؟</h4>
+          <div class="opt" data-i="0"><span class="k">أ</span> width</div>
+          <div class="opt" data-i="1"><span class="k">ب</span> top أو bottom</div>
+          <div class="opt" data-i="2"><span class="k">ج</span> z-index بس</div>
+          <div class="opt" data-i="3"><span class="k">د</span> float</div>
+          <p class="qwhy"><b>السبب:</b> من غير <span class="ltr">top</span> أو <span class="ltr">bottom</span> العنصر مش هيعرف يثبت امتى.</p>
+        </div>
+
+      </div>
+
+      <div class="lnav">
+        <a class="btn ghost" href="/learn/css/22.html">&#8594; الدرس السابق</a>
+        <button class="btn gold" id="doneBtn" type="button">خلصت الدرس</button>
+        <a class="btn gold" href="/learn/css/24.html">الدرس الجاي &#8592;</a>
+      </div>
+      <div class="lnav" style="margin-top:10px">
+        <span class="small">الدرس ٢٣ من ٥٠</span>
+        <span class="small" id="lessonProgressText">تقدمك: ٠ من ٥٠</span>
+      </div>
+
+      
+      <div class="exercise" id="lessonEx" data-course="css" data-lesson="23">
+        <b>تمرين الدرس: اكتب الكود بنفسك</b>
+        <p class="small">اعمل كارد فيه صورة وشارة: .card تبقى position: relative، و.badge تبقى absolute فوق الشمال بمسافة 10px، مع خلفية #D4AF37 ولون #111 وحشو 4px 10px.</p>
+        <div class="chsplit">
+          <div>
+            <div class="chlabel">الكود</div>
+            <textarea id="exCode" dir="ltr" spellcheck="false" rows="12">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;تمريني&lt;/title&gt;
+  &lt;style&gt;
+
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class="card"&gt;
+    &lt;div style="height:160px;background:#222"&gt;&lt;/div&gt;
+    &lt;span class="badge"&gt;جديد&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+            <div class="chactions">
+              <button class="btn gold" id="exRun" type="button">شغّل الكود</button>
+              <button class="btn ghost" id="exCheck" type="button">تحقق من الحل</button>
+              <button class="btn ghost" id="exHint" type="button">تلميح</button>
+              <button class="btn ghost" id="exReset" type="button">رجّع الكود</button>
+            </div>
+          </div>
+          <div>
+            <div class="chlabel">النتيجة</div>
+            <iframe id="exPrev" sandbox="allow-scripts" title="نتيجة الكود"></iframe>
+            <div id="exTests" class="chtests"></div>
+            <div id="exHintBox" class="exhint" hidden></div>
+          </div>
+        </div>
+      </div>
+      <script>window.BH_EX=[{"t": ".card بقت relative", "js": "return c.get('.card','position')==='relative';"}, {"t": ".badge بقت absolute", "js": "return c.get('.badge','position')==='absolute';"}, {"t": "الشارة فوق بمسافة 10px", "js": "return c.get('.badge','top')==='10px';"}, {"t": "خلفية الشارة #D4AF37", "js": "return c.get('.badge','background')==='#d4af37'||c.get('.badge','background-color')==='#d4af37';"}];</script>
+
+      <div class="exercise" id="lessonSandbox" data-course="css" data-lesson="23">
+        <b>جرّب بنفسك</b>
+        <p class="small">صندوق حر: اكتب أي HTML أو CSS أو JavaScript وشوف النتيجة على طول. الكود بيتحفظ على جهازك وبيرجعلك لما تفتح الدرس تاني.</p>
+        <div class="chsplit">
+          <div>
+            <div class="chlabel">الكود</div>
+            <textarea id="sbCode" dir="ltr" spellcheck="false" rows="14">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;style&gt;
+    body{font-family:sans-serif;padding:12px}
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+            <div class="chactions">
+              <button class="btn gold" id="sbRun" type="button">شغّل</button>
+              <button class="btn ghost" id="sbReset" type="button">رجّع الفاضي</button>
+            </div>
+          </div>
+          <div>
+            <div class="chlabel">النتيجة</div>
+            <iframe id="sbPrev" sandbox="allow-scripts allow-modals" title="نتيجة تجربتك"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="askbox" id="askLesson" data-course="css" data-lesson="الدرس ٢٣: position: relative و absolute و fixed و sticky">
+        <b>مش فاهم حاجة في الدرس؟</b>
+        <p class="small">اسأل عن أي نقطة في الدرس ده، والمساعد هيشرحها لك ببساطة.</p>
+        <div class="askrow">
+          <input id="askQ" type="text" placeholder="اكتب سؤالك…" autocomplete="off">
+          <button class="btn gold" id="askBtn" type="button">اسأل</button>
+        </div>
+        <div class="askans" id="askA" style="display:none"></div>
+      </div>
+    </div>
+
+    <aside class="side">
+      <div class="panel">
+        <div class="ring">
+          <div class="circ"><span id="ringVal">٠٪</span></div>
+          <div><b style="font-size:14.5px">تقدمك في كورس CSS</b><br><span class="small">٥٠ درس &#183; اختبار نهائي</span></div>
+        </div>
+        <div class="hr"></div>
+        <b style="font-size:13.5px">دروس الكورس</b>
+        <ul class="llist">
+          <li data-l="1"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/01.html">إيه هي CSS وإزاي بتتوصل بصفحة HTML</a><span class="d">١٢ د</span></li>
+          <li data-l="2"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/02.html">شكل قاعدة CSS الصح والأخطاء اللي بتكسرها</a><span class="d">١١ د</span></li>
+          <li data-l="3"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/03.html">المحددات: النوع والكلاس والآي دي</a><span class="d">١٣ د</span></li>
+          <li data-l="4"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/04.html">محددات العلاقات: جوه، وابن، وجنب</a><span class="d">١٤ د</span></li>
+          <li data-l="5"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/05.html">محددات الحالة والخصائص: hover وfirst-child</a><span class="d">١٣ د</span></li>
+          <li data-l="6"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/06.html">الأولويات: لما تنسيقين يتعارضوا مين بيكسب</a><span class="d">١٤ د</span></li>
+          <li data-l="7"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/07.html">الوراثة: إيه اللي بيتوارث وإيه اللي لأ</a><span class="d">١٢ د</span></li>
+          <li data-l="8"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/08.html">الوحدات: px و% وrem وem وvh</a><span class="d">١٥ د</span></li>
+          <li data-l="9"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/09.html">التصحيح السريع: DevTools وأشهر أخطاء CSS</a><span class="d">١٣ د</span></li>
+          <li data-l="10"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/10.html">الخطوط: font-family وسلاسل احتياطية</a><span class="d">١٢ د</span></li>
+          <li data-l="11"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/11.html">أحجام الخطوط و line-height: إزاي النص يبقى مقروء</a><span class="d">١٣ د</span></li>
+          <li data-l="12"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/12.html">وزن الخط وتنسيقه: font-weight وfont-style</a><span class="d">١١ د</span></li>
+          <li data-l="13"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/13.html">محاذاة النص وتزيينه: text-align و text-decoration</a><span class="d">١١ د</span></li>
+          <li data-l="14"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/14.html">الألوان: hex و rgb و hsl وإزاي تختار</a><span class="d">١٣ د</span></li>
+          <li data-l="15"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/15.html">التباين: إزاي تتأكد إن النص مقروء فعلًا</a><span class="d">١٢ د</span></li>
+          <li data-l="16"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/16.html">الحدود والزوايا: border و border-radius</a><span class="d">١٢ د</span></li>
+          <li data-l="17"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/17.html">الظلال: box-shadow و text-shadow</a><span class="d">١١ د</span></li>
+          <li data-l="18"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/18.html">صندوق العنصر: المحتوى والحشو والحدود والهامش</a><span class="d">١٤ د</span></li>
+          <li data-l="19"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/19.html">box-sizing: ليه كل مشاريعك محتاجة border-box</a><span class="d">١٢ د</span></li>
+          <li data-l="20"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/20.html">padding بالتفصيل: المسافات الداخلية</a><span class="d">١١ د</span></li>
+          <li data-l="21"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/21.html">margin وانهيار الهوامش: المشكلة اللي بتخبّط الكل</a><span class="d">١٢ د</span></li>
+          <li data-l="22"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/22.html">display: العنصر بياخد سطر لوحده ولا لأ</a><span class="d">١٢ د</span></li>
+          <li data-l="23" class="cur"><span class="st">&#9654;</span> <a class="tx" href="/learn/css/23.html">position: relative و absolute و fixed و sticky</a><span class="d">١٤ د</span></li>
+          <li data-l="24"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/24.html">z-index: مين فوق مين</a><span class="d">١٢ د</span></li>
+          <li data-l="25"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/25.html">float و clear: التاريخ ومتى تتجنبهم</a><span class="d">١٢ د</span></li>
+          <li data-l="26"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/26.html">overflow: لما المحتوى يبقى أكبر من الصندوق</a><span class="d">١١ د</span></li>
+          <li data-l="27"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/27.html">Flexbox: الحاوية والمحور الرئيسي</a><span class="d">١٣ د</span></li>
+          <li data-l="28"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/28.html">justify-content: التوزيع على المحور الرئيسي</a><span class="d">١٢ د</span></li>
+          <li data-l="29"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/29.html">align-items و align-self: المحور المتعامد</a><span class="d">١٢ د</span></li>
+          <li data-l="30"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/30.html">flex-wrap و gap: الالتفاف والمسافات</a><span class="d">١١ د</span></li>
+          <li data-l="31"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/31.html">flex-grow و flex-shrink و flex-basis</a><span class="d">١٣ د</span></li>
+          <li data-l="32"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/32.html">ترتيب العناصر: order و flex-direction</a><span class="d">١١ د</span></li>
+          <li data-l="33"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/33.html">مشروع Flexbox: هيدر وكروت متساوية</a><span class="d">١٥ د</span></li>
+          <li data-l="34"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/34.html">Grid: أول شبكة حقيقية</a><span class="d">١٣ د</span></li>
+          <li data-l="35"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/35.html">grid-template-columns: repeat و minmax</a><span class="d">١٢ د</span></li>
+          <li data-l="36"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/36.html">الصفوف في Grid: grid-auto-rows والتلقائي</a><span class="d">١١ د</span></li>
+          <li data-l="37"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/37.html">المحاذاة في Grid: place-items و gap</a><span class="d">١١ د</span></li>
+          <li data-l="38"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/38.html">grid-template-areas: ارسم التخطيط بالاسم</a><span class="d">١٣ د</span></li>
+          <li data-l="39"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/39.html">امتداد العناصر: grid-column و grid-row</a><span class="d">١٢ د</span></li>
+          <li data-l="40"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/40.html">مشروع Grid: معرض صور وتخطيط صفحة</a><span class="d">١٥ د</span></li>
+          <li data-l="41"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/41.html">media queries: تنسيق مختلف لكل شاشة</a><span class="d">١٣ د</span></li>
+          <li data-l="42"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/42.html">وحدات مرنة: rem وem وvw وclamp</a><span class="d">١٢ د</span></li>
+          <li data-l="43"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/43.html">الصور المتجاوبة: max-width و aspect-ratio</a><span class="d">١٢ د</span></li>
+          <li data-l="44"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/44.html">تصميم من الموبايل للأكبر (mobile-first)</a><span class="d">١٣ د</span></li>
+          <li data-l="45"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/45.html">الجداول والنصوص الطويلة على الموبايل</a><span class="d">١٢ د</span></li>
+          <li data-l="46"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/46.html">transition: حركة ناعمة بين حالتين</a><span class="d">١٢ د</span></li>
+          <li data-l="47"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/47.html">animation و keyframes: حركة متعددة الخطوات</a><span class="d">١٣ د</span></li>
+          <li data-l="48"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/48.html">متغيرات CSS: لون واحد لكل الموقع</a><span class="d">١٢ د</span></li>
+          <li data-l="49"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/49.html">تنظيم ملفات CSS وأسماء الكلاسات</a><span class="d">١٣ د</span></li>
+          <li data-l="50"><span class="st">&#9675;</span> <a class="tx" href="/learn/css/50.html">المشروع النهائي: صفحة كاملة متجاوبة</a><span class="d">١٨ د</span></li>
+        </ul>
+        <div class="hr"></div>
+        <a class="btn ghost wide" href="/courses/css.html">كل دروس الكورس</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js"></script>
+<script src="/assets/lesson-index.js"></script>
+<script src="/assets/config.js"></script>
+<script src="/assets/auth.js"></script>
+<script src="/assets/app.js"></script>
+</body>
+</html>

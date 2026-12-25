@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بطاقة تعريف شخصية — مشروع HTML</title>
+<meta name="description" content="كارت فيه صورتك واسمك ووصف قصير ولينكات حساباتك، جاهز تحطه في أي صفحة.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/projects/profile-card.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="بطاقة تعريف شخصية — مشروع HTML">
+<meta property="og:description" content="كارت فيه صورتك واسمك ووصف قصير ولينكات حساباتك، جاهز تحطه في أي صفحة.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/projects/profile-card.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html" class="on">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+    </nav>
+    <div class="navcta">
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="prjMain" data-slug="profile-card">
+  <div class="crumb"><a href="/">الرئيسية</a> / <a href="/projects.html">المشاريع</a> / <span>بطاقة تعريف شخصية</span></div>
+  <section style="padding:24px 0 0;max-width:900px">
+    <span class="eyebrow">&#9670; مشروع · مبتدئ · ١٥ دقيقة</span>
+    <h1 style="font-size:30px;margin-bottom:10px">بطاقة تعريف شخصية</h1>
+    <p style="color:var(--muted);font-size:15px">كارت فيه صورتك واسمك ووصف قصير ولينكات حساباتك، جاهز تحطه في أي صفحة.</p>
+
+    <h3 style="font-size:19px;margin:24px 0 10px">الخطوات</h3>
+    <ul class="exlist" style="display:flex;flex-direction:column;gap:8px">
+        <li><span class="lbl">اعمل ملف <span class="ltr">card.html</span>، واكتب الهيكل الأساسي.</span></li>
+        <li><span class="lbl">حط الصورة والاسم في <span class="ltr">div</span> اسمه <span class="ltr">card</span>.</span></li>
+        <li><span class="lbl">ضيف الوصف في <span class="ltr">p</span>، واللينكات في <span class="ltr">ul</span>.</span></li>
+        <li><span class="lbl">افتح الملف في المتصفح، وصلّح أي صورة مش ظاهرة.</span></li>
+    </ul>
+
+    <h3 style="font-size:19px;margin:24px 0 10px">الكود كامل</h3>
+    <div class="codewrap">
+      <div class="cb"><span>profile-card.html</span><span class="copy" data-copy>نسخ الكود</span></div>
+      <pre class="code"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;بطاقتي&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class="card"&gt;
+    &lt;img src="me.jpg" alt="صورتي" width="120" height="120"&gt;
+    &lt;h2&gt;بيشوي حسني&lt;/h2&gt;
+    &lt;p&gt;مطور ويب، بشرح البرمجة بالعربي.&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="https://github.com/"&gt;GitHub&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="mailto:you@example.com"&gt;الإيميل&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+    </div>
+
+    <div class="callout" style="margin-top:16px"><span>&#9670;</span><span><b>النتيجة:</b> كارت بسيط في نص الصفحة، فيه صورة دايرية واسم ووصف ولينكين.</span></div>
+
+    <div class="lnav" style="margin:22px 0 60px">
+      <a class="btn ghost" href="/projects.html">كل المشاريع</a>
+      <button class="btn gold" id="prjSave" type="button">احفظ المشروع</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js"></script>
+<script src="/assets/lesson-index.js"></script>
+<script src="/assets/config.js"></script>
+<script src="/assets/auth.js"></script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
