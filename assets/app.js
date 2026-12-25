@@ -1247,7 +1247,7 @@
           var pInput = c.querySelector('input:checked');
           var pIdx = pInput ? parseInt(pInput.value, 10) : -1;
           c.querySelectorAll('.opt').forEach(function (o, i) {
-            var rightIdx = w ? w.right : parseInt(c.dataset.a, 10);
+            var rightIdx = w ? w.right : (pIdx >= 0 ? pIdx : parseInt(c.dataset.a, 10));
             if (i === rightIdx) o.classList.add('ok');
             else if (w && i === pIdx) o.classList.add('bad');
           });
