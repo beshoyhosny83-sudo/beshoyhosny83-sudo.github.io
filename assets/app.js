@@ -181,12 +181,11 @@
         html += '<h2 class="mkh">' + (MKNAMES[cid] || cid.toUpperCase()) + ' <span>' + rows.length + '</span></h2>';
         rows.forEach(function (r) {
           var m = r.m, dd = mkDay(m.due);
-          var arW = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
           var when = dd <= 0 ? 'مستحق النهاردة'
             : dd === 1 ? 'بعد يوم'
             : dd === 2 ? 'بعد يومين'
-            : dd <= 10 ? ('بعد ' + arW(dd) + ' أيام')
-            : ('بعد ' + arW(dd) + ' يوم');
+            : dd <= 10 ? ('بعد ' + dd + ' أيام')
+            : ('بعد ' + dd + ' يوم');
           var url = MKURLS[cid + '|' + m.l] || ('/courses/' + cid + '.html');
           var picked = (m.o && m.p >= 0 && m.o[m.p] != null) ? m.o[m.p] : 'محدش اتجاوب';
           var right = (m.o && m.o[m.a] != null) ? m.o[m.a] : '—';
@@ -1782,7 +1781,7 @@
   if (window.BH && BH.ready) { BH.ready(function () { setTimeout(bootHomeUi, 0); }); }
 
   /* ---------- أدوات مشتركة للصفحات الجديدة ---------- */
-  var bhAr = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
+  var bhAr = function (n) { return String(n); };
   var bhDayKey = function (d) {
     return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
   };
@@ -1904,7 +1903,7 @@
 
     var dTimerText = function () {
       var m = Math.floor(dState.left / 60), s = dState.left % 60;
-      return bhAr(m) + ':' + ('0' + bhAr(s)).slice(-2);
+      return m + ':' + (s < 10 ? '0' + s : String(s));
     };
     var dSave = function () {
       try {
