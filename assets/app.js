@@ -2037,6 +2037,8 @@
       offBadge.hidden = false;
       offBadge.className = 'offbadge' + (!on ? ' offline' : (ready ? ' ready' : ''));
       if (lbl) lbl.textContent = !on ? 'مفيش نت' : (ready ? 'أوفلاين ✓' : 'أوفلاين');
+      var ico = offBadge.querySelector('.ico2');
+      if (ico) ico.textContent = !on ? '\u26A0' : (ready ? '\u2713' : '\u2913');
       offBadge.setAttribute('title', ready ? ('محمّل ' + bhAr(st.cached) + ' درس أوفلاين') : 'حمّل الدروس عشان تشتغل من غير نت');
     });
   }
