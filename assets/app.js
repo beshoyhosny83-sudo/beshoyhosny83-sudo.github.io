@@ -2031,7 +2031,7 @@
       var ready = st.cached > 0;
       offBadge.hidden = false;
       offBadge.className = 'offbadge' + (!on ? ' offline' : (ready ? ' ready' : ''));
-      if (lbl) lbl.textContent = !on ? 'مفيش نت' : (ready ? 'أوفلاين جاهز' : 'حمّل أوفلاين');
+      if (lbl) lbl.textContent = !on ? 'مفيش نت' : (ready ? 'أوفلاين ✓' : 'أوفلاين');
       offBadge.setAttribute('title', ready ? ('محمّل ' + bhAr(st.cached) + ' درس أوفلاين') : 'حمّل الدروس عشان تشتغل من غير نت');
     });
   }
