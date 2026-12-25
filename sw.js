@@ -1,8 +1,9 @@
 /* Service worker — تحميل أوفلاين للصفحات الأساسية */
-const CACHE = 'bh-f9e3f33caa';
+const CACHE = 'bh-1023ce711b';
 const CORE = ['/', '/courses/html.html', '/library.html', '/works.html', '/about.html',
   '/skills.html', '/daily.html', '/mistakes.html', '/offline.html', '/challenges.html',
   '/assets/style.css', '/assets/app.js', '/assets/auth.js', '/assets/config.js',
+  '/assets/course-lessons.js', '/assets/lesson-index.js',
   '/icons/icon-192.png'];
 
 self.addEventListener('install', (e) => {
@@ -27,6 +28,8 @@ self.addEventListener('fetch', (e) => {
         caches.open(CACHE).then((c) => c.put(req, copy));
       }
       return res;
-    }).catch(() => caches.match(req).then((hit) => hit || caches.match('/')))
+    }).catch(() => caches.match(req)
+      .then((hit) => hit || caches.match(req, { ignoreSearch: true }))
+      .then((hit) => hit || caches.match('/')))
   );
 });
