@@ -1244,10 +1244,12 @@
         (r.wrong || []).forEach(function (w) { wrong[String(w.id)] = w; });
         cards.forEach(function (c) {
           var w = wrong[String(c.dataset.qid)];
+          var pInput = c.querySelector('input:checked');
+          var pIdx = pInput ? parseInt(pInput.value, 10) : -1;
           c.querySelectorAll('.opt').forEach(function (o, i) {
             var rightIdx = w ? w.right : parseInt(c.dataset.a, 10);
             if (i === rightIdx) o.classList.add('ok');
-            else if (w && i === pickedIdx(c)) o.classList.add('bad');
+            else if (w && i === pIdx) o.classList.add('bad');
           });
           if (w) {
             var picked = c.querySelector('input:checked');
@@ -1812,9 +1814,18 @@
       more.hidden = true;
       setOpen(false);
     }
-    function pickedIdx(card) {
-      var p = card.querySelector('input:checked');
-      return p ? parseInt(p.value, 10) : -1;
+    function orderList() {
+      var items = [].slice.call(list.querySelectorAll('a'));
+      items.forEach(function (a, i) { a.dataset.navOrder = a.dataset.navOrder || String(menuIndex(a)); });
+      items.sort(function (x, y) { return (+x.dataset.navOrder) - (+y.dataset.navOrder); });
+      items.forEach(function (a) { list.appendChild(a); });
+    }
+    function menuIndex(a) {
+      var href = a.getAttribute('href');
+      var order = ['/', '/courses.html', '/paths.html', '/roadmap.html', '/library.html', '/challenges.html',
+        '/projects.html', '/progress.html', '/skills.html', '/mistakes.html', '/works.html', '/about.html'];
+      var i = order.indexOf(href);
+      return i === -1 ? 99 : i;
     }
     function fit() {
       reset();
@@ -1840,6 +1851,7 @@
         list.appendChild(movable[movable.length - 1]);
       }
       if (!list.querySelector('a')) { more.hidden = true; setOpen(false); }
+      else orderList();
     }
     fit();
     var t = null;
