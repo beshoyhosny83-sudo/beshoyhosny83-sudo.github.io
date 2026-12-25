@@ -169,7 +169,12 @@
         html += '<h2 class="mkh">' + (MKNAMES[cid] || cid.toUpperCase()) + ' <span>' + rows.length + '</span></h2>';
         rows.forEach(function (r) {
           var m = r.m, dd = mkDay(m.due);
-          var when = dd <= 0 ? 'مستحق النهاردة' : ('بعد ' + dd + ' يوم');
+          var arW = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
+          var when = dd <= 0 ? 'مستحق النهاردة'
+            : dd === 1 ? 'بعد يوم'
+            : dd === 2 ? 'بعد يومين'
+            : dd <= 10 ? ('بعد ' + arW(dd) + ' أيام')
+            : ('بعد ' + arW(dd) + ' يوم');
           var url = MKURLS[cid + '|' + m.l] || ('/courses/' + cid + '.html');
           var picked = (m.o && m.p >= 0 && m.o[m.p] != null) ? m.o[m.p] : 'محدش اتجاوب';
           var right = (m.o && m.o[m.a] != null) ? m.o[m.a] : '—';
