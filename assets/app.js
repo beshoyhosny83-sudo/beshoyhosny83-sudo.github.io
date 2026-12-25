@@ -121,12 +121,77 @@
   function recMistake(course, lesson, q, pick) {
     try {
       MK.add({
-        c: course || 'html', l: lesson || 0, qid: q.dataset.qid || ('q' + Date.now()),
+        c: course || 'html', l: lesson || 0,
+        qid: q.dataset.qid || ('t' + (qText(q).slice(0, 40).replace(/\s+/g, '_'))),
         q: qText(q), o: qOpts(q), a: parseInt(q.dataset.a, 10) || 0, p: pick,
         why: qWhy(q)
       });
     } catch (e) {}
   }
+
+  /* ---------- صفحة «أخطائي» ---------- */
+  var mkRoot = document.getElementById('mistakesRoot');
+  if (mkRoot) {
+    var MKNAMES = window.BH_COURSE_NAMES || {};
+    var MKURLS = {};
+    (function () {
+      var idx = window.BH_LESSON_INDEX || {};
+      Object.keys(idx).forEach(function (cid) {
+        (idx[cid] || []).forEach(function (row) { MKURLS[cid + '|' + row[0]] = row[3]; });
+      });
+    })();
+    var mkDay = function (iso) {
+      var d = new Date(iso || 0); d.setHours(0, 0, 0, 0);
+      var t = new Date(); t.setHours(0, 0, 0, 0);
+      return Math.round((d - t) / 86400000);
+    };
+    var mkRender = function () {
+      var all = MK.all(), keys = Object.keys(all);
+      if (!keys.length) {
+        mkRoot.innerHTML = '<div class="mkempty"><b>مفيش أخطاء مسجّلة ✓</b>' +
+          '<p>أي سؤال تغلط فيه في كويز درس أو في الامتحان النهائي بيتسجل هنا تلقائيًا ويرجعلك للمراجعة.</p>' +
+          '<a class="btn gold" href="/courses.html">روح للكورسات</a></div>';
+        return;
+      }
+      var dueNow = keys.filter(function (k) { return mkDay(all[k].due) <= 0; }).length;
+      var byCourse = {};
+      keys.forEach(function (k) { (byCourse[all[k].c] = byCourse[all[k].c] || []).push({ k: k, m: all[k] }); });
+      var html = '<div class="mkbar"><div><b>' + dueNow + '</b><span>مستحق مراجعة النهاردة</span></div>' +
+        '<div><b>' + (keys.length - dueNow) + '</b><span>مجدول بعد كده</span></div>' +
+        '<div><b>' + keys.length + '</b><span>إجمالي الأخطاء</span></div></div>';
+      Object.keys(byCourse).forEach(function (cid) {
+        var rows = byCourse[cid].sort(function (x, y) { return String(x.m.due || '').localeCompare(String(y.m.due || '')); });
+        html += '<h2 class="mkh">' + (MKNAMES[cid] || cid.toUpperCase()) + ' <span>' + rows.length + '</span></h2>';
+        rows.forEach(function (r) {
+          var m = r.m, dd = mkDay(m.due);
+          var when = dd <= 0 ? 'مستحق النهاردة' : ('بعد ' + dd + ' يوم');
+          var url = MKURLS[cid + '|' + m.l] || ('/courses/' + cid + '.html');
+          html += '<article class="mkcard">' +
+            '<div class="mkq">' + m.q + '</div>' +
+            '<div class="mkans"><div class="bad"><b>إجابتك</b>' + (m.o[m.p] || '—') + '</div>' +
+            '<div class="ok"><b>الصح</b>' + (m.o[m.a] || '—') + '</div></div>' +
+            (m.why ? '<div class="mkwhy"><b>ليه؟</b> ' + m.why + '</div>' : '') +
+            '<div class="mkfoot"><span class="mktag' + (dd <= 0 ? ' due' : '') + '">' + when + '</span>' +
+            '<a href="' + url + '">افتح الدرس</a>' +
+            '<button class="btn ghost sm" data-mk-drop="' + r.k + '">فهمتها ✓</button>' +
+            '<button class="btn ghost sm" data-mk-later="' + r.k + '" data-days="3">راجعها بعد ٣ أيام</button>' +
+            '</div></article>';
+        });
+      });
+      mkRoot.innerHTML = html;
+      mkRoot.querySelectorAll('[data-mk-drop]').forEach(function (b) {
+        b.addEventListener('click', function () { MK.drop(b.getAttribute('data-mk-drop')); mkRender(); });
+      });
+      mkRoot.querySelectorAll('[data-mk-later]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          MK.later(b.getAttribute('data-mk-later'), parseInt(b.getAttribute('data-days'), 10) || 3); mkRender();
+        });
+      });
+    };
+    mkRender();
+  }
+
+
 
   /* ---------- الكويز ---------- */
   document.querySelectorAll('.quizq').forEach(function (q) {
@@ -1619,69 +1684,6 @@
         settle();
       }).catch(settle);
     });
-  }
-
-
-  /* ---------- صفحة «أخطائي» ---------- */
-  var mkRoot = document.getElementById('mistakesRoot');
-  if (mkRoot) {
-    var MKNAMES = window.BH_COURSE_NAMES || {};
-    var MKURLS = {};
-    (function () {
-      var idx = window.BH_LESSON_INDEX || {};
-      Object.keys(idx).forEach(function (cid) {
-        (idx[cid] || []).forEach(function (row) { MKURLS[cid + '|' + row[0]] = row[3]; });
-      });
-    })();
-    var mkDay = function (iso) {
-      var d = new Date(iso || 0); d.setHours(0, 0, 0, 0);
-      var t = new Date(); t.setHours(0, 0, 0, 0);
-      return Math.round((d - t) / 86400000);
-    };
-    var mkRender = function () {
-      var all = MK.all(), keys = Object.keys(all);
-      if (!keys.length) {
-        mkRoot.innerHTML = '<div class="mkempty"><b>مفيش أخطاء مسجّلة ✓</b>' +
-          '<p>أي سؤال تغلط فيه في كويز درس أو في الامتحان النهائي بيتسجل هنا تلقائيًا ويرجعلك للمراجعة.</p>' +
-          '<a class="btn gold" href="/courses.html">روح للكورسات</a></div>';
-        return;
-      }
-      var dueNow = keys.filter(function (k) { return mkDay(all[k].due) <= 0; }).length;
-      var byCourse = {};
-      keys.forEach(function (k) { (byCourse[all[k].c] = byCourse[all[k].c] || []).push({ k: k, m: all[k] }); });
-      var html = '<div class="mkbar"><div><b>' + dueNow + '</b><span>مستحق مراجعة النهاردة</span></div>' +
-        '<div><b>' + (keys.length - dueNow) + '</b><span>مجدول بعد كده</span></div>' +
-        '<div><b>' + keys.length + '</b><span>إجمالي الأخطاء</span></div></div>';
-      Object.keys(byCourse).forEach(function (cid) {
-        var rows = byCourse[cid].sort(function (x, y) { return String(x.m.due || '').localeCompare(String(y.m.due || '')); });
-        html += '<h2 class="mkh">' + (MKNAMES[cid] || cid.toUpperCase()) + ' <span>' + rows.length + '</span></h2>';
-        rows.forEach(function (r) {
-          var m = r.m, dd = mkDay(m.due);
-          var when = dd <= 0 ? 'مستحق النهاردة' : ('بعد ' + dd + ' يوم');
-          var url = MKURLS[cid + '|' + m.l] || ('/courses/' + cid + '.html');
-          html += '<article class="mkcard">' +
-            '<div class="mkq">' + m.q + '</div>' +
-            '<div class="mkans"><div class="bad"><b>إجابتك</b>' + (m.o[m.p] || '—') + '</div>' +
-            '<div class="ok"><b>الصح</b>' + (m.o[m.a] || '—') + '</div></div>' +
-            (m.why ? '<div class="mkwhy"><b>ليه؟</b> ' + m.why + '</div>' : '') +
-            '<div class="mkfoot"><span class="mktag' + (dd <= 0 ? ' due' : '') + '">' + when + '</span>' +
-            '<a href="' + url + '">افتح الدرس</a>' +
-            '<button class="btn ghost sm" data-mk-drop="' + r.k + '">فهمتها ✓</button>' +
-            '<button class="btn ghost sm" data-mk-later="' + r.k + '" data-days="3">راجعها بعد ٣ أيام</button>' +
-            '</div></article>';
-        });
-      });
-      mkRoot.innerHTML = html;
-      mkRoot.querySelectorAll('[data-mk-drop]').forEach(function (b) {
-        b.addEventListener('click', function () { MK.drop(b.getAttribute('data-mk-drop')); mkRender(); });
-      });
-      mkRoot.querySelectorAll('[data-mk-later]').forEach(function (b) {
-        b.addEventListener('click', function () {
-          MK.later(b.getAttribute('data-mk-later'), parseInt(b.getAttribute('data-days'), 10) || 3); mkRender();
-        });
-      });
-    };
-    mkRender();
   }
 
 
