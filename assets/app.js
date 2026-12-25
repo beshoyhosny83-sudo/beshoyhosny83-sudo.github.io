@@ -1245,7 +1245,9 @@
         cards.forEach(function (c) {
           var w = wrong[String(c.dataset.qid)];
           c.querySelectorAll('.opt').forEach(function (o, i) {
-            if (w ? (i === w.right) : true) o.classList.add('ok');
+            var rightIdx = w ? w.right : parseInt(c.dataset.a, 10);
+            if (i === rightIdx) o.classList.add('ok');
+            else if (w && i === pickedIdx(c)) o.classList.add('bad');
           });
           if (w) {
             var picked = c.querySelector('input:checked');
@@ -1779,6 +1781,73 @@
     setTimeout(bootHomeUi, 0);
   }
   if (window.BH && BH.ready) { BH.ready(function () { setTimeout(bootHomeUi, 0); }); }
+
+
+  /* ---------- قايمة التنقل: نقل الزايد لقايمة «المزيد» ---------- */
+  (function navOverflow() {
+    var menu = document.getElementById('mainMenu');
+    var more = document.getElementById('navMore');
+    var btn = document.getElementById('navMoreBtn');
+    var list = document.getElementById('navMoreList');
+    if (!menu || !more || !btn || !list) return;
+    var keep = ['/', '/courses.html'];
+    var open = false;
+    function setOpen(v) {
+      open = v;
+      list.hidden = !v;
+      btn.setAttribute('aria-expanded', v ? 'true' : 'false');
+    }
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      setOpen(!open);
+    });
+    document.addEventListener('click', function (e) {
+      if (open && !more.contains(e.target)) setOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && open) { setOpen(false); btn.focus(); }
+    });
+    function reset() {
+      [].slice.call(list.querySelectorAll('a')).forEach(function (a) { menu.insertBefore(a, more); });
+      more.hidden = true;
+      setOpen(false);
+    }
+    function pickedIdx(card) {
+      var p = card.querySelector('input:checked');
+      return p ? parseInt(p.value, 10) : -1;
+    }
+    function fit() {
+      reset();
+      var nav = menu.parentNode;
+      var brand = nav.querySelector('.brand');
+      var cta = nav.querySelector('.navcta');
+      var avail = nav.clientWidth - (brand ? brand.getBoundingClientRect().width : 0) -
+        (cta ? cta.getBoundingClientRect().width : 0) - 56;
+      var guard = 0;
+      while (guard++ < 20) {
+        var links = [].slice.call(menu.querySelectorAll(':scope > a'));
+        var need = links.reduce(function (sum, a) {
+          return sum + a.getBoundingClientRect().width + 10;
+        }, 0);
+        var moreW = more.hidden ? 0 : more.getBoundingClientRect().width;
+        if (need + moreW <= avail) break;
+        var movable = links.filter(function (a) {
+          var href = a.getAttribute('href');
+          return keep.indexOf(href) === -1 && !a.classList.contains('on');
+        });
+        if (!movable.length) break;
+        more.hidden = false;
+        list.appendChild(movable[movable.length - 1]);
+      }
+      if (!list.querySelector('a')) { more.hidden = true; setOpen(false); }
+    }
+    fit();
+    var t = null;
+    window.addEventListener('resize', function () {
+      clearTimeout(t);
+      t = setTimeout(fit, 120);
+    });
+  })();
 
   /* ---------- أدوات مشتركة للصفحات الجديدة ---------- */
   var bhAr = function (n) { return String(n); };

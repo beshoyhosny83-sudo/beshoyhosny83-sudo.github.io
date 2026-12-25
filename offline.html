@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=da4c3a50">
+<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/offline.html">
 <meta property="og:type" content="website">
@@ -28,7 +28,7 @@
       <span class="bar"></span>
       <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
     </a>
-    <nav class="menu">
+    <nav class="menu" id="mainMenu">
       <a href="/">الرئيسية</a>
       <a href="/courses.html">الكورسات</a>
       <a href="/paths.html">المسارات</a>
@@ -41,6 +41,10 @@
       <a href="/mistakes.html">أخطائي</a>
       <a href="/works.html">أعمالي</a>
       <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
     </nav>
     <div class="navcta">
       <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
@@ -56,6 +60,7 @@
     <span class="eyebrow">&#9670; أوفلاين</span>
     <h1 style="font-size:32px;margin:10px 0 8px">المنصة بتشتغل من غير نت</h1>
     <p style="color:var(--muted);font-size:14.5px;line-height:2">الدروس والمحرر والتحديات كلها بتشتغل من غير إنترنت بعد ما تفتحها مرة. من هنا تقدر تحمّل الكورسات اللي بتذاكرها كلها، وتشوف إيه المتاح أوفلاين دلوقتي بالظبط.</p>
+    <p style="color:var(--muted);font-size:13.5px;line-height:2;margin-top:10px"><b style="color:#ffd47a">اللي لسه محتاج إنترنت:</b> الفيديوهات المدمجة من يوتيوب، والامتحانات اللي بتتصحح على السيرفر، وتسجيل الدخول والحساب. الباقي — الشرح المكتوب والكود والكويزات والتمارين والتحديات وأخطائي — بيشتغل أوفلاين.</p>
   </section>
   <section class="offbar" id="offlineTop"></section>
   <section id="offlineRoot" style="padding-bottom:70px"></section>
@@ -76,6 +81,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=e3a7e4ec"></script>
+<script src="/assets/app.js?v=7f42b6ef"></script>
 </body>
 </html>

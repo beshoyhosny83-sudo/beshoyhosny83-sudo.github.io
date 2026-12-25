@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=da4c3a50">
+<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 38: section و article و aside: إمتى تستخدم مين", "description": "تلات وسوم بيتلخبطوا مع بعض، والفرق بينهم مش شكلي: كل واحد بيقول للمتصفح ومحرك البحث وقارئ الشاشة معنى مختلف. غلط الاختيار بينهم مش بيكسر الصفحة، لكنه بيضيّع الم", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/24.html">
 <meta property="og:type" content="article">
@@ -28,7 +28,7 @@
       <span class="bar"></span>
       <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
     </a>
-    <nav class="menu">
+    <nav class="menu" id="mainMenu">
       <a href="/">الرئيسية</a>
       <a href="/courses.html" class="on">الكورسات</a>
       <a href="/paths.html">المسارات</a>
@@ -41,6 +41,10 @@
       <a href="/mistakes.html">أخطائي</a>
       <a href="/works.html">أعمالي</a>
       <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
     </nav>
     <div class="navcta">
       <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
@@ -333,6 +337,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=e3a7e4ec"></script>
+<script src="/assets/app.js?v=7f42b6ef"></script>
 </body>
 </html>

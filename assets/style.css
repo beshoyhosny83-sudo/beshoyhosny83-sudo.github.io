@@ -1065,3 +1065,13 @@ html[data-theme="light"] .card:hover{box-shadow:0 18px 36px rgba(90,70,20,.16)}
 .examhint a{color:#ffd47a;text-decoration:none;font-weight:800}
 .mkfilter{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:10px 14px;margin:16px 0 0;font-size:13px}
 .mkfilter a{color:#ffc140;text-decoration:none}
+
+/* ---------- قايمة «المزيد» في الهيدر ---------- */
+.menu{min-width:0;flex-wrap:nowrap}
+.navmore{position:relative;flex:0 0 auto}
+.navmore-btn{background:transparent;border:1px solid rgba(255,255,255,.16);color:#cfd3d8;border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap;line-height:1.2}
+.navmore-btn:hover{border-color:rgba(255,193,64,.45);color:#ffd47a}
+.navmore-btn[aria-expanded="true"]{border-color:rgba(255,193,64,.55);color:#ffd47a;background:rgba(255,193,64,.08)}
+.navmore-list{position:absolute;top:calc(100% + 8px);inset-inline-end:0;min-width:180px;background:#12131a;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:8px;display:flex;flex-direction:column;gap:2px;box-shadow:0 18px 40px rgba(0,0,0,.5);z-index:80}
+.navmore-list a{padding:9px 11px;border-radius:9px;font-size:13.5px;color:#e8eaee;text-decoration:none;white-space:nowrap}
+.navmore-list a:hover{background:rgba(255,255,255,.07);color:#ffd47a}
