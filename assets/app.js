@@ -150,18 +150,30 @@
       var t = new Date(); t.setHours(0, 0, 0, 0);
       return Math.round((d - t) / 86400000);
     };
+    var mkParam = '';
+    try { mkParam = (new URLSearchParams(location.search).get('course') || '').toLowerCase(); } catch (e) { mkParam = ''; }
     var mkRender = function () {
       var all = MK.all(), keys = Object.keys(all);
+      if (mkParam) keys = keys.filter(function (k) { return all[k] && String(all[k].c).toLowerCase() === mkParam; });
       if (!keys.length) {
-        mkRoot.innerHTML = '<div class="mkempty"><b>مفيش أخطاء مسجّلة ✓</b>' +
-          '<p>أي سؤال تغلط فيه في كويز درس أو في الامتحان النهائي بيتسجل هنا تلقائيًا ويرجعلك للمراجعة.</p>' +
-          '<a class="btn gold" href="/courses.html">روح للكورسات</a></div>';
+        mkRoot.innerHTML = '<div class="mkempty"><b>' + (mkParam ? 'مفيش أخطاء في الكورس ده ✓' : 'مفيش أخطاء مسجّلة ✓') + '</b>' +
+          '<p>' + (mkParam
+            ? 'كل أخطاء الكورس ده اتراجعت. تحدي اليوم والأسئلة الجاية بيضيفوا هنا لوحدهم.'
+            : 'أي سؤال تغلط فيه في كويز درس أو في الامتحان النهائي بيتسجل هنا تلقائيًا ويرجعلك للمراجعة.') + '</p>' +
+          (mkParam
+            ? '<a class="btn ghost" href="/mistakes.html">كل الأخطاء</a> <a class="btn gold" href="/exam/' + mkParam + '.html">ادخل امتحان الكورس</a>'
+            : '<a class="btn gold" href="/courses.html">روح للكورسات</a>') + '</div>';
         return;
       }
       var dueNow = keys.filter(function (k) { return mkDay(all[k].due) <= 0; }).length;
       var byCourse = {};
       keys.forEach(function (k) { (byCourse[all[k].c] = byCourse[all[k].c] || []).push({ k: k, m: all[k] }); });
-      var html = '<div class="mkbar"><div><b>' + dueNow + '</b><span>مستحق مراجعة النهاردة</span></div>' +
+      var mkFilterBar = mkParam
+        ? '<div class="mkfilter"><span>بتشوف أخطاء كورس <b class="ltr">' + mkParam.toUpperCase() + '</b> بس</span>' +
+          '<a class="small" href="/mistakes.html">شوف كل الكورسات</a>' +
+          '<a class="small" href="/exam/' + mkParam + '.html">امتحان الكورس ←</a></div>'
+        : '';
+      var html = mkFilterBar + '<div class="mkbar"><div><b>' + dueNow + '</b><span>مستحق مراجعة النهاردة</span></div>' +
         '<div><b>' + (keys.length - dueNow) + '</b><span>مجدول بعد كده</span></div>' +
         '<div><b>' + keys.length + '</b><span>إجمالي الأخطاء</span></div></div>';
       Object.keys(byCourse).forEach(function (cid) {
@@ -1242,6 +1254,15 @@
           }
         });
         if (answered) BH.activity.bump('quiz', answered);
+        var wrongN = (r.wrong || []).length;
+        if (wrongN) {
+          var mlink = document.createElement('div');
+          mlink.className = 'examhint';
+          mlink.style.marginTop = '12px';
+          mlink.innerHTML = '<b>' + arN(wrongN) + ' سؤال غلط اتسجلوا في «أخطائي».</b> ' +
+            '<a href="/mistakes.html?course=' + exCourse + '" style="color:inherit;text-decoration:underline">راجعهم دلوقتي ←</a>';
+          box.appendChild(mlink);
+        }
         if (r.passed) {
           box.className = 'formmsg good';
           box.innerHTML = 'نتيجتك ' + arN(right) + ' من ' + arN(total) + ' (' + arN(pct) + '%). نجحت ✓ ' +
@@ -1739,6 +1760,13 @@
   function bootHomeUi() {
     try { paintStreak(); } catch (e) {}
     try { paintResume(); } catch (e) {}
+    try {
+      var dsEl = document.getElementById('dailyState');
+      if (dsEl) {
+        var rec = bhDailyRecords()[bhDayKey(new Date())];
+        dsEl.textContent = rec ? ('خلصته النهاردة: ' + bhAr(rec.score) + ' من ' + bhAr(rec.total) + ' ✓') : 'لسه مبدأتوش النهاردة';
+      }
+    } catch (e) {}
   }
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', function () { setTimeout(bootHomeUi, 0); });
@@ -1746,3 +1774,358 @@
     setTimeout(bootHomeUi, 0);
   }
   if (window.BH && BH.ready) { BH.ready(function () { setTimeout(bootHomeUi, 0); }); }
+
+  /* ---------- أدوات مشتركة للصفحات الجديدة ---------- */
+  var bhAr = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
+  var bhDayKey = function (d) {
+    return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  };
+
+  /* ---------- خريطة المهارات ---------- */
+  var skRoot = document.getElementById('skillsRoot');
+  if (skRoot && window.BH_SKILLMAP) {
+    var SM = window.BH_SKILLMAP;
+    var skList = (window.BH && BH.progress) ? function (c) { return BH.progress.list(c); } : function () { return Promise.resolve([]); };
+    Promise.all(SM.courses.map(function (c) {
+      try { return skList(c.id).catch(function () { return []; }); } catch (e) { return Promise.resolve([]); }
+    })).then(function (lists) {
+      var totalDone = 0, totalWip = 0, html = '', nextSkill = null;
+      SM.courses.forEach(function (c, ci) {
+        var done = (lists[ci] || []).map(String);
+        var units = c.units.map(function (u) {
+          var d = u.ls.filter(function (l) { return done.indexOf(String(l.id)) > -1; }).length;
+          var st = d === u.ls.length ? 'done' : (d > 0 ? 'wip' : 'todo');
+          return { p: u.p, tot: u.ls.length, d: d, st: st, first: u.ls[0] };
+        });
+        var cdone = units.filter(function (u) { return u.st === 'done'; }).length;
+        totalDone += cdone;
+        totalWip += units.filter(function (u) { return u.st === 'wip'; }).length;
+        if (!nextSkill) {
+          var nx = units.filter(function (u) { return u.st !== 'done'; })[0];
+          if (nx) nextSkill = { c: c, u: nx };
+        }
+        var chips = units.map(function (u) {
+          var href = u.st === 'done' ? c.url : ('/learn/' + c.id + '/' + u.first.id + '.html');
+          var mark = u.st === 'done' ? '✓' : (u.st === 'wip' ? '◐' : '○');
+          var label = u.st === 'done' ? 'مكتملة' : (u.st === 'wip' ? 'شغال عليها' : 'لسه');
+          return '<a class="skill ' + u.st + '" href="' + href + '">' +
+            '<span class="skst" aria-hidden="true">' + mark + '</span>' +
+            '<span class="skp">' + u.p + '</span>' +
+            '<span class="skd">' + (u.d ? bhAr(u.d) + ' من ' + bhAr(u.tot) : bhAr(u.tot) + ' دروس') + ' · ' + label + '</span></a>';
+        }).join('');
+        html += '<div class="skcourse"><div class="skhead"><span class="skglyph ltr">' + c.glyph + '</span>' +
+          '<h2>' + c.name + '</h2><span class="skcount">' + bhAr(cdone) + ' من ' + bhAr(units.length) + ' مهارة</span>' +
+          '<a class="small" href="' + c.url + '">افتح الكورس ←</a></div>' +
+          '<div class="skchips">' + chips + '</div></div>';
+      });
+      var top = document.getElementById('skillsTop');
+      if (top) {
+        top.innerHTML = '<div class="skbig"><b>' + bhAr(totalDone) + '</b><span>مهارة مكتملة من ' + bhAr(SM.total) + '</span></div>' +
+          '<div class="skbig"><b>' + bhAr(totalWip) + '</b><span>مهارة شغال عليها</span></div>' +
+          (nextSkill
+            ? '<div class="sknext"><span class="small">المهارة الجاية</span><a href="/learn/' + nextSkill.c.id + '/' + nextSkill.u.first.id + '.html"><b>' + nextSkill.u.p + '</b><span class="small"> · ' + nextSkill.c.name + '</span></a></div>'
+            : '<div class="sknext done"><b>كل المهارات خلصت ✓</b></div>');
+      }
+      skRoot.innerHTML = html;
+    });
+  }
+
+  /* ---------- تحدي اليوم ---------- */
+  function bhDailyRecords() {
+    var o = {};
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (k && k.indexOf('bh-daily-') === 0) {
+          try { o[k.slice(9)] = JSON.parse(localStorage.getItem(k)); } catch (e) {}
+        }
+      }
+    } catch (e) {}
+    return o;
+  }
+  function bhDailyStreak() {
+    var rec = bhDailyRecords(), n = 0, d = new Date();
+    if (!rec[bhDayKey(d)]) d.setDate(d.getDate() - 1);
+    while (rec[bhDayKey(d)]) { n++; d.setDate(d.getDate() - 1); }
+    return n;
+  }
+  function bhDailyPool() {
+    var bank = window.BH_QUIZBANK || {}, pool = [];
+    Object.keys(bank).forEach(function (cid) {
+      (bank[cid] || []).forEach(function (lesson) {
+        (lesson.quiz || []).forEach(function (q, qi) {
+          pool.push({ c: cid, l: lesson.id, qid: 'd' + lesson.id + '_' + qi, q: q.q, o: q.o, a: q.a, why: q.why });
+        });
+      });
+    });
+    return pool;
+  }
+  function bhSeedRand(seed) {
+    var s = seed;
+    return function () {
+      s |= 0; s = s + 0x6D2B79F5 | 0;
+      var t = Math.imul(s ^ s >>> 15, 1 | s);
+      t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+  function bhDailyPick() {
+    var pool = bhDailyPool();
+    if (!pool.length) return [];
+    var seed = parseInt(bhDayKey(new Date()).replace(/-/g, ''), 10) || 1;
+    var rnd = bhSeedRand(seed);
+    var byCourse = {};
+    pool.forEach(function (q) { (byCourse[q.c] = byCourse[q.c] || []).push(q); });
+    var courses = Object.keys(byCourse).sort();
+    for (var i = courses.length - 1; i > 0; i--) {
+      var j = Math.floor(rnd() * (i + 1));
+      var t = courses[i]; courses[i] = courses[j]; courses[j] = t;
+    }
+    var out = [];
+    courses.slice(0, 5).forEach(function (cid) {
+      var arr = byCourse[cid];
+      out.push(arr[Math.floor(rnd() * arr.length)]);
+    });
+    return out;
+  }
+
+  var dRoot = document.getElementById('dailyRoot');
+  if (dRoot) {
+    var dQs = bhDailyPick();
+    var dToday = bhDayKey(new Date());
+    var dSaved = bhDailyRecords()[dToday];
+    var dState = { i: 0, right: 0, left: 300, timer: null, answered: false };
+
+    var dTimerText = function () {
+      var m = Math.floor(dState.left / 60), s = dState.left % 60;
+      return bhAr(m) + ':' + ('0' + bhAr(s)).slice(-2);
+    };
+    var dSave = function () {
+      try {
+        localStorage.setItem('bh-daily-' + dToday, JSON.stringify({
+          score: dState.right, total: dQs.length, at: new Date().toISOString()
+        }));
+      } catch (e) {}
+    };
+    var dDone = function (outOfTime) {
+      if (dState.timer) { clearInterval(dState.timer); dState.timer = null; }
+      dSave();
+      var streak = bhDailyStreak();
+      var pct = dQs.length ? Math.round(dState.right / dQs.length * 100) : 0;
+      dRoot.innerHTML = '<div class="dcard done">' +
+        '<span class="eyebrow">&#9670; نتيجة تحدي النهاردة</span>' +
+        '<h2>' + (pct === 100 ? 'كلهم صح ✓' : (pct >= 60 ? 'تمام، بس فيه حاجات ترجع لها' : 'محتاج مراجعة، وده طبيعي')) + '</h2>' +
+        '<div class="dscore"><b>' + bhAr(dState.right) + '</b><span>من ' + bhAr(dQs.length) + '</span></div>' +
+        (outOfTime ? '<p class="small">الوقت خلص، واللي جاوبته اتحسب.</p>' : '') +
+        '<p class="small">سلسلة التحدي: ' + bhAr(streak) + ' يوم ورا بعض.</p>' +
+        '<div class="lnav" style="justify-content:center">' +
+        '<a class="btn ghost" href="/mistakes.html">شوف أخطائي</a>' +
+        '<a class="btn gold" href="/skills.html">خريطة مهاراتي</a>' +
+        '</div><p class="small" style="margin-top:14px">التحدي بيتغيّر بكرة الصبح.</p></div>';
+    };
+    var dRender = function () {
+      var q = dQs[dState.i];
+      if (!q) return dDone(false);
+      dState.answered = false;
+      var opts = q.o.map(function (o, i) {
+        return '<button class="dopt" type="button" data-i="' + i + '">' + o + '</button>';
+      }).join('');
+      dRoot.innerHTML = '<div class="dcard">' +
+        '<div class="dhead"><span class="small">سؤال ' + bhAr(dState.i + 1) + ' من ' + bhAr(dQs.length) + '</span>' +
+        '<span class="dtimer" id="dTimer">' + dTimerText() + '</span></div>' +
+        '<h2 class="dq">' + q.q + '</h2>' +
+        '<div class="dopts">' + opts + '</div>' +
+        '<div class="dwhy" id="dWhy" hidden></div>' +
+        '<div class="lnav" id="dNextWrap" hidden><button class="btn gold" id="dNext" type="button">' +
+        (dState.i === dQs.length - 1 ? 'شوف النتيجة' : 'السؤال اللي بعده') + '</button></div></div>';
+      var why = document.getElementById('dWhy');
+      var nextWrap = document.getElementById('dNextWrap');
+      dRoot.querySelectorAll('.dopt').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (dState.answered) return;
+          dState.answered = true;
+          var pick = parseInt(btn.getAttribute('data-i'), 10);
+          var ok = pick === q.a;
+          if (ok) dState.right++;
+          dRoot.querySelectorAll('.dopt').forEach(function (b, i) {
+            if (i === q.a) b.classList.add('ok');
+            else if (i === pick) b.classList.add('bad');
+          });
+          if (!ok && window.BH_MISTAKES) {
+            try {
+              BH_MISTAKES.add({ c: q.c, l: q.l, qid: q.qid, q: q.q, o: q.o, a: q.a, p: pick, why: q.why });
+            } catch (e) {}
+          }
+          why.hidden = false;
+          why.innerHTML = '<b>' + (ok ? 'صح ✓' : 'الغلط اتسجل في أخطائك') + '</b> ' + (q.why || '');
+          nextWrap.hidden = false;
+          document.getElementById('dNext').focus();
+        });
+      });
+      var nb = document.getElementById('dNext');
+      if (nb) nb.addEventListener('click', function () { dState.i++; dRender(); });
+    };
+    var dStart = function () {
+      dState.left = 300;
+      dState.timer = setInterval(function () {
+        dState.left--;
+        var el = document.getElementById('dTimer');
+        if (el) el.textContent = dTimerText();
+        if (dState.left <= 0) dDone(true);
+      }, 1000);
+      dRender();
+    };
+
+    if (!dQs.length) {
+      dRoot.innerHTML = '<div class="dcard"><b>بنك الأسئلة مش محمّل.</b><p class="small">افتح الصفحة تاني أو راجع الاتصال.</p></div>';
+    } else if (dSaved) {
+      var st = bhDailyStreak();
+      dRoot.innerHTML = '<div class="dcard done"><span class="eyebrow">&#9670; تحدي النهاردة</span>' +
+        '<h2>خلصت تحدي النهاردة ✓</h2>' +
+        '<div class="dscore"><b>' + bhAr(dSaved.score) + '</b><span>من ' + bhAr(dSaved.total) + '</span></div>' +
+        '<p class="small">سلسلة التحدي: ' + bhAr(st) + ' يوم ورا بعض. التحدي الجديد بينزل بكرة.</p>' +
+        '<div class="lnav" style="justify-content:center"><a class="btn ghost" href="/mistakes.html">شوف أخطائي</a>' +
+        '<a class="btn gold" href="/skills.html">خريطة مهاراتي</a></div></div>';
+    } else {
+      dRoot.innerHTML = '<div class="dcard"><span class="eyebrow">&#9670; تحدي النهاردة</span>' +
+        '<h2>' + bhAr(dQs.length) + ' أسئلة من كورسات مختلفة</h2>' +
+        '<p class="small">عندك ٥ دقايق. كل غلطة بتتسجل في «أخطائي» وترجعلك بعد يوم للمراجعة.</p>' +
+        '<div class="lnav"><button class="btn gold" id="dStart" type="button">ابدأ التحدي</button>' +
+        '<a class="btn ghost" href="/mistakes.html">أخطائي</a></div></div>';
+      var ds = document.getElementById('dStart');
+      if (ds) ds.addEventListener('click', dStart);
+    }
+  }
+
+  /* ---------- الأوفلاين ---------- */
+  function bhCacheName() {
+    return (window.caches ? caches.keys().then(function (keys) {
+      var hit = keys.filter(function (k) { return k.indexOf('bh-') === 0; });
+      return hit[0] || null;
+    }) : Promise.resolve(null));
+  }
+  function bhLessonUrls() {
+    var idx = window.BH_LESSON_INDEX || {}, urls = [];
+    Object.keys(idx).forEach(function (cid) {
+      (idx[cid] || []).forEach(function (row) { if (row[3]) urls.push(row[3]); });
+    });
+    return urls;
+  }
+  function bhCachedCount() {
+    return bhCacheName().then(function (name) {
+      if (!name) return { name: null, cached: 0, total: 0 };
+      var urls = bhLessonUrls();
+      return caches.open(name).then(function (c) {
+        return Promise.all(urls.map(function (u) { return c.match(u).then(function (r) { return r ? 1 : 0; }); }));
+      }).then(function (flags) {
+        return { name: name, cached: flags.reduce(function (a, b) { return a + b; }, 0), total: urls.length };
+      });
+    }).catch(function () { return { name: null, cached: 0, total: 0 }; });
+  }
+  var offBadge = document.getElementById('offBadge');
+  function paintOffBadge() {
+    if (!offBadge) return;
+    var lbl = offBadge.querySelector('.lbl');
+    var on = navigator.onLine;
+    bhCachedCount().then(function (st) {
+      var ready = st.cached > 0;
+      offBadge.hidden = false;
+      offBadge.className = 'offbadge' + (!on ? ' offline' : (ready ? ' ready' : ''));
+      if (lbl) lbl.textContent = !on ? 'مفيش نت' : (ready ? 'أوفلاين جاهز' : 'حمّل أوفلاين');
+      offBadge.setAttribute('title', ready ? ('محمّل ' + bhAr(st.cached) + ' درس أوفلاين') : 'حمّل الدروس عشان تشتغل من غير نت');
+    });
+  }
+  if (offBadge) {
+    paintOffBadge();
+    window.addEventListener('online', paintOffBadge);
+    window.addEventListener('offline', paintOffBadge);
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.ready.then(function () { setTimeout(paintOffBadge, 800); }).catch(function () {});
+    }
+  }
+
+  var offRoot = document.getElementById('offlineRoot');
+  if (offRoot) {
+    var offTop = document.getElementById('offlineTop');
+    var offBusy = false;
+    var offRender = function () {
+      bhCachedCount().then(function (st) {
+        var pct = st.total ? Math.round(st.cached / st.total * 100) : 0;
+        if (offTop) {
+          offTop.innerHTML = '<div class="skbig"><b>' + bhAr(st.cached) + '</b><span>درس متاح أوفلاين من ' + bhAr(st.total) + '</span></div>' +
+            '<div class="skbig"><b>' + bhAr(pct) + '%</b><span>من دروس المنصة</span></div>' +
+            '<div class="skbig"><b>' + (navigator.onLine ? 'أونلاين' : 'أوفلاين') + '</b><span>حالة الاتصال دلوقتي</span></div>';
+        }
+        var idx = window.BH_LESSON_INDEX || {};
+        var courses = Object.keys(idx).map(function (cid) {
+          var urls = (idx[cid] || []).map(function (r) { return r[3]; }).filter(Boolean);
+          return '<div class="offrow"><b class="ltr">' + cid.toUpperCase() + '</b><span class="small">' + bhAr(urls.length) + ' درس</span>' +
+            '<a class="small" href="/courses/' + cid + '.html">افتح الكورس ←</a></div>';
+        }).join('');
+        offRoot.innerHTML = '<div class="dcard">' +
+          '<h2>' + (st.cached ? 'فيه ' + bhAr(st.cached) + ' درس جاهز على جهازك' : 'لسه مفيش دروس محمّلة على الجهاز ده') + '</h2>' +
+          '<p class="small">التحميل بيحفظ صفحات الدروس في المتصفح، فبتفتح من غير نت. التمارين والمحرر والتحديات كلها بتشتغل أوفلاين كمان. أول ما تفتح أي درس أونلاين بيتحفظ لوحده.</p>' +
+          '<div class="lnav"><button class="btn gold" id="offLoad" type="button"' + (offBusy ? ' disabled' : '') + '>' +
+          (offBusy ? 'بينزّل…' : 'حمّل دروس المنصة كلها') + '</button>' +
+          '<a class="btn ghost" href="/courses.html">اختار كورس</a></div>' +
+          '<div id="offProg" class="small" style="margin-top:12px">' + (offBusy ? 'بيتحمّل…' : '') + '</div>' +
+          '<h3 style="font-size:17px;margin:22px 0 10px">الكورسات</h3><div class="offlist">' + courses + '</div>' +
+          '<h3 style="font-size:17px;margin:22px 0 10px">تثبيت المنصة على الموبايل</h3>' +
+          '<p class="small">من قايمة المتصفح اختار «إضافة إلى الشاشة الرئيسية». بعدها بتفتح زي أي تطبيق، وبتشتغل من غير نت.</p>' +
+          '</div>';
+        var btn = document.getElementById('offLoad');
+        if (btn) btn.addEventListener('click', function () {
+          if (offBusy) return;
+          offBusy = true;
+          offRender();
+          var prog = document.getElementById('offProg');
+          bhCacheName().then(function (name) {
+            if (!name) throw new Error('مفيش كاش جاهز. افتح الصفحة الرئيسية الأول وبعدين جرّب.');
+            var urls = bhLessonUrls().concat(['/', '/courses.html', '/skills.html', '/daily.html', '/mistakes.html', '/challenges.html']);
+            var done = 0, failed = 0;
+            return caches.open(name).then(function (c) {
+              var chain = Promise.resolve();
+              urls.forEach(function (u) {
+                chain = chain.then(function () {
+                  return c.add(new Request(u, { cache: 'reload' })).then(function () { done++; }).catch(function () { failed++; })
+                    .then(function () {
+                      if (prog) prog.textContent = 'بيتحمّل: ' + bhAr(done) + ' من ' + bhAr(urls.length) + (failed ? ' (فشل ' + bhAr(failed) + ')' : '');
+                    });
+                });
+              });
+              return chain;
+            });
+          }).then(function () {
+            offBusy = false;
+            offRender();
+            paintOffBadge();
+          }).catch(function (e) {
+            offBusy = false;
+            offRender();
+            var prog2 = document.getElementById('offProg');
+            if (prog2) prog2.textContent = e.message || 'حصل خطأ في التحميل.';
+          });
+        });
+      });
+    };
+    offRender();
+    window.addEventListener('online', offRender);
+    window.addEventListener('offline', offRender);
+  }
+
+  /* ---------- ربط أخطائي بالامتحان ---------- */
+  var examRoot = document.getElementById('examRoot');
+  if (examRoot && window.BH_MISTAKES) {
+    var exC = examRoot.dataset.course;
+    var exAll = BH_MISTAKES.all();
+    var exMine = Object.keys(exAll).filter(function (k) { return exAll[k] && exAll[k].c === exC; });
+    if (exMine.length) {
+      var hint = document.createElement('div');
+      hint.className = 'examhint';
+      hint.innerHTML = '<b>عندك ' + bhAr(exMine.length) + ' سؤال غلط متسجل في الكورس ده.</b> ' +
+        '<a href="/mistakes.html?course=' + exC + '">راجعهم قبل الامتحان ←</a>';
+      var form = document.getElementById('examForm');
+      if (form && form.parentNode) form.parentNode.insertBefore(hint, form);
+    }
+  }
+

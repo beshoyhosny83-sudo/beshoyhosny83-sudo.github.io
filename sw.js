@@ -1,6 +1,7 @@
 /* Service worker — تحميل أوفلاين للصفحات الأساسية */
-const CACHE = 'bh-073bd1710b';
+const CACHE = 'bh-2465f3f598';
 const CORE = ['/', '/courses/html.html', '/library.html', '/works.html', '/about.html',
+  '/skills.html', '/daily.html', '/mistakes.html', '/offline.html', '/challenges.html',
   '/assets/style.css', '/assets/app.js', '/assets/auth.js', '/assets/config.js',
   '/icons/icon-192.png'];
 
