@@ -1253,15 +1253,6 @@
           }
         });
         if (answered) BH.activity.bump('quiz', answered);
-        var wrongN = (r.wrong || []).length;
-        if (wrongN) {
-          var mlink = document.createElement('div');
-          mlink.className = 'examhint';
-          mlink.style.marginTop = '12px';
-          mlink.innerHTML = '<b>' + arN(wrongN) + ' سؤال غلط اتسجلوا في «أخطائي».</b> ' +
-            '<a href="/mistakes.html?course=' + exCourse + '" style="color:inherit;text-decoration:underline">راجعهم دلوقتي ←</a>';
-          box.appendChild(mlink);
-        }
         if (r.passed) {
           box.className = 'formmsg good';
           box.innerHTML = 'نتيجتك ' + arN(right) + ' من ' + arN(total) + ' (' + arN(pct) + '%). نجحت ✓ ' +
@@ -1275,6 +1266,15 @@
         } else {
           box.className = 'formmsg bad';
           box.innerHTML = 'نتيجتك ' + arN(right) + ' من ' + arN(total) + ' (' + arN(pct) + '%). محتاج ٧٠٪ على الأقل. راجع الدروس وجرّب تاني.';
+        }
+        var wrongN = (r.wrong || []).length;
+        if (wrongN) {
+          var mlink = document.createElement('div');
+          mlink.className = 'examhint';
+          mlink.style.marginTop = '12px';
+          mlink.innerHTML = '<b>' + arN(wrongN) + ' سؤال غلط اتسجلوا في «أخطائي».</b> ' +
+            '<a href="/mistakes.html?course=' + exCourse + '" style="color:inherit;text-decoration:underline">راجعهم دلوقتي ←</a>';
+          box.appendChild(mlink);
         }
       }).catch(function (err) {
         box.className = 'formmsg bad';
