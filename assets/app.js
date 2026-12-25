@@ -161,7 +161,7 @@
             ? 'كل أخطاء الكورس ده اتراجعت. تحدي اليوم والأسئلة الجاية بيضيفوا هنا لوحدهم.'
             : 'أي سؤال تغلط فيه في كويز درس أو في الامتحان النهائي بيتسجل هنا تلقائيًا ويرجعلك للمراجعة.') + '</p>' +
           (mkParam
-            ? '<a class="btn ghost" href="/mistakes.html">كل الأخطاء</a> <a class="btn gold" href="/exam/' + mkParam + '.html">ادخل امتحان الكورس</a>'
+            ? '<a class="btn ghost" href="/mistakes.html">كل الأخطاء</a> <a class="btn gold" href="/courses/' + mkParam + '.html">افتح الكورس والامتحان</a>'
             : '<a class="btn gold" href="/courses.html">روح للكورسات</a>') + '</div>';
         return;
       }
@@ -171,7 +171,7 @@
       var mkFilterBar = mkParam
         ? '<div class="mkfilter"><span>بتشوف أخطاء كورس <b class="ltr">' + mkParam.toUpperCase() + '</b> بس</span>' +
           '<a class="small" href="/mistakes.html">شوف كل الكورسات</a>' +
-          '<a class="small" href="/exam/' + mkParam + '.html">امتحان الكورس ←</a></div>'
+          '<a class="small" href="/courses/' + mkParam + '.html">الكورس والامتحان ←</a></div>'
         : '';
       var html = mkFilterBar + '<div class="mkbar"><div><b>' + dueNow + '</b><span>مستحق مراجعة النهاردة</span></div>' +
         '<div><b>' + (keys.length - dueNow) + '</b><span>مجدول بعد كده</span></div>' +
