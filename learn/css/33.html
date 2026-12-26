@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 33: مشروع Flexbox: هيدر وكروت متساوية", "description": "الدرس ده بيجمع كل حاجة: هيدر كامل (لوجو + منيو + زرار) وصف كروت متساوية، والاتنين ينفعوا على الموبايل.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT15M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/33.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الدرس ده بيجمع كل حاجة: هيدر كامل (لوجو + منيو + زرار) وصف كروت متساوية، والاتنين ينفعوا على الموبايل.</p>
-        <h3>الهيدر</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الهيدر</span></summary><div class="lsecin">
         <p>التركيب: حاوية <span class="ltr">flex</span> بمحاذاة رأسية <span class="ltr">center</span>، اللوجو أول، المنيو بعده، والزرار مدفوع للطرف بـ<span class="ltr">margin-inline-start: auto</span>. المسافات بـ<span class="ltr">gap</span> مش هوامش.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -122,7 +124,8 @@
 .nav { display: flex; gap: 14px; }
 .cta { margin-inline-start: auto; }</code></pre>
         </div>
-        <h3>الكروت المتساوية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الكروت المتساوية</span></summary><div class="lsecin">
         <p>الحاوية <span class="ltr">flex</span> مع <span class="ltr">flex-wrap: wrap</span> و<span class="ltr">gap</span>، وكل كارت <span class="ltr">flex: 1 1 240px</span>. معنى الأرقام: يتمدد ويتقلص، وأساسه ٢٤٠ بكسل. النتيجة إن الكروت بتتقسم بالتساوي وتنزل سطر جديد على الموبايل تلقائيًا.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -141,13 +144,15 @@
   border-radius: 14px;
 }</code></pre>
         </div>
-        <h3>الكارت اللي بيمتد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الكارت اللي بيمتد</span></summary><div class="lsecin">
         <p>عشان الزرار في آخر الكارت دايمًا (حتى لو النص قصير)، نعمل الكارت <span class="ltr">flex-direction: column</span> ونحط على الزرار <span class="ltr">margin-block-start: auto</span>. ده بيدفع الزرار لآخر مساحة متاحة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.cards .card .btn { margin-block-start: auto; }</code></pre>
         </div>
-        <h3>على الموبايل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">على الموبايل</span></summary><div class="lsecin">
         <p>مش محتاج media query في الغالب: <span class="ltr">flex-wrap</span> و<span class="ltr">flex-basis</span> بيتعاملوا مع العرض الضيق. لكن لو المنيو طويل، خليه ينزل تحت اللوجو أو يبقى قايمة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -158,7 +163,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قبل ما تضيف أي media query، جرّب تصغّر الشاشة وشوف: غالبًا <span class="ltr">flex-wrap</span> و<span class="ltr">gap</span> كفاية، وكود أقل = صيانة أقل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متنساش <span class="ltr">box-sizing: border-box</span> على كل العناصر، وإلا الكروت اللي فيها <span class="ltr">border</span> و<span class="ltr">padding</span> هتطلع أعرض من الحساب وتكسر الصف.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -367,6 +372,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

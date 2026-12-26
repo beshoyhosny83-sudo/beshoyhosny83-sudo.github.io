@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 18: التحقق من الفورم خطوة بخطوة", "description": "أي فورم محتاج تحقق: الاسم مش فاضي، البريد شكله صح، كلمة السر طويلة كفاية. التحقق في JavaScript بيدي رسالة فورية للمستخدم قبل ما البيانات تتبعت.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/18.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>أي فورم محتاج تحقق: الاسم مش فاضي، البريد شكله صح، كلمة السر طويلة كفاية. التحقق في JavaScript بيدي رسالة فورية للمستخدم قبل ما البيانات تتبعت.</p>
-        <h3>الهيكل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الهيكل</span></summary><div class="lsecin">
         <p>فورم فيه حقل لكل قيمة، ومكان للرسالة. نمنع الإرسال الافتراضي، نقرا القيم، نفحص، ونعرض النتيجة.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -124,22 +126,26 @@ form.addEventListener('submit', (e) =&gt; {
   msg.textContent = 'تمام، بنبعت البيانات…';
 });</code></pre>
         </div>
-        <h3>ليه novalidate</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه novalidate</span></summary><div class="lsecin">
         <p>الخاصية <span class="ltr">novalidate</span> بتوقف رسائل المتصفح الافتراضية، عشان تبقى الرسائل بتاعتك موحّدة وبنفس لغة الموقع. لكن سيب <span class="ltr">required</span> و<span class="ltr">type="email"</span> في HTML — بيفيدوا الوصولية والمتصفح.</p>
-        <h3>ترتيب الفحص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ترتيب الفحص</span></summary><div class="lsecin">
         <p>افحص شرط واحد في المرة، وارجع (<span class="ltr">return</span>) بعد أول رسالة. كده المستخدم بيشوف مشكلة واحدة واضحة بدل قايمة أخطاء.</p>
-        <h3>رسالة مفيدة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">رسالة مفيدة</span></summary><div class="lsecin">
         <p>«خطأ» مش رسالة. «كلمة السر لازم ٨ حروف على الأقل» بتقول للمستخدم يعمل إيه. والرسالة تتحط في عنصر بـ<span class="ltr">role="status"</span> عشان قارئ الشاشة يعلنها.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>msg.textContent = 'كلمة السر لازم ٨ حروف على الأقل.';
 msg.className = 'formmsg bad';</code></pre>
         </div>
-        <h3>التحقق على السيرفر كمان</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحقق على السيرفر كمان</span></summary><div class="lsecin">
         <p>أي تحقق في المتصفح ممكن يتخطى (حد يقفل JavaScript أو يبعت طلب مباشر). التحقق في المتصفح للراحة، والتحقق الحقيقي على السيرفر. الاتنين مطلوبين.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم <span class="ltr">trim()</span> قبل أي فحص. مسافة واحدة بتخلي الحقل «مليان» وهو فاضي فعلًا.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متعتمدش على <span class="ltr">alert</span> للرسائل. بتوقف الصفحة، وشكلها مش من موقعك، ومابتظهرش لقارئ الشاشة بنفس الوضوح.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -352,6 +358,6 @@ msg.className = 'formmsg bad';</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

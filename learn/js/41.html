@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 41: تصحيح الأخطاء بأدوات المتصفح", "description": "المبرمج بيمر على أخطاء كل يوم. الفرق إن المحترف بيلاقيها بسرعة، مش إنه مابيغلطش.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/41.html">
 <meta property="og:type" content="article">
@@ -83,12 +83,16 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٦ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المبرمج بيمر على أخطاء كل يوم. الفرق إن المحترف بيلاقيها بسرعة، مش إنه مابيغلطش.</p>
-        <h3>تبويب Console</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">تبويب Console</span></summary><div class="lsecin">
         <p>فيه الأخطاء والتحذيرات و<span class="ltr">console.log</span>. الخطأ الأحمر فيه رسالة ومسار الملف ورقم السطر. اضغط عليه بيوديك للسطر بالظبط.</p>
-        <h3>أنواع الرسائل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أنواع الرسائل</span></summary><div class="lsecin">
         <p><span class="ltr">TypeError</span>: بتستخدم حاجة مش موجودة أو بنوع غلط. <span class="ltr">ReferenceError</span>: متغير مش معرّف. <span class="ltr">SyntaxError</span>: الكود نفسه فيه غلطة. <span class="ltr">Network error</span>: الطلب فشل.</p>
-        <h3>Breakpoints</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">Breakpoints</span></summary><div class="lsecin">
         <p>من تبويب Sources تقدر توقف الكود عند سطر معين، وتشوف قيم المتغيرات في اللحظة دي. أقوى أداة في التصحيح: بدل التخمين، بتشوف الحقيقة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -104,15 +108,18 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>تبويب Network</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تبويب Network</span></summary><div class="lsecin">
         <p>بيوريك كل الطلبات: العنوان، الحالة، الوقت، والرد. لو بيانات مش ظاهرة، شوف الطلب: رجع ٤٠٤؟ ٥٠٠؟ الشكل مختلف عن اللي متوقعه؟ ده أسرع تشخيص لمشاكل API.</p>
-        <h3>طريقة عملية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">طريقة عملية</span></summary><div class="lsecin">
         <p>١) اقرا رسالة الخطأ كلها، مش أول كلمة. ٢) روح للسطر المذكور. ٣) اطبع القيم المشكوك فيها قبل السطر. ٤) صغّر المشكلة: عطّل جزء وشوف. ٥) لو مش واضح، اكتب أصغر مثال بيكرر المشكلة.</p>
-        <h3>رسائل الخطأ مابتفهمش</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">رسائل الخطأ مابتفهمش</span></summary><div class="lsecin">
         <p><span class="ltr">Cannot read properties of undefined (reading 'x')</span> معناها: الحاجة اللي قبل <span class="ltr">.x</span> مش موجودة. دوّر على مصدرها الأول، مش على <span class="ltr">.x</span>.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم <span class="ltr">console.table</span> للمصفوفات و<span class="ltr">console.time('name')</span> و<span class="ltr">console.timeEnd('name')</span> لقياس سرعة جزء من الكود.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متسيبش <span class="ltr">console.log</span> في الكود النهائي بكميات كبيرة. بطّأ الصفحة شوية، وبيكشف تفاصيل داخلية للمستخدم.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -324,6 +331,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

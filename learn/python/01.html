@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 1: Python إيه وليه بنتعلمها", "description": "Python لغة بتتقرا زي الإنجليزي تقريباً، وبتشتغل في مجالات كتير: سكربتات صغيرة، تحليل بيانات، ذكاء اصطناعي، خوادم ويب، وأتمتة مهام يومية.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/01.html">
 <meta property="og:type" content="article">
@@ -83,24 +83,29 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>Python لغة بتتقرا زي الإنجليزي تقريباً، وبتشتغل في مجالات كتير: سكربتات صغيرة، تحليل بيانات، ذكاء اصطناعي، خوادم ويب، وأتمتة مهام يومية.</p>
-        <h3>أول برنامج</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">أول برنامج</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>hello.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>print("أهلاً بيك في Python")
 print(2 + 3)</code></pre>
         </div>
         <p>سطر واحد بيكفي عشان تطبع نص أو تحسب. مفيش أقواس حوالين الكود، ومفيش <span class="ltr">;</span> في آخر السطر، والمسافات البادئة (indentation) هي اللي بتحدد الأجزاء جوه بعض.</p>
-        <h3>إزاي بتشتغل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إزاي بتشتغل</span></summary><div class="lsecin">
         <p>بتكتب ملف <span class="ltr">.py</span>، وبتشغّله بـ<span class="ltr">python3 file.py</span>. Python بتقرا الملف سطر سطر من فوق لتحت وبتنفذ.</p>
-        <h3>ليه Python</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه Python</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">قراءة سهلة، فبتفهم الكود بعد شهور.</span></li>
           <li><span class="lbl">مكتبات جاهزة لكل حاجة تقريباً.</span></li>
           <li><span class="lbl">بتشتغل على ويندوز وماك ولينكس.</span></li>
           <li><span class="lbl">مناسبة لأول لغة برمجة وللشغل الحقيقي.</span></li>
         </ul>
-        <h3>المسافات البادئة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المسافات البادئة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>indent.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>if 5 &gt; 3:
@@ -111,7 +116,7 @@ print("والسطر ده بره الشرط")</code></pre>
         <p>الأربع مسافات قبل السطر معناها إنه جوه الشرط. لو المسافة غلط، Python بترمي <span class="ltr">IndentationError</span>. ده أهم فرق بينها وبين لغات تانية.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اكتب كل مثال بإيدك مش بالنسخ. أول أسبوع الهدف إن إيدك تتعود على المسافات والنقطتين.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> Python حساسة لحالة الحروف: <span class="ltr">Print</span> مش زي <span class="ltr">print</span>. ولو شغّلت الملف بأمر <span class="ltr">python</span> على نظام فيه نسختين، استخدم <span class="ltr">python3</span> عشان تبقى واضح.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -313,6 +318,6 @@ print("والسطر ده بره الشرط")</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

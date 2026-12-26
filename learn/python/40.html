@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 40: طلبات HTTP بـrequests", "description": "مكتبة `requests` بتبسّط طلبات الشبكة: تبعت طلب، تفحص الحالة، وتقرا JSON في سطرين.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/40.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>مكتبة <span class="ltr">requests</span> بتبسّط طلبات الشبكة: تبعت طلب، تفحص الحالة، وتقرا JSON في سطرين.</p>
-        <h3>طلب GET</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">طلب GET</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>get.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import requests
@@ -95,7 +97,8 @@ print(response.headers["content-type"])
 data = response.json()</code></pre>
         </div>
         <p>حدد <span class="ltr">timeout</span> دايماً. من غيرها الطلب ممكن يعلّق للابد لو السيرفر مش بيرد.</p>
-        <h3>فحص الحالة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">فحص الحالة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>status.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import requests
@@ -110,7 +113,8 @@ elif response.status_code != 200:
 response.raise_for_status()</code></pre>
         </div>
         <p><span class="ltr">raise_for_status()</span> بترمي استثناء لأي رد خطأ. أوضح من فحص كل كود بنفسك، وأسهل في المعالجة.</p>
-        <h3>المعاملات والرأس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المعاملات والرأس</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>params.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>params = {"q": "python", "page": 2}
@@ -118,7 +122,8 @@ headers = {"Accept": "application/json"}
 
 response = requests.get(url, params=params, headers=headers, timeout=10)</code></pre>
         </div>
-        <h3>POST</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">POST</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>post.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>response = requests.post(
@@ -128,7 +133,8 @@ response = requests.get(url, params=params, headers=headers, timeout=10)</code><
 )
 response.raise_for_status()</code></pre>
         </div>
-        <h3>الأخطاء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأخطاء</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>errors.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import requests
@@ -144,7 +150,7 @@ except requests.RequestException as err:
         <p><span class="ltr">requests</span> ليها استثناءات خاصة: <span class="ltr">Timeout</span> للوقت، و<span class="ltr">ConnectionError</span> للاتصال، و<span class="ltr">HTTPError</span> لردود الخطأ. <span class="ltr">RequestException</span> أب لكلهم.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي الطلبات في دالة بترجع البيانات أو <span class="ltr">None</span> عند الفشل. كده باقي الكود ما بيتعاملش مع تفاصيل الشبكة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متحطش مفتاح API في الكود. لو محتاج مفتاح، اقراه من متغيرات البيئة، وخد بالك إن كود السكربت على جهازك بيشوف كل حاجة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -346,6 +352,6 @@ except requests.RequestException as err:
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

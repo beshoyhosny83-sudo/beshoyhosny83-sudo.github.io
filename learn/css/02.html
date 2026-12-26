@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 2: شكل قاعدة CSS الصح والأخطاء اللي بتكسرها", "description": "الدرس ده قصير ومهم: شكل الكتابة نفسه. أغلب مشاكل المبتدئ مش في الفهم، هي في فاصلة منقوطة ناقصة أو قوس مقفول غلط، والمتصفح بيسيب القاعدة كلها من غير ما يشتكي.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/02.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الدرس ده قصير ومهم: شكل الكتابة نفسه. أغلب مشاكل المبتدئ مش في الفهم، هي في فاصلة منقوطة ناقصة أو قوس مقفول غلط، والمتصفح بيسيب القاعدة كلها من غير ما يشتكي.</p>
-        <h3>تشريح القاعدة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">تشريح القاعدة</span></summary><div class="lsecin">
         <p>القاعدة بتتكوّن من أربع حاجات: المحدد، وقوس فتح، وتصريحات، وقوس قفل. التصريح فيه خاصية ونقطتين وقيمة وفاصلة منقوطة. آخر تصريح مش شرط تكون بعده فاصلة، لكن الأفضل تحطها عشان لما تضيف تصريح جديد منساش.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -102,9 +104,11 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>المسافات والأسطر مش مؤثرة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المسافات والأسطر مش مؤثرة</span></summary><div class="lsecin">
         <p>ممكن تكتب القاعدة في سطر واحد أو عشرة سطور، النتيجة واحدة. المسافات والأسطر بتفرق في القراءة بس. خلي كل تصريح في سطر لوحده، وكل قاعدة مفصولة بسطر فاضي، وهتعرف تلاقي أي حاجة بسرعة.</p>
-        <h3>التعليقات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعليقات</span></summary><div class="lsecin">
         <p>التعليق في CSS بيتكتب بين <span class="ltr">/*</span> و<span class="ltr">*/</span>، ومش بيظهر في الصفحة. مفيد إنك تعلّم أقسام الملف، أو توقف تصريح مؤقتاً وتشوف الفرق. ملاحظة مهمة: لو حطيت <span class="ltr">//</span> زي JavaScript، المتصفح مش هيفهمه وهيكسر القاعدة اللي بعده.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -114,13 +118,15 @@
   /* box-shadow: 0 8px 24px rgba(0,0,0,.4); */
 }</code></pre>
         </div>
-        <h3>أشهر غلطة: القوس المقفول ناقص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أشهر غلطة: القوس المقفول ناقص</span></summary><div class="lsecin">
         <p>لو نسيت <span class="ltr">}</span> في قاعدة، المتصفح بيفضل يقرا القواعد اللي بعدها كأنها جزء منها. النتيجة إن تنسيقات كتير تختفي من غير سبب واضح. لو حسّيت إن نص الملف مش شغال، ابدأ من أول القاعدة اللي وقفت عندها وعدّ الأقواس.</p>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> أسماء الخصائص والقيم بالإنجليزي دايماً، وحروف صغيرة. <span class="ltr">Color</span> أو <span class="ltr">Background-Color</span> مش هتشتغل. والقيم اللي فيها أكتر من كلمة بتتحط بين علامات تنصيص، زي <span class="ltr">"Segoe UI"</span>.</span></div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> في VS Code، الألوان بتظهر مربع صغير جنب قيمة اللون، ولو حصلت غلطة إملائية الخط بيبقى متعرّج. استخدم الإضافة Built-in CSS Support اللي بتيجي معاه.</span></div>
-        <h3>الاختصارات بتوفر وقت</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاختصارات بتوفر وقت</span></summary><div class="lsecin">
         <p>خصائص زي <span class="ltr">margin</span> و<span class="ltr">padding</span> و<span class="ltr">border</span> ليها شكل مختصر بياخد أكتر من قيمة في سطر. لسه مش وقته، بس اعرف إن الاختصار مش خاصية تانية، هو نفس الخاصية بشكل أقصر.</p>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -322,6 +328,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

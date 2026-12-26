@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 10: صور لكل الشاشات: picture و srcset و lazy loading", "description": "صورة واحدة مش كفاية لكل الأجهزة. الموبايل مش محتاج صورة ٢٠٠٠ بكسل، والشاشة الكبيرة محتاجة أكتر من صورة صغيرة. HTML فيها حلين لده.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/18.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>صورة واحدة مش كفاية لكل الأجهزة. الموبايل مش محتاج صورة ٢٠٠٠ بكسل، والشاشة الكبيرة محتاجة أكتر من صورة صغيرة. HTML فيها حلين لده.</p>
-        <h3>srcset</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">srcset</span></summary><div class="lsecin">
         <p>بتحط أكتر من نسخة من نفس الصورة ب أحجام مختلفة، والمتصفح بيختار الأنسب حسب الشاشة وسرعة النت.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -101,7 +103,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p><span class="ltr">src</span> هي النسخة الاحتياطية لأي متصفح قديم، و<span class="ltr">srcset</span> البدائل، و<span class="ltr">sizes</span> بتقول للمتصفح الصورة هتتعرض بعرض قد إيه.</p>
-        <h3>picture</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">picture</span></summary><div class="lsecin">
         <p>لما تحتاج صيغة مختلفة أو صورة مختلفة تماماً حسب الشاشة، استخدم <span class="ltr">picture</span>. المتصفح بياخد أول <span class="ltr">source</span> شرطه ينطبق، ولو مفيش، بيرجع لـ <span class="ltr">img</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -111,13 +114,15 @@
   &lt;img src="photo.jpg" alt="صورة الدرس" loading="lazy"&gt;
 &lt;/picture&gt;</code></pre>
         </div>
-        <h3>التحميل المتأخر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحميل المتأخر</span></summary><div class="lsecin">
         <p><span class="ltr">loading="lazy"</span> بيخلي المتصفح يحمّل الصورة لما تقرب من الشاشة، مش أول ما الصفحة تفتح. بيوفر باندويدث كبير في الصفحات الطويلة.</p>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش <span class="ltr">lazy</span> مع الصورة اللي فوق في أول الشاشة. هي أول حاجة الزائر بيشوفها، وتأخيرها بيبان كأن الصفحة بطيئة.</span></div>
-        <h3>أبعاد الصورة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أبعاد الصورة</span></summary><div class="lsecin">
         <p>مهم جداً تكتب <span class="ltr">width</span> و<span class="ltr">height</span> على الصورة أو على الصندوق اللي شايلها. الأبعاد المعروفة بتمنع القفزة اللي بتحصل لما الصورة تحمل، وده من أكبر أسباب إزعاج الزائر.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قاعدة عملية: صوّر بأعلى جودة، وصدّر ثلاث نسخ (٤٠٠، ٨٠٠، ١٦٠٠)، واستخدم <span class="ltr">srcset</span>. ده اللي بيعمله المحترفين.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -316,6 +321,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 48: مشروع ١: موقع من تلات صفحات مترابطة", "description": "أول مشروع حقيقي: موقع صغير من تلات صفحات، كل صفحة ليها هيكل كامل، والتنقل بينهم شغال. المشروع ده بيجمع ٩٠٪ من اللي اتعلمته: هيكل، عناوين، روابط، صور، وهيكل دلال", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT15M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/47.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>أول مشروع حقيقي: موقع صغير من تلات صفحات، كل صفحة ليها هيكل كامل، والتنقل بينهم شغال. المشروع ده بيجمع ٩٠٪ من اللي اتعلمته: هيكل، عناوين، روابط، صور، وهيكل دلالي.</p>
-        <h3>المطلوب</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">المطلوب</span></summary><div class="lsecin">
         <p>تلات صفحات: <span class="ltr">index.html</span> (الرئيسية)، <span class="ltr">about.html</span> (عن الموقع)، <span class="ltr">contact.html</span> (تواصل). كل صفحة فيها: هيدر فيه اسم الموقع وقائمة تنقل، ومحتوى رئيسي، وفوتر فيه سنة وحقوق. والقائمة تكون في كل الصفحات بنفس الشكل.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,9 +110,11 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الترتيب اللي تشتغل بيه</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الترتيب اللي تشتغل بيه</span></summary><div class="lsecin">
         <p>ابدأ بالهيكل: اعمل الملفات التلاتة، وحط في كل واحد الهيدر والفوتر بنفس المحتوى. بعدين املأ محتوى الرئيسية، وبعدها عن الموقع، وبعدها صفحة التواصل. في الآخر اختبر كل لينك في كل صفحة — ٦ تنقلات على الأقل.</p>
-        <h3>المسارات النسبية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المسارات النسبية</span></summary><div class="lsecin">
         <p>بما إن الملفات في نفس المجلد، اللينك بيتكتب باسم الملف بس: <span class="ltr">about.html</span>. لو حطيت شرطة في الأول <span class="ltr">/about.html</span>، المتصفح هيدوّر عليه في جذر السيرفر ومش هيلاقيه وانت بتفتح الملف من جهازك.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -120,7 +124,8 @@
 &lt;!-- هيبوظ لو فتحت الملف من جهازك --&gt;
 &lt;a href="/about.html"&gt;عن الموقع&lt;/a&gt;</code></pre>
         </div>
-        <h3>قائمة التنقل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قائمة التنقل</span></summary><div class="lsecin">
         <p>حط اللينكات في <span class="ltr">nav</span> جوه <span class="ltr">ul</span>، وده الهيكل الأكثر أماناً لقارئ الشاشة، وبيديك تحكم أفضل في التنسيق بعدين. واللينك الخاص بالصفحة الحالية علّمه بـ<span class="ltr">aria-current="page"</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -131,11 +136,12 @@
   &lt;/ul&gt;
 &lt;/nav&gt;</code></pre>
         </div>
-        <h3>قبل ما تسلّم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قبل ما تسلّم</span></summary><div class="lsecin">
         <p>اتأكد من: كل صفحة ليها <span class="ltr">title</span> مختلف، وكل صورة ليها <span class="ltr">alt</span>، والعناوين مرتبة بـ<span class="ltr">h1</span> واحد لكل صفحة، وكل لينك شغال، والصفحة مقروءة على شاشة ٣٦٠. لو كل ده تمام، المشروع خلص.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم نفس الهيدر والفوتر بالنص في كل الصفحات. لما تعدّل لينك، عدّله في التلاتة — وده اللي بيفكّرك ليه المنصات الكبيرة بتستخدم قوالب.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو نسيت تحدّث قائمة التنقل في صفحة واحدة، هتبقى عندك صفحة بدون طريق رجوع. اختبر التنقل من كل صفحة، مش من الصفحة الرئيسية بس.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -334,6 +340,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

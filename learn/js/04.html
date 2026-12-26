@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 4: الأنواع: نص ورقم وبوليَن", "description": "كل قيمة في JavaScript ليها نوع. أهم تلاتة في البداية: النص (`string`)، الرقم (`number`)، والقيمة المنطقية (`boolean`).", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/04.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>كل قيمة في JavaScript ليها نوع. أهم تلاتة في البداية: النص (<span class="ltr">string</span>)، الرقم (<span class="ltr">number</span>)، والقيمة المنطقية (<span class="ltr">boolean</span>).</p>
-        <h3>النص</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">النص</span></summary><div class="lsecin">
         <p>النص بين علامات تنصيص مفردة أو مزدوجة أو backtick. الـbacktick بيسمح بكتابة متغير جوه النص بـ<span class="ltr">${}</span> — ودي الطريقة الأنضف لتركيب النصوص.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -98,7 +100,8 @@ console.log(`اسمي ${name} وعمري ${age}`);">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الرقم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الرقم</span></summary><div class="lsecin">
         <p>JavaScript نوع رقم واحد للأعداد العشرية والكسور، ومفيش نوع منفصل للأعداد الصحيحة. وفيه قيم خاصة: <span class="ltr">NaN</span> (مش رقم) و<span class="ltr">Infinity</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -106,9 +109,11 @@ console.log(`اسمي ${name} وعمري ${age}`);">
 console.log(10 / 0);      // Infinity
 console.log('a' * 2);     // NaN</code></pre>
         </div>
-        <h3>البوليَن</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">البوليَن</span></summary><div class="lsecin">
         <p>قيمتين بس: <span class="ltr">true</span> و<span class="ltr">false</span>. بتنتج من المقارنات (<span class="ltr">5 &gt; 3</span>)، وبتستخدم في الشروط. متكتبهاش كنص: <span class="ltr">'true'</span> نص، و<span class="ltr">true</span> قيمة منطقية.</p>
-        <h3>typeof</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">typeof</span></summary><div class="lsecin">
         <p><span class="ltr">typeof</span> بترجع نوع القيمة كنص. مفيدة وانت بتفهم ليه حاجة مش شغالة: لو <span class="ltr">typeof x</span> رجّعت <span class="ltr">'string'</span> وانت متوقع رقم، يبقى القيمة جاية من حقل نصي.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -117,7 +122,8 @@ console.log(typeof 42);       // number
 console.log(typeof true);     // boolean
 console.log(typeof undefined); // undefined</code></pre>
         </div>
-        <h3>التحويل بين الأنواع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحويل بين الأنواع</span></summary><div class="lsecin">
         <p><span class="ltr">Number('12')</span> بتحوّل النص لرقم، و<span class="ltr">String(12)</span> بتحوّل الرقم لنص. ولو النص مش رقم، <span class="ltr">Number</span> بترجع <span class="ltr">NaN</span>. التحويل التلقائي بيحصل أحيانًا وبيسبب مفاجآت، فحوّل بنفسك.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -127,7 +133,7 @@ console.log(Number('abc'));      // NaN</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> أي قيمة جاية من المستخدم (حقل فورم) بتبقى نص. حوّلها لرقم قبل أي حساب بـNumber، وتأكد إنها مش NaN.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">+</span> مع نص بيعمل دمج مش جمع. لو <span class="ltr">'5' + 2</span> طلعت <span class="ltr">'52'</span>، فده السبب.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -339,6 +345,6 @@ console.log(Number('abc'));      // NaN</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 16: الاعتماديات: أشهر أخطاء useEffect", "description": "معظم مشاكل `useEffect` سببها الاعتماديات: ناقصة فبيقرأ قيمة قديمة، أو زيادة فبيشتغل بلا داعي، أو كائن بيتعمل من جديد في كل عرض.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/16.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>معظم مشاكل <span class="ltr">useEffect</span> سببها الاعتماديات: ناقصة فبيقرأ قيمة قديمة، أو زيادة فبيشتغل بلا داعي، أو كائن بيتعمل من جديد في كل عرض.</p>
-        <h3>الخطأ الأول: اعتمادية ناقصة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الخطأ الأول: اعتمادية ناقصة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Profile.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>// غلط: بيقرأ userId القديم
@@ -97,7 +99,8 @@ useEffect(() =&gt; {
   load(userId);
 }, [userId]);</code></pre>
         </div>
-        <h3>الخطأ التاني: كائن أو دالة في الاعتماديات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الخطأ التاني: كائن أو دالة في الاعتماديات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Search.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>// غلط: options كائن جديد كل عرض → التأثير بيشتغل كل عرض
@@ -111,7 +114,8 @@ useEffect(() =&gt; {
 }, [page, term]);</code></pre>
         </div>
         <p>الكائن <span class="ltr">{ page, term }</span> بيعمل مرجع جديد كل عرض، فالمقارنة بتفشل والتأثير بيتكرر. القيم البسيطة (نص، رقم، بوليان) بتتقارن بالقيمة.</p>
-        <h3>الخطأ التالت: التأثير بيعدّل حاجة هو بيعتمد عليها</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الخطأ التالت: التأثير بيعدّل حاجة هو بيعتمد عليها</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Loop.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>// حلقة
@@ -119,7 +123,8 @@ useEffect(() =&gt; {
   setCount(count + 1);
 }, [count]);</code></pre>
         </div>
-        <h3>قاعدة الدوال</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قاعدة الدوال</span></summary><div class="lsecin">
         <p>لو محتاج تستخدم دالة جوه التأثير، عرّفها جوه التأثير نفسه. لو لازم تكون بره، غلّفها بـ<span class="ltr">useCallback</span> عشان مرجعها ما يتغيرش في كل عرض.</p>
         <div class="codewrap">
           <div class="cb"><span>Lessons.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -132,7 +137,7 @@ useEffect(() =&gt; {
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> سيب React تقولك: أداة ESLint الخاصة بالـhooks بتنبّهك على أي اعتمادية ناقصة. متكتمش التحذير، صلّح السبب.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش <span class="ltr">// eslint-disable-next-line</span> عشان تخفي اعتمادية ناقصة. التحذير ده غالباً بيشاور على خطأ حقيقي هيظهر عند المستخدم.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -324,6 +329,6 @@ useEffect(() =&gt; {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 11: تحديث الحالة الصح: نسخة جديدة مش تعديل", "description": "React بتقارن القيمة القديمة بالجديدة عشان تعرف إن فيه تغيير. لو عدّلت نفس الكائن، القيمة القديمة والجديدة بيبقوا نفس الحاجة، فمفيش إعادة عرض.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/11.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>React بتقارن القيمة القديمة بالجديدة عشان تعرف إن فيه تغيير. لو عدّلت نفس الكائن، القيمة القديمة والجديدة بيبقوا نفس الحاجة، فمفيش إعادة عرض.</p>
-        <h3>الغلط الشائع</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الغلط الشائع</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Notes.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Notes() {
@@ -97,7 +99,8 @@
 }</code></pre>
         </div>
         <p><span class="ltr">push</span> بتعدل نفس المصفوفة، و<span class="ltr">setNotes(notes)</span> بتبعت نفس المرجع، فReact مش بتلاقي فرق ومش بتعيد العرض.</p>
-        <h3>الصح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الصح</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Notes.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function add(text) {
@@ -112,7 +115,8 @@ function rename(id, text) {
   setNotes(notes.map((n) =&gt; (n.id === id ? { ...n, text } : n)));
 }</code></pre>
         </div>
-        <h3>تحديث كائن جوه الحالة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تحديث كائن جوه الحالة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Profile.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const [user, setUser] = useState({ name: 'بشوي', city: 'القاهرة' });
@@ -122,7 +126,8 @@ function setCity(city) {
 }</code></pre>
         </div>
         <p>النسخة السطحية <span class="ltr">{ ...user, city }</span> بتاخد كل الحقول القديمة وبتستبدل واحد. لو الكائن فيه كائن جوه كائن، لازم تنسخ المستوى الداخلي كمان.</p>
-        <h3>الدالة المحدِّثة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الدالة المحدِّثة</span></summary><div class="lsecin">
         <p>لو التحديث بيعتمد على القيمة السابقة، مرّر دالة بدل القيمة. كده التحديثات المتتالية في نفس الحدث بتتطبق على الأحدث مش على قيمة قديمة.</p>
         <div class="codewrap">
           <div class="cb"><span>Counter.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -134,7 +139,7 @@ setCount((c) =&gt; c + 1);</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> القاعدة: متعدّلش الحالة مباشرة أبداً. دايمًا ابني نسخة جديدة بـ<span class="ltr">...</span> أو <span class="ltr">map</span> أو <span class="ltr">filter</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> النسخة السطحية بتنسخ المستوى الأول بس. تعديل كائن جوه كائن منسوخ بيغيّر الأصل، وده بيسبب أخطاء صعبة التتبع.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -326,6 +331,6 @@ setCount((c) =&gt; c + 1);</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

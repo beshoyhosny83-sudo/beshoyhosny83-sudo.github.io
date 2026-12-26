@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 2: هيكل المستند: كل سطر في أول صفحة ليه معنى", "description": "في الدرس اللي فات كتبت الملف كامل. دلوقتي هنقف على كل سطر ونفهم هو ليه موجود، عشان متبقاش نسخ ولصق.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/03.html">
 <meta property="og:type" content="article">
@@ -83,13 +83,17 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>في الدرس اللي فات كتبت الملف كامل. دلوقتي هنقف على كل سطر ونفهم هو ليه موجود، عشان متبقاش نسخ ولصق.</p>
-        <h3>تعريف النوع</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">تعريف النوع</span></summary><div class="lsecin">
         <p>أول سطر <span class="ltr">&lt;!DOCTYPE html&gt;</span> مش وسم بالمعنى الحرفي، هو إعلان. بيقول للمتصفح: اشتغل بالمعايير الحديثة. من غيره، بعض المتصفحات بتدخل في «وضع قديم» وبتتصرف بشكل غريب في المسافات والأحجام.</p>
-        <h3>العنصر الجذر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">العنصر الجذر</span></summary><div class="lsecin">
         <p><span class="ltr">html</span> هو الجذر اللي شايل <span class="ltr">head</span> و<span class="ltr">body</span>. وليه خاصيتين مهمين: <span class="ltr">lang</span> بتقول لغة المحتوى، و<span class="ltr">dir</span> بتقول اتجاه الكتابة. للعربي: <span class="ltr">lang="ar"</span> و<span class="ltr">dir="rtl"</span>.</p>
         <p>الخاصيتين دول مش تفاصيل. <span class="ltr">lang</span> بتساعد قارئ الشاشة ينطق صح، وبتخلي المتصفح يختار اتجاه النص المناسب، وجوجل بيستخدمها في تحديد لغة الصفحة.</p>
-        <h3>رأس الصفحة head</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">رأس الصفحة head</span></summary><div class="lsecin">
         <p>كل اللي جوه <span class="ltr">head</span> مش ظاهر للزائر: عنوان التبويب، ترميز الحروف، وصف الصفحة، لينك ملف التنسيق، وأيقونة الموقع. البيانات دي بتستخدمها المتصفحات ومحركات البحث وشبكات التواصل.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -112,10 +116,12 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p><span class="ltr">charset="utf-8"</span> هو اللي بيخلي الحروف العربية تظهر صح. لو نسيته، ممكن تلاقي رموز غريبة مكان الكلام. و<span class="ltr">viewport</span> هو اللي بيخلي الصفحة تتعامل مع عرض الموبايل بدل ما تتصغر.</p>
-        <h3>جسم الصفحة body</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">جسم الصفحة body</span></summary><div class="lsecin">
         <p><span class="ltr">body</span> هو كل حاجة الزائر بيشوفها ويلمسها: العناوين، الكلام، الصور، الأزرار. وقاعدة سهلة: أي عنصر عايزه يظهر، مكانه جوه <span class="ltr">body</span>.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي ترتيبك ثابت: تعريف النوع، html، head، وبعده body. الترتيب ده مش إجبار من المتصفح، لكنه بيوفر عليك وقت كبير في تصحيح الأخطاء.</span></div>
-        <h3>التعليقات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعليقات</span></summary><div class="lsecin">
         <p>لو عايز تكتب ملاحظة لنفسك مش تظهر للزائر، اكتبها بين <span class="ltr">&lt;!--</span> و<span class="ltr">--&gt;</span>. مفيدة عشان تعلّم لنفسك أقسام الصفحة، أو توقف كود مؤقتاً بدون ما تمسحه.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -125,7 +131,7 @@
 &lt;/header&gt;</code></pre>
         </div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> التعليق مش مخفي عن الناس. أي حد بيفتح مصدر الصفحة بيشوفه. متكتبش فيه كلمة سر ولا أي حاجة خاصة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -315,6 +321,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

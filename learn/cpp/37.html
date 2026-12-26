@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 37: الأداء: نسخ أقل وmove أنضف", "description": "أغلب بطء برامج C++ المكتوبة بسرعة مش من الخوارزمية، بل من نسخ زيادة. تقليل النسخ هو أول تحسين حقيقي.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/37.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>أغلب بطء برامج C++ المكتوبة بسرعة مش من الخوارزمية، بل من نسخ زيادة. تقليل النسخ هو أول تحسين حقيقي.</p>
-        <h3>النسخ الخفي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">النسخ الخفي</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>move.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -104,7 +106,8 @@ int main() {
 }</code></pre>
         </div>
         <p><span class="ltr">std::move</span> مبتحركش حاجة بنفسها؛ هي بتحوّل القيمة لمرجع rvalue عشان الـmove constructor تتنادى. بعد النقل الكائن بيبقى في حالة صالحة لكن مش معروف محتواه.</p>
-        <h3>تمرير بالمرجع مش بالنسخة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تمرير بالمرجع مش بالنسخة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>ref.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -126,18 +129,20 @@ int main() {
 }</code></pre>
         </div>
         <p>تمرير <span class="ltr">vector</span> بالنسخة بينسخ كل عنصر. بالمرجع <span class="ltr">const&amp;</span> التكلفة صفر، والحلقة بـ<span class="ltr">const auto&amp;</span> بتوفر نسخ كل عنصر كمان.</p>
-        <h3>احتياطات حقيقية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">احتياطات حقيقية</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">reserve</span> قبل إضافة عدد معروف لـ<span class="ltr">vector</span> بيمنع إعادة التوزيع.</span></li>
           <li><span class="lbl"><span class="ltr">emplace_back</span> بتبني العنصر في مكانه بدل بناء ونسخ.</span></li>
           <li><span class="lbl">الإرجاع بالقيمة مش مشكلة: المترجم بيعمل RVO ويشيل النسخة.</span></li>
           <li><span class="lbl"><span class="ltr">std::string_view</span> للقراءة بدون نسخ (C++17).</span></li>
         </ul>
-        <h3>متضيّعش وقت في التخمين</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">متضيّعش وقت في التخمين</span></summary><div class="lsecin">
         <p>قِس الأول. <span class="ltr">perf</span> أو عدّاد بسيط بيقولك الجزء البطيء فعلاً. أغلب التخمين بيتطلع غلط، والتحسين في المكان الغلط بيزوّد التعقيد من غير فايدة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قاعدة سهلة: كل معامل كبير خُده <span class="ltr">const&amp;</span>، وكل معامل هتخزنه خُده بالقيمة وحرّكه لـ<span class="ltr">std::move</span> جوه.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش <span class="ltr">std::move</span> على متغير وبعدها تقرا منه. النقل مش حذف، لكن المحتوى مش مضمون، والقراءة بعده غالباً خطأ منطقي.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -329,6 +334,6 @@ int main() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

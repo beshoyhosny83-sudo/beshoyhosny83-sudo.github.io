@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 39: اختبار مكوّنات React", "description": "الاختبار بيحمي المكوّن من الرجوع للخلف. في React بتختبر سلوك المستخدم: بيكتب، بيضغط، وبيشوف إيه اللي ظهر.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/39.html">
 <meta property="og:type" content="article">
@@ -83,10 +83,13 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الاختبار بيحمي المكوّن من الرجوع للخلف. في React بتختبر سلوك المستخدم: بيكتب، بيضغط، وبيشوف إيه اللي ظهر.</p>
-        <h3>الأدوات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الأدوات</span></summary><div class="lsecin">
         <p>Vitest للمشغّل، وReact Testing Library لتعامل مع المكوّن كأنه مستخدم، و<span class="ltr">@testing-library/jest-dom</span> لتحسينات التوقعات زي <span class="ltr">toBeInTheDocument</span>.</p>
-        <h3>اختبار</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">اختبار</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Counter.test.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import { render, screen } from '@testing-library/react';
@@ -103,16 +106,19 @@ test('الزرار بيزود العدد', async () =&gt; {
   expect(screen.getByText('العدد: 1')).toBeInTheDocument();
 });</code></pre>
         </div>
-        <h3>إيه اللي تختبره</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إيه اللي تختبره</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">إن الشكل بيظهر بالقيم الصح.</span></li>
           <li><span class="lbl">إن التفاعل بيغيّر الشكل المتوقع.</span></li>
           <li><span class="lbl">إن الحالة الفاضية والخطأ بيظهروا.</span></li>
           <li><span class="lbl">إن الأزرار بتتقفل وقت التحميل.</span></li>
         </ul>
-        <h3>إيه اللي ما تختبرهوش</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إيه اللي ما تختبرهوش</span></summary><div class="lsecin">
         <p>متحاولش تختبر تفاصيل داخلية زي اسم الحالة أو شكل الـDOM بالتفصيل. لو غيّرت التنفيذ من غير تغيير السلوك، الاختبار لازم يفضل ناجح.</p>
-        <h3>الاستعلام الصح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستعلام الصح</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>helpers.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>screen.getByRole('button', { name: 'احفظ' })
@@ -128,7 +134,7 @@ screen.findByText(&#x27;بيتحمّل…&#x27;)">
         <p><span class="ltr">getByRole</span> و<span class="ltr">getByLabelText</span> بيختبروا زي المستخدم وقارئ الشاشة. <span class="ltr">querySelector('.btn')</span> بيتكسر مع أي تغيير في التنسيق.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اكتب اختبار واحد لكل سلوك مهم. الاختبارات الكتير على نفس الحاجة بتخلي التعديل بطيء من غير فايدة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الاختبار اللي بيعدّي وانت مش متأكد إنه بيختبر حاجة، غالباً مش بيختبر حاجة. غيّر الكود عمداً وشوف الاختبار بيفشل.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -320,6 +326,6 @@ screen.findByText(&#x27;بيتحمّل…&#x27;)">
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

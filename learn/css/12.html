@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 12: وزن الخط وتنسيقه: font-weight وfont-style", "description": "بعد الخط والحجم، بييجي الوزن والتنسيق. الوزن هو سُمك الحروف، والتنسيق هو الميل والتزيين. الاتنين بيغيّروا إحساس النص من غير ما تغيّر الخط نفسه.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/12.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>بعد الخط والحجم، بييجي الوزن والتنسيق. الوزن هو سُمك الحروف، والتنسيق هو الميل والتزيين. الاتنين بيغيّروا إحساس النص من غير ما تغيّر الخط نفسه.</p>
-        <h3>font-weight</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">font-weight</span></summary><div class="lsecin">
         <p>القيم من ١٠٠ لـ٩٠٠ بخطوة ١٠٠: 400 عادي، 700 عريض. <span class="ltr">normal</span> = 400 و<span class="ltr">bold</span> = 700. المهم إن الخط اللي بتستخدمه يكون فيه الأوزان دي فعلاً، وإلا المتصفح بيقلّدها بشكل غير جميل.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -99,9 +101,11 @@ strong { font-weight: 700; }">
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>لو حمّلت خط بـ<span class="ltr">@font-face</span>، لازم تعرّف كل وزن في بلوك لوحده مع <span class="ltr">font-weight</span> المطابق. من غير كده المتصفح بيستخدم أول وزن حمّلته ويعمل عليه محاكاة.</p>
-        <h3>font-style</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">font-style</span></summary><div class="lsecin">
         <p><span class="ltr">italic</span> بتميّل النص، و<span class="ltr">normal</span> بترجّعه. للاقتباسات الإنجليزية والكلمات الأجنبية، وبتستخدم <span class="ltr">em</span> في HTML. للعربي، الميل مش مستخدم عادة — استخدم وزن أو لون مختلف للتأكيد.</p>
-        <h3>letter-spacing و word-spacing</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">letter-spacing و word-spacing</span></summary><div class="lsecin">
         <p><span class="ltr">letter-spacing</span> بتزيد أو تقلّل المسافة بين الحروف. مفيدة جداً في العناوين الكبيرة باللاتيني وفي النص المكتوب بحروف كبيرة، ومؤذية في العربي لو زادت عن بكسل.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -111,11 +115,12 @@ strong { font-weight: 700; }">
   font-size: .8rem;
 }</code></pre>
         </div>
-        <h3>text-transform</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">text-transform</span></summary><div class="lsecin">
         <p><span class="ltr">uppercase</span> بتحوّل لحروف كبيرة، و<span class="ltr">lowercase</span> صغيرة، و<span class="ltr">capitalize</span> أول حرف كبير. التأثير شكلي بس — النص في الصفحة بيفضل زي ما هو في HTML، وده مهم للبحث وقارئ الشاشة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم وزن ٦٠٠–٧٠٠ للعناوين بدل ٩٠٠. الفرق بينهم مش كبير بصرياً، لكن التاني بيبقى تقيل على العين في العربي.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متعملش تنسيق نص كله <span class="ltr">uppercase</span> في العربي — مالوش أي أثر على الحروف العربية، وممكن يلخبط الأرقام والكلمات اللاتينية جواه.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -319,6 +324,6 @@ strong { font-weight: 700; }">
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

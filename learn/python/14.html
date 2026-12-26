@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 14: الاختصار: comprehensions", "description": "بناء قايمة من قايمة تانية بحلقة وسطر `append` بيتكتب في سطر واحد مفهوم. الاسم: list comprehension.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/14.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٦ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>بناء قايمة من قايمة تانية بحلقة وسطر <span class="ltr">append</span> بيتكتب في سطر واحد مفهوم. الاسم: list comprehension.</p>
-        <h3>المقارنة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">المقارنة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>comp.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>numbers = [1, 2, 3, 4]
@@ -97,28 +99,32 @@ for n in numbers:
 # الطريقة المختصرة
 squares = [n * n for n in numbers]</code></pre>
         </div>
-        <h3>مع شرط</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مع شرط</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>comp_if.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>numbers = [1, 2, 3, 4, 5]
 evens = [n for n in numbers if n % 2 == 0]
 print(evens)   # [2, 4]</code></pre>
         </div>
-        <h3>قاموس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قاموس</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>dict_comp.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>lessons = [{"id": 1, "title": "المتغيرات"}]
 by_id = {l["id"]: l["title"] for l in lessons}
 print(by_id)</code></pre>
         </div>
-        <h3>مجموعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مجموعة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>set_comp.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>words = ["html", "css", "html"]
 unique = {w for w in words}
 print(unique)   # {'html', 'css'}</code></pre>
         </div>
-        <h3>تحويل بيانات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تحويل بيانات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>clean.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>raw = [" 10 ", " 20 ", ""]
@@ -126,11 +132,12 @@ numbers = [int(x) for x in raw if x.strip()]
 print(numbers)   # [10, 20]</code></pre>
         </div>
         <p>الشرط في الآخر بي filtr: العنصر بيعدي بس لو الشرط صح. الترتيب مهم: <span class="ltr">[x for x in items if cond]</span> مش <span class="ltr">[x if cond for x in items]</span>.</p>
-        <h3>إمتى ما تستخدمهاش</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى ما تستخدمهاش</span></summary><div class="lsecin">
         <p>لو الاختصار طال أو فيه شرطين متداخلين، اكتب حلقة عادية. القراءة أهم من الاختصار.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> الاختصار مفيد في التحويل والفلترة البسيطة. لو محتاج تعدّل حاجة أثناء المرور أو تطبع، الحلقة العادية أوضح.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الاختصار بيرجع قايمة جديدة دايماً، مش بيعدّل الأصلية. لو محتاج تعديل في المكان، استخدم حلقة على نفس القايمة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -332,6 +339,6 @@ print(numbers)   # [10, 20]</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

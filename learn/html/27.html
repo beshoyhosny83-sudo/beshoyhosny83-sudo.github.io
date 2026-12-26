@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 40: الـlandmarks: خريطة الصفحة للتنقل السريع", "description": "فيه عناصر في HTML بتتحوّل تلقائيًا لعلامات تنقّل (landmarks) في قارئات الشاشة وبعض المتصفحات: `header` و`nav` و`main` و`footer` و`aside` و`section` المسمّاة. ال", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/27.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>فيه عناصر في HTML بتتحوّل تلقائيًا لعلامات تنقّل (landmarks) في قارئات الشاشة وبعض المتصفحات: <span class="ltr">header</span> و<span class="ltr">nav</span> و<span class="ltr">main</span> و<span class="ltr">footer</span> و<span class="ltr">aside</span> و<span class="ltr">section</span> المسمّاة. المستخدم بيقدر ينط من الهيدر للمحتوى مباشرة بدل ما يعدّي على كل لينك.</p>
-        <h3>الخريطة القياسية</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الخريطة القياسية</span></summary><div class="lsecin">
         <p>صفحة كاملة: <span class="ltr">header</span> فوق فيه الشعار والقائمة، <span class="ltr">nav</span> للتنقل، <span class="ltr">main</span> للمحتوى الأساسي، <span class="ltr">footer</span> تحت. <span class="ltr">main</span> لازم يكون واحد في الصفحة، وهو المحتوى اللي من غيره الصفحة ملهاش معنى.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -118,14 +120,16 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>أكتر من nav في صفحة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أكتر من nav في صفحة</span></summary><div class="lsecin">
         <p>ينفع يكون عندك <span class="ltr">nav</span> للتنقل الرئيسي و<span class="ltr">nav</span> تاني في الفوتر أو للتنقل بين دروس الكورس. عشان المستخدم يعرف الفرق، ضيف <span class="ltr">aria-label</span> على كل واحد: <span class="ltr">aria-label="التنقل الرئيسي"</span> و<span class="ltr">aria-label="دروس الكورس"</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>lesson.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;nav aria-label="التنقل الرئيسي"&gt;...&lt;/nav&gt;
 &lt;nav aria-label="دروس الكورس"&gt;...&lt;/nav&gt;</code></pre>
         </div>
-        <h3>رابط تخطي المحتوى</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">رابط تخطي المحتوى</span></summary><div class="lsecin">
         <p>أفضل ممارسة: أول عنصر في الصفحة يبقى لينك بيودّي لـ<span class="ltr">#main</span>، مخفي بصريًا وبيظهر لما المستخدم يدوس Tab. كده مستخدم الكيبورد بينط على المحتوى بدل ما يعدّي على ١٥ لينك في القائمة.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -144,11 +148,12 @@
   top: 12px;
 }</code></pre>
         </div>
-        <h3>header وfooter جوه article</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">header وfooter جوه article</span></summary><div class="lsecin">
         <p>ينفع <span class="ltr">header</span> و<span class="ltr">footer</span> جوه <span class="ltr">article</span> أو <span class="ltr">section</span>. ساعتها معناهم رأس وجسم الجزء ده مش الصفحة كلها. الوسوم بتتكرر في مستويات مختلفة، والمعنى بيتحدد بمكانها.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو بتستخدم نظام قوالب، خلي الهيكل الأساسي (header/main/footer) في القالب، والمحتوى المتغيّر جوه main بس.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش <span class="ltr">main</span> أكتر من مرة في الصفحة. بعض قارئات الشاشة بتعتمد عليه كمرساة، والتكرار بيلخبطها.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -347,6 +352,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

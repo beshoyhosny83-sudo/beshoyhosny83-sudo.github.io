@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 1: إيه هي HTML وإزاي المتصفح بيعرض الصفحة", "description": "أي صفحة بتفتحها على النت، من أبسط صفحة لحد أكبر موقع، مبنية بنفس اللغة: HTML. مش لغة برمجة، ومش فيها حسابات ولا شروط. هي لغة توصيف، يعني بتقول للمتصفح: ده عنوان", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/01.html">
 <meta property="og:type" content="article">
@@ -83,11 +83,14 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>أي صفحة بتفتحها على النت، من أبسط صفحة لحد أكبر موقع، مبنية بنفس اللغة: HTML. مش لغة برمجة، ومش فيها حسابات ولا شروط. هي لغة توصيف، يعني بتقول للمتصفح: ده عنوان، ده كلام، دي صورة، ده لينك. والمتصفح هو اللي بيحوّل الكلام ده لشكل بتشوفه.</p>
-        <h3>إيه اللي بيحصل لما تفتح صفحة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">إيه اللي بيحصل لما تفتح صفحة</span></summary><div class="lsecin">
         <p>بتكتب اللينك، المتصفح بيطلب الملف من السيرفر، بيستلمه كنص، بيقراه سطر سطر، وكل وسم بيلاقيه بيرسمه. مفيش «تجميع» ولا «تشغيل» زي البرامج. عشان كده أي حد يقدر يفتح صفحة ويشوف كودها: كليك يمين ثم عرض مصدر الصفحة.</p>
         <p>والملف نفسه نص عادي، بيتفتح في أي محرر نصوص. مش محتاج برنامج خاص، ولا إعدادات معقدة.</p>
-        <h3>الوسوم: الفكرة كلها</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الوسوم: الفكرة كلها</span></summary><div class="lsecin">
         <p>الوسم مكتوب بين قوسين زاوية، زي <span class="ltr">p</span> للفقرة و<span class="ltr">h1</span> للعنوان. أغلب الوسوم ليها فتح وقفل: الفتح بيقول ابدأ، والقفل بيقول خلص، والفرق بينهم شرطة مائلة.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,12 +103,15 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>اللي بين الفتح والقفل هو المحتوى. وفيه وسوم مفردة ملهاش قفل، زي <span class="ltr">br</span> اللي بينزل سطر جديد، و<span class="ltr">img</span> اللي بيعرض صورة.</p>
-        <h3>الوسم والعنصر مش نفس الحاجة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الوسم والعنصر مش نفس الحاجة</span></summary><div class="lsecin">
         <p>الوسم هو الجزء اللي بين القوسين. العنصر هو الوسم مع محتواه. لما تقول «عنصر الفقرة» بتقصد <span class="ltr">p</span> والنص اللي جواه والقفل بتاعه. الفرق ده بيرجع كتير في الشرح، فخده من دلوقتي.</p>
-        <h3>إزاي تكتب كودك</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إزاي تكتب كودك</span></summary><div class="lsecin">
         <p>محتاج حاجتين بس: محرر نصوص ومتصفح. لو عايز محرر مريح، VS Code مجاني وبيتثبت في دقيقة، وبيتعبك بألوان للكود. واسم الملف لازم ينتهي بـ <span class="ltr">.html</span>، وإلا المتصفح هيفتكره نص عادي.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> افتح فولدر جديد على الديسكتوب اسمه أول-موقع، وجواه ملف <span class="ltr">index.html</span>. الاسم ده بالذات هو اللي السيرفر بيدوّر عليه أول ما حد يفتح اللينك.</span></div>
-        <h3>شكل أول ملف</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">شكل أول ملف</span></summary><div class="lsecin">
         <p>اكتب السطور دي بالظبط، احفظ، وبعدين دوس مرتين على الملف. هتفتح صفحة فيها عنوان وفقرة.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -122,7 +128,7 @@
         </div>
         <p>السطر الأول بيقول للمتصفح إن ده ملف حديث. <span class="ltr">html</span> هو الجذر اللي شايل كل حاجة. <span class="ltr">head</span> فيه بيانات عن الصفحة مش ظاهرة للزائر. <span class="ltr">body</span> هو اللي الناس بتشوفه.</p>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو الصفحة طلعت فاضية، أول حاجة تشوفها: هل حطيت المحتوى جوه <span class="ltr">body</span>؟ تاني حاجة: هل اسم الملف بينتهي بـ <span class="ltr">.html</span>؟</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -321,6 +327,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

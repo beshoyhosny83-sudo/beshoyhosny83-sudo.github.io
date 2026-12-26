@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 36: target و rel: اللينك يفتح فين وأمانه", "description": "كل لينك ليه سلوك افتراضي: بيفتح في نفس التبويب. لو عايزه يفتح في تبويب جديد، فيه خاصية `target`. ومعها بتيجي مسؤولية أمان اسمها `rel`.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/16.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>كل لينك ليه سلوك افتراضي: بيفتح في نفس التبويب. لو عايزه يفتح في تبويب جديد، فيه خاصية <span class="ltr">target</span>. ومعها بتيجي مسؤولية أمان اسمها <span class="ltr">rel</span>.</p>
-        <h3>target="_blank"</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">target="_blank"</span></summary><div class="lsecin">
         <p>القيمة <span class="ltr">_blank</span> بتفتح اللينك في تبويب أو نافذة جديدة. مفيدة للينكات الخارجية اللي مش عايز الزائر يسيب موقعك عشانها. ومش مناسبة لكل لينك: التنقل جوه موقعك لازم يفضل في نفس التبويب.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -94,20 +96,23 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>rel="noopener": ليه مهمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">rel="noopener": ليه مهمة</span></summary><div class="lsecin">
         <p>الصفحة الجديدة لما بتتفتح بـ<span class="ltr">_blank</span>، المتصفح القديم كان بيديها وصول محدود لصفحتك عن طريق <span class="ltr">window.opener</span>. <span class="ltr">noopener</span> بتقطع الوصول ده، فالصفحة الجديدة متقدرش تغيّر صفحتك ولا تعمل تحويل مفاجئ.</p>
         <p>و<span class="ltr">noreferrer</span> بتمنع إرسال عنوان صفحتك للجهة التانية. <span class="ltr">noopener</span> كافية للحماية، و<span class="ltr">noreferrer</span> زيادة في الخصوصية. الأحدث من المتصفحات بيعامل <span class="ltr">_blank</span> كأنها <span class="ltr">noopener</span> تلقائي، لكن الأفضل تكتبها بوضوح عشان المتصفحات القديمة.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;a href="https://example.com" target="_blank" rel="noopener noreferrer"&gt;موقع خارجي&lt;/a&gt;</code></pre>
         </div>
-        <h3>rel="nofollow" و sponsored</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">rel="nofollow" و sponsored</span></summary><div class="lsecin">
         <p>لما تحط لينك مدفوع أو لينك في تعليق مستخدم، جوجل بيطلب منك تعليمه بـ<span class="ltr">rel="sponsored"</span> أو <span class="ltr">nofollow</span> عشان متبانش كأنك بتوصي بيه. مش قاعدة إجبارية، لكنها ممارسة صح في السيو.</p>
-        <h3>target على الأسماء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">target على الأسماء</span></summary><div class="lsecin">
         <p>ممكن تحط اسم بدل <span class="ltr">_blank</span>، والمتصفح بيفتح اللينك في نفس التبويب المسمّى بالاسم ده. مفيدة في حالات نادرة زي معاينة في نافذة جانبية، ومش محتاجها في البداية.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قاعدة بسيطة: لينك جوه موقعك من غير target، لينك خارجي بـ<span class="ltr">_blank</span> و<span class="ltr">rel="noopener"</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">target="_blank"</span> من غير <span class="ltr">rel="noopener"</span> على لينك خارجي بتسيب ثغرة في المتصفحات القديمة، والمراجعات الأمنية بتعتبرها ملاحظة جدية.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -306,6 +311,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

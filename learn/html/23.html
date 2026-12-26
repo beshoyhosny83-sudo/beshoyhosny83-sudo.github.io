@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 15: العناصر الدلالية: header و nav و main و section و article", "description": "في أول الكورس استخدمت `div` لكل حاجة. شغال، لكنه أعمى: `div` مش بيقول إيه اللي جواه. HTML5 جابت وسوم بتقول معنى كل قسم، ودي بتفرق في الوصول وفي فهم محركات البحث", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/23.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>في أول الكورس استخدمت <span class="ltr">div</span> لكل حاجة. شغال، لكنه أعمى: <span class="ltr">div</span> مش بيقول إيه اللي جواه. HTML5 جابت وسوم بتقول معنى كل قسم، ودي بتفرق في الوصول وفي فهم محركات البحث.</p>
-        <h3>الأربعة الأساسيين</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الأربعة الأساسيين</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">header</span> رأس الصفحة أو رأس قسم: اللوجو والعنوان.</span></li>
           <li><span class="lbl"><span class="ltr">nav</span> مجموعة لينكات التنقل.</span></li>
@@ -125,7 +127,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>section و article و aside</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">section و article و aside</span></summary><div class="lsecin">
         <p><span class="ltr">section</span> قسم له عنوان. <span class="ltr">article</span> محتوى مستقل بمعنى نفسه، زي مقال أو كارت كورس، ويصح يتنشر لوحده. <span class="ltr">aside</span> محتوى جانبي مش أساسي، زي قايمة دروس أو ملاحظة.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -142,13 +145,15 @@
   &lt;/aside&gt;
 &lt;/main&gt;</code></pre>
         </div>
-        <h3>إزاي تختار بينهم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إزاي تختار بينهم</span></summary><div class="lsecin">
         <p>السؤال اللي بيحسم: لو خدت الجزء ده وحطيته في صفحة تانية لوحده، هيبقى مفهوم؟ لو أيوه، يبقى <span class="ltr">article</span>. لو محتاج سياق الصفحة، يبقى <span class="ltr">section</span>. ولو مجرد تنسيق وشكل، <span class="ltr">div</span> كفاية.</p>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متحطش أكتر من <span class="ltr">main</span> واحد في الصفحة. <span class="ltr">main</span> معناها المحتوى الأساسي، ومفيش اتنين أساسي.</span></div>
-        <h3>الفايدة الحقيقية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفايدة الحقيقية</span></summary><div class="lsecin">
         <p>قارئ الشاشة بيستخدم الوسوم دي عشان ينط بين الأقسام. محرك البحث بيفهم أي جزء أهم. وانت لما ترجع للكود بعد شهر، هتفهم من أول نظرة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابدأ الصفحة بالهيكل الدلالي، وبعدين حط <span class="ltr">div</span> جوه الأقسام للتنسيق. الوسم الدلالي للتنظيم، والـ div للشكل.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -347,6 +352,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

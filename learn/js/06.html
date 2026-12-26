@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 6: الشروط: if و else", "description": "الشروط هي اللي بتخلي البرنامج ياخد قرار: لو كذا اعمل كذا، وإلا اعمل حاجة تانية. كل تفاعل في أي موقع مبني على الشروط.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/06.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الشروط هي اللي بتخلي البرنامج ياخد قرار: لو كذا اعمل كذا، وإلا اعمل حاجة تانية. كل تفاعل في أي موقع مبني على الشروط.</p>
-        <h3>الصيغة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الصيغة</span></summary><div class="lsecin">
         <p><span class="ltr">if (شرط) { ... }</span> بينفّذ الكود لو الشرط قيمته <span class="ltr">true</span>. و<span class="ltr">else</span> بينفّذ لما الشرط يبقى <span class="ltr">false</span>. و<span class="ltr">else if</span> بتضيف شروط تانية بالترتيب.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -117,9 +119,11 @@ if (grade &gt;= 90) {
   console.log('محتاج تحسين');
 }</code></pre>
         </div>
-        <h3>الترتيب مهم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الترتيب مهم</span></summary><div class="lsecin">
         <p>الشروط بتتفحص من فوق لتحت، وأول شرط صح بينفّذ وباقي الشروط بتتتخطى. عشان كده رتّبها من الأصعب/الأعلى للأقل. لو بدأت بـ<span class="ltr">&gt;= 60</span> الأول، حد جايب ٩٥ هيطلع «جيد».</p>
-        <h3>القيم اللي بتتحسب false</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">القيم اللي بتتحسب false</span></summary><div class="lsecin">
         <p>في الشرط، القيم دي بتتحسب <span class="ltr">false</span>: <span class="ltr">false</span>، <span class="ltr">0</span>، <span class="ltr">''</span> (نص فاضي)، <span class="ltr">null</span>، <span class="ltr">undefined</span>، <span class="ltr">NaN</span>. أي حاجة تانية بتتحسب <span class="ltr">true</span>، حتى النص <span class="ltr">'0'</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -130,7 +134,8 @@ if (name) {
   console.log('الاسم فاضي');   // هيظهر ده
 }</code></pre>
         </div>
-        <h3>العامل الثلاثي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">العامل الثلاثي</span></summary><div class="lsecin">
         <p>لما القرار بسيط وقيمتين، <span class="ltr">? :</span> أسرع في الكتابة: <span class="ltr">شرط ? قيمة لو صح : قيمة لو غلط</span>. متستخدمهاش في منطق معقد، لأنها بتصعّب القراءة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -138,7 +143,8 @@ if (name) {
 const label = age &gt;= 18 ? 'بالغ' : 'قاصر';
 console.log(label);</code></pre>
         </div>
-        <h3>switch</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">switch</span></summary><div class="lsecin">
         <p>لما بتقارن نفس المتغير بقيم محددة كتير، <span class="ltr">switch</span> أنضف من سلسلة <span class="ltr">else if</span>. ولازم <span class="ltr">break</span> بعد كل حالة، وإلا التنفيذ بيكمل للحالة اللي بعدها.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -153,7 +159,7 @@ switch (day) {
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اقرا الشرط بصوت عالي: «لو النتيجة أكبر من أو تساوي ٧٠». لو مش قادر تقراه ببساطة، أعِد كتابته.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">if (x = 5)</span> مش مقارنة، ده تعيين، وهيحسب <span class="ltr">true</span> دايمًا. المقارنة <span class="ltr">===</span>. الغلطة دي بتضيّع وقت طويل في التصحيح.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -365,6 +371,6 @@ switch (day) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

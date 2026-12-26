@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 19: النطاق: المتغير ده بيشوفه مين", "description": "المتغير اللي جوه دالة مش بيبان برّاها. الفهم ده بيمنع أخطاء غريبة وبيخلي الدوال مستقلة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/19.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المتغير اللي جوه دالة مش بيبان برّاها. الفهم ده بيمنع أخطاء غريبة وبيخلي الدوال مستقلة.</p>
-        <h3>النطاق المحلي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">النطاق المحلي</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>scope.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def compute():
@@ -94,7 +96,8 @@
 compute()
 # print(result)  ← NameError</code></pre>
         </div>
-        <h3>النطاق العام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">النطاق العام</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>global.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>counter = 0
@@ -107,7 +110,8 @@ increment()
 print(counter)   # 1</code></pre>
         </div>
         <p>الدالة بتقدر تقرا المتغير العام من غير إعلان، لكن عشان تعدّله لازم <span class="ltr">global</span>. والاستخدام الزيادة لـ<span class="ltr">global</span> بيخلي تتبع التغييرات صعب.</p>
-        <h3>البديل الأنضف</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">البديل الأنضف</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>pure.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def increment(value):
@@ -116,7 +120,8 @@ print(counter)   # 1</code></pre>
 counter = increment(counter)</code></pre>
         </div>
         <p>تمرير القيمة وإرجاع الناتج أوضح من التعديل العام. الدالة اللي بتعتمد على مدخلاتها بس اسمها دالة نقية، وسهلة الاختبار.</p>
-        <h3>التداخل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التداخل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>nonlocal.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def outer():
@@ -133,7 +138,7 @@ counter = increment(counter)</code></pre>
         <p><span class="ltr">nonlocal</span> بتخلي الدالة الداخلية تعدّل متغير في الدالة الخارجية. نادرة الاستخدام، ومفيدة في الـdecorators والعدادات.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو لقيت نفسك محتاج <span class="ltr">global</span> كتير، غالباً الحالة مكانها في كائن أو معاملات. الحالة العامة بتخلي البرنامج صعب التتبع.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الترتيب مهم: لو استخدمت متغير قبل تعريفه جوه الدالة، Python بترمي <span class="ltr">UnboundLocalError</span>، لأنها بتعتبره محلي من أول سطر.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -335,6 +340,6 @@ counter = increment(counter)</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

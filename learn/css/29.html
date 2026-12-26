@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 29: align-items و align-self: المحور المتعامد", "description": "`align-items` بتتحكم في مكان العناصر على المحور المتعامد. لو الاتجاه أفقي، فهي بتحدد ارتفاع كل عنصر جوه الحاوية: فوق، نص، تحت، أو ممدود.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/29.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">align-items</span> بتتحكم في مكان العناصر على المحور المتعامد. لو الاتجاه أفقي، فهي بتحدد ارتفاع كل عنصر جوه الحاوية: فوق، نص، تحت، أو ممدود.</p>
-        <h3>القيم</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">القيم</span></summary><div class="lsecin">
         <p><span class="ltr">stretch</span> الافتراضي: العنصر بيتمدد لياخد ارتفاع الحاوية (لو ملهوش ارتفاع محدد). <span class="ltr">flex-start</span> فوق، <span class="ltr">flex-end</span> تحت، <span class="ltr">center</span> في النص، و<span class="ltr">baseline</span> بيحاذي الخط الأول من النص.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,7 +102,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>stretch الافتراضي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">stretch الافتراضي</span></summary><div class="lsecin">
         <p>لأن الافتراضي <span class="ltr">stretch</span>، ممكن تلاقي كروت في صف واحد كلهم نفس الارتفاع من غير ما تكتب حاجة. وده مفيد: كروت متساوية الشكل. لكن لو مش عايز ده، حدد <span class="ltr">align-items: flex-start</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -111,17 +114,19 @@
 }
 .cards .card { display: flex; flex-direction: column; }</code></pre>
         </div>
-        <h3>align-self</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">align-self</span></summary><div class="lsecin">
         <p><span class="ltr">align-self</span> بتتحكم في عنصر واحد بس، وبتتكتب عليه هو مش على الحاوية. بتلغي <span class="ltr">align-items</span> للعنصر ده. مفيدة لما عنصر واحد عايز يبقى في مكان مختلف عن إخوته.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.cards .card.featured { align-self: flex-start; }</code></pre>
         </div>
-        <h3>محاذاة النص جوه العنصر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">محاذاة النص جوه العنصر</span></summary><div class="lsecin">
         <p><span class="ltr">align-items</span> بتحرك الصندوق نفسه، مش النص اللي جواه. لو عايز النص يتوسط جوه صندوق، ده <span class="ltr">text-align: center</span> للنص، أو <span class="ltr">display: flex; justify-content: center</span> على الصندوق لو محتوى متعدد.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> توسيط كامل لعنصر واحد في الشاشة: الحاوية <span class="ltr">display: flex</span> مع <span class="ltr">justify-content: center</span> و<span class="ltr">align-items: center</span> و<span class="ltr">min-height: 100vh</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">align-items: center</span> على حاوية فيها عناصر بارتفاعات مختلفة بيخلي النص مش على خط واحد. لو ده مطلوب، استخدم <span class="ltr">baseline</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -327,6 +332,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

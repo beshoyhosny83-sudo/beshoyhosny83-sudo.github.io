@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 11: الصوت والفيديو: audio و video", "description": "HTML بتقدر تشغّل صوت وفيديو من غير أي مكتبة. الوسمين `audio` و`video` بيعملوا ده، والمتصفح بيرسم أدوات تحكم افتراضية.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/20.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>HTML بتقدر تشغّل صوت وفيديو من غير أي مكتبة. الوسمين <span class="ltr">audio</span> و<span class="ltr">video</span> بيعملوا ده، والمتصفح بيرسم أدوات تحكم افتراضية.</p>
-        <h3>الفيديو</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الفيديو</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;video src="intro.mp4" controls width="640" poster="cover.jpg"&gt;
@@ -98,7 +100,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p><span class="ltr">controls</span> بتظهر أزرار التشغيل، و<span class="ltr">poster</span> صورة بتظهر قبل التشغيل، والنص اللي جوه الوسم بيظهر لو المتصفح مش داعم.</p>
-        <h3>أكتر من صيغة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أكتر من صيغة</span></summary><div class="lsecin">
         <p>المتصفحات مش بتتفق على صيغة واحدة. عشان كده بتحط أكتر من <span class="ltr">source</span>، والمتصفح بياخد أول واحدة يقدر يشغلها.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -109,7 +112,8 @@
 &lt;/video&gt;</code></pre>
         </div>
         <p><span class="ltr">track</span> بيضيف ترجمة أو تعليق نصي. للعربي، ملف الترجمة لازم يكون بترميز UTF-8، وده اللي بيخلي الكلام يظهر صح.</p>
-        <h3>الصوت</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الصوت</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;audio controls&gt;
@@ -118,7 +122,8 @@
 &lt;/audio&gt;</code></pre>
         </div>
         <p>الصوت بيستخدم في البودكاست أو شرح مختصر. ونفس القاعدة: أكتر من صيغة، ونص بديل جوه الوسم.</p>
-        <h3>خصائص بتتحكم في التشغيل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">خصائص بتتحكم في التشغيل</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">autoplay</span> بيشغّل لوحده، وأغلب المتصفحات بتمنعه لو الصوت شغال.</span></li>
           <li><span class="lbl"><span class="ltr">muted</span> بيكتم الصوت، وده اللي بيسمح بالتشغيل التلقائي.</span></li>
@@ -127,7 +132,7 @@
         </ul>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متشغّلش صوت تلقائي بصوت عالي. الزائر بيكره ده، وبعض المتصفحات هتمنعه أصلاً.</span></div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> الفيديو الطويل الأفضل يتحط على يوتيوب ويُضمّن، مش يترفع على سيرفرك. الدرس الجاي هيشرح إزاي.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -326,6 +331,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

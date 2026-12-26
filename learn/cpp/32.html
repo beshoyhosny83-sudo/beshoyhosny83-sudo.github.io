@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 32: stringstream: تقسيم وتحويل النص", "description": "`std::stringstream` بيعامل النص كأنه ملف: تقرا منه وتكتب فيه بنفس أسلوب `cin` و`cout`. مثالي لتقسيم سطر وتكوين نص.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/32.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">std::stringstream</span> بيعامل النص كأنه ملف: تقرا منه وتكتب فيه بنفس أسلوب <span class="ltr">cin</span> و<span class="ltr">cout</span>. مثالي لتقسيم سطر وتكوين نص.</p>
-        <h3>تقسيم سطر</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">تقسيم سطر</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>split.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -109,7 +111,8 @@ int main() {
 }</code></pre>
         </div>
         <p>كل <span class="ltr">&gt;&gt;</span> بتاخد الجزء اللي بعده لحد المسافة. لو النص مش متوازي (اسم بعدد)، الحلقة بتوقف.</p>
-        <h3>تكوين نص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تكوين نص</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>build.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -126,7 +129,8 @@ int main() {
 }</code></pre>
         </div>
         <p><span class="ltr">ostringstream</span> بيبني نص من أجزاء بأنواع مختلفة، و<span class="ltr">str()</span> بترجعه. أنضف من جمع نصوص بـ<span class="ltr">+</span> مع <span class="ltr">to_string</span>.</p>
-        <h3>تحويل آمن بين النص والرقم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تحويل آمن بين النص والرقم</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>parse.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -147,7 +151,8 @@ int main() {
     return 0;
 }</code></pre>
         </div>
-        <h3>بدائل مباشرة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">بدائل مباشرة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">std::stoi</span> و<span class="ltr">std::stod</span> للتحويل السريع من نص لرقم.</span></li>
           <li><span class="lbl"><span class="ltr">std::to_string</span> للتحويل من رقم لنص.</span></li>
@@ -156,7 +161,7 @@ int main() {
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو بتقسيم نص ليه فاصل زي الفاصلة، اقرا بـgetline من stringstream بـ<span class="ltr">std::getline(stream, part, ',')</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">std::stoi</span> بترمي استثناء لو النص مش رقم. <span class="ltr">stringstream</span> بترجع فشل بهدوء. اختار حسب ما إذا كان المدخل موثوق أو من المستخدم.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -348,6 +353,6 @@ int main() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

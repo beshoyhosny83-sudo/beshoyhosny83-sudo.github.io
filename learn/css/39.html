@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 39: امتداد العناصر: grid-column و grid-row", "description": "ساعات عنصر واحد محتاج ياخد خانتين أو أكتر، زي كارت مميز في نص الشبكة أو صورة كبيرة في معرض.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/39.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>ساعات عنصر واحد محتاج ياخد خانتين أو أكتر، زي كارت مميز في نص الشبكة أو صورة كبيرة في معرض.</p>
-        <h3>الأرقام والخطوط</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الأرقام والخطوط</span></summary><div class="lsecin">
         <p>شبكة ٣ أعمدة ليها ٤ خطوط: خط ١ قبل العمود الأول، وخط ٤ بعد العمود التالت. <span class="ltr">grid-column: 1 / 3</span> معناها من الخط ١ للخط ٣، يعني أول عمودين. و<span class="ltr">grid-column: span 2</span> معناها خد عمودين من مكانك.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,20 +102,23 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>span أسهل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">span أسهل</span></summary><div class="lsecin">
         <p>لو مش مهتم بالأرقام الدقيقة، <span class="ltr">span</span> أسهل وأقل عرضة للخطأ: <span class="ltr">grid-column: span 2</span> بياخد عمودين. وده بيتأقلم مع أي عدد أعمدة في الشبكة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.wide { grid-column: span 2; }
 .tall { grid-row: span 2; }</code></pre>
         </div>
-        <h3>الأرقام السالبة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأرقام السالبة</span></summary><div class="lsecin">
         <p>تقدر تعد من الآخر بـ<span class="ltr">-1</span>. <span class="ltr">grid-column: 1 / -1</span> معناها من أول خط لآخر خط، يعني العرض الكامل مهما كان عدد الأعمدة. مفيد جدًا لعنصر عايز يمتد على الشبكة كلها.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.full { grid-column: 1 / -1; }</code></pre>
         </div>
-        <h3>على الموبايل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">على الموبايل</span></summary><div class="lsecin">
         <p>لو الشبكة بقت عمود واحد، <span class="ltr">span 2</span> مش هينفع. استخدم media query تصلّح الامتداد، أو استخدم <span class="ltr">1 / -1</span> اللي بيشتغل في الحالتين.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -123,7 +128,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> في معرض صور، استخدم <span class="ltr">span 2</span> لعنصرين أو تلاتة بس عشان تبان مميزة. لو كلهم مميزين، مفيش حاجة مميزة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الامتدادات الكبيرة على شبكة صغيرة بتعمل فراغات غريبة. اختبر الشبكة بأقل عدد أعمدة ممكن.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -329,6 +334,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

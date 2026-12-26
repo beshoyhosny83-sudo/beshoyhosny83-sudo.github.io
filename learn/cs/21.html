@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 21: الملفات: قراءة وكتابة بـFile", "description": "`System.IO` فيها أدوات جاهزة للملفات: `File` للعمليات السريعة، و`StreamReader`/`StreamWriter` للملفات الكبيرة سطر بسطر.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/21.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">System.IO</span> فيها أدوات جاهزة للملفات: <span class="ltr">File</span> للعمليات السريعة، و<span class="ltr">StreamReader</span>/<span class="ltr">StreamWriter</span> للملفات الكبيرة سطر بسطر.</p>
-        <h3>العمليات السريعة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">العمليات السريعة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Files.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -115,7 +117,8 @@ class Program
           <li><span class="lbl"><span class="ltr">ReadAllLines</span> بترجع مصفوفة أسطر.</span></li>
           <li><span class="lbl"><span class="ltr">Exists</span> بتفحص وجود الملف.</span></li>
         </ul>
-        <h3>القراءة سطر بسطر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">القراءة سطر بسطر</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>ReadLines.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -146,7 +149,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">StreamReader</span> مع <span class="ltr">using</span> بيقفل الملف تلقائياً في الآخر. مفيد للملفات الكبيرة لأنك مش بتحملها كلها في الذاكرة.</p>
-        <h3>الكتابة بالتدفق</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الكتابة بالتدفق</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>WriteLines.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -163,7 +167,8 @@ class Program
     }
 }</code></pre>
         </div>
-        <h3>المسارات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المسارات</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">Path.Combine("data", "notes.txt")</span> بيبني مسار صح على أي نظام.</span></li>
           <li><span class="lbl"><span class="ltr">Path.GetExtension</span> و<span class="ltr">GetFileName</span> للتعامل مع المسار.</span></li>
@@ -172,7 +177,7 @@ class Program
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> دائماً استخدم <span class="ltr">Path.Combine</span> بدل جمع النصوص بـ<span class="ltr">"\\"</span> أو <span class="ltr">"/"</span>. كده الكود بيشتغل على ويندوز ولينكس.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> القراءة والكتابة على الملفات ممكن تفشل (صلاحيات، ملف مقفول). غلّف العمليات الحرجة بـ<span class="ltr">try/catch</span> على <span class="ltr">IOException</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -364,6 +369,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

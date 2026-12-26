@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 27: نموذج كامل: تحقق ورسائل خطأ", "description": "نموذج محترم بيقول للمستخدم إيه الغلط وفين، وبيمنعه من الإرسال لحد ما البيانات تبقى سليمة، وبيمنع الضغط المتكرر.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/27.html">
 <meta property="og:type" content="article">
@@ -83,15 +83,18 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>نموذج محترم بيقول للمستخدم إيه الغلط وفين، وبيمنعه من الإرسال لحد ما البيانات تبقى سليمة، وبيمنع الضغط المتكرر.</p>
-        <h3>الحالة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الحالة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Signup.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const [form, setForm] = useState({ email: '', password: '' });
 const [errors, setErrors] = useState({});
 const [sending, setSending] = useState(false);</code></pre>
         </div>
-        <h3>التحقق</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحقق</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>validate.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function validate(values) {
@@ -110,7 +113,8 @@ const [sending, setSending] = useState(false);</code></pre>
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الإرسال</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الإرسال</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Signup.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>async function submit(e) {
@@ -130,7 +134,8 @@ const [sending, setSending] = useState(false);</code></pre>
   }
 }</code></pre>
         </div>
-        <h3>العرض</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">العرض</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Signup.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;label&gt;
@@ -146,11 +151,12 @@ const [sending, setSending] = useState(false);</code></pre>
 {errors.email &amp;&amp; &lt;p id="email-error" className="error"&gt;{errors.email}&lt;/p&gt;}</code></pre>
         </div>
         <p><span class="ltr">aria-invalid</span> و<span class="ltr">aria-describedby</span> بيربطوا رسالة الخطأ بالحقل، فقارئ الشاشة بيقول للمستخدم إيه المشكلة. ده مش تفصيلة شكل، هو الفرق بين فورم مفهوم وفورم غامض.</p>
-        <h3>منع الضغط المتكرر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">منع الضغط المتكرر</span></summary><div class="lsecin">
         <p>زرار الإرسال بيتقفل بـ<span class="ltr">disabled={sending}</span> وقت الإرسال. من غير كده، المستخدم بيضغط مرتين وبيتبعت طلبين.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي التحقق في دالة منفصلة بتاخد القيم وبترجع الأخطاء. تقدر تختبرها لوحدها، وتستخدمها في الفورم وفي أي مكان تاني.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> التحقق في المتصفح للراحة بس. أي بيانات بتوصل السيرفر لازم تتحقق تاني هناك، لأن حد يقدر يبعت الطلب من غير صفحتك.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -342,6 +348,6 @@ const [sending, setSending] = useState(false);</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

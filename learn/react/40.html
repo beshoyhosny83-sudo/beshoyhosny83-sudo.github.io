@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 40: البناء والنشر وخطة اللي بعده", "description": "آخر خطوة: تحويل المشروع لملفات جاهزة، نشرها، والتأكد إن كل حاجة شغالة في الإنتاج مش على جهازك بس.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT15M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/40.html">
 <meta property="og:type" content="article">
@@ -83,10 +83,13 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٦ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>آخر خطوة: تحويل المشروع لملفات جاهزة، نشرها، والتأكد إن كل حاجة شغالة في الإنتاج مش على جهازك بس.</p>
-        <h3>البناء</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">البناء</span></summary><div class="lsecin">
         <p><span class="ltr">npm run build</span> بيعمل مجلد <span class="ltr">dist</span> فيه HTML وJS وCSS مضغوطين. <span class="ltr">npm run preview</span> بيشغل النسخة دي محلياً عشان تختبرها قبل النشر.</p>
-        <h3>الفحص قبل النشر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفحص قبل النشر</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">الكونسول فاضي من الأخطاء.</span></li>
           <li><span class="lbl">المسارات المباشرة بترجع الصفحة الصح.</span></li>
@@ -94,7 +97,8 @@
           <li><span class="lbl">الصفحة شغالة على عرض ٣٦٠.</span></li>
           <li><span class="lbl">الاختبارات كلها ناجحة.</span></li>
         </ul>
-        <h3>إعداد المسارات على الاستضافة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إعداد المسارات على الاستضافة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>vercel.json</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>{
@@ -102,7 +106,8 @@
 }</code></pre>
         </div>
         <p>الإعداد ده بيرجّع <span class="ltr">index.html</span> لأي مسار، فالراوتر في المتصفح بيشتغل صح. من غيره، تحديث صفحة داخلية بيرجع 404.</p>
-        <h3>متغيرات البيئة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">متغيرات البيئة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>api.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const url = import.meta.env.VITE_API_URL;
@@ -116,9 +121,11 @@ fetch(url + &#x27;/lessons&#x27;).then((r) =&gt; r.json());">
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>المتغيرات اللي بتبدأ بـ<span class="ltr">VITE_</span> بتوصل للمتصفح. أي مفتاح سري مينفعش يبقى فيها، مكانه على السيرفر.</p>
-        <h3>بعد النشر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">بعد النشر</span></summary><div class="lsecin">
         <p>افتح الموقع من لينك حقيقي، مش من جهازك. جرّب مسار داخلي مباشرة، وجرّب من موبايل، وشوف الكونسول على النسخة المنشورة.</p>
-        <h3>خطة اللي بعده</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">خطة اللي بعده</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">TypeScript: أنواع تمسك أخطاء قبل التشغيل.</span></li>
           <li><span class="lbl">Next.js: عرض على السيرفر وتحسين البحث.</span></li>
@@ -127,7 +134,7 @@ fetch(url + &#x27;/lessons&#x27;).then((r) =&gt; r.json());">
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> انشر مشروع صغير كامل بدل ما تفضل تتعلم. أول نشر بيعلمك حاجات مفيش درس بيغطيها.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو الإنتاج شغال والنسخة الجديدة فيها مشكلة، محتاج طريقة رجوع سريعة. خليك عارف إزاي ترجع للنسخة السابقة قبل ما تنشر.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -319,6 +326,6 @@ fetch(url + &#x27;/lessons&#x27;).then((r) =&gt; r.json());">
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

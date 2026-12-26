@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 26: Generics: كود لكل الأنواع", "description": "الـgeneric بيخليك تكتب فئة أو دالة مرة واحدة وتستخدمها مع أي نوع، والمترجم بيفحص الأنواع. نفس فكرة القوالب في C++.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/26.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الـgeneric بيخليك تكتب فئة أو دالة مرة واحدة وتستخدمها مع أي نوع، والمترجم بيفحص الأنواع. نفس فكرة القوالب في C++.</p>
-        <h3>دالة عامة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">دالة عامة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>GenericMethod.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -104,7 +106,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">where T : IComparable&lt;T&gt;</span> قيد بيضمن إن <span class="ltr">T</span> فيه <span class="ltr">CompareTo</span>. بدون القيد المترجم مش هيعرف يقارن.</p>
-        <h3>فئة عامة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">فئة عامة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>GenericClass.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -136,7 +139,8 @@ class Program
     }
 }</code></pre>
         </div>
-        <h3>القواعد الشائعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">القواعد الشائعة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">where T : class</span> نوع مرجعي.</span></li>
           <li><span class="lbl"><span class="ltr">where T : struct</span> نوع قيمي.</span></li>
@@ -144,7 +148,8 @@ class Program
           <li><span class="lbl"><span class="ltr">where T : IComparable&lt;T&gt;</span> لازم ينفذ الإنترفيس.</span></li>
           <li><span class="lbl">ممكن أكتر من قيد على نفس النوع.</span></li>
         </ul>
-        <h3>مقارنة مع object</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مقارنة مع object</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>ListGeneric.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -168,7 +173,7 @@ class Program
         <p><span class="ltr">List&lt;T&gt;</span> نفسها generic: نفس الكود بيخدم <span class="ltr">int</span> و<span class="ltr">string</span> بأمان أنواع كامل، بدون تحويل لـ<span class="ltr">object</span> وبدون تكلفة boxing.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم generic كل ما تلاقي نفس المنطق بيتكرر على أكتر من نوع. وابدأ بأضيق قيد ممكن، مش <span class="ltr">object</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الـgeneric مش بيشتغل مع كل حاجة: لو محتاج تعمل <span class="ltr">new T()</span> لازم قيد <span class="ltr">new()</span>. ولو محتاج عملية معينة، لازم قيد يضمنها.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -360,6 +365,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

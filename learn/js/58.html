@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 58: تقسيم الكود لملفات ووحدات", "description": "لما الملف يعدي كذا مية سطر، التقسيم بيخليه مفهوم: ملف للبيانات، ملف للعرض، ملف للأدوات المساعدة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/58.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لما الملف يعدي كذا مية سطر، التقسيم بيخليه مفهوم: ملف للبيانات، ملف للعرض، ملف للأدوات المساعدة.</p>
-        <h3>طريقة بسيطة: كائن للأدوات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">طريقة بسيطة: كائن للأدوات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>utils.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const utils = {
@@ -114,7 +116,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>الكائن بيجمع الدوال تحت اسم واحد، فمش بيحصل تعارض مع أسماء تانية في الصفحة، وبتعرف من فين جاية كل دالة: <span class="ltr">utils.formatPrice(x)</span>.</p>
-        <h3>وحدات ES الحديثة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">وحدات ES الحديثة</span></summary><div class="lsecin">
         <p>لو الملف اتحمّل بـ<span class="ltr">&lt;script type="module"&gt;</span>، تقدر تصدّر من ملف: <span class="ltr">export function add(a, b)</span>، وتستورد في ملف تاني: <span class="ltr">import { add } from './utils.js'</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -132,9 +135,11 @@ loadUtils('./utils.js').then((mod) =&gt; {
 });</code></pre>
         </div>
         <p>الاستيراد الديناميكي <span class="ltr">import(url)</span> بيرجع Promise، فبيخليك تحمّل ملف عند الحاجة بس، مش مع أول تحميل للصفحة.</p>
-        <h3>ترتيب التحميل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ترتيب التحميل</span></summary><div class="lsecin">
         <p>الوحدات بتتحمّل مرة واحدة، وترتيبها بيتحدد من الاستيراد مش من ترتيب وسوم <span class="ltr">script</span>. أي كود في وحدة بيشتغل بعد ما وحداتها تتحمّل، فمش محتاج ترتب الملفات يدوياً.</p>
-        <h3>قواعد التقسيم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قواعد التقسيم</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">ملف لكل مسؤولية: بيانات، عرض، أحداث، أدوات.</span></li>
           <li><span class="lbl">مفيش متغيرات عامة بين الملفات، التواصل عبر دوال واضحة.</span></li>
@@ -142,7 +147,7 @@ loadUtils('./utils.js').then((mod) =&gt; {
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابدأ بملفين أو تلاتة مش عشرة. التقسيم الزيادة بيعمل ملفات صغيرة مربوطة ببعض، وده أصعب من ملف واحد كبير.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الوحدات بتشتغل عبر السيرفر، مش بفتح الملف من الجهاز مباشرة. لو فتحت الصفحة من <span class="ltr">file://</span> الاستيراد هيفشل.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -354,6 +359,6 @@ loadUtils('./utils.js').then((mod) =&gt; {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

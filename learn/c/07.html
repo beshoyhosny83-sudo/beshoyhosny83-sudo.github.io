@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 7: while وdo-while", "description": "`while` بتلف طول ما الشرط صح، و`do-while` بتنفذ الجسم مرة على الأقل قبل ما تفحص الشرط.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/c/07.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">while</span> بتلف طول ما الشرط صح، و<span class="ltr">do-while</span> بتنفذ الجسم مرة على الأقل قبل ما تفحص الشرط.</p>
-        <h3>while</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">while</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>while.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -100,7 +102,8 @@ int main(void) {
     return 0;
 }</code></pre>
         </div>
-        <h3>do-while</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">do-while</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>dowhile.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -117,7 +120,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p>في <span class="ltr">do-while</span> الجسم بيتنفذ قبل فحص الشرط، فحتى لو الشرط غلط من الأول، الجسم بيتنفذ مرة. مفيدة في القوايم اللي لازم تظهر مرة على الأقل.</p>
-        <h3>قراءة لحد ما المستخدم يوقف</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قراءة لحد ما المستخدم يوقف</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>sum_loop.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -135,7 +139,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p><span class="ltr">while (scanf(...) == 1)</span> بيكمل لحد ما الإدخال يخلص أو يبقى غير صالح. نمط شائع لقراءة أرقام لحد نهاية الملف.</p>
-        <h3>الفرق العملي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفرق العملي</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">while</span>: ممكن ما يتنفذش خالص لو الشرط غلط من الأول.</span></li>
           <li><span class="lbl"><span class="ltr">do-while</span>: بيتنفذ مرة على الأقل دايماً.</span></li>
@@ -143,7 +148,7 @@ int main(void) {
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اختار الحلقة حسب المعنى: عدّاد معروف <span class="ltr">for</span>، شرط <span class="ltr">while</span>، تنفيذ مرة على الأقل <span class="ltr">do-while</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو نسيت تغيير المتغير اللي في الشرط جوه <span class="ltr">while</span>، الحلقة ما بتخلصش. أي <span class="ltr">while</span> محتاج مسار واضح للخروج.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -335,6 +340,6 @@ int main(void) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

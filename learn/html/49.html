@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 50: مشروع ٣: صفحة مطعم كاملة", "description": "المشروع الأخير بيجمع كل حاجة: هيكل دلالي، وسائط، جدول للمنيو، فورم للحجز، وميتا صح. ده الشكل اللي بيطلبه عميل حقيقي في أول شغلانة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT16M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/49.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المشروع الأخير بيجمع كل حاجة: هيكل دلالي، وسائط، جدول للمنيو، فورم للحجز، وميتا صح. ده الشكل اللي بيطلبه عميل حقيقي في أول شغلانة.</p>
-        <h3>الأقسام</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الأقسام</span></summary><div class="lsecin">
         <p>هيدر بلوجو وقائمة، هيرو بصورة كبيرة وعنوان، قسم «عننا»، منيو، معرض صور، فورم حجز، وموقع على الخريطة في iframe، وفوتر بساعات العمل. كل قسم <span class="ltr">section</span> بعنوان واضح.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -112,7 +114,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>المنيو كجدول</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المنيو كجدول</span></summary><div class="lsecin">
         <p>المنيو بيانات ليها صفوف وأعمدة: الصنف، الوصف، السعر. جدول فيه <span class="ltr">caption</span> و<span class="ltr">thead</span> هو الاختيار الصح. وممكن تعمله مجموعات بـ<span class="ltr">tbody</span> لكل قسم (مقبلات، أطباق رئيسية، حلويات).</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -125,7 +128,8 @@
   &lt;/tbody&gt;
 &lt;/table&gt;</code></pre>
         </div>
-        <h3>فورم الحجز</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">فورم الحجز</span></summary><div class="lsecin">
         <p>الاسم، التليفون، التاريخ، الوقت، عدد الأشخاص. التاريخ <span class="ltr">type="date"</span>، والعدد <span class="ltr">type="number"</span> بـ<span class="ltr">min="1" max="12"</span>. والفورم <span class="ltr">method="post"</span> لأن الحجز بيغيّر حاجة على السيرفر.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -137,18 +141,20 @@
   &lt;button type="submit"&gt;ابعت الحجز&lt;/button&gt;
 &lt;/form&gt;</code></pre>
         </div>
-        <h3>الخريطة والصورة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الخريطة والصورة</span></summary><div class="lsecin">
         <p>الخريطة بـ<span class="ltr">iframe</span> من جوجل مابس، مع <span class="ltr">title</span> بيوصفها و<span class="ltr">loading="lazy"</span>. صورة الهيرو ليها <span class="ltr">alt</span> وصيغة حديثة، ومقاسها مناسب عشان الصفحة متبقاش تقيلة.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;iframe src="https://www.google.com/maps/embed?pb=..." width="600" height="400"
         style="border:0" loading="lazy" title="موقع المطعم على الخريطة"&gt;&lt;/iframe&gt;</code></pre>
         </div>
-        <h3>الميتا والسيو المحلي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الميتا والسيو المحلي</span></summary><div class="lsecin">
         <p>العنوان فيه اسم المطعم والمدينة، والوصف فيه النوع والحي. وضيف بيانات منظّمة من نوع Restaurant لو عايز تظهر بشكل أحسن في البحث — ودي خطوة متقدمة بس مفيدة جداً للأعمال المحلية.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لما تسلّم صفحة لعميل، ابعت معاها لينك معاينة على الموبايل. العميل بيحكم من الموبايل، ولو ظبطت هناك هيعتبر الشغل احترافي.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متنساش <span class="ltr">title</span> على الـiframe. من غيره قارئ الشاشة بيقول «إطار» ومش بيقول إيه جواه، وده بيبقى مربك جداً في صفحة فيها أكتر من إطار.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -347,6 +353,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

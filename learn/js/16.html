@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 16: DOM: تقرا الصفحة وتغيّرها", "description": "DOM هو تمثيل الصفحة في الذاكرة كشجرة عناصر. JavaScript بتشتغل على الشجرة دي، وأي تغيير فيها بيظهر للمستخدم فورًا.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/16.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>DOM هو تمثيل الصفحة في الذاكرة كشجرة عناصر. JavaScript بتشتغل على الشجرة دي، وأي تغيير فيها بيظهر للمستخدم فورًا.</p>
-        <h3>الاختيار</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الاختيار</span></summary><div class="lsecin">
         <p><span class="ltr">getElementById</span> للأid، و<span class="ltr">querySelector</span> لأول عنصر مطابق لمحدد CSS، و<span class="ltr">querySelectorAll</span> لكل العناصر المطابقة (بترجع قايمة مش مصفوفة حقيقية).</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,7 +102,8 @@ console.log(allLinks.length);">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>التعديل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعديل</span></summary><div class="lsecin">
         <p><span class="ltr">textContent</span> للنص، <span class="ltr">innerHTML</span> لHTML، و<span class="ltr">classList</span> للكلاسات: <span class="ltr">add</span> و<span class="ltr">remove</span> و<span class="ltr">toggle</span>. و<span class="ltr">style</span> للتنسيق المباشر (بس الأفضل كلاس).</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,7 +111,8 @@ console.log(allLinks.length);">
 title.classList.add('active');
 title.classList.toggle('hidden');</code></pre>
         </div>
-        <h3>الإنشاء والإضافة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الإنشاء والإضافة</span></summary><div class="lsecin">
         <p><span class="ltr">document.createElement('li')</span> بتعمل عنصر، وبعد ما تحط محتواه تضافة بـ<span class="ltr">append</span>. و<span class="ltr">remove()</span> بتشيل عنصر موجود.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -117,7 +121,8 @@ const li = document.createElement('li');
 li.textContent = 'درس جديد';
 list.append(li);</code></pre>
         </div>
-        <h3>القراءة من الصفحة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">القراءة من الصفحة</span></summary><div class="lsecin">
         <p><span class="ltr">value</span> بتقرا قيمة حقل إدخال، و<span class="ltr">dataset</span> بتقرا خصائص <span class="ltr">data-*</span>، و<span class="ltr">getAttribute</span> بتقرا أي خاصية. القيم دي دايمًا نص (حتى لو المستخدم كتب رقم).</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -129,11 +134,12 @@ list.append(li);</code></pre>
           <pre class="code"><code>console.log(document.getElementById('name').value);
 console.log(document.getElementById('card').dataset.id);   // '7'</code></pre>
         </div>
-        <h3>الأداء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأداء</span></summary><div class="lsecin">
         <p>كل تعديل على DOM بيكلّف. لو بتضيف عشرين عنصر، جمّعهم في DocumentFragment أو ابني HTML واحد وحطه مرة واحدة، بدل ما تضيف عنصر عنصر.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو بتدوّر على عنصر ومش لاقيه، اطبع <span class="ltr">document.querySelector(...)</span> في الكونسول. لو <span class="ltr">null</span>، المشكلة في المحدد أو إن السكربت بيشتغل قبل الصفحة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">querySelectorAll</span> بترجع قايمة مش مصفوفة، فمفيهاش <span class="ltr">map</span> و<span class="ltr">filter</span>. حوّلها بـ<span class="ltr">[...list]</span> أو <span class="ltr">Array.from</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -346,6 +352,6 @@ console.log(document.getElementById('card').dataset.id);   // '7'</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

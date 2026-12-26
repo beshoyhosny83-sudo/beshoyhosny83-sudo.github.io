@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 2: أول مكوّن وJSX: كتابة HTML جوه JavaScript", "description": "المكوّن دالة اسمها بيبدأ بحرف كبير، وبترجع JSX. وJSX شكل بيشبه HTML لكنه بيتحول لدوال JavaScript قبل ما المتصفح يشوفه.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/02.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المكوّن دالة اسمها بيبدأ بحرف كبير، وبترجع JSX. وJSX شكل بيشبه HTML لكنه بيتحول لدوال JavaScript قبل ما المتصفح يشوفه.</p>
-        <h3>أول مكوّن</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">أول مكوّن</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Welcome.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Welcome() {
@@ -99,7 +101,8 @@
 export default Welcome;</code></pre>
         </div>
         <p>الاسم بحرف كبير مش عادة: React بتفرّق بين عنصر HTML مكتوب بحروف صغيرة ومكوّن بحرف كبير. <span class="ltr">&lt;welcome /&gt;</span> مش هتشتغل.</p>
-        <h3>التعبيرات جوه JSX</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعبيرات جوه JSX</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>LessonMeta.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function LessonMeta({ title, minutes }) {
@@ -111,7 +114,8 @@ export default Welcome;</code></pre>
 }</code></pre>
         </div>
         <p>أي تعبير JavaScript بين <span class="ltr">{ }</span> بيتحسب وبيتحط في المكان ده. تقدر تحط متغير، أو حساب، أو نداء دالة. لكن مش تقدر تحط <span class="ltr">if</span> أو <span class="ltr">for</span> كجملة، لأن دي مش تعبيرات.</p>
-        <h3>الفرق عن HTML</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفرق عن HTML</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">class</span> بتبقى <span class="ltr">className</span>، و<span class="ltr">for</span> بتبقى <span class="ltr">htmlFor</span>.</span></li>
           <li><span class="lbl">الوسوم الفاضية بتتقفل: <span class="ltr">&lt;img /&gt;</span> و<span class="ltr">&lt;input /&gt;</span>.</span></li>
@@ -125,7 +129,8 @@ export default Welcome;</code></pre>
   );
 }</code></pre>
         </div>
-        <h3>مكوّن جوه مكوّن</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مكوّن جوه مكوّن</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>App.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function App() {
@@ -139,7 +144,7 @@ export default Welcome;</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي اسم الملف زي اسم المكوّن. لما تلاقي <span class="ltr">&lt;LessonMeta /&gt;</span> في الكود تعرف على طول تروح لملف <span class="ltr">LessonMeta.jsx</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو رجّعت أكتر من عنصر من غير حاوية، هتلاقي خطأ. لازم عنصر واحد بيرجع، أو Fragment زي <span class="ltr">&lt;&gt;...&lt;/&gt;</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -331,6 +336,6 @@ export default Welcome;</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

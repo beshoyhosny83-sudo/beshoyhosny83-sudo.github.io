@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 18: *args و**kwargs: معاملات مرنة", "description": "أحياناً مش عارف عدد المعاملات مقدماً. `*args` بتجمع القيم الزيادة في tuple، و`**kwargs` بتجمعها في قاموس.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/18.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>أحياناً مش عارف عدد المعاملات مقدماً. <span class="ltr">*args</span> بتجمع القيم الزيادة في tuple، و<span class="ltr">**kwargs</span> بتجمعها في قاموس.</p>
-        <h3>args*</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">args*</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>args.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def total(*prices):
@@ -93,7 +95,8 @@
 print(total(10, 20, 30))   # 60
 print(total())             # 0</code></pre>
         </div>
-        <h3>kwargs**</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">kwargs**</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>kwargs.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def create_user(**fields):
@@ -102,7 +105,8 @@ print(total())             # 0</code></pre>
 print(create_user(name="بشوي", age=22))
 # {'name': 'بشوي', 'age': 22}</code></pre>
         </div>
-        <h3>مع بعض</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مع بعض</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>mixed.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def log(message, *values, level="info", **extra):
@@ -111,7 +115,8 @@ print(create_user(name="بشوي", age=22))
 log("تحميل", 1, 2, level="warn", user="admin")</code></pre>
         </div>
         <p>الترتيب الإجباري: معاملات عادية، بعدها <span class="ltr">*args</span>، بعدها معاملات مسمّاة، بعدها <span class="ltr">**kwargs</span>.</p>
-        <h3>التفكيك عند النداء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التفكيك عند النداء</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>unpack_call.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def area(width, height):
@@ -126,7 +131,7 @@ print(area(**opts))         # 12</code></pre>
         <p>النجمة عند النداء بتفكك قايمة أو tuple لمعاملات، والنجمتين بتفكك قاموس لمعاملات مسمّاة. مفيدة لما البيانات جاية من مصفوفة أو إعدادات.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم <span class="ltr">*args</span> و<span class="ltr">**kwargs</span> لما تبني دالة عامة أو تغلف دالة تانية. في الدوال العادية، معاملات مسماة أوضح.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">**kwargs</span> بتخفي أسماء المعاملات، فالأخطاء الكتابية بتمر من غير ما تلاحظ. لو الأسماء مهمة، عرّفها صريحة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -328,6 +333,6 @@ print(area(**opts))         # 12</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

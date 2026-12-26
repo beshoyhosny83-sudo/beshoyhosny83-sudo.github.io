@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 38: datetime: التواريخ والوقت", "description": "التواريخ في البرمجة مصدر أخطاء دائم. الفهم الصح: تاريخ ووقت معاً، ومنطقة زمنية، وفرق بين «الآن» و«تاريخ محدد».", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/38.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>التواريخ في البرمجة مصدر أخطاء دائم. الفهم الصح: تاريخ ووقت معاً، ومنطقة زمنية، وفرق بين «الآن» و«تاريخ محدد».</p>
-        <h3>الأساسيات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الأساسيات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>datetime_basic.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>from datetime import datetime, date, timedelta
@@ -94,7 +96,8 @@ today = date.today()
 print(now.year, now.month, now.day)
 print(now.strftime("%Y-%m-%d %H:%M"))</code></pre>
         </div>
-        <h3>التحويل من وإلى نص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحويل من وإلى نص</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>parse.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>from datetime import datetime
@@ -105,7 +108,8 @@ print(parsed.date())
 print(parsed.strftime("%d/%m/%Y"))</code></pre>
         </div>
         <p><span class="ltr">strptime</span> بتحوّل نص لتاريخ بتنسيق محدد، و<span class="ltr">strftime</span> بتعمل العكس. التنسيق لازم يطابق النص حرفياً وإلا هترمي <span class="ltr">ValueError</span>.</p>
-        <h3>الحساب</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحساب</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>delta.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>from datetime import date, timedelta
@@ -115,7 +119,8 @@ next_week = today + timedelta(days=7)
 diff = next_week - today
 print(diff.days)   # 7</code></pre>
         </div>
-        <h3>المناطق الزمنية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المناطق الزمنية</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>tz.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>from datetime import datetime, timezone
@@ -124,7 +129,8 @@ utc = datetime.now(timezone.utc)
 print(utc.isoformat())</code></pre>
         </div>
         <p>خزّن الوقت بـUTC وحوّله لمنطقة المستخدم في العرض. الاعتماد على وقت الجهاز من غير منطقة بيسبب فروق ساعات في السيرفرات.</p>
-        <h3>المقارنة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المقارنة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>compare_dates.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>if next_week &gt; today:
@@ -135,7 +141,7 @@ if today.weekday() == 3:
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي التنسيق في مكان واحد لكل نوع تاريخ. <span class="ltr">%Y-%m-%d</span> للتخزين، وتنسيق بشري للعرض، ومتحطش تنسيقات متفرقة في الكود.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">datetime.now()</span> بترجع وقت محلي بدون منطقة زمنية. لو التطبيق بيخدم ناس في مناطق مختلفة، استخدم <span class="ltr">timezone.utc</span> دايماً في التخزين.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -337,6 +343,6 @@ if today.weekday() == 3:
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

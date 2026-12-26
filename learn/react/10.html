@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 10: الحالة والأحداث: زرار بيعمل حاجة", "description": "الحالة لوحدها مش كفاية، محتاج حدث يغيّرها. في React بتربط الحدث بدالة، والدالة بتحدّث الحالة، والعرض بيتحدث تلقائياً.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/10.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الحالة لوحدها مش كفاية، محتاج حدث يغيّرها. في React بتربط الحدث بدالة، والدالة بتحدّث الحالة، والعرض بيتحدث تلقائياً.</p>
-        <h3>حدث مع دالة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">حدث مع دالة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Like.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Like() {
@@ -102,7 +104,8 @@
 }</code></pre>
         </div>
         <p><span class="ltr">onClick={toggle}</span> بتمرر الدالة نفسها. <span class="ltr">onClick={toggle()}</span> بتنفذها وقت العرض وده غلط شائع.</p>
-        <h3>تمرير قيمة للدالة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تمرير قيمة للدالة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>List.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function List({ items, onPick }) {
@@ -118,13 +121,15 @@
 }</code></pre>
         </div>
         <p>لما تحتاج تمرر قيمة، غلّف النداء في دالة سهمية. كده الدالة بتتنفذ عند الكليك مش عند العرض.</p>
-        <h3>الأحداث المتاحة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأحداث المتاحة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">onClick</span> للضغط، و<span class="ltr">onSubmit</span> للفورم.</span></li>
           <li><span class="lbl"><span class="ltr">onChange</span> للإدخال، و<span class="ltr">onFocus</span> و<span class="ltr">onBlur</span> للتركيز.</span></li>
           <li><span class="lbl"><span class="ltr">onKeyDown</span> للكيبورد، و<span class="ltr">onMouseEnter</span> للمرور بالماوس.</span></li>
         </ul>
-        <h3>منع السلوك الافتراضي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">منع السلوك الافتراضي</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Search.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Search({ onSearch }) {
@@ -145,7 +150,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي الدالة اللي بتغيّر الحالة صغيرة وباسم واضح (<span class="ltr">toggle</span>, <span class="ltr">submit</span>, <span class="ltr">remove</span>). لو الدالة بقت طويلة، قسّمها.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">onSubmit</span> بيتنادى حتى لو ضغطت Enter. متعتمدش على زرار الإرسال لوحده، وحط المنطق في دالة الفورم.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -337,6 +342,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

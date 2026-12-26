@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 1: إيه هي CSS وإزاي بتتوصل بصفحة HTML", "description": "في كورس HTML بنيت هيكل الصفحة: عناوين وفقرات وصور. لكن الصفحة كانت بتطلع بشكل واحد ممل، لأن المتصفح بيرسم كل حاجة بالشكل الافتراضي. CSS هي اللي بتغيّر الشكل ده:", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/01.html">
 <meta property="og:type" content="article">
@@ -83,10 +83,13 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>في كورس HTML بنيت هيكل الصفحة: عناوين وفقرات وصور. لكن الصفحة كانت بتطلع بشكل واحد ممل، لأن المتصفح بيرسم كل حاجة بالشكل الافتراضي. CSS هي اللي بتغيّر الشكل ده: الألوان، الخطوط، المسافات، وترتيب العناصر. من غيرها الصفحة بتشتغل، بس مش بتتعرض.</p>
-        <h3>الاسم معناه إيه</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الاسم معناه إيه</span></summary><div class="lsecin">
         <p>CSS اختصار Cascading Style Sheets، يعني «صفحات التنسيق المتتالية». كلمة «متتالية» هي أهم كلمة في الجملة: أكتر من تنسيق ممكن ينطبق على نفس العنصر، والمتصفح بيطبّقهم بترتيب معيّن، وده اللي هنتعلمه في درس الأولويات.</p>
-        <h3>القاعدة: المحدد والتصريحات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">القاعدة: المحدد والتصريحات</span></summary><div class="lsecin">
         <p>كل تنسيق بيتكتب في صورة قاعدة (rule). القاعدة بتبدأ بمحدد (selector) بيقول «التنسيق ده على مين»، وبعدين قوسين فيه تصريحات (declarations). كل تصريح فيه خاصية (property) وقيمة (value) بينهم نقطتين، وبين كل تصريح والتاني فاصلة منقوطة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -103,7 +106,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>المحدد هنا <span class="ltr">h1</span>، والتصريحات اتنين: <span class="ltr">color</span> بقيمة <span class="ltr">#D4AF37</span> و<span class="ltr">font-size</span> بقيمة <span class="ltr">32px</span>. لو نسيت الفاصلة المنقوطة بين تصريحين، المتصفح بيقرا التصريحين كأنهم تصريح واحد غلط، فبيرمي التصريح ده كله ويطبّق باقي القاعدة. عشان كده ممكن تلاقي خاصية واحدة بس اللي شغالة.</p>
-        <h3>تلات طرق لتوصيل CSS</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تلات طرق لتوصيل CSS</span></summary><div class="lsecin">
         <p>الطريقة الأولى: ملف خارجي (external). بتكتب ملف ينتهي بـ <span class="ltr">.css</span> وبتوصله من <span class="ltr">head</span> بوسم <span class="ltr">link</span>. دي الطريقة الصح لأي موقع، لأن ملف واحد بيخدم كل الصفحات، والمتصفح بيحفظه في الكاش.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -115,10 +119,11 @@
           <pre class="code"><code>&lt;p style="color: #B00020"&gt;جملة بلون مختلف عن باقي الصفحة.&lt;/p&gt;</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خد عادة من دلوقتي: كل تنسيقك في ملف خارجي اسمه <span class="ltr">style.css</span>، وملف HTML من غير أي <span class="ltr">style</span> جواه. لما المشروع يكبر هتشكر نفسك.</span></div>
-        <h3>إزاي تعرف إن الملف متوصل صح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إزاي تعرف إن الملف متوصل صح</span></summary><div class="lsecin">
         <p>لو غلطت في اسم الملف أو المسار، الصفحة هتفتح عادي من غير أي تنسيق، ومفيش رسالة خطأ. افتح أدوات المطوّر في المتصفح (زر F12 أو كليك يمين ثم Inspect)، وروح على تبويب Network واعمل تحديث: لو ملف الـCSS ظاهر بـ200 يبقى متوصل، ولو 404 يبقى المسار غلط.</p>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> ترتيب الوسوم مهم: وسم <span class="ltr">link</span> بيتحط جوه <span class="ltr">head</span>، ومش بينفع بعد <span class="ltr">body</span>. ولو حطيت <span class="ltr">style</span> جوه <span class="ltr">head</span> بعد <span class="ltr">link</span>، تنسيقه بيكسب في التعادل لأن المتصفح بيقرا من فوق لتحت.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -320,6 +325,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

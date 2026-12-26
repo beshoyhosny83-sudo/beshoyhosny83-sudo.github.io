@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 12: iframe: تحط فيديو يوتيوب أو خريطة جوه صفحتك", "description": "`iframe` بيفتح صفحة كاملة جوه صفحتك. ده اللي بيخليك تحط فيديو يوتيوب أو خريطة جوجل أو نموذج جاهز من غير ما تعيد بناءه.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/21.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٣ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">iframe</span> بيفتح صفحة كاملة جوه صفحتك. ده اللي بيخليك تحط فيديو يوتيوب أو خريطة جوجل أو نموذج جاهز من غير ما تعيد بناءه.</p>
-        <h3>فيديو يوتيوب</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">فيديو يوتيوب</span></summary><div class="lsecin">
         <p>يوتيوب بيوفر كود جاهز تحت كل فيديو، بس الشكل الافتراضي تقيل. ده الشكل اللي بنستخدمه في المنصة: خفيف ومن غير كلام زيادة.</p>
         <div class="codewrap">
           <div class="cb"><span>lesson.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -111,7 +113,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p><span class="ltr">VIDEO_ID</span> هو الكود اللي في آخر لينك الفيديو. تغيّره، والفيديو بيتغير. <span class="ltr">youtube-nocookie</span> بيمنع يوتيوب من حفظ كوكيز المشاهدة قبل ما الزائر يدوس تشغيل.</p>
-        <h3>الخريطة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الخريطة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>contact.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;iframe
@@ -121,7 +124,8 @@
   title="مكان القناة"&gt;
 &lt;/iframe&gt;</code></pre>
         </div>
-        <h3>اللي لازم تعرفه قبل ما تستخدمه</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">اللي لازم تعرفه قبل ما تستخدمه</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">كل iframe بيحمّل صفحة كاملة، فكل واحد بيبطّأ الصفحة شوية.</span></li>
           <li><span class="lbl">لازم <span class="ltr">title</span> واضح، لأنه اللي بيسمعه اللي مش شايف.</span></li>
@@ -130,7 +134,7 @@
         </ul>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">iframe</span> مش بديل عن بناء الصفحة. لو محتاج محتوى من عندك، اكتبه بنفسك بدل ما تحطه في إطار.</span></div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> عايز iframe يبان متناسق؟ حط عليه <span class="ltr">width:100%</span> و<span class="ltr">aspect-ratio</span> في CSS، وسيب الوسم نفسه من غير مقاسات.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -329,6 +333,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

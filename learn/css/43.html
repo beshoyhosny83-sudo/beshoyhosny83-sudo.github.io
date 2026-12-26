@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 43: الصور المتجاوبة: max-width و aspect-ratio", "description": "أكبر سبب لسكرول أفقي في المواقع المبتدئة هو صورة أعرض من الشاشة. حلّها سطرين، بس لازم تفهم ليه.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/43.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>أكبر سبب لسكرول أفقي في المواقع المبتدئة هو صورة أعرض من الشاشة. حلّها سطرين، بس لازم تفهم ليه.</p>
-        <h3>القاعدة الأساسية</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">القاعدة الأساسية</span></summary><div class="lsecin">
         <p><span class="ltr">max-width: 100%</span> بتخلي الصورة ماتزيدش عن عرض الأب. و<span class="ltr">height: auto</span> بتحافظ على نسبة الأبعاد. الاتنين مع بعض = صورة متجاوبة دايمًا.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -103,7 +105,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p><span class="ltr">display: block</span> مهمة كمان: الصور <span class="ltr">inline</span> افتراضيًا، وده بيسيب مسافة صغيرة تحتها بسبب محاذاة الخط. <span class="ltr">block</span> بيشيلها.</p>
-        <h3>aspect-ratio</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">aspect-ratio</span></summary><div class="lsecin">
         <p><span class="ltr">aspect-ratio</span> بتحدد نسبة العرض للارتفاع قبل ما الصورة تتحمّل، فبتمنع «القفزة» اللي بتحصل لما الصورة توصل. <span class="ltr">aspect-ratio: 16 / 9</span> للفيديو والكروت.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -114,9 +117,11 @@
   border-radius: 12px;
 }</code></pre>
         </div>
-        <h3>object-fit</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">object-fit</span></summary><div class="lsecin">
         <p>لما الصورة تتحط في خانة بنسبة مختلفة عن نسبتها، فيه تلات حلول: <span class="ltr">fill</span> (بيمطها، وحش)، <span class="ltr">contain</span> (بتحطها كاملة وبسيب فراغ)، <span class="ltr">cover</span> (بتملأ الخانة وتقطع الزايد). في الكروت والصور المصغرة: <span class="ltr">cover</span>.</p>
-        <h3>صور بأحجام مختلفة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">صور بأحجام مختلفة</span></summary><div class="lsecin">
         <p><span class="ltr">srcset</span> بتدي المتصفح أكتر من نسخة من الصورة، وهو بيختار الأنسب لعرض الشاشة وكثافتها. ده بيوفر بيانات على الموبايل وبيحسّن السرعة.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -128,7 +133,7 @@
         <p><span class="ltr">loading="lazy"</span> بتأجّل تحميل الصور اللي تحت الشاشة. و<span class="ltr">width</span> و<span class="ltr">height</span> بيدّوا المتصفح الأبعاد قبل التحميل عشان مايحصلش قفزة في التخطيط.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> دايمًا حط <span class="ltr">alt</span> وصفي. لو الصورة زخرفية بس، <span class="ltr">alt=""</span> — وده بيخلي قارئ الشاشة يتخطاها.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">max-width: 100%</span> مش هتشتغل لو الصورة جوه حاوية عريضة أو جدول مش متجاوب. ساعتها صلّح الحاوية نفسها.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -330,6 +335,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

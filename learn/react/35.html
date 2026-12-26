@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 35: الوصولية في React: كيبورد وقارئ شاشة", "description": "الوصولية مش إضافة في الآخر، هي جزء من المكوّن. لو المكوّن مش بيتستخدم بالكيبورد، فيه ناس مش هتقدر تستخدمه أصلاً.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/35.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الوصولية مش إضافة في الآخر، هي جزء من المكوّن. لو المكوّن مش بيتستخدم بالكيبورد، فيه ناس مش هتقدر تستخدمه أصلاً.</p>
-        <h3>استخدم العنصر الصح</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">استخدم العنصر الصح</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Save.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>// غلط
@@ -94,7 +96,8 @@
 &lt;button type="button" onClick={save}&gt;احفظ&lt;/button&gt;</code></pre>
         </div>
         <p><span class="ltr">button</span> بياخد التركيز والكيبورد ودور العنصر من المتصفح. <span class="ltr">div</span> بيديك شكل بس، ولازم تضيف كل حاجة بنفسك.</p>
-        <h3>التسميات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التسميات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Search.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Search() {
@@ -108,7 +111,8 @@
 }</code></pre>
         </div>
         <p>الـlabel مربوط بالحقل بـ<span class="ltr">htmlFor</span> و<span class="ltr">id</span>. لو التصميم مش بيسمح بـlabel ظاهر، استخدم <span class="ltr">aria-label</span> على الحقل نفسه.</p>
-        <h3>حالة العنصر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حالة العنصر</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Menu.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;button type="button" aria-expanded={open} aria-controls="menu"&gt;القائمة&lt;/button&gt;
@@ -116,7 +120,8 @@
   &lt;li&gt;الرئيسية&lt;/li&gt;
 &lt;/ul&gt;</code></pre>
         </div>
-        <h3>التركيز في المودال</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التركيز في المودال</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Modal.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>useEffect(() =&gt; {
@@ -133,7 +138,7 @@
         <p>المودال لازم يعمل focus جواه عند الفتح، ويقفل بـEsc، ويرجّع التركيز للزرار اللي فتحه عند الإغلاق. من غير ده، مستخدم الكيبورد بيضيع في الصفحة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> جرّب صفحتك بالكيبورد لوحده: Tab لكل حاجة، Enter وSpace للتفعيل، Esc للإغلاق. أي حاجة مش شغالة كده، مش جاهزة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متشيلش إطار التركيز (<span class="ltr">outline: none</span>) من غير بديل واضح. مستخدم الكيبورد مش هيعرف هو فين في الصفحة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -325,6 +330,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

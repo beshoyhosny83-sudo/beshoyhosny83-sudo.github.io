@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 25: float و clear: التاريخ ومتى تتجنبهم", "description": "قبل Flexbox وGrid، كان `float` هو الطريقة الوحيدة تعمل أعمدة. لسه موجود في كود كتير، فمحتاج تفهمه، لكنك مش هتستخدمه في مشروع جديد.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/25.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>قبل Flexbox وGrid، كان <span class="ltr">float</span> هو الطريقة الوحيدة تعمل أعمدة. لسه موجود في كود كتير، فمحتاج تفهمه، لكنك مش هتستخدمه في مشروع جديد.</p>
-        <h3>إيه اللي بيعمله float</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">إيه اللي بيعمله float</span></summary><div class="lsecin">
         <p><span class="ltr">float: left</span> أو <span class="ltr">right</span> بيطلّع العنصر من التدفق ويخليه يلزق في ناحية، والنص والعناصر الـ<span class="ltr">inline</span> بيلفوا حواليه. ده أصله: صورة في مقال، النص يلف حواليها.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -104,7 +106,8 @@
   margin-inline-end: 16px;
 }</code></pre>
         </div>
-        <h3>مشكلة الأب اللي بيقع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مشكلة الأب اللي بيقع</span></summary><div class="lsecin">
         <p>لما كل أبناء عنصر يبقوا عائمين (<span class="ltr">float</span>)، الأب بيحسب ارتفاعه صفر، لأنه مش شايف محتوى في التدفق. النتيجة: الخلفية والحدود بيختفوا. الحل الحديث: <span class="ltr">display: flow-root</span> على الأب، أو Flexbox. الحل القديم: clearfix بـ<span class="ltr">::after</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -118,13 +121,15 @@
   clear: both;
 }</code></pre>
         </div>
-        <h3>clear</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">clear</span></summary><div class="lsecin">
         <p><span class="ltr">clear: both</span> بيمنع العنصر إنه يلزق جنب عنصر عائم، فبينزل تحته. ده اللي بيستخدم مع clearfix. في التصميم الحديث، <span class="ltr">display: flex</span> على الأب بيلغي الحاجة لكل ده.</p>
-        <h3>القرار العملي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">القرار العملي</span></summary><div class="lsecin">
         <p>استخدم <span class="ltr">float</span> في حالة واحدة بس: صورة أو شكل صغير عايز النص يلف حواليه. أي ترتيب أعمدة أو كروت أو منيو: Flexbox أو Grid. وده مش تفضيل ذوق، ده لأن <span class="ltr">float</span> مش بيتعامل مع التوزيع والمسافات والترتيب على الموبايل.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو لقيت كود قديم فيه <span class="ltr">float: left</span> لكل الأعمدة، متكسرهوش على طول. بس لو بتضيف ميزة جديدة، حوّل الجزء ده لـFlexbox.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">float</span> + <span class="ltr">width: 50%</span> + <span class="ltr">border</span> = مجموع أكبر من ١٠٠٪، فالعنصر التاني بينزل تحت. الحل: <span class="ltr">box-sizing: border-box</span> أو مسافات بـ<span class="ltr">gap</span> مع Flex.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -329,6 +334,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

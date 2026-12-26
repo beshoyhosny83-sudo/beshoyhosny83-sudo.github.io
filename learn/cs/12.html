@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 12: الـconstructor والـstatic", "description": "الـconstructor دالة بتتنادى وقت إنشاء الكائن وبتهيّئه. `static` معناها إن العضو تابع للنوع نفسه مش لكائن معين.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/12.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الـconstructor دالة بتتنادى وقت إنشاء الكائن وبتهيّئه. <span class="ltr">static</span> معناها إن العضو تابع للنوع نفسه مش لكائن معين.</p>
-        <h3>constructor</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">constructor</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Ctor.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -112,7 +114,8 @@ class Program
 }</code></pre>
         </div>
         <p>لو كتبت constructor بنفسك، المترجم مبيضيفش الافتراضي. لو محتاج الاتنين، اكتب <span class="ltr">public Lesson() { }</span> بنفسك.</p>
-        <h3>أعضاء static</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أعضاء static</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Static.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -139,7 +142,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">Created</span> مشترك بين كل الكائنات، وبيتقرا من النوع نفسه: <span class="ltr">Counter.Created</span>. الأعضاء الـstatic مش بتشوف <span class="ltr">this</span>.</p>
-        <h3>readonly وconst</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">readonly وconst</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Readonly.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -170,7 +174,8 @@ class Program
           <li><span class="lbl"><span class="ltr">readonly</span>: بتتحط في التعريف أو الـconstructor وبعدها ثابتة.</span></li>
           <li><span class="lbl"><span class="ltr">static readonly</span>: قيمة واحدة لكل البرنامج بتتحسب وقت التشغيل.</span></li>
         </ul>
-        <h3>ترتيب التهيئة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ترتيب التهيئة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">الحقول الـstatic بتتهيّأ أولاً.</span></li>
           <li><span class="lbl">بعدها الـstatic constructor (مرة واحدة).</span></li>
@@ -180,7 +185,7 @@ class Program
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي الـconstructor ياخد كل البيانات المطلوبة كمعاملات. كده مستحيل ينشئ كائن ناقص.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الـstatic constructor بيشتغل مرة واحدة وبشكل غير متزامن مع أول استخدام، فمتخليش فيه شغل طويل أو معتمد على ترتيب معقد.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -372,6 +377,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

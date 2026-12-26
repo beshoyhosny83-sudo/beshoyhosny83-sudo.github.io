@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 37: الإعدادات: ملف ومتغيرات بيئة", "description": "الإعدادات هي القيم اللي بتتغير بين بيئة وأخرى: اسم الموقع، رابط الـAPI، أقصى عدد دروس. متحطهاش في الكود مباشرة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/37.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الإعدادات هي القيم اللي بتتغير بين بيئة وأخرى: اسم الموقع، رابط الـAPI، أقصى عدد دروس. متحطهاش في الكود مباشرة.</p>
-        <h3>فئة إعدادات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">فئة إعدادات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Settings.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -115,7 +117,8 @@ class Program
 }</code></pre>
         </div>
         <p>القيم الافتراضية في الفئة بتضمن إن البرنامج يشتغل حتى لو الملف ناقص. الملف بيعدّل القيم بس.</p>
-        <h3>متغيرات البيئة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">متغيرات البيئة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Env.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -140,7 +143,8 @@ class Program
 }</code></pre>
         </div>
         <p>متغيرات البيئة مناسبة للأسرار والتفاصيل الخاصة بالسيرفر، لأنها مش بتتحفظ في الكود ولا في الريبو.</p>
-        <h3>ترتيب الأولويات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ترتيب الأولويات</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">قيمة افتراضية في الكود.</span></li>
           <li><span class="lbl">ملف إعدادات (settings.json).</span></li>
@@ -148,7 +152,8 @@ class Program
           <li><span class="lbl">معاملات سطر الأوامر تغلب الكل.</span></li>
           <li><span class="lbl">الأسرار في متغيرات البيئة أو خدمة أسرار، مش في الريبو أبداً.</span></li>
         </ul>
-        <h3>التحقق</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحقق</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Validate.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -179,7 +184,7 @@ class Program
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> افحص الإعدادات مرة واحدة عند بداية التشغيل، وافشل برسالة واضحة. أحسن من فشل غامض بعد ساعة تشغيل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متحطش كلمات سر أو مفاتيح API في <span class="ltr">settings.json</span> جوه الريبو. استخدم متغيرات بيئة أو ملف مستثنى في <span class="ltr">.gitignore</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -371,6 +376,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

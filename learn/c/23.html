@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 23: أخطاء الذاكرة اللي بتوقّع البرامج", "description": "أغلب أعطال C مش في المنطق، هي في الذاكرة. معرفة الأخطاء الشائعة بيوفر ساعات تصحيح.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/c/23.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>أغلب أعطال C مش في المنطق، هي في الذاكرة. معرفة الأخطاء الشائعة بيوفر ساعات تصحيح.</p>
-        <h3>التسريب</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التسريب</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>leak.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdlib.h&gt;
@@ -100,7 +102,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p>التسريب مش بيوقّع البرنامج فوراً، لكن الذاكرة بتقل مع كل نداء لحد ما البرنامج يقع. البرامج الطويلة بتقع من التسريبات.</p>
-        <h3>استخدام بعد التحرير</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">استخدام بعد التحرير</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>uaf.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdlib.h&gt;
@@ -117,7 +120,8 @@ int main(void) {
     return 0;
 }</code></pre>
         </div>
-        <h3>تحرير مرتين</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تحرير مرتين</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>double_free.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdlib.h&gt;
@@ -132,7 +136,8 @@ int main(void) {
     return 0;
 }</code></pre>
         </div>
-        <h3>الكتابة خارج الحدود</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الكتابة خارج الحدود</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>bounds.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdlib.h&gt;
@@ -149,7 +154,8 @@ int main(void) {
     return 0;
 }</code></pre>
         </div>
-        <h3>أدوات بتلقط الأخطاء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أدوات بتلقط الأخطاء</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">gcc -fsanitize=address</span> بتكشف التسريب والكتابة خارج الحدود.</span></li>
           <li><span class="lbl"><span class="ltr">valgrind</span> بتديك تقرير كامل عن الذاكرة.</span></li>
@@ -157,7 +163,7 @@ int main(void) {
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> جرّب برنامجك بالـAddressSanitizer من أول يوم. بتلاقي أخطاء الذاكرة في ثانية بدل ساعات تصحيح عشوائي.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> السلوك غير المعرّف مش معناه إن البرنامج هيكسر. ممكن يشتغل صح على جهازك ويكسر عند المستخدم، وده أصعب نوع من الأخطاء.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -349,6 +355,6 @@ int main(void) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

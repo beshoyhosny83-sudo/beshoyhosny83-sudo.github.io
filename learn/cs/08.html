@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 8: Dictionary وHashSet", "description": "`Dictionary<TKey, TValue>` بتخزن مفتاح ← قيمة، و`HashSet<T>` بتخزن قيم فريدة. الاتنين بحثهم سريع جداً.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/08.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">Dictionary&lt;TKey, TValue&gt;</span> بتخزن مفتاح ← قيمة، و<span class="ltr">HashSet&lt;T&gt;</span> بتخزن قيم فريدة. الاتنين بحثهم سريع جداً.</p>
-        <h3>Dictionary</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">Dictionary</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Dict.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -112,7 +114,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">TryGetValue</span> بترجع false لو المفتاح مش موجود من غير استثناء. الوصول بـ<span class="ltr">minutes["مش موجود"]</span> بيرمي <span class="ltr">KeyNotFoundException</span>.</p>
-        <h3>المرور على Dictionary</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المرور على Dictionary</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>DictLoop.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -139,7 +142,8 @@ class Program
     }
 }</code></pre>
         </div>
-        <h3>HashSet</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">HashSet</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>HashSet.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -159,7 +163,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">HashSet</span> بترفض التكرار بهدوء: <span class="ltr">Add</span> بترجع false لو العنصر موجود. مثالية لفحص «هل ده موجود؟» أو إزالة التكرار.</p>
-        <h3>إمتى تستخدم إيه</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى تستخدم إيه</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">مفتاح ← قيمة؟ <span class="ltr">Dictionary</span>.</span></li>
           <li><span class="lbl">قيم فريدة وفحص وجود سريع؟ <span class="ltr">HashSet</span>.</span></li>
@@ -169,7 +174,7 @@ class Program
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> أي وقت بتكتب <span class="ltr">List</span> وبتدوّر فيها ببحث خطّي متكرر، فكّر في <span class="ltr">HashSet</span> أو <span class="ltr">Dictionary</span> — الفرق في الأداء بيبقى كبير.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو المفتاح من نوع بتعرّفه بنفسك، لازم يبقى ليه <span class="ltr">Equals</span> و<span class="ltr">GetHashCode</span> متوافقين، وإلا البحث هيبقى غلط أو بطيء.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -361,6 +366,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

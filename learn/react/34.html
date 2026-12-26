@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 34: مكوّنات قابلة لإعادة الاستخدام", "description": "المكوّن الجيد بيعمل حاجة واحدة، وبيتقبل الاختلاف في الشكل والسلوك من برّه. المكوّن اللي بيتعدل كل مرة بيتقسم مش بيتحسن.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/34.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المكوّن الجيد بيعمل حاجة واحدة، وبيتقبل الاختلاف في الشكل والسلوك من برّه. المكوّن اللي بيتعدل كل مرة بيتقسم مش بيتحسن.</p>
-        <h3>الخصائص كبدائل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الخصائص كبدائل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Button.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Button({ variant = 'primary', size = 'md', loading = false, children, ...rest }) {
@@ -101,14 +103,16 @@
 }</code></pre>
         </div>
         <p><span class="ltr">...rest</span> بيمرر أي خصيصة تانية زي <span class="ltr">onClick</span> و<span class="ltr">aria-label</span>. كده المكوّن بيشتغل في كل الحالات من غير ما تضيف خصيصة لكل استخدام.</p>
-        <h3>الاستخدام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستخدام</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>App.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;Button&gt;احفظ&lt;/Button&gt;
 &lt;Button variant="danger" onClick={remove}&gt;احذف&lt;/Button&gt;
 &lt;Button size="sm" loading&gt;بيتحمّل&lt;/Button&gt;</code></pre>
         </div>
-        <h3>تمرير الكلاس من برّه</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تمرير الكلاس من برّه</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Tag.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Tag({ className = '', children }) {
@@ -116,7 +120,8 @@
 }</code></pre>
         </div>
         <p>قبول <span class="ltr">className</span> بيخلي المستخدم يعدّل التنسيق من غير ما تعدّل المكوّن. نفس الفكرة في <span class="ltr">style</span> لو محتاج.</p>
-        <h3>علامات إن المكوّن محتاج تقسيم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">علامات إن المكوّن محتاج تقسيم</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">بياخد أكتر من ٨ خصائص.</span></li>
           <li><span class="lbl">فيه شروط بتغيّر الشكل كله.</span></li>
@@ -124,7 +129,7 @@
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابدأ بمكوّن بسيط، وزود خصائص لما الاستخدام الحقيقي يطلب. الخصائص اللي بتتضاف قبل الحاجة بتفضل مش مستخدمة وبتعقّد الكود.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش <span class="ltr">{...rest}</span> قبل <span class="ltr">className</span> و<span class="ltr">onClick</span> لو عايز تمنع المستخدم من استبدالهم. الترتيب بيحدد مين بيكسب.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -316,6 +321,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

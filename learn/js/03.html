@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 3: المتغيرات: let وconst", "description": "المتغير اسم بيشاور على قيمة. بتخزن فيه رقم أو نص أو أي حاجة، وبتستخدمه بعدين بدل ما تكرر القيمة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/03.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المتغير اسم بيشاور على قيمة. بتخزن فيه رقم أو نص أو أي حاجة، وبتستخدمه بعدين بدل ما تكرر القيمة.</p>
-        <h3>let وconst</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">let وconst</span></summary><div class="lsecin">
         <p><span class="ltr">let</span> بتعرّف متغير قيمته ممكن تتغير. <span class="ltr">const</span> بتعرّف قيمة ثابتة، ولو حاولت تعيد تعيينها بيطلع خطأ. القاعدة العملية: <span class="ltr">const</span> افتراضيًا، و<span class="ltr">let</span> لما تحتاج تغيّر.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,9 +102,11 @@ score = score + 10;   // عادي
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>ليه مش var</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه مش var</span></summary><div class="lsecin">
         <p><span class="ltr">var</span> الطريقة القديمة، وفيها مشاكل: نطاقها أوسع من المتوقع، وبتتنطط فوق تعريفها (hoisting) بشكل مربك. المتصفحات لسه بتدعمها، لكن الكود الجديد بيستخدم <span class="ltr">let</span> و<span class="ltr">const</span>.</p>
-        <h3>الأسماء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأسماء</span></summary><div class="lsecin">
         <p>الاسم لازم يبدأ بحرف أو <span class="ltr">_</span> أو <span class="ltr">$</span>، وميكونش فيه مسافات، وميكونش كلمة محجوزة زي <span class="ltr">let</span> أو <span class="ltr">class</span>. استخدم camelCase: <span class="ltr">userName</span>, <span class="ltr">totalPrice</span>. والاسم الواضح أهم من القصير.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -110,7 +114,8 @@ score = score + 10;   // عادي
 const userName = 'Beshoy';
 const isReady = true;</code></pre>
         </div>
-        <h3>const مش معناها إن المحتوى مقفول</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">const مش معناها إن المحتوى مقفول</span></summary><div class="lsecin">
         <p><span class="ltr">const</span> بتمنع إعادة تعيين الاسم لقيمة تانية، لكن لو القيمة كائن أو مصفوفة، محتواها ممكن يتغير. ده فرق مهم بيغلط فيه الناس.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -120,7 +125,7 @@ list.push('CSS');       // مسموح
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابدأ كل متغير بـconst. لو الكود طلب تغيير القيمة، ساعتها حوّله لـlet. كده بتقلل الأخطاء من غير مجهود.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متعرّفش متغير وتسيبه من غير قيمة وانت مش محتاج: <span class="ltr">let x;</span> بعدين تنسى تحطله قيمة، فتلاقي <span class="ltr">undefined</span> في مكان مش متوقع.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -332,6 +337,6 @@ list.push('CSS');       // مسموح
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

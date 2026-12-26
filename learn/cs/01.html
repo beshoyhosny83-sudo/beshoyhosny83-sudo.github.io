@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 1: C# إيه و.NET إيه", "description": "C# لغة من مايكروسوفت بتشتغل على .NET: سريعة، آمنة في الأنواع، وبتستخدم في الويب والموبايل والألعاب (Unity) وبرامج سطح المكتب.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/01.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>C# لغة من مايكروسوفت بتشتغل على .NET: سريعة، آمنة في الأنواع، وبتستخدم في الويب والموبايل والألعاب (Unity) وبرامج سطح المكتب.</p>
-        <h3>أول برنامج</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">أول برنامج</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Program.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -98,7 +100,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">using System;</span> بتجيب مكتبة الأساس (فيه <span class="ltr">Console</span>). <span class="ltr">Main</span> هي نقطة البداية، و<span class="ltr">Console.WriteLine</span> بتطبع سطر.</p>
-        <h3>الترجمة والتشغيل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الترجمة والتشغيل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>terminal.txt</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>dotnet new console -o myapp
@@ -111,14 +114,16 @@ dotnet run</code></pre>
           <li><span class="lbl"><span class="ltr">dotnet build</span> بيترجم بس.</span></li>
           <li><span class="lbl">الملفات بتنتهي بـ<span class="ltr">.cs</span> والمشروع ملف <span class="ltr">.csproj</span>.</span></li>
         </ul>
-        <h3>مكونات .NET</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مكونات .NET</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">CLR: بيشغّل الكود ويدير الذاكرة تلقائياً (garbage collector).</span></li>
           <li><span class="lbl">BCL: مكتبة قياسية كبيرة (نصوص، ملفات، شبكة، JSON).</span></li>
           <li><span class="lbl">NuGet: مستودع الحزم.</span></li>
           <li><span class="lbl">ASP.NET Core للويب، وMAUI/Unity للواجهات والألعاب.</span></li>
         </ul>
-        <h3>ليه C#؟</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه C#؟</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">إدارة ذاكرة تلقائية بدون مؤشرات يدوية.</span></li>
           <li><span class="lbl">أنواع قوية بتلقط أخطاء وقت الترجمة.</span></li>
@@ -128,7 +133,7 @@ dotnet run</code></pre>
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابدأ بمشروع كونسول صغير. C# بتتعلم بالكتابة مش بقراءة الفصول، وكل درس هنا فيه كود تشغّله.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متعتمدش على <span class="ltr">Console.ReadLine</span> في اختبارات آلية؛ المدخل هيتعلق. خزّن القيم في متغيرات واختبر الدوال.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -320,6 +325,6 @@ dotnet run</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

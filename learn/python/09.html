@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 9: القوايم: تخزين وتعديل مجموعة قيم", "description": "القايمة (list) هي أكثر هيكل بيانات هتستخدمه. بتخزن عناصر بترتيب، وبتقدر تضيف وتحذف وتعدّل.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/09.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>القايمة (list) هي أكثر هيكل بيانات هتستخدمه. بتخزن عناصر بترتيب، وبتقدر تضيف وتحذف وتعدّل.</p>
-        <h3>الإنشاء والوصول</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الإنشاء والوصول</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>list.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>lessons = ["HTML", "CSS", "JS"]
@@ -92,7 +94,8 @@ print(lessons[0])    # HTML
 print(lessons[-1])   # JS
 print(len(lessons))  # 3</code></pre>
         </div>
-        <h3>التعديل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعديل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>list_edit.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>lessons.append("Python")     # في الآخر
@@ -101,7 +104,8 @@ lessons.remove("CSS")        # بالحذف بالقيمة
 last = lessons.pop()          # سحب آخر عنصر
 lessons[0] = "HTML5"          # تعديل بالموقع</code></pre>
         </div>
-        <h3>الترتيب والعكس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الترتيب والعكس</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>sort.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>scores = [70, 95, 80]
@@ -110,7 +114,8 @@ print(sorted(scores, reverse=True))
 scores.reverse()</code></pre>
         </div>
         <p><span class="ltr">sort()</span> بتعدّل القايمة نفسها وبترجع <span class="ltr">None</span>. <span class="ltr">sorted()</span> بترجع قايمة جديدة وبتسيب الأصلية زي ما هي. الخلط بينهم بيسيب قوايم فاضية بالغلط.</p>
-        <h3>التقطيع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التقطيع</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>slice_list.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>numbers = [1, 2, 3, 4, 5]
@@ -119,7 +124,8 @@ print(numbers[:2])     # [1, 2]
 print(numbers[2:])     # [3, 4, 5]
 print(numbers[::-1])   # معكوسة</code></pre>
         </div>
-        <h3>البحث والعد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">البحث والعد</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>search.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>print("JS" in lessons)        # True
@@ -128,7 +134,7 @@ print([1, 2, 2].count(2))    # 2</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي عناصر القايمة من نفس النوع لما تقدر. القايمة اللي فيها نصوص وأرقام وقوايم بتصعّب المرور عليها بعدين.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">a = b</span> مع القوايم بينسخ المرجع مش المحتوى. تعديل <span class="ltr">a</span> بيعدّل <span class="ltr">b</span>. لو محتاج نسخة مستقلة: <span class="ltr">a = b.copy()</span> أو <span class="ltr">a = b[:]</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -330,6 +336,6 @@ print([1, 2, 2].count(2))    # 2</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

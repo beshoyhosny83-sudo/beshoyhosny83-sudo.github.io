@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 41: media queries: تنسيق مختلف لكل شاشة", "description": "الموقع المتجاوب معناه إنه يشتغل كويس على أي عرض: موبايل، تابلت، لابتوب. `@media` هي الأداة اللي بتخليك تكتب تنسيق معين لشرط معين.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/41.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الموقع المتجاوب معناه إنه يشتغل كويس على أي عرض: موبايل، تابلت، لابتوب. <span class="ltr">@media</span> هي الأداة اللي بتخليك تكتب تنسيق معين لشرط معين.</p>
-        <h3>التركيب</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التركيب</span></summary><div class="lsecin">
         <p>بتبدأ بـ<span class="ltr">@media</span> وبعدها الشرط، وبعدها بلوك CSS عادي. الشرط الأشهر هو العرض: <span class="ltr">max-width</span> يعني «لما الشاشة أصغر من كذا»، و<span class="ltr">min-width</span> يعني «لما الشاشة أكبر من كذا».</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,9 +102,11 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>النقاط الشائعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">النقاط الشائعة</span></summary><div class="lsecin">
         <p>مفيش أرقام مقدسة، لكن فيه نقاط عملية منتشرة: ٣٦٠–٤٣٠ موبايل صغير، ٧٦٨ تابلت رأسي، ١٠٢٤ تابلت أفقي، ١٢٨٠ شاشة كبيرة. الأهم إنك تختبر عند عرض المحتوى بيتكسر عنده، مش رقم جهاز معين.</p>
-        <h3>max-width ولا min-width</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">max-width ولا min-width</span></summary><div class="lsecin">
         <p><span class="ltr">max-width</span> بيبدأ من الشاشة الكبيرة وينزل (desktop-first)، و<span class="ltr">min-width</span> بيبدأ من الموبايل ويطلع (mobile-first). التاني أنضف وأخف، لأن التنسيق الأساسي بيبقى للموبايل وبعدين بتضيف بس اللي يكبر.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -115,7 +119,8 @@
   .cards { grid-template-columns: repeat(3, 1fr); }
 }</code></pre>
         </div>
-        <h3>شروط تانية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">شروط تانية</span></summary><div class="lsecin">
         <p>تقدر تختبر اتجاه الصفحة <span class="ltr">(orientation: landscape)</span>، أو دقة الشاشة، أو <span class="ltr">prefers-reduced-motion</span> (المستخدم طلب تقليل الحركة)، أو <span class="ltr">prefers-color-scheme: dark</span> للوضع الليلي التلقائي. الأخيرين مهمين للوصولية.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -123,11 +128,12 @@
   * { animation: none !important; transition: none !important; }
 }</code></pre>
         </div>
-        <h3>ترتيب القواعد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ترتيب القواعد</span></summary><div class="lsecin">
         <p>لو كتبت <span class="ltr">max-width</span> و<span class="ltr">min-width</span> في نفس الملف بترتيب غلط، القواعد بتتغلب على بعض. القاعدة: رتّب الـmedia queries من الأصغر للأكبر في النهج mobile-first، أو العكس في desktop-first — بس متخلطش.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قبل ما تكتب أي media query، جرّب <span class="ltr">auto-fit</span> و<span class="ltr">minmax</span> و<span class="ltr">flex-wrap</span> و<span class="ltr">clamp</span>. أغلب التجاوب بيتحل من غيرهم، والكود بيبقى أقل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">@media (max-width: 760px)</span> على الموبايل بس مش كفاية. اختبر فعليًا على ٣٦٠ بكسل، لأن فيه عناصر بتتكسر قبل كده.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -329,6 +335,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

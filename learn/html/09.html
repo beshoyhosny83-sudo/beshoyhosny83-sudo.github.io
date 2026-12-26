@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 32: عرض الكود صح: pre بالتفصيل و samp و var", "description": "في الدرس ٦ عرفت إن `code` للكود القصير و`pre` للنص اللي المسافات فيه مهمة. هنا هنكمّل التفاصيل اللي بتفرق لما تعرض كود كامل: إزاي تحافظ على الشكل، وإزاي تمنع ال", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/09.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>في الدرس ٦ عرفت إن <span class="ltr">code</span> للكود القصير و<span class="ltr">pre</span> للنص اللي المسافات فيه مهمة. هنا هنكمّل التفاصيل اللي بتفرق لما تعرض كود كامل: إزاي تحافظ على الشكل، وإزاي تمنع المتصفح من تنفيذه، وإيه الفرق بين <span class="ltr">samp</span> و<span class="ltr">var</span> و<span class="ltr">kbd</span>.</p>
-        <h3>code: جزء كود جوه السطر</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">code: جزء كود جوه السطر</span></summary><div class="lsecin">
         <p><span class="ltr">code</span> بتقول إن النص ده كود. المتصفح بيعرضه بخط ثابت العرض. مفيدة لأسماء الوسوم والدوال جوه جملة عادية.</p>
         <div class="codewrap">
           <div class="cb"><span>lesson.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -94,7 +96,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>pre: الكود اللي المسافات فيه مهمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">pre: الكود اللي المسافات فيه مهمة</span></summary><div class="lsecin">
         <p>المتصفح بيلغي المسافات والأسطر الزايدة. <span class="ltr">pre</span> بتوقف القاعدة دي: كل مسافة وكل سطر بيتعرضوا زي ما كتبتهم. وبتستخدم خط ثابت العرض افتراضيًا.</p>
         <div class="codewrap">
           <div class="cb"><span>lesson.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -103,7 +106,8 @@
 }&lt;/code&gt;&lt;/pre&gt;</code></pre>
         </div>
         <p>لاحظ الجمع بين <span class="ltr">pre</span> و<span class="ltr">code</span>: <span class="ltr">pre</span> بتحافظ على الشكل، و<span class="ltr">code</span> بتقول إن ده كود. الجمع ده هو الطريقة الصح لعرض مقتطف كود كامل.</p>
-        <h3>المشكلة الكبيرة: الرموز الخاصة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المشكلة الكبيرة: الرموز الخاصة</span></summary><div class="lsecin">
         <p>لو الكود فيه <span class="ltr">&lt;</span> أو <span class="ltr">&gt;</span>، المتصفح هيفتكره وسم HTML ويحاول ينفذه. الحل إنك تكتبهم كرموز: <span class="ltr">&amp;lt;</span> للـ<span class="ltr">&lt;</span> و<span class="ltr">&amp;gt;</span> للـ<span class="ltr">&gt;</span> و<span class="ltr">&amp;amp;</span> للـ<span class="ltr">&amp;</span>. الدرس الجاي كله عن الرموز دي.</p>
         <div class="codewrap">
           <div class="cb"><span>lesson.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -111,7 +115,8 @@
   &amp;lt;p&amp;gt;مرحبا&amp;lt;/p&amp;gt;
 &amp;lt;/div&amp;gt;&lt;/code&gt;&lt;/pre&gt;</code></pre>
         </div>
-        <h3>kbd و samp: مفاتيح ومخرجات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">kbd و samp: مفاتيح ومخرجات</span></summary><div class="lsecin">
         <p><span class="ltr">kbd</span> للنص اللي المستخدم بيدوسه (زي مفتاح أو أمر)، و<span class="ltr">samp</span> لمخرجات برنامج. الفايدة إن المعنى واضح، والتصميم بيقدر يميّزهم.</p>
         <div class="codewrap">
           <div class="cb"><span>lesson.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -119,7 +124,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لما تعرض كود جوه الصفحة، اختبر إن المتصفح مش بينفذه: لو الكود اختفى أو الصفحة اتلخبطت، يبقى نسيت تحوّل <span class="ltr">&lt;</span> لـ<span class="ltr">&amp;lt;</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">pre</span> بتحافظ على المسافات، وده معناه إن المسافة اللي في أول سطر بعد وسم الفتح هتظهر. ابدأ الكود من غير مسافات في أول سطر، أو اقطعها.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -318,6 +323,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

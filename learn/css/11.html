@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 11: أحجام الخطوط و line-height: إزاي النص يبقى مقروء", "description": "النص المقروء مش نص كبير، هو نص متنفّس. الحجم والمسافة بين السطور هما اللي بيحددوا إذا كان الزائر هيقرا ولا هيزهق ويقفل الصفحة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/11.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>النص المقروء مش نص كبير، هو نص متنفّس. الحجم والمسافة بين السطور هما اللي بيحددوا إذا كان الزائر هيقرا ولا هيزهق ويقفل الصفحة.</p>
-        <h3>الحجم الأساسي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الحجم الأساسي</span></summary><div class="lsecin">
         <p>خلي حجم النص الأساسي ١٦–١٨ بكسل، وبالنسبة المئوية على <span class="ltr">html</span> عشان يحترم إعدادات المستخدم. العناوين بتكبر بالتدريج، لكن الفرق بينها وبين النص مش لازم يبقى ضخم.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -102,7 +104,8 @@ h3 { font-size: 1.25rem; }">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>line-height</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">line-height</span></summary><div class="lsecin">
         <p>المسافة بين السطور بتتكتب كرقم من غير وحدة، وده بيبقى نسبة من حجم الخط. <span class="ltr">1.7</span> مناسب للعربي، و<span class="ltr">1.4</span> للعناوين الكبيرة، و<span class="ltr">1.5</span> للاتيني.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -110,7 +113,8 @@ h3 { font-size: 1.25rem; }">
 h1, h2 { line-height: 1.3; }</code></pre>
         </div>
         <p>ليه من غير وحدة؟ لأن الرقم بيتضرب في حجم خط كل عنصر لوحده. لو كتبت <span class="ltr">24px</span>، هتفرض نفس المسافة على عنوان ٤٨ بكسل وعلى نص ١٤ بكسل، والنتيجة عنوان متلاصق ونص واسع.</p>
-        <h3>طول السطر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">طول السطر</span></summary><div class="lsecin">
         <p>طول السطر المثالي ٤٥–٧٥ حرف. السطر الطويل بيخلي العين تتوه وهي راجعة للسطر الجاي، والقصير بيكسر الإيقاع. تحكم في ده بـ<span class="ltr">max-width</span> على حاوية النص: حوالي ٦٥ حرف يعني ٣٤–٤٠ rem.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -119,11 +123,12 @@ h1, h2 { line-height: 1.3; }</code></pre>
   line-height: 1.9;
 }</code></pre>
         </div>
-        <h3>الفقرات والمسافات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفقرات والمسافات</span></summary><div class="lsecin">
         <p>سيب مسافة بين الفقرات (<span class="ltr">margin-bottom</span>) بدل ما تعتمد على سطر فاضي. المسافة دي بتخلي الفقرات منفصلة بصريًا من غير ما تحتاج <span class="ltr">&lt;br&gt;</span>.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اختبر قراءة صفحتك من مسافة بعيدة على الموبايل. لو محتاج تقرّب الشاشة، الخط صغير أو المسافة بين السطور قليلة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متحطش <span class="ltr">line-height</span> صغير جداً (زي 1.2) على نص طويل. السطور هتتلاصق والعين هتتوه، وده أسوأ من خط صغير.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -326,6 +331,6 @@ h1, h2 { line-height: 1.3; }</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 21: malloc وfree: ذاكرة بتطلبها بنفسك", "description": "المصفوفة الثابتة حجمها معروف وقت الترجمة. لو الحجم جاي من المستخدم، بتحجز ذاكرة وقت التشغيل بـ`malloc` وترجّعها بـ`free`.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/c/21.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المصفوفة الثابتة حجمها معروف وقت الترجمة. لو الحجم جاي من المستخدم، بتحجز ذاكرة وقت التشغيل بـ<span class="ltr">malloc</span> وترجّعها بـ<span class="ltr">free</span>.</p>
-        <h3>الحجز</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الحجز</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>malloc.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -113,7 +115,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p><span class="ltr">malloc</span> بترجع مؤشر على أول بايت، أو <span class="ltr">NULL</span> لو الحجز فشل. الذاكرة اللي بترجعها مش مصفّرة، فمتحسبش إن فيها أصفار.</p>
-        <h3>الحساب الصح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحساب الصح</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>size_calc.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdlib.h&gt;
@@ -127,7 +130,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p><span class="ltr">sizeof(*values)</span> بيربط الحساب بنوع المؤشر نفسه. لو النوع اتغير بعدين، الحساب بيفضل صح من غير تعديل.</p>
-        <h3>التحرير</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحرير</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>free.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdlib.h&gt;
@@ -145,7 +149,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p><span class="ltr">free</span> بترجّع الذاكرة للنظام. وبعدها المؤشر بيفضل فيه نفس العنوان، فأي استخدام له سلوك غير معرّف. تصفيره بـ<span class="ltr">NULL</span> بيمنع الغلطة دي.</p>
-        <h3>الفرق عن المصفوفة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفرق عن المصفوفة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">المصفوفة الثابتة على الـstack وبتموت مع الدالة.</span></li>
           <li><span class="lbl">ذاكرة malloc على الـheap وبتفضل لحد free.</span></li>
@@ -154,7 +159,7 @@ int main(void) {
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> كل malloc لازم يقابله free في نفس المستوى أو في دالة تنضيف واضحة. لو الحجز جوه دالة ومسؤولية التحرير برّا، وضّح ده في التعليق أو الاسم.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">malloc(0)</span> ممكن ترجع NULL أو مؤشر صالح حسب النظام. لو الحجم ممكن يكون صفر، عالجه كحالة خاصة قبل الحجز.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -346,6 +351,6 @@ int main(void) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 10: المعاملات والقيم الافتراضية", "description": "المعاملات (parameters) هي المدخلات اللي الدالة بتشتغل بيها. الفهم الصح ليها بيمنع أخطاء كتير.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/10.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المعاملات (parameters) هي المدخلات اللي الدالة بتشتغل بيها. الفهم الصح ليها بيمنع أخطاء كتير.</p>
-        <h3>المعامل والقيمة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">المعامل والقيمة</span></summary><div class="lsecin">
         <p>اللي بتكتبه في تعريف الدالة اسمه معامل، واللي بتبعته وقت الاستدعاء اسمه قيمة (argument). لو بعت أقل، الناقص بيبقى <span class="ltr">undefined</span>؛ ولو بعت أكتر، الزيادة بتتجاهل.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -102,7 +104,8 @@ greet();          // أهلاً undefined">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>القيم الافتراضية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">القيم الافتراضية</span></summary><div class="lsecin">
         <p>تقدر تحدد قيمة افتراضية بـ<span class="ltr">=</span> في التعريف. بتتستخدم لو القيمة مبعوتة <span class="ltr">undefined</span>. ده بيحمي من الأخطاء ومن ظهور <span class="ltr">undefined</span> في الواجهة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -111,7 +114,8 @@ greet();          // أهلاً undefined">
 }
 greet();          // أهلاً يا صديقي</code></pre>
         </div>
-        <h3>الترتيب مهم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الترتيب مهم</span></summary><div class="lsecin">
         <p>المعاملات بتتطابق بالترتيب. لو الدالة بتاخد <span class="ltr">(a, b)</span> وبعتّ <span class="ltr">(b, a)</span>، النتيجة غلط. لما المعاملات تكتر، استخدم كائن واحد فيه أسماء — أوضح وأأمن.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -120,7 +124,8 @@ greet();          // أهلاً يا صديقي</code></pre>
 }
 console.log(makeUser({ name: 'بيشوي' }));</code></pre>
         </div>
-        <h3>المعاملات بتتنسخ</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المعاملات بتتنسخ</span></summary><div class="lsecin">
         <p>لما تمرر قيمة بسيطة (رقم أو نص)، الدالة بتشتغل على نسخة، والتغيير جواها مش بيأثر بره. لكن الكائنات والمصفوفات بتتمرر بالإشارة، فالتعديل جواها بيأثر بره — وده مصدر أخطاء شائع.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -131,7 +136,8 @@ const arr = [];
 addItem(arr);
 console.log(arr);   // ['جديد']</code></pre>
         </div>
-        <h3>عدد غير معروف من المعاملات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">عدد غير معروف من المعاملات</span></summary><div class="lsecin">
         <p><span class="ltr">...numbers</span> بتجمع أي عدد من القيم في مصفوفة. مفيدة في دالة جمع أو دالة بتستقبل اختيارات.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -142,7 +148,7 @@ console.log(total(1, 2, 3));   // 6</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> أكتر من تلات معاملات = إشارة إنك محتاج كائن. الكائن بيخلي الاستدعاء مقروء: <span class="ltr">saveUser({ name, email, age })</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متعدّلش المصفوفة أو الكائن اللي جاي كمعامل إلا لو ده مقصود وموثّق. الأفضل ترجع نسخة جديدة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -354,6 +360,6 @@ console.log(total(1, 2, 3));   // 6</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

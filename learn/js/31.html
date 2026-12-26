@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 31: الدوال السهمية وthis", "description": "الدوال السهمية (arrow functions) شكل أقصر للدوال، لكن ليها فرق مهم في `this` بيأثر على اختيارك بينها وبين الدالة العادية.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/31.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الدوال السهمية (arrow functions) شكل أقصر للدوال، لكن ليها فرق مهم في <span class="ltr">this</span> بيأثر على اختيارك بينها وبين الدالة العادية.</p>
-        <h3>الأشكال</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الأشكال</span></summary><div class="lsecin">
         <p>دالة عادية: <span class="ltr">function add(a, b) { return a + b; }</span>. سهمية: <span class="ltr">const add = (a, b) =&gt; a + b;</span>. لو جسم الدالة تعبير واحد، <span class="ltr">return</span> ضمنية ومش محتاجة <span class="ltr">{}</span>. ولو معامل واحد، الأقواس اختيارية.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,7 +102,8 @@ console.log(add(2, 3));   // 5">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>إمتى تحتاج الأقواس والـreturn</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى تحتاج الأقواس والـreturn</span></summary><div class="lsecin">
         <p>لو الجسم فيه أكتر من سطر، لازم <span class="ltr">{}</span> و<span class="ltr">return</span> صريحة. ولو بترجع كائن، غلّفه في أقواس: <span class="ltr">() =&gt; ({ a: 1 })</span> — من غيرها المتصفح بيفتكر <span class="ltr">{}</span> جسم دالة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -111,7 +114,8 @@ const sum = (a, b) =&gt; {
 };
 console.log(makeUser('بيشوي'));</code></pre>
         </div>
-        <h3>this</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">this</span></summary><div class="lsecin">
         <p>الدالة العادية بتاخد <span class="ltr">this</span> من طريقة استدعائها (الكائن اللي قبل النقطة). الدالة السهمية مالهاش <span class="ltr">this</span> خاص بيها، بتاخد <span class="ltr">this</span> من المكان اللي اتكتبت فيه (النطاق المحيط). ده مفيد جوه الأحداث والكائنات.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -126,11 +130,12 @@ console.log(makeUser('بيشوي'));</code></pre>
 };</code></pre>
         </div>
         <p>لو استخدمت <span class="ltr">function</span> جوه <span class="ltr">start</span>، <span class="ltr">this</span> جوه الدالة الداخلية بيبقى مش الكائن، و<span class="ltr">this.count</span> بيطلع <span class="ltr">undefined</span>. ده أشهر سبب لاستخدام السهمية جوه الميثودز.</p>
-        <h3>إمتى تستخدم إيه</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى تستخدم إيه</span></summary><div class="lsecin">
         <p>السهمية للأغلب: دوال قصيرة، معاملات لـ<span class="ltr">map</span> و<span class="ltr">filter</span>، ومعالجات أحداث. العادية لما تحتاج <span class="ltr">this</span> بتاع الاستدعاء، أو لما تحتاج <span class="ltr">arguments</span>، أو لما تحب تبان الدالة كتعريف واضح.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو الكود مش محتاج <span class="ltr">this</span>، استخدم السهمية. أقصر وأقل مفاجآت.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الدالة السهمية مابتشتغلش كـconstructor: <span class="ltr">new (() =&gt; {})</span> بيعمل خطأ. لو محتاج كائن جديد، استخدم <span class="ltr">class</span> أو دالة عادية.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -342,6 +347,6 @@ console.log(makeUser('بيشوي'));</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

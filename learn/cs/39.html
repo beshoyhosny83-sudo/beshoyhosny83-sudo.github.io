@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 39: مشروع 1: مدير درجات بحفظ JSON", "description": "هنجمع الفئات وLINQ وJSON والملفات في برنامج واحد: سجل درجات بيحفظ نفسه في ملف ويرجع يقرا منه.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT17M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/39.html">
 <meta property="og:type" content="article">
@@ -83,15 +83,18 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>هنجمع الفئات وLINQ وJSON والملفات في برنامج واحد: سجل درجات بيحفظ نفسه في ملف ويرجع يقرا منه.</p>
-        <h3>التصميم</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التصميم</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">Student</span>: اسم وقائمة درجات ومتوسط.</span></li>
           <li><span class="lbl"><span class="ltr">GradeBook</span>: إضافة، بحث، ترتيب، حفظ وقراءة.</span></li>
           <li><span class="lbl">الملف <span class="ltr">grades.json</span> هو التخزين.</span></li>
           <li><span class="lbl">الاستثناءات لطالب مش موجود أو ملف تالف.</span></li>
         </ul>
-        <h3>الفئات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفئات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>GradeBook.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -146,7 +149,8 @@ class GradeBook
 }</code></pre>
         </div>
         <p><span class="ltr">IEnumerable&lt;string&gt;</span> بتأجل التنفيذ: الترتيب بيتحسب وقت المرور. لو محتاج نتيجة ثابتة استخدم <span class="ltr">ToList()</span>.</p>
-        <h3>الحفظ والقراءة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحفظ والقراءة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Storage.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -183,7 +187,8 @@ class Storage
     }
 }</code></pre>
         </div>
-        <h3>الـMain</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الـMain</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Main.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -214,7 +219,8 @@ class Program
     }
 }</code></pre>
         </div>
-        <h3>إزاي تختبره</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إزاي تختبره</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">ضيف درجتين لطالب واحد وشوف المتوسط.</span></li>
           <li><span class="lbl">ضيف طالبين وشوف الترتيب تنازلي.</span></li>
@@ -224,7 +230,7 @@ class Program
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> افصل التخزين (<span class="ltr">Storage</span>) عن المنطق (<span class="ltr">GradeBook</span>). كده تقدر تبدّل JSON بقاعدة بيانات بعدين بدون لمس المنطق.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">JsonSerializer.Deserialize</span> ممكن ترجع <span class="ltr">null</span> أو ترمي <span class="ltr">JsonException</span> على ملف تالف. تعامل مع الحالتين بدل ما تفترض إن الملف سليم.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -416,6 +422,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

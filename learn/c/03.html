@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 3: printf وscanf: الكلام مع المستخدم", "description": "`printf` بتطبع، و`scanf` بتقرا. الاتنين بيستخدموا تنسيقات لازم تطابق الأنواع، وإلا النتيجة تبقى غلط.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/c/03.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">printf</span> بتطبع، و<span class="ltr">scanf</span> بتقرا. الاتنين بيستخدموا تنسيقات لازم تطابق الأنواع، وإلا النتيجة تبقى غلط.</p>
-        <h3>printf</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">printf</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>printf.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -99,7 +101,8 @@ int main(void) {
     return 0;
 }</code></pre>
         </div>
-        <h3>scanf</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">scanf</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>scanf.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -118,9 +121,11 @@ int main(void) {
 }</code></pre>
         </div>
         <p><span class="ltr">&amp;age</span> بتبعت عنوان المتغير عشان <span class="ltr">scanf</span> تكتب فيه. من غير <span class="ltr">&amp;</span> البرنامج بيكسر أو بيكتب في مكان غلط.</p>
-        <h3>فحص النتيجة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">فحص النتيجة</span></summary><div class="lsecin">
         <p><span class="ltr">scanf</span> بترجع عدد القيم اللي قراتها. لو رجعت أقل من المطلوب، المدخل مش بالشكل المتوقع. الفحص ده ضروري مع أي إدخال من المستخدم.</p>
-        <h3>قراءة نص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قراءة نص</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>name.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -138,7 +143,7 @@ int main(void) {
         <p><span class="ltr">%31s</span> بتحدد أقصى عدد حروف عشان مايتكتبش أكتر من حجم المصفوفة. من غير الحد ده، الإدخال الطويل بيكتب بره المصفوفة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> أي <span class="ltr">scanf</span> مع مستخدم لازم يبقى معاها فحص للنتيجة وحد أقصى للنص. ده الفرق بين برنامج بيتحمل الخطأ وبرنامج بيكسر.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">scanf("%d")</span> بتسيب حرف السطر الجديد في المدخل، وده بيلخبط أي قراءة نص بعدها. خد بالك من ترتيب القراءات.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -330,6 +335,6 @@ int main(void) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

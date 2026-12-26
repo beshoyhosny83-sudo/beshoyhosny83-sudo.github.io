@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 30: مسارات ديناميكية ومعاملات الرابط", "description": "صفحة درس واحدة بتخدم ستين درس. المعامل في الرابط (`/learn/js/12`) هو اللي بيحدد أي درس، والمكوّن بيقراه ويجيب بياناته.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/30.html">
 <meta property="og:type" content="article">
@@ -83,13 +83,16 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>صفحة درس واحدة بتخدم ستين درس. المعامل في الرابط (<span class="ltr">/learn/js/12</span>) هو اللي بيحدد أي درس، والمكوّن بيقراه ويجيب بياناته.</p>
-        <h3>تعريف المسار</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">تعريف المسار</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>App.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;Route path="/learn/:course/:lesson" element={&lt;LessonPage /&gt;} /&gt;</code></pre>
         </div>
-        <h3>قراءة المعاملات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قراءة المعاملات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>LessonPage.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import { useParams } from 'react-router-dom';
@@ -105,7 +108,8 @@ function LessonPage() {
 }</code></pre>
         </div>
         <p>المعاملات بتيجي كنصوص دايمًا، حتى لو شكلها رقم. لو محتاج رقم، حوّله بنفسك وتأكد إنه صالح.</p>
-        <h3>حالة في الرابط</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حالة في الرابط</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Search.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import { useSearchParams } from 'react-router-dom';
@@ -123,7 +127,8 @@ function Search() {
 }</code></pre>
         </div>
         <p>الفلتر أو البحث في الرابط معناه إن المستخدم يقدر يشارك النتيجة، والرجوع للخلف بيرجّعه لنفس الحالة. ده مكسب كبير بمجهود صغير.</p>
-        <h3>معامل غير صالح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">معامل غير صالح</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>LessonPage.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const id = Number(lesson);
@@ -133,7 +138,7 @@ if (!Number.isInteger(id) || id &lt; 1) {
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي كل حالة صفحة مهمة في الرابط: الفلتر، الصفحة، التبويب. الحالة اللي في الرابط بتفضل بعد التحديث والمشاركة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> المعاملات جاية من المستخدم. اتحقق منها قبل أي استخدام: رقم صالح، قيمة من قايمة معروفة، أو معرّف موجود فعلاً.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -325,6 +330,6 @@ if (!Number.isInteger(id) || id &lt; 1) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

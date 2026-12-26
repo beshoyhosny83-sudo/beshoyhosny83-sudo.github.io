@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 28: finally وelse وإدارة الموارد", "description": "`try` ليها أجزاء إضافية: `else` لما ينجح من غير خطأ، و`finally` اللي بيتنفذ دايماً. مهمين في إغلاق الموارد.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/28.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">try</span> ليها أجزاء إضافية: <span class="ltr">else</span> لما ينجح من غير خطأ، و<span class="ltr">finally</span> اللي بيتنفذ دايماً. مهمين في إغلاق الموارد.</p>
-        <h3>الشكل الكامل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الشكل الكامل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>full_try.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>try:
@@ -97,7 +99,8 @@ finally:
     print("انتهى التنفيذ")</code></pre>
         </div>
         <p><span class="ltr">else</span> بيتنفذ بس لو مفيش استثناء، و<span class="ltr">finally</span> بيتنفذ في كل الحالات، حتى لو فيه <span class="ltr">return</span> أو خطأ غير ممسوك.</p>
-        <h3>ليه finally</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه finally</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>resource.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>lock = acquire()
@@ -107,7 +110,8 @@ finally:
     release(lock)</code></pre>
         </div>
         <p>لو الكود في النص رمى خطأ، التنظيف لازم يحصل برضه. <span class="ltr">finally</span> بتضمن ده. وفي الملفات <span class="ltr">with</span> بتعمل نفس الشغلة بشكل أقصر.</p>
-        <h3>with بدل finally</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">with بدل finally</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>with.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>with open("data.txt", encoding="utf-8") as f:
@@ -115,7 +119,8 @@ finally:
 # الملف اتقفل هنا مهما حصل</code></pre>
         </div>
         <p><span class="ltr">with</span> هو النمط المفضل للموارد اللي ليها فتح وقفل. اكتب <span class="ltr">finally</span> بس لما المورد مش بيدعم <span class="ltr">with</span>.</p>
-        <h3>return جوه try</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">return جوه try</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>return_finally.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def run():
@@ -126,7 +131,7 @@ finally:
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو بتفتح ملف أو اتصال أو مؤقت، اسأل: مين اللي بيقفله لو حصل خطأ؟ الإجابة لازم تكون <span class="ltr">with</span> أو <span class="ltr">finally</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">finally</span> اللي بيرمي خطأ بيلغي الخطأ الأصلي ويضيّع السبب الحقيقي. خلي التنظيف بسيط ومايفشلش.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -328,6 +333,6 @@ finally:
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

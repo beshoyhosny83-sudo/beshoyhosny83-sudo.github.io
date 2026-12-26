@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 23: useCallback وReact.memo: منع إعادة العرض", "description": "الدالة اللي بتتعمل في كل عرض ليها مرجع جديد، فالابن المغلف بـ`memo` بيعتبر إن props اتغيرت ويعيد العرض. `useCallback` بتثبت مرجع الدالة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/23.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الدالة اللي بتتعمل في كل عرض ليها مرجع جديد، فالابن المغلف بـ<span class="ltr">memo</span> بيعتبر إن props اتغيرت ويعيد العرض. <span class="ltr">useCallback</span> بتثبت مرجع الدالة.</p>
-        <h3>المشكلة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">المشكلة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Parent.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Parent() {
@@ -101,7 +103,8 @@
   );
 }</code></pre>
         </div>
-        <h3>الحل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Parent.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import { useCallback, useState, memo } from 'react';
@@ -122,7 +125,8 @@ function Parent() {
   );
 }</code></pre>
         </div>
-        <h3>مقارنة مخصصة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مقارنة مخصصة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Row.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const Row = memo(
@@ -133,7 +137,8 @@ function Parent() {
 );</code></pre>
         </div>
         <p>الدالة التانية في <span class="ltr">memo</span> بتحدد إمتى نتجاهل إعادة العرض. استخدمها بس لو المقارنة الافتراضية غلط أو بطيئة.</p>
-        <h3>الاعتماديات في useCallback</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاعتماديات في useCallback</span></summary><div class="lsecin">
         <p>نفس قاعدة <span class="ltr">useEffect</span>: أي قيمة بتستخدمها الدالة جواها لازم تبقى في الاعتماديات، وإلا هتشتغل بقيمة قديمة.</p>
         <div class="codewrap">
           <div class="cb"><span>List.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -144,7 +149,7 @@ function Parent() {
         <p>استخدام الدالة المحدِّثة جوه <span class="ltr">useCallback</span> بيخلي الاعتماديات فاضية، لأن الدالة بتاخد الحالة الأحدث من React نفسها.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> متغلّفش كل مكوّن بـmemo. ابدأ من المكان اللي القياس أثبت إنه بطيء، وبعدها ثبّت الدوال اللي بتتمرر له.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">memo</span> بتقارن الـprops بمقارنة سطحية. لو بتمرر كائن جديد كل عرض، المقارنة بتفشل دايمًا والتغليف بلا فايدة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -336,6 +341,6 @@ function Parent() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

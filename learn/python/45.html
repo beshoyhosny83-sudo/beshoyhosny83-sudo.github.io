@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 45: context managers: with اللي بتكتبه بنفسك", "description": "`with` شغالة مع أي كائن فيه `__enter__` و`__exit__`. تقدر تعمل أدواتك اللي بتفتح وتقفل تلقائياً.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/45.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٣ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">with</span> شغالة مع أي كائن فيه <span class="ltr">__enter__</span> و<span class="ltr">__exit__</span>. تقدر تعمل أدواتك اللي بتفتح وتقفل تلقائياً.</p>
-        <h3>بالفئة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">بالفئة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>timer.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>class Timer:
@@ -103,7 +105,8 @@ with Timer():
     total = sum(range(100000))</code></pre>
         </div>
         <p><span class="ltr">__exit__</span> بتتنفذ دايماً، حتى لو حصل خطأ جوه الكتلة. ترجيع <span class="ltr">False</span> معناها إن الخطأ يفضل ماشي، و<span class="ltr">True</span> معناها إنك مسكته.</p>
-        <h3>بالدالة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">بالدالة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>cm.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>from contextlib import contextmanager
@@ -122,7 +125,8 @@ with open_read("notes.txt") as f:
     print(f.read())</code></pre>
         </div>
         <p><span class="ltr">@contextmanager</span> بتخليك تكتب manager بدالة واحدة: كل اللي قبل <span class="ltr">yield</span> هو الفتح، واللي بعده هو الإغلاق، والكود اللي جوه <span class="ltr">with</span> بيتنفذ وقت الـ<span class="ltr">yield</span>.</p>
-        <h3>إمتى تستخدمه</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى تستخدمه</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">فتح وإغلاق اتصال أو ملف.</span></li>
           <li><span class="lbl">قفل ومفتاح لمورد مشترك.</span></li>
@@ -131,7 +135,7 @@ with open_read("notes.txt") as f:
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم <span class="ltr">contextlib</span> بدل الفئة لو المنطق بسيط. الفئة أفضل لو محتاج تحفظ حالة أكتر أو تدير أخطاء بتفصيل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الكود بعد <span class="ltr">yield</span> لازم يكون في <span class="ltr">finally</span> عشان يتنفذ حتى لو حصل خطأ جوه <span class="ltr">with</span>. من غير كده، المورد بيفضل مفتوح.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -333,6 +337,6 @@ with open_read("notes.txt") as f:
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

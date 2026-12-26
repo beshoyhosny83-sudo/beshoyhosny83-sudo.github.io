@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 9: الدوال والمعاملات: ref وout وparams", "description": "الدالة بتجمع كود ليها اسم ومدخلات ومخرج. C# فيها أشكال معاملات بتفرق في طريقة تمرير القيمة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/09.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الدالة بتجمع كود ليها اسم ومدخلات ومخرج. C# فيها أشكال معاملات بتفرق في طريقة تمرير القيمة.</p>
-        <h3>دالة عادية</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">دالة عادية</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Add.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -103,7 +105,8 @@ class Program
 }</code></pre>
         </div>
         <p>المعاملات العادية بتتمرر بالقيمة: الدالة بتاخد نسخة، وأي تعديل جواها مش بيأثر على المتغير بره.</p>
-        <h3>out وref</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">out وref</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>OutRef.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -146,7 +149,8 @@ class Program
           <li><span class="lbl">الاتنين بيعدّلوا المتغير الأصلي.</span></li>
           <li><span class="lbl"><span class="ltr">TryX</span> بتستخدم <span class="ltr">out</span> عشان ترجع نجاح وقيمة مع بعض.</span></li>
         </ul>
-        <h3>params</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">params</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Params.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -168,7 +172,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">params</span> بتخلي الدالة تقبل عدد متغير من الوسائط من نفس النوع. لازم تكون آخر معامل.</p>
-        <h3>إرجاع أكتر من قيمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إرجاع أكتر من قيمة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Tuples.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -194,7 +199,7 @@ class Program
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قبل ما تستخدم <span class="ltr">out</span> أو <span class="ltr">ref</span>، اسأل: ينفع أرجع tuple أو كائن صغير؟ ده أوضح في معظم الحالات.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">ref</span> و<span class="ltr">out</span> بيخلوا تدفق البيانات أصعب في التتبع. استخدمهم لما تكون فعلاً محتاج تعديل المتغير الأصلي، زي <span class="ltr">TryParse</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -386,6 +391,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

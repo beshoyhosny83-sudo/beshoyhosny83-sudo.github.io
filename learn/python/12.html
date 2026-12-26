@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 12: المجموعات (sets) وإزالة التكرار", "description": "الـset بيخزن قيم فريدة بدون ترتيب. أسرع طريقة لإزالة التكرار ومعرفة العناصر المشتركة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/12.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الـset بيخزن قيم فريدة بدون ترتيب. أسرع طريقة لإزالة التكرار ومعرفة العناصر المشتركة.</p>
-        <h3>الإنشاء</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الإنشاء</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>sets.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>tags = {"html", "css", "js"}
@@ -94,7 +96,8 @@ numbers = {1, 2, 2, 3}
 print(numbers)       # {1, 2, 3}</code></pre>
         </div>
         <p><span class="ltr">{}</span> لوحدها قاموس فاضي مش set. المجموعة الفاضية بتتعمل بـ<span class="ltr">set()</span>.</p>
-        <h3>العمليات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">العمليات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>set_ops.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>a = {1, 2, 3}
@@ -105,7 +108,8 @@ print(a &amp; b)   # تقاطع: {3}
 print(a - b)   # فرق: {1, 2}
 print(a ^ b)   # اللي في واحد بس</code></pre>
         </div>
-        <h3>إزالة التكرار</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إزالة التكرار</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>dedupe.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>emails = ["a@x.com", "b@x.com", "a@x.com"]
@@ -114,7 +118,8 @@ print(len(unique))        # 2
 print(sorted(unique))     # ترتيب محدد</code></pre>
         </div>
         <p><span class="ltr">set</span> بترجع العناصر بترتيب غير مضمون. لو محتاج ترتيب، استخدم <span class="ltr">sorted()</span> بعد التحويل.</p>
-        <h3>الإضافة والحذف</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الإضافة والحذف</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>set_edit.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>seen = set()
@@ -122,11 +127,12 @@ seen.add("html")
 seen.discard("css")   # مش بيرمي خطأ لو مش موجود
 print("html" in seen)  # True</code></pre>
         </div>
-        <h3>إمتى تستخدمها</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى تستخدمها</span></summary><div class="lsecin">
         <p>لما يهمك «هل موجود؟» أو «إيه الفريد؟» مش الترتيب. البحث في set أسرع بكتير من البحث في قايمة كبيرة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو بتدور على عناصر كثيرة في قايمة كبيرة، حوّلها لـset الأول. التحويل مرة واحدة بيوفر وقت في كل بحث.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> عناصر الـset لازم تكون غير قابلة للتعديل. متحطش قايمة أو قاموس جواها.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -328,6 +334,6 @@ print("html" in seen)  # True</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

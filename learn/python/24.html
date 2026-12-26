@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 24: CSV وJSON: صيغ البيانات الشائعة", "description": "CSV للجداول، وJSON للبيانات المتداخلة. Python فيها وحدات جاهزة للاتنين، فمش محتاج تكتب تحليل نصوص بنفسك.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/24.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>CSV للجداول، وJSON للبيانات المتداخلة. Python فيها وحدات جاهزة للاتنين، فمش محتاج تكتب تحليل نصوص بنفسك.</p>
-        <h3>قراءة CSV</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">قراءة CSV</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>read_csv.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import csv
@@ -95,7 +97,8 @@ with open("lessons.csv", encoding="utf-8", newline="") as f:
         print(row["title"], row["minutes"])</code></pre>
         </div>
         <p><span class="ltr">DictReader</span> بتخلي كل صف قاموس بمفاتيح من أسماء الأعمدة. <span class="ltr">newline=""</span> بتمنع مشاكل الأسطر على ويندوز.</p>
-        <h3>كتابة CSV</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">كتابة CSV</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>write_csv.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import csv
@@ -107,7 +110,8 @@ with open("out.csv", "w", encoding="utf-8", newline="") as f:
     writer.writeheader()
     writer.writerows(rows)</code></pre>
         </div>
-        <h3>JSON</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">JSON</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>json_file.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import json
@@ -121,7 +125,8 @@ with open("data.json", encoding="utf-8") as f:
     loaded = json.load(f)</code></pre>
         </div>
         <p><span class="ltr">ensure_ascii=False</span> بيخلي العربي يتكتب زي ما هو بدل رموز <span class="ltr">\u</span>. و<span class="ltr">indent=2</span> بيخلي الملف مقروء للإنسان.</p>
-        <h3>نص JSON</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">نص JSON</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>json_str.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import json
@@ -133,7 +138,7 @@ print(obj["a"])</code></pre>
         <p><span class="ltr">dumps</span> بيحوّل كائن لنص، و<span class="ltr">loads</span> بتحوّل نص لكائن. الفرق عن <span class="ltr">dump</span> و<span class="ltr">load</span> إن دول بيتعاملوا مع ملفات.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> JSON للبيانات المتداخلة والحقول المسمّاة، CSV للجداول اللي هتفتح في Excel. اختار حسب طريقة الاستخدام مش حسب الحجم.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">json.load</span> على ملف تالف بيرمي <span class="ltr">JSONDecodeError</span>. غلّفه لو الملف جاي من مصدر خارجي، وتحقق من الحقول المطلوبة بعد التحميل.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -335,6 +340,6 @@ print(obj["a"])</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

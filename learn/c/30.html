@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 30: make: بناء المشروع بأمر واحد", "description": "لما المشروع يبقى كذا ملف، كتابة أمر gcc طويل كل مرة بتبقى مزعجة. `make` بتشغّل الخطوات الناقصة بس.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/c/30.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لما المشروع يبقى كذا ملف، كتابة أمر gcc طويل كل مرة بتبقى مزعجة. <span class="ltr">make</span> بتشغّل الخطوات الناقصة بس.</p>
-        <h3>Makefile</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">Makefile</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Makefile</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>CC = gcc
@@ -103,16 +105,19 @@ clean:
 	rm -f *.o app</code></pre>
         </div>
         <p>المسافة قبل أوامر التنفيذ لازم تكون Tab مش مسافات. ده أشهر خطأ في الـMakefile.</p>
-        <h3>الاستخدام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستخدام</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">make</span> بيبني الهدف الأول.</span></li>
           <li><span class="lbl"><span class="ltr">make clean</span> بيمسح الملفات الناتجة.</span></li>
           <li><span class="lbl"><span class="ltr">make app</span> بيبني هدف محدد.</span></li>
           <li><span class="lbl"><span class="ltr">make -j4</span> بيبني بالتوازي.</span></li>
         </ul>
-        <h3>إزاي بتعرف إيه اللي محتاج بناء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إزاي بتعرف إيه اللي محتاج بناء</span></summary><div class="lsecin">
         <p><span class="ltr">make</span> بتقارن وقت تعديل الملفات: لو <span class="ltr">.c</span> أحدث من <span class="ltr">.o</span>، بتعيد الترجمة. من غير ده، كل بناء بيعيد ترجمة كل حاجة.</p>
-        <h3>أهداف مساعدة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أهداف مساعدة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Makefile</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>CC = gcc
@@ -132,7 +137,7 @@ clean:
         <p><span class="ltr">.PHONY</span> بتقول لـmake إن الأهداف دي مش ملفات، فتنفذها دايماً. من غيرها، لو فيه ملف اسمه <span class="ltr">clean</span>، الأمر مش هيتنفذ.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابدأ بـMakefile بسيط، وزوده لما المشروع يكبر. حتى ٥ أسطر بيوفروا كتابة أمر طويل كل مرة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش مسافات في أول سطر الأوامر في Makefile. لازم Tab، وإلا make هترمي <span class="ltr">missing separator</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -324,6 +329,6 @@ clean:
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

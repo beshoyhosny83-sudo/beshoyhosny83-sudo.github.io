@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 39: sessionStorage و الكوكيز", "description": "`localStorage` مش الخيار الوحيد. فيه `sessionStorage` للجلسة الحالية، وكوكيز للبيانات اللي السيرفر محتاج يشوفها.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/39.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">localStorage</span> مش الخيار الوحيد. فيه <span class="ltr">sessionStorage</span> للجلسة الحالية، وكوكيز للبيانات اللي السيرفر محتاج يشوفها.</p>
-        <h3>sessionStorage</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">sessionStorage</span></summary><div class="lsecin">
         <p>نفس واجهة <span class="ltr">localStorage</span> بالظبط، لكن البيانات بتتمسح لما التاب يتقفل. مفيدة لبيانات مؤقتة: خطوات فورم، فلتر اختاره المستخدم في الجلسة دي.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -96,7 +98,8 @@ console.log(sessionStorage.getItem(&#x27;draft&#x27;));">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الكوكيز</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الكوكيز</span></summary><div class="lsecin">
         <p>الكوكيز نصوص صغيرة بتتبعت مع كل طلب للسيرفر. <span class="ltr">document.cookie</span> بتقرا وتكتب، لكن شكلها مش مريح. بتستخدم لما السيرفر محتاج يعرف حاجة عن المستخدم قبل ما يرد.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -104,13 +107,15 @@ console.log(sessionStorage.getItem(&#x27;draft&#x27;));">
 console.log(document.cookie);</code></pre>
         </div>
         <p>الخصائص المهمة: <span class="ltr">path=/</span> تبقى متاحة لكل الموقع، <span class="ltr">max-age</span> مدة البقاء بالثواني، و<span class="ltr">SameSite=Lax</span> حماية من طلبات المواقع التانية. الكوكيز الحساسة (جلسة الدخول) لازم تكون <span class="ltr">HttpOnly</span> و<span class="ltr">Secure</span> — ودي بتتحدد من السيرفر مش من JavaScript.</p>
-        <h3>المقارنة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المقارنة</span></summary><div class="lsecin">
         <p><span class="ltr">localStorage</span>: بيانات دائمة على الجهاز، حجم أكبر، متاحة لكود الصفحة. <span class="ltr">sessionStorage</span>: نفس الفكرة بس للجلسة. الكوكيز: حجم صغير، بتتبعت مع كل طلب، وممكن تكون محمية من JavaScript.</p>
-        <h3>إمتى تستخدم إيه</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى تستخدم إيه</span></summary><div class="lsecin">
         <p>وضع ليلي، تقدّم على الجهاز، إعدادات → <span class="ltr">localStorage</span>. مسودة فورم جاري → <span class="ltr">sessionStorage</span>. جلسة دخول يقراها السيرفر → كوكي (أو توكن في نظام مصادقة). أسرار → ولا واحدة من دول.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قبل ما تخزن، اسأل: هل البيانات دي محتاجها بعد ما التاب يتقفل؟ لو لأ، <span class="ltr">sessionStorage</span> أنضف وبتنضف لوحدها.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> قراءة الكوكيز من JavaScript ممكن تتعطل لو الكوكي <span class="ltr">HttpOnly</span>. ودي ميزة أمنية، مش عيب — متحاولش تلتف حولها.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -322,6 +327,6 @@ console.log(document.cookie);</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 9: الدوال: كود بتسميه وتستدعيه", "description": "الدالة بلوك كود ليه اسم، بتكتبه مرة وتستخدمه كتير. كل حاجة في JavaScript تقريبًا مبنية على الدوال.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/09.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الدالة بلوك كود ليه اسم، بتكتبه مرة وتستخدمه كتير. كل حاجة في JavaScript تقريبًا مبنية على الدوال.</p>
-        <h3>التعريف والاستدعاء</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التعريف والاستدعاء</span></summary><div class="lsecin">
         <p>بتعرّف بـ<span class="ltr">function</span> وبعدها اسم، وبعدها أقواس، وبعدها جسم بين <span class="ltr">{}</span>. والاستدعاء بكتابة الاسم مع أقواس. من غير الأقواس، بتبقى إشارة للدالة نفسها مش تنفيذ.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -104,16 +106,19 @@ greet();   // أهلاً">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>دوال بسطر واحد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">دوال بسطر واحد</span></summary><div class="lsecin">
         <p>فيه شكل مختصر (arrow function): <span class="ltr">const greet = () =&gt; { ... }</span>. نفس المعنى، وبيفيد لما تمرر دالة كمعامل.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const greet = () =&gt; console.log('أهلاً');
 greet();</code></pre>
         </div>
-        <h3>ليه الدوال مهمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه الدوال مهمة</span></summary><div class="lsecin">
         <p>بتمنع التكرار، وبتخلي الكود مقروء (الاسم بيقول إيه اللي بيحصل)، وبتخلي التعديل في مكان واحد. لو لقيت نفس الكود بيتكرر مرتين، حوّله دالة.</p>
-        <h3>الدالة بترجع قيمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الدالة بترجع قيمة</span></summary><div class="lsecin">
         <p>الدالة اللي مالهاش <span class="ltr">return</span> بترجع <span class="ltr">undefined</span>. و<span class="ltr">return</span> بتوقف الدالة وبترجع القيمة. أي كود بعد <span class="ltr">return</span> في نفس المسار مش هيتنفّذ.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -123,7 +128,8 @@ greet();</code></pre>
 const total = sum(2, 3);
 console.log(total);   // 5</code></pre>
         </div>
-        <h3>الدوال بتقبل دوال</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الدوال بتقبل دوال</span></summary><div class="lsecin">
         <p>في JavaScript الدوال قيم زي الأرقام: تقدر تخزنها في متغير، وتمررها كمعامل، وترجعها من دالة. الخاصية دي هي أساس <span class="ltr">map</span> و<span class="ltr">filter</span> والأحداث.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -132,7 +138,7 @@ run(() =&gt; console.log('اتنفذت من جوه دالة'));</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اسم الدالة يبدأ بفعل: <span class="ltr">getTotal</span>, <span class="ltr">showError</span>, <span class="ltr">validateEmail</span>. الاسم الواضح بيغني عن التعليق.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> دالة بتعمل أكتر من حاجة بتبقى صعبة الاختبار. دالة واحدة، مهمة واحدة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -344,6 +350,6 @@ run(() =&gt; console.log('اتنفذت من جوه دالة'));</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

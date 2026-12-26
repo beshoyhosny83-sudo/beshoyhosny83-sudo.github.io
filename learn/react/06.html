@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 6: children: مكوّن بياخد محتوى جواه", "description": "لما بتكتب `<Card>نص</Card>`، النص ده بيوصل للمكوّن في خصيصة اسمها `children`. دي طريقة بناء مكوّنات مرنة بتتحط حوالين أي محتوى.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/06.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لما بتكتب <span class="ltr">&lt;Card&gt;نص&lt;/Card&gt;</span>، النص ده بيوصل للمكوّن في خصيصة اسمها <span class="ltr">children</span>. دي طريقة بناء مكوّنات مرنة بتتحط حوالين أي محتوى.</p>
-        <h3>الاستخدام</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الاستخدام</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>App.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function App() {
@@ -95,7 +97,8 @@
   );
 }</code></pre>
         </div>
-        <h3>المكوّن</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المكوّن</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Card.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Card({ title, children }) {
@@ -108,7 +111,8 @@
 }</code></pre>
         </div>
         <p><span class="ltr">children</span> ممكن تكون نص، أو عنصر، أو أكتر من عنصر، أو حتى مكوّن كامل. المكوّن ما بيعرفش إيه جواه، وهو ده اللي بيخليه قابل لإعادة الاستخدام.</p>
-        <h3>أكتر من عنصر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أكتر من عنصر</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Layout.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Layout({ children }) {
@@ -124,7 +128,8 @@ function Page() {
   );
 }</code></pre>
         </div>
-        <h3>children كدالة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">children كدالة</span></summary><div class="lsecin">
         <p>لو محتاج المكوّن يبعت بيانات للمحتوى اللي جواه، خلي <span class="ltr">children</span> دالة بتاخد البيانات وبترجع JSX. النمط ده اسمه render prop.</p>
         <div class="codewrap">
           <div class="cb"><span>Toggle.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -140,7 +145,7 @@ function Page() {
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابدأ بـ<span class="ltr">children</span> قبل ما تفكر في خصائص كتير. أغلب المكوّنات العامة (Card، Modal، Layout) بتشتغل بـ<span class="ltr">children</span> وبس.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">children</span> مش مصفوفة دايماً. لو محتاج تعدل عليهم، استخدم <span class="ltr">Children.toArray(children)</span> من React.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -332,6 +337,6 @@ function Page() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

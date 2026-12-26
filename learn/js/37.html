@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 37: تفويض الأحداث: مستمع واحد لقايمة كاملة", "description": "لو عندك قايمة بعشرين عنصر وعايز ترد على كليك أي واحد، مش محتاج عشرين مستمع. حط مستمع واحد على الأب واستفد من إن الحدث بيطلع لفوق.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/37.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لو عندك قايمة بعشرين عنصر وعايز ترد على كليك أي واحد، مش محتاج عشرين مستمع. حط مستمع واحد على الأب واستفد من إن الحدث بيطلع لفوق.</p>
-        <h3>الفكرة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الفكرة</span></summary><div class="lsecin">
         <p>الأحداث في المتصفح بتطلع من العنصر اللي اتحصل عليه الحدث لفوق (bubbling) لحد <span class="ltr">document</span>. يعني لو حطيت المستمع على الأب، هتستقبل أحداث كل الأبناء.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -111,9 +113,11 @@ list.addEventListener('click', (e) =&gt; {
   li.remove();
 });</code></pre>
         </div>
-        <h3>ليه أحسن</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه أحسن</span></summary><div class="lsecin">
         <p>١) مستمع واحد بدل عشرين، فالأداء أحسن. ٢) العناصر اللي بتتضاف بعدين بتشتغل من غير ما تضيف لها مستمع. ٣) لما تشيل عنصر، مش محتاج تشيل مستمعه.</p>
-        <h3>closest هو المفتاح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">closest هو المفتاح</span></summary><div class="lsecin">
         <p><span class="ltr">e.target</span> ممكن يكون عنصر جوه الزرار (زي أيقونة). <span class="ltr">closest</span> بيطلع لفوق لأقرب أب مطابق، فبتعرف إن الكليك كان جوه الزرار فعلًا. من غيره، الكليك على الأيقونة مش هيشتغل.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -123,7 +127,8 @@ list.addEventListener('click', (e) =&gt; {
   console.log('هتفتح', link.getAttribute('href'));
 });</code></pre>
         </div>
-        <h3>إيقاف الانتشار</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إيقاف الانتشار</span></summary><div class="lsecin">
         <p><span class="ltr">e.stopPropagation()</span> بتمنع الحدث إنه يطلع لفوق. استخدمها بحساب: بتمنع مستمعات الأب من الشغل، وممكن تكسر سلوك متوقع. في تفويض الأحداث غالبًا مش محتاجها.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -131,11 +136,12 @@ list.addEventListener('click', (e) =&gt; {
   e.stopPropagation();   // الكليك ميروحش للأب
 });</code></pre>
         </div>
-        <h3>الاستخدامات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستخدامات</span></summary><div class="lsecin">
         <p>قوايم ديناميكية، جداول، قوايم منسدلة، كروت فيها أزرار — أي حاجة بتتكرر أو بتتغير. القاعدة: عناصر كتير بنفس السلوك = مستمع واحد على الأب.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم <span class="ltr">data-*</span> لتخزين معرّف العنصر، واقرا <span class="ltr">closest('[data-id]').dataset.id</span> جوه المستمع. كده الكود بيعرف بيشتغل على مين.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">e.target</span> ممكن يكون عنصر جوه اللي بتقصده. دايمًا استخدم <span class="ltr">closest</span> قبل ما تفترض إن الهدف هو العنصر نفسه.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -350,6 +356,6 @@ list.addEventListener('click', (e) =&gt; {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

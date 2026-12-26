@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 13: اختيار الهيكل الصح: قايمة ولا قاموس ولا مجموعة", "description": "اختيار الهيكل بيحدد شكل الكود بعد كده. القرار بسيط لو سألت سؤالين: محتاج ترتيب؟ ومحتاج أدور بمفتاح؟", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/13.html">
 <meta property="og:type" content="article">
@@ -83,15 +83,18 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>اختيار الهيكل بيحدد شكل الكود بعد كده. القرار بسيط لو سألت سؤالين: محتاج ترتيب؟ ومحتاج أدور بمفتاح؟</p>
-        <h3>المقارنة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">المقارنة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">قايمة <span class="ltr">[]</span>: مرتبة، بتتعدل، بتقبل تكرار.</span></li>
           <li><span class="lbl">tuple <span class="ltr">()</span>: مرتبة، ثابتة.</span></li>
           <li><span class="lbl">قاموس <span class="ltr">{}</span>: مفاتيح وقيم، بحث سريع بالمفتاح.</span></li>
           <li><span class="lbl">مجموعة <span class="ltr">set()</span>: فريدة، بدون ترتيب، بحث سريع.</span></li>
         </ul>
-        <h3>أمثلة من الواقع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أمثلة من الواقع</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>choose.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>lessons = ["HTML", "CSS"]                       # ترتيب مهم
@@ -99,7 +102,8 @@ point = (3, 5)                                  # قيم ثابتة
 lesson = {"title": "الدوال", "minutes": 14}      # حقول مسماة
 tags = {"html", "css"}                          # فريد بدون ترتيب</code></pre>
         </div>
-        <h3>قايمة قواميس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قايمة قواميس</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>records.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>lessons = [
@@ -110,7 +114,8 @@ for item in lessons:
     print(item["title"])</code></pre>
         </div>
         <p>ده الشكل الأشهر للبيانات الجاية من API أو ملف: قايمة من سجلات، كل سجل قاموس. الترتيب من القايمة، والحقول من القاموس.</p>
-        <h3>فهرس سريع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">فهرس سريع</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>index.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>by_id = {item["id"]: item for item in lessons}
@@ -119,7 +124,7 @@ print(by_id[2]["title"])   # الشروط</code></pre>
         <p>لو بتدور على عنصر بمعرّف في قايمة كبيرة مرات كتير، اعمل قاموس فهرس مرة واحدة. البحث بيبقى فوري بدل مرور كامل.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابدأ بأبسط هيكل: قايمة. لو لقيت نفسك بتعمل <span class="ltr">for</span> للبحث عن عنصر، حوّلها لقاموس بمفتاح البحث.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> خلط الأنواع في قايمة واحدة (نصوص وأرقام وقوايم) بيمنع أي معالجة عامة. لو محتاج أنواع مختلفة، قاموس بحقول مسمّاة أوضح.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -321,6 +326,6 @@ print(by_id[2]["title"])   # الشروط</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

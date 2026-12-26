@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 46: ARIA: لما HTML لوحدها مش كفاية", "description": "ARIA اختصار Accessible Rich Internet Applications، وهي خصائص بتضيف معنى للعناصر اللي HTML مفيهاش وسم ليها. زي صندوق بيفتح ويقفل، أو شريط تقدم، أو تنبيه. القاعدة", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/45.html">
 <meta property="og:type" content="article">
@@ -83,10 +83,13 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>ARIA اختصار Accessible Rich Internet Applications، وهي خصائص بتضيف معنى للعناصر اللي HTML مفيهاش وسم ليها. زي صندوق بيفتح ويقفل، أو شريط تقدم، أو تنبيه. القاعدة الأولى فيها: متستخدمهاش لو فيه وسم HTML بيعمل الشغل.</p>
-        <h3>القاعدة الذهبية</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">القاعدة الذهبية</span></summary><div class="lsecin">
         <p>«HTML الأول» — لو محتاج زرار، استخدم <span class="ltr">button</span>. لو محتاج عنوان، استخدم <span class="ltr">h2</span>. الوسوم الأصلية بتيجي ومعاها دعم كامل من المتصفح وقارئ الشاشة: التركيز بالكيبورد، الضغط بالمسافة، والتنقل. لما تحاول تقلدها بـ<span class="ltr">div</span> وARIA، بتكتب اللي المتصفح كان بيعمله مجانًا.</p>
-        <h3>role: إيه ده</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">role: إيه ده</span></summary><div class="lsecin">
         <p><span class="ltr">role</span> بتقول للقارئ نوع العنصر. مثلاً <span class="ltr">role="navigation"</span> على حاوية. أكتر استخدام مفيد: <span class="ltr">role="alert"</span> لرسالة خطأ لازم تتقرا فورًا، و<span class="ltr">role="status"</span> لرسالة تأكيد.</p>
         <div class="codewrap">
           <div class="cb"><span>form.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -96,7 +99,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>aria-label و aria-labelledby</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">aria-label و aria-labelledby</span></summary><div class="lsecin">
         <p>لما العنصر ملهوش نص ظاهر مفهوم — زي زرار فيه أيقونة بس — بتحط <span class="ltr">aria-label</span> بوصف قصير. ولو الوصف موجود في عنصر تاني، تستخدم <span class="ltr">aria-labelledby</span> وتحط <span class="ltr">id</span> بتاعه.</p>
         <div class="codewrap">
           <div class="cb"><span>ui.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -105,7 +109,8 @@
 &lt;h2 id="cartTitle"&gt;عربة الشراء&lt;/h2&gt;
 &lt;section aria-labelledby="cartTitle"&gt;...&lt;/section&gt;</code></pre>
         </div>
-        <h3>aria-expanded و aria-hidden</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">aria-expanded و aria-hidden</span></summary><div class="lsecin">
         <p><span class="ltr">aria-expanded</span> بتقول إن حاجة مفتوحة أو مقفولة، وبتتغير بالجافاسكريبت لما الحالة تتغير. و<span class="ltr">aria-hidden="true"</span> بتخفي عنصر من قارئ الشاشة — بتستخدمها للأيقونات الزخرفية اللي ملهاش معنى.</p>
         <div class="codewrap">
           <div class="cb"><span>nav.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -113,11 +118,12 @@
 &lt;ul id="menuList" hidden&gt;...&lt;/ul&gt;
 &lt;span aria-hidden="true"&gt;◆&lt;/span&gt;</code></pre>
         </div>
-        <h3>الوصولية مش تزيين</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الوصولية مش تزيين</span></summary><div class="lsecin">
         <p>ARIA غلط أسوأ من عدمها: عنصر بـ<span class="ltr">role="button"</span> من غير معالجة الكيبورد بيبقى زرار وهمي مش بيتضغط بالمسافة. القاعدة: استخدم الوسم الصح، وضيف ARIA بس لما تحتاج توضيح مش موجود في الوسم.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اختبر صفحتك بقارئ شاشة واحد على الأقل مرة في المشروع. على ويندوز Narrator مدمج ومجاني، وعلى الموبايل VoiceOver وTalkBack موجودين.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متحطش aria-label على عنصر عنده نص ظاهر بنفس المعنى، لأن القارئ بيقول الاتنين وبتبقى جملة مكررة مربكة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -316,6 +322,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

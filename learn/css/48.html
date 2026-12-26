@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 48: متغيرات CSS: لون واحد لكل الموقع", "description": "لو غيّرت اللون الذهبي في موقع كامل، هتدور عليه في كل ملف؟ متغيرات CSS بتحل ده: بتعرّف القيمة مرة، وتستخدمها في كل حاجة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/48.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لو غيّرت اللون الذهبي في موقع كامل، هتدور عليه في كل ملف؟ متغيرات CSS بتحل ده: بتعرّف القيمة مرة، وتستخدمها في كل حاجة.</p>
-        <h3>التعريف والاستخدام</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التعريف والاستخدام</span></summary><div class="lsecin">
         <p>المتغير بيتكتب باسم بيبدأ بـ<span class="ltr">--</span>، وبيتقرأ بـ<span class="ltr">var()</span>. أفضل مكان للتعريف هو <span class="ltr">:root</span> عشان يبقى متاح لكل الصفحة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -116,9 +118,11 @@
   border-radius: var(--radius);
 }</code></pre>
         </div>
-        <h3>القيمة الاحتياطية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">القيمة الاحتياطية</span></summary><div class="lsecin">
         <p><span class="ltr">var(--gold, #D4AF37)</span> معناها: لو المتغير مش معرّف، استخدم اللون ده. مفيدة لو بتستخدم متغيرات مش متأكد إنها موجودة في كل الصفحات.</p>
-        <h3>المتغيرات والوضع الليلي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المتغيرات والوضع الليلي</span></summary><div class="lsecin">
         <p>أقوى استخدام: تعيد تعريف المتغيرات في سياق تاني، فكل العناصر تتغير من غير ما تلمسها. الوضع الليلي بيبقى خمس سطور.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -128,13 +132,15 @@
   --card: #FFFFFF;
 }</code></pre>
         </div>
-        <h3>الوراثة والنطاق</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الوراثة والنطاق</span></summary><div class="lsecin">
         <p>المتغيرات بتتورث زي أي خاصية. لو عرّفت متغير على <span class="ltr">.card</span>، أبنائه بيشوفوه، وبره الكارت مش موجود. ده بيسمح بتخصيص محلي: كارت واحد بزاوية مختلفة بـ<span class="ltr">--radius: 24px</span> جواه.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.card.special { --radius: 24px; }</code></pre>
         </div>
-        <h3>المتغيرات في JavaScript</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المتغيرات في JavaScript</span></summary><div class="lsecin">
         <p>تقدر تقرا وتكتب المتغيرات من JS، وده بيفيد في الثيم والحركة:</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -142,7 +148,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> عرّف كل الألوان والمسافات الأساسية في <span class="ltr">:root</span>. لو لاحظت نفس الرقم بيتكرر في الملف أكتر من مرتين، يبقى مكانه متغير.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> المتغيرات مش بتشتغل جوه <span class="ltr">@media</span> كتعريف للقيمة اللي بتتغير تلقائيًا؛ لازم تعيد تعريفها في السياق (<span class="ltr">html[data-theme]</span> أو media query) وتستخدمها في العناصر.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -344,6 +350,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

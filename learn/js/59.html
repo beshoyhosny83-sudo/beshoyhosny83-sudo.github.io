@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 59: أدوات الجودة: فحص وتنسيق قبل النشر", "description": "الأدوات بتشتغل على الكود قبل ما المستخدم يشوفه: واحدة بتلاقي الأخطاء المحتملة، وواحدة بتوحّد الشكل، وواحدة بتشغل الفحوصات كلها بأمر واحد.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/59.html">
 <meta property="og:type" content="article">
@@ -83,12 +83,16 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الأدوات بتشتغل على الكود قبل ما المستخدم يشوفه: واحدة بتلاقي الأخطاء المحتملة، وواحدة بتوحّد الشكل، وواحدة بتشغل الفحوصات كلها بأمر واحد.</p>
-        <h3>فحص الأخطاء</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">فحص الأخطاء</span></summary><div class="lsecin">
         <p>ESLint بيقرأ الكود وبيبلّغ عن مشاكل زي المتغير اللي مش مستخدم، والمقارنة بـ<span class="ltr">==</span> بدل <span class="ltr">===</span>، ونسيان <span class="ltr">await</span>. الإعداد بيتحط في ملف إعدادات، والتشغيل بأمر <span class="ltr">npm run lint</span>.</p>
-        <h3>تنسيق موحّد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تنسيق موحّد</span></summary><div class="lsecin">
         <p>Prettier بيظبط المسافات والاقتباسات وطول السطر تلقائياً، فمافيش خلافات شكل في التعديلات. التشغيل: <span class="ltr">npx prettier --write .</span>.</p>
-        <h3>فحص يدوي بيشتغل في أي مكان</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">فحص يدوي بيشتغل في أي مكان</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>quality.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function checkCode(text) {
@@ -110,9 +114,11 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>دالة زي دي مفيدة في الاختبارات: بتاخد نص الكود وبترجع ملاحظات. أي قاعدة فريق تقدر تحولها لفحص آلي بسيط.</p>
-        <h3>أوامر المشروع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أوامر المشروع</span></summary><div class="lsecin">
         <p>في <span class="ltr">package.json</span> بنحط اختصارات: <span class="ltr">npm run lint</span> للفحص، <span class="ltr">npm test</span> للاختبارات، <span class="ltr">npm run build</span> للبناء. الشخص الجديد في الفريق بيشتغل بأمر واحد مش بعشرة.</p>
-        <h3>ترتيب التشغيل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ترتيب التشغيل</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">التنسيق أولاً: Prettier بيظبط الشكل.</span></li>
           <li><span class="lbl">بعدها الفحص: ESLint بيلاقي المشاكل.</span></li>
@@ -121,7 +127,7 @@
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي الفحوصات تشتغل تلقائياً قبل كل رفع للكود. الفحص اللي بيتنسى مش فحص.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الأدوات بتلاقي أخطاء شائعة، مش أخطاء منطق. اختبار بسيط لحالة حقيقية بيكشف أكتر من أي أداة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -333,6 +339,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 44: تصميم من الموبايل للأكبر (mobile-first)", "description": "في الطريقة دي بتبدأ تصميمك على أضيق شاشة، وبعدين تزوّد تفاصيل كل ما الشاشة تكبر. السبب مش ذوق: أغلب الزوار على الموبايل، والتصميم من الصغير بيجبرك تحدد المهم ال", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/44.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>في الطريقة دي بتبدأ تصميمك على أضيق شاشة، وبعدين تزوّد تفاصيل كل ما الشاشة تكبر. السبب مش ذوق: أغلب الزوار على الموبايل، والتصميم من الصغير بيجبرك تحدد المهم الأول.</p>
-        <h3>الترتيب</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الترتيب</span></summary><div class="lsecin">
         <p>١) HTML بترتيب منطقي. ٢) تنسيق أساسي بعمود واحد. ٣) <span class="ltr">@media (min-width: 700px)</span> تضيف عمودين. ٤) <span class="ltr">@media (min-width: 1024px)</span> تضيف القايمة الجانبية. كل خطوة بتضيف، مش بتلغي.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -112,26 +114,30 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الحجم المناسب للمس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحجم المناسب للمس</span></summary><div class="lsecin">
         <p>الأزرار واللينكات على الموبايل لازم تبقى كبيرة كفاية للمس: ٤٤×٤٤ بكسل على الأقل، ومسافة ٨ بكسل بينهم. الأزرار الصغيرة بتخلي المستخدم يغلط ويغضب.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.btn { min-height: 44px; padding: 10px 18px; }
 .nav a { padding: 12px; }</code></pre>
         </div>
-        <h3>حجم خط النص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حجم خط النص</span></summary><div class="lsecin">
         <p>أقل من ١٦ بكسل في الفورمات بيخلي iOS يعمل zoom تلقائي لما المستخدم يدوس على الحقل. خلي <span class="ltr">font-size</span> للحقول ١٦ بكسل أو أكبر.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>input, textarea, select { font-size: 16px; }</code></pre>
         </div>
-        <h3>أخطاء شائعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أخطاء شائعة</span></summary><div class="lsecin">
         <p>قايمة منسدلة على hover بس: الموبايل مفيش فيه hover، فمحتاج كليك. نص صغير جدًا. صورة عريضة. جدول مش متجاوب. زرار ثابت بيغطي المحتوى. اختبر كل ده بعرض ٣٦٠ بكسل قبل ما تنشر.</p>
-        <h3>اختبار حقيقي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">اختبار حقيقي</span></summary><div class="lsecin">
         <p>افتح أدوات المطوّر، اختار عرض ٣٦٠، ومرّ على الصفحة من فوق لتحت. شوف: فيه سكرول أفقي؟ الأزرار سهلة؟ النص مقروء؟ الصور كاملة؟ لو أي حاجة لأ، صلّحها وهي أصغر.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> صوّر الشاشة على ٣٦٠ و٣٩٠ قبل ما تقول «خلصت». الصورة بتوريك حاجات الكود مايقولهاش.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش <span class="ltr">hover</span> كطريقة وحيدة لفتح حاجة مهمة. على الموبايل مفيش hover، والمستخدم مش هيعرف إن فيه قايمة أصلًا.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -333,6 +339,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

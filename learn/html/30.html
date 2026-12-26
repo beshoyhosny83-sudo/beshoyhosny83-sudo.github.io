@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 41: الجداول الصح: thead و tbody و caption", "description": "الجدول اللي عملناه في الدرس اللي فات شغال، لكنه مش مكتمل. الجدول المحترم بيفصل الرأس عن الجسم، وليه عنوان، وبينفصل جزء للتجميع أو المجموع لو محتاج.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/30.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الجدول اللي عملناه في الدرس اللي فات شغال، لكنه مش مكتمل. الجدول المحترم بيفصل الرأس عن الجسم، وليه عنوان، وبينفصل جزء للتجميع أو المجموع لو محتاج.</p>
-        <h3>thead و tbody و tfoot</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">thead و tbody و tfoot</span></summary><div class="lsecin">
         <p><span class="ltr">thead</span> فيه صفوف العناوين، <span class="ltr">tbody</span> فيه البيانات، <span class="ltr">tfoot</span> فيه صف المجموع أو الملاحظات. الفصل ده بيسمح للمتصفح إنه يثبّت الرأس في الجداول الطويلة، وبيسمح للطباعة إنها تكرر العنوان في كل صفحة.</p>
         <div class="codewrap">
           <div class="cb"><span>grades.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -116,7 +118,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>caption: عنوان الجدول</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">caption: عنوان الجدول</span></summary><div class="lsecin">
         <p><span class="ltr">caption</span> أول عنصر جوه <span class="ltr">table</span>، وبيمثّل عنوان الجدول. ظاهر افتراضيًا فوق الجدول. الفايدة إنه بيربط الجدول بموضوعه، وقارئ الشاشة بيقراه قبل البيانات، فالمستخدم يعرف هو بيقرا إيه.</p>
         <div class="codewrap">
           <div class="cb"><span>grades.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -125,7 +128,8 @@
   &lt;thead&gt;...&lt;/thead&gt;
 &lt;/table&gt;</code></pre>
         </div>
-        <h3>colspan و rowspan في الرأس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">colspan و rowspan في الرأس</span></summary><div class="lsecin">
         <p>ينفع تدمج خلايا الرأس زي ما دمجت خلايا البيانات: خلية بتاخد عمودين بـ<span class="ltr">colspan="2"</span>. مفيدة لما عندك تصنيف فوق تصنيف، زي «الترم الأول» فوق مواد الترم.</p>
         <div class="codewrap">
           <div class="cb"><span>grades.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -134,11 +138,12 @@
   &lt;tr&gt;&lt;th scope="col"&gt;المادة&lt;/th&gt;&lt;th scope="col"&gt;الدرجة&lt;/th&gt;&lt;/tr&gt;
 &lt;/thead&gt;</code></pre>
         </div>
-        <h3>الجداول مش للتصميم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الجداول مش للتصميم</span></summary><div class="lsecin">
         <p>قبل ما يظهر Flexbox، الناس كانت بتبني تخطيط الصفحة بالجداول. ده انتهى: الجدول للبيانات اللي ليها صفوف وأعمدة بس. لو بتستخدم جدول لترتيب عناصر، استخدم CSS.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو الجدول هيبقى طويل على الموبايل، حطه في حاوية بـ<span class="ltr">overflow-x: auto</span> بدل ما الصفحة كلها تعمل سكرول أفقي.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> من غير <span class="ltr">scope</span> على خلايا الرأس، قارئ الشاشة مش عارف الخلية دي عنوان لعمود ولا لصف. وده بيلخبط قراءة الجدول بالكامل.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -337,6 +342,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

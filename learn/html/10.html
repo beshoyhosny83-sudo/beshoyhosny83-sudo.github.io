@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 33: الرموز (entities): إزاي تكتب حروف خاصة", "description": "فيه حروف وأشكال مينفعش تكتبها مباشرة في HTML: زي `<` و`>` و`&` لأنهم جزء من صيغة الوسوم. وفيه أشكال مش على الكيبورد زي © و→ و«». الحل: الرموز أو entities.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/10.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>فيه حروف وأشكال مينفعش تكتبها مباشرة في HTML: زي <span class="ltr">&lt;</span> و<span class="ltr">&gt;</span> و<span class="ltr">&amp;</span> لأنهم جزء من صيغة الوسوم. وفيه أشكال مش على الكيبورد زي © و→ و«». الحل: الرموز أو entities.</p>
-        <h3>الشكل العام</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الشكل العام</span></summary><div class="lsecin">
         <p>الرمز بيبدأ بـ<span class="ltr">&amp;</span> وينتهي بـ<span class="ltr">;</span>، وبينهم اسم الرمز أو رقمه. <span class="ltr">&amp;amp;</span> للـ<span class="ltr">&amp;</span>، <span class="ltr">&amp;lt;</span> للـ<span class="ltr">&lt;</span>، <span class="ltr">&amp;gt;</span> للـ<span class="ltr">&gt;</span>، <span class="ltr">&amp;quot;</span> للعلامة التنصيص، <span class="ltr">&amp;copy;</span> لعلامة الحقوق.</p>
         <div class="codewrap">
           <div class="cb"><span>footer.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -98,7 +100,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الرموز المهمة في العربي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الرموز المهمة في العربي</span></summary><div class="lsecin">
         <p>علامات الترقيم العربية ليها رموز كمان: <span class="ltr">&amp;laquo;</span> و<span class="ltr">&amp;raquo;</span> للأقواس المزدوجة «»، و<span class="ltr">&amp;nbsp;</span> لمسافة غير قابلة للكسر، و<span class="ltr">&amp;mdash;</span> لشرطة طويلة، و<span class="ltr">&amp;hellip;</span> للنقاط التلاتة.</p>
         <div class="codewrap">
           <div class="cb"><span>article.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -106,17 +109,19 @@
 &lt;p&gt;السعر ١٥٠&amp;nbsp;ج.م&lt;/p&gt;</code></pre>
         </div>
         <p><span class="ltr">&amp;nbsp;</span> مفيدة في حالة واحدة مهمة: منع الكسر بين رقم ووحدة، زي <span class="ltr">١٥٠ ج.م</span>، عشان مايحصلش إن الرقم يقع في آخر سطر والوحدة في أول السطر اللي بعده.</p>
-        <h3>الأرقام كرموز</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأرقام كرموز</span></summary><div class="lsecin">
         <p>كل رمز ليه رقم: <span class="ltr">&amp;#169;</span> هو ©، و<span class="ltr">&amp;#8594;</span> هو →. الفايدة إنك مش محتاج تحفظ الأسماء، وتقدر تلاقي أي رمز برقمه من جدول الرموز.</p>
         <div class="codewrap">
           <div class="cb"><span>nav.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;p&gt;&amp;#8592; السابق &amp;nbsp; | &amp;nbsp; التالي &amp;#8594;&lt;/p&gt;</code></pre>
         </div>
-        <h3>الرموز والأمان</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الرموز والأمان</span></summary><div class="lsecin">
         <p>لما بتعرض نص جاي من المستخدم (تعليق مثلاً)، لازم تحوّل <span class="ltr">&lt;</span> و<span class="ltr">&gt;</span> و<span class="ltr">&amp;</span> لرموزهم. لو ما عملتش كده، المستخدم يقدر يحقن كود في صفحتك. أغلب اللغات فيها دالة جاهزة للتحويل، زي escape.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو محتاج رمز ومش عارف اسمه، ابحث عن «HTML entity» + شكل الرمز، أو اكتبه بالعربي/الإنجليزي عادي لو مش هيسبب لبس.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> نسيان الفاصلة المنقوطة آخر الرمز بيخلي المتصفح يعرضه كنص عادي: <span class="ltr">&amp;copy</span> بدل <span class="ltr">&amp;copy;</span>. ودقتها سهلة النسيان.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -315,6 +320,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

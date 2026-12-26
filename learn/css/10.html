@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 10: الخطوط: font-family وسلاسل احتياطية", "description": "الخط هو أول حاجة بتحس بيها في أي صفحة. واختيار الخط مش ذوق بس: فيه اعتبارات عملية زي دعم العربي، وسرعة التحميل، وإن الخط يبقى متاح على جهاز الزائر.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/10.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٣ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الخط هو أول حاجة بتحس بيها في أي صفحة. واختيار الخط مش ذوق بس: فيه اعتبارات عملية زي دعم العربي، وسرعة التحميل، وإن الخط يبقى متاح على جهاز الزائر.</p>
-        <h3>font-family</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">font-family</span></summary><div class="lsecin">
         <p>بتحدد قايمة خطوط، والمتصفح بيجرّبها بالترتيب لحد ما يلاقي خط متاح على الجهاز. آخر عنصر لازم يكون نوع عام: <span class="ltr">sans-serif</span> أو <span class="ltr">serif</span> أو <span class="ltr">monospace</span>، وده بيضمن إن فيه خط بديل دايماً.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -99,7 +101,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>أسماء الخطوط اللي فيها مسافات بتتحط بين علامات تنصيص. والخطوط العامة بتتكتب من غيرها. لو نسيت النوع العام، ممكن الصفحة تطلع بخط غريب على جهاز تاني.</p>
-        <h3>خطوط الويب (Web fonts)</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">خطوط الويب (Web fonts)</span></summary><div class="lsecin">
         <p>لو عايز خط مش موجود على أجهزة الناس، بتحمّله مع الموقع بـ<span class="ltr">@font-face</span>. الخط بيتحمّل مرة واحدة وبيتخزن في الكاش. خد بالك من الحجم: خط عربي كامل ممكن يوصل ١٠٠–٣٠٠ كيلوبايت.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -111,11 +114,12 @@
 }</code></pre>
         </div>
         <p><span class="ltr">font-display: swap</span> بتخلي النص يظهر بخط بديل فورًا، ولما الخط يتحمّل بيتغيّر. من غيرها المستخدم ممكن يقعد يبص على صفحة فاضية لحد ما الخط ينزل.</p>
-        <h3>العربي واللاتيني</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">العربي واللاتيني</span></summary><div class="lsecin">
         <p>خطوط زي Cairo وTajawal وIBM Plex Sans Arabic بتدعم العربي والإنجليزي بشكل متناسق. لو الخط مش فيه حروف عربية، المتصفح بيستخدم خط تاني للحروف دي، والنتيجة خليط غير متناسق في الأحجام والارتفاعات.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اختبر صفحتك بخطين مختلفين على الأقل. لو التصميم بيكسر لما الخط يتغيّر، فمقاساتك معتمدة على الخط الغلط.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش أكتر من عيلتين خط في الصفحة (زي خط للعناوين وخط للنص). الزيادة بتشتت، وبتزوّد التحميل.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -317,6 +321,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

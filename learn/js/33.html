@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 33: Promise: وعد بنتيجة بعدين", "description": "بعض العمليات بتاخد وقت: طلب شبكة، قراءة ملف، انتظار مؤقت. Promise كائن بيمثّل نتيجة هتظهر بعدين: نجاح أو فشل.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/33.html">
 <meta property="og:type" content="article">
@@ -83,10 +83,13 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>بعض العمليات بتاخد وقت: طلب شبكة، قراءة ملف، انتظار مؤقت. Promise كائن بيمثّل نتيجة هتظهر بعدين: نجاح أو فشل.</p>
-        <h3>الحالات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الحالات</span></summary><div class="lsecin">
         <p>ثلاث حالات: <span class="ltr">pending</span> (لسه)، <span class="ltr">fulfilled</span> (نجحت ولها قيمة)، و<span class="ltr">rejected</span> (فشلت ولها سبب). والحالة النهائية مابتتغيرش.</p>
-        <h3>الاستخدام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستخدام</span></summary><div class="lsecin">
         <p><span class="ltr">.then</span> بيتنفّذ عند النجاح، و<span class="ltr">.catch</span> عند الفشل، و<span class="ltr">.finally</span> في الحالتين. وكل <span class="ltr">.then</span> بيرجع Promise جديد، فتقدر تسلسل.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -104,7 +107,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>إنشاء Promise</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إنشاء Promise</span></summary><div class="lsecin">
         <p><span class="ltr">new Promise((resolve, reject) =&gt; { ... })</span> بتعمل وعد بنفسك: <span class="ltr">resolve</span> عند النجاح و<span class="ltr">reject</span> عند الفشل. مفيد لو بتغلّف عملية قديمة بتشتغل بالcallback.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -114,7 +118,8 @@
 
 wait(1000).then(() =&gt; console.log('بعد ثانية'));</code></pre>
         </div>
-        <h3>Promise.all وPromise.allSettled</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">Promise.all وPromise.allSettled</span></summary><div class="lsecin">
         <p><span class="ltr">Promise.all</span> بتشغّل كذا وعد مع بعض وبترجع لما كلهم ينجحوا، ولو واحد فشل الكل بيفشل. <span class="ltr">Promise.allSettled</span> بترجع حالة كل واحد، ومابتوقفش لو فيه فشل — مفيدة لما عايز كل النتايج حتى لو بعضها فشل.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -128,11 +133,12 @@ wait(1000).then(() =&gt; console.log('بعد ثانية'));</code></pre>
 
 loadBoth();</code></pre>
         </div>
-        <h3>أخطاء شائعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أخطاء شائعة</span></summary><div class="lsecin">
         <p>نسيان <span class="ltr">.catch</span> بيسيب الفشل من غير معالجة. ونسيان <span class="ltr">return</span> جوه <span class="ltr">.then</span> بيخلي السلسلة تكمل من غير ما تستنى النتيجة. و<span class="ltr">new Promise</span> حوالين <span class="ltr">fetch</span> بلا داعي — <span class="ltr">fetch</span> بترجع Promise أصلًا.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو الكود بقى فيه <span class="ltr">.then</span> متداخلة، حوّله لـ<span class="ltr">async/await</span>. التداخل بيصعّب التتبع أكتر من أي حاجة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">Promise</span> بتتنفّذ بمجرد إنشائها، مش عند <span class="ltr">.then</span>. لو محتاج تأجيل، غلّفها في دالة ترجعها.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -344,6 +350,6 @@ loadBoth();</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

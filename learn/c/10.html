@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 10: النصوص وstrlen وstrcpy", "description": "النص في C مش نوع مستقل: هو مصفوفة `char` بتنتهي بـ`\\0`. كل عمليات النصوص بتعتمد على الحرف ده.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/c/10.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>النص في C مش نوع مستقل: هو مصفوفة <span class="ltr">char</span> بتنتهي بـ<span class="ltr">\0</span>. كل عمليات النصوص بتعتمد على الحرف ده.</p>
-        <h3>الطول</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الطول</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>strlen.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -99,7 +101,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p><span class="ltr">strlen</span> بتحسب لحد <span class="ltr">\0</span> من غير ما تحسبه. <span class="ltr">sizeof</span> بترجع حجم المصفوفة كامل. الفرق بينهم مهم.</p>
-        <h3>النسخ والدمج</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">النسخ والدمج</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>strcpy.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -118,7 +121,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p><span class="ltr">strcpy</span> بتنسخ، و<span class="ltr">strcat</span> بتضيف في الآخر. لازم تتأكد إن المصفوفة الهدف كبيرة كفاية، وإلا الكتابة بتخرج عن الحدود.</p>
-        <h3>المقارنة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المقارنة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>strcmp.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -135,7 +139,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p>مقارنة النصوص بـ<span class="ltr">==</span> بتقارن العناوين مش المحتوى. استخدم <span class="ltr">strcmp</span>، والمساواة معناها إن النتيجة صفر.</p>
-        <h3>النسخ الآمن</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">النسخ الآمن</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>safe.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -153,7 +158,7 @@ int main(void) {
         <p><span class="ltr">snprintf</span> بتحدد الحجم، فبتمنع الكتابة الزيادة. في الكود الجديد، استخدمها بدل <span class="ltr">strcpy</span> مع نصوص مش مضمونة الطول.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي دايماً مساحة زيادة في مصفوفة النص. النص اللي بياخد بالظبط طوله من غير <span class="ltr">\0</span> بيكسر أي عملية بعديه.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">gets</span> ممنوعة: مش بتعرف حجم المصفوفة وبتملأ الذاكرة. استخدم <span class="ltr">fgets(buffer, sizeof(buffer), stdin)</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -345,6 +350,6 @@ int main(void) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

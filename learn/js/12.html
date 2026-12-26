@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 12: المصفوفات: تخزين قايمة قيم", "description": "المصفوفة (array) قايمة مرتبة من القيم. بتستخدمها لكل حاجة فيها أكثر من عنصر: دروس، منتجات، رسائل.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/12.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المصفوفة (array) قايمة مرتبة من القيم. بتستخدمها لكل حاجة فيها أكثر من عنصر: دروس، منتجات، رسائل.</p>
-        <h3>التعريف والوصول</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التعريف والوصول</span></summary><div class="lsecin">
         <p>بتتكتب بين أقواس مربعة، والعناصر مفصولة بفواصل. الوصول بالفهرس اللي بيبدأ من صفر. <span class="ltr">length</span> بترجع العدد.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,7 +102,8 @@ console.log(langs[langs.length - 1]);  // JS">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>التعديل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعديل</span></summary><div class="lsecin">
         <p><span class="ltr">push</span> بتضيف في الآخر، <span class="ltr">pop</span> بتشيل من الآخر، <span class="ltr">unshift</span> بتضيف في الأول، <span class="ltr">shift</span> بتشيل من الأول. المصفوفة المعرّفة بـ<span class="ltr">const</span> بتقبل التعديل ده، لأن الاسم ثابت مش المحتوى.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -109,7 +112,8 @@ list.push('ب');      // ['أ','ب']
 list.pop();          // ['أ']
 list.unshift('س');   // ['س','أ']</code></pre>
         </div>
-        <h3>البحث</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">البحث</span></summary><div class="lsecin">
         <p><span class="ltr">includes</span> بتقول موجود ولا لأ، و<span class="ltr">indexOf</span> بترجع مكانه أو <span class="ltr">-1</span>. <span class="ltr">indexOf</span> على عنصر مش موجود بترجع <span class="ltr">-1</span>، وهي سبب خطأ شائع لو اتفحصت كـ<span class="ltr">true</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -118,7 +122,8 @@ console.log(nums.includes(20));   // true
 console.log(nums.indexOf(30));    // 2
 console.log(nums.indexOf(99));    // -1</code></pre>
         </div>
-        <h3>المرور والتحويل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المرور والتحويل</span></summary><div class="lsecin">
         <p><span class="ltr">forEach</span> بتمر على العناصر، <span class="ltr">map</span> بترجع مصفوفة جديدة بعد تحويل كل عنصر، و<span class="ltr">filter</span> بترجع العناصر اللي تحقق شرط. <span class="ltr">join</span> بتدمج العناصر في نص.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -129,7 +134,8 @@ console.log(withTax);
 console.log(big);
 console.log(prices.join(' - '));</code></pre>
         </div>
-        <h3>نسخ ولا إشارة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">نسخ ولا إشارة</span></summary><div class="lsecin">
         <p><span class="ltr">const copy = arr</span> مش نسخة، ده اسم تاني لنفس المصفوفة. لو عدّلت في واحدة، التانية بتتغير. النسخة الحقيقية <span class="ltr">[...arr]</span> أو <span class="ltr">arr.slice()</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -142,7 +148,7 @@ console.log(c.length);  // 2</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم <span class="ltr">map</span> و<span class="ltr">filter</span> بدل حلقات بتعدّل مصفوفة تانية. الكود بيبقى أقصر وأوضح، ومفيش أخطاء فهارس.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">arr[arr.length]</span> بيضيف في الآخر، لكن <span class="ltr">push</span> أوضح. وقراءة فهرس مش موجود بترجع <span class="ltr">undefined</span> مش خطأ — خد بالك.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -354,6 +360,6 @@ console.log(c.length);  // 2</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

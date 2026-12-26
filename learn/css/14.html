@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 14: الألوان: hex و rgb و hsl وإزاي تختار", "description": "CSS بتفهم الألوان بأكتر من صيغة. الصيغة مش بتغيّر اللون، لكنها بتغيّر طريقة تفكيرك فيه: بعض الصيغ أسهل في التعديل، وبعضها أوضح في القراءة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/14.html">
 <meta property="og:type" content="article">
@@ -83,10 +83,13 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>CSS بتفهم الألوان بأكتر من صيغة. الصيغة مش بتغيّر اللون، لكنها بتغيّر طريقة تفكيرك فيه: بعض الصيغ أسهل في التعديل، وبعضها أوضح في القراءة.</p>
-        <h3>أسماء الألوان</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">أسماء الألوان</span></summary><div class="lsecin">
         <p>فيه ١٤٠ اسم لون جاهز زي <span class="ltr">red</span> و<span class="ltr">tomato</span> و<span class="ltr">gold</span>. سريعة للتجربة، ومش مناسبة للتصميم الحقيقي لأن درجاتها محدودة ومش متناسقة.</p>
-        <h3>hex</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">hex</span></summary><div class="lsecin">
         <p>الصيغة الأشهر: <span class="ltr">#</span> وبعدها ست خانات (أحمر أخضر أزرق). <span class="ltr">#D4AF37</span> ده الذهبي بتاع المنصة. وممكن تكتبها مختصرة بثلاث خانات لما كل قناة مكررة: <span class="ltr">#FFCC00</span> = <span class="ltr">#FC0</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,14 +103,16 @@ border-color: #2A2A33;">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>rgb و rgba</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">rgb و rgba</span></summary><div class="lsecin">
         <p><span class="ltr">rgb(212 175 55)</span> نفس اللون بأرقام من ٠ لـ٢٥٥. و<span class="ltr">rgba(0,0,0,.5)</span> بتضيف الشفافية كرقم من ٠ لـ١. الصيغة الحديثة <span class="ltr">rgb(0 0 0 / 50%)</span> بتعمل نفس الحاجة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>background: rgba(212, 175, 55, .12);
 box-shadow: 0 8px 24px rgb(0 0 0 / 45%);</code></pre>
         </div>
-        <h3>hsl: أسهل صيغة للتعديل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">hsl: أسهل صيغة للتعديل</span></summary><div class="lsecin">
         <p><span class="ltr">hsl</span> بتحدد الدرجة على عجلة الألوان (٠–٣٦٠)، والتشبّع (نسبة اللون)، والإضاءة (نسبة الضوء). الميزة إنك تقدر تعمل عيلة ألوان متناسقة بتغيير الإضاءة بس: نفس الدرجة، إضاءات مختلفة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -115,7 +120,8 @@ box-shadow: 0 8px 24px rgb(0 0 0 / 45%);</code></pre>
 --gold-dark: hsl(45 62% 38%);
 --gold-light: hsl(45 62% 72%);</code></pre>
         </div>
-        <h3>الشفافية والطبقات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الشفافية والطبقات</span></summary><div class="lsecin">
         <p>لو عايز لون شفاف من غير ما تحسب rgba، استخدم <span class="ltr">color-mix()</span> في المتصفحات الحديثة، أو خزّن اللون في متغير واستخدمه مع <span class="ltr">rgb(... / ...)</span>. الأسهل: عرّف المتغيرات واشتغل بيها.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -127,7 +133,7 @@ box-shadow: 0 8px 24px rgb(0 0 0 / 45%);</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو بتصمم ثيم أسود وذهبي، استخدم درجتين أو تلاتة من الذهبي (غامق، أساسي، فاتح) بدل لون واحد. العمق بييجي من التدرّج مش من لون واحد مسطح.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش الشفافية بدل الألوان الغامقة في النص. نص بشفافية ٥٠٪ فوق خلفية داكنة بيبقى غير مقروء، وده مش تصميم ناعم — ده نص ضايع.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -330,6 +336,6 @@ box-shadow: 0 8px 24px rgb(0 0 0 / 45%);</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

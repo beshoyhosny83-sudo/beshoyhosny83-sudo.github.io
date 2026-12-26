@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 25: المسارات مع pathlib", "description": "التعامل مع المسارات بجمع النصوص بيكسر على ويندوز. `pathlib` بتتعامل مع المسار ككائن، وبتشتغل على كل الأنظمة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/25.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>التعامل مع المسارات بجمع النصوص بيكسر على ويندوز. <span class="ltr">pathlib</span> بتتعامل مع المسار ككائن، وبتشتغل على كل الأنظمة.</p>
-        <h3>الأساسيات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الأساسيات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>paths.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>from pathlib import Path
@@ -96,7 +98,8 @@ print(file.stem)      # notes
 print(file.suffix)    # .txt
 print(file.parent)    # data</code></pre>
         </div>
-        <h3>الفحص والإنشاء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفحص والإنشاء</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>exists.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>p = Path("data/notes.txt")
@@ -106,7 +109,8 @@ if p.exists():
 
 p.parent.mkdir(parents=True, exist_ok=True)</code></pre>
         </div>
-        <h3>المرور على مجلد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المرور على مجلد</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>glob.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>from pathlib import Path
@@ -115,7 +119,8 @@ for path in Path("data").glob("*.txt"):
     print(path.name)</code></pre>
         </div>
         <p><span class="ltr">glob("*.txt")</span> بترجع كل الملفات النصية في المجلد. و<span class="ltr">rglob</span> بتدور في المجلدات الفرعية كمان.</p>
-        <h3>قراءة وكتابة سريعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قراءة وكتابة سريعة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>quick.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>text = Path("notes.txt").read_text(encoding="utf-8")
@@ -124,7 +129,7 @@ Path("out.txt").write_text("نص", encoding="utf-8")</code></pre>
         <p><span class="ltr">read_text</span> و<span class="ltr">write_text</span> بيفتحوا ويقفلوا لوحدهم. مناسبن للملفات الصغيرة، وللملفات الكبيرة استخدم <span class="ltr">open</span> وحلقة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم <span class="ltr">Path</span> بدل <span class="ltr">os.path</span> في الكود الجديد. أوضح، وبيشتغل على ويندوز ولينكس من غير تعديل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">Path("data") / "/abs/path"</span> بيرجع المسار المطلق وبيلغي الأول. خد بالك لو بتجمع مسارات جاية من إعدادات المستخدم.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -326,6 +331,6 @@ Path("out.txt").write_text("نص", encoding="utf-8")</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

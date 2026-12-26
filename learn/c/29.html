@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 29: خيارات gcc اللي بتوفر وقت", "description": "gcc ليها خيارات بتحوّل الأخطاء الصامتة لتحذيرات واضحة، وبتخلي التصحيح أسرع بكتير.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/c/29.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>gcc ليها خيارات بتحوّل الأخطاء الصامتة لتحذيرات واضحة، وبتخلي التصحيح أسرع بكتير.</p>
-        <h3>التحذيرات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التحذيرات</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">-Wall</span> تشغيل التحذيرات الشائعة.</span></li>
           <li><span class="lbl"><span class="ltr">-Wextra</span> تحذيرات إضافية.</span></li>
@@ -101,7 +103,8 @@ int main(void) {
     return 0;
 }</code></pre>
         </div>
-        <h3>التصحيح والأداء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التصحيح والأداء</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">-g</span> إضافة معلومات التصحيح لـgdb.</span></li>
           <li><span class="lbl"><span class="ltr">-O0</span> بدون تحسين (الأفضل للتصحيح).</span></li>
@@ -109,7 +112,8 @@ int main(void) {
           <li><span class="lbl"><span class="ltr">-std=c17</span> تحديد نسخة المعيار.</span></li>
           <li><span class="lbl"><span class="ltr">-fsanitize=address</span> كشف أخطاء الذاكرة.</span></li>
         </ul>
-        <h3>مثال أمر كامل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مثال أمر كامل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>hello.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -121,11 +125,12 @@ int main(void) {
 }</code></pre>
         </div>
         <p>أمر التطوير: <span class="ltr">gcc -Wall -Wextra -g -std=c17 hello.c -o hello</span>. وأمر الإنتاج: نفس الأمر بـ<span class="ltr">-O2</span> بدون <span class="ltr">-g</span>.</p>
-        <h3>قراءة التحذير</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قراءة التحذير</span></summary><div class="lsecin">
         <p>التحذير بيقول الملف والسطر ونوع المشكلة. <span class="ltr">unused variable</span> مش خطير، لكن <span class="ltr">implicit declaration</span> و<span class="ltr">format</span> بيكشفوا أخطاء حقيقية بتوقّع البرنامج.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اشتغل بـ<span class="ltr">-Wall -Wextra</span> من أول سطر. أغلب أخطاء C بتبان في التحذيرات قبل ما تحصل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> التحسين بـ<span class="ltr">-O2</span> بيغيّر توقيت وسلوك الكود اللي فيه سلوك غير معرّف. لو البرنامج بيشتغل في التطوير وبيكسر في الإنتاج، دوّر على سلوك غير معرّف.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -317,6 +322,6 @@ int main(void) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

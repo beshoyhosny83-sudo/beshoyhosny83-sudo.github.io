@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 24: z-index: مين فوق مين", "description": "لما عنصرين يتداخلوا، مين يظهر فوق؟ الإجابة مش «اللي بعد في الكود» بس. فيه قاعدة اسمها سياق التكديس (stacking context) بتحكم الموضوع كله.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/24.html">
 <meta property="og:type" content="article">
@@ -83,10 +83,13 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لما عنصرين يتداخلوا، مين يظهر فوق؟ الإجابة مش «اللي بعد في الكود» بس. فيه قاعدة اسمها سياق التكديس (stacking context) بتحكم الموضوع كله.</p>
-        <h3>الترتيب الطبيعي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الترتيب الطبيعي</span></summary><div class="lsecin">
         <p>من غير <span class="ltr">z-index</span>، العناصر اللي بعد في الكود بترسم فوق اللي قبلها. والعناصر المحددة بـ<span class="ltr">position</span> (غير <span class="ltr">static</span>) بترسم فوق العناصر العادية.</p>
-        <h3>z-index</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">z-index</span></summary><div class="lsecin">
         <p><span class="ltr">z-index</span> بياخد رقم صحيح: الأكبر فوق. لكنه بيشتغل بس على العناصر اللي ليها <span class="ltr">position</span> غير <span class="ltr">static</span>، أو عناصر Flex/Grid. لو حطيته على عنصر <span class="ltr">static</span> مش هيعمل حاجة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -112,7 +115,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>سياق التكديس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">سياق التكديس</span></summary><div class="lsecin">
         <p>أي عنصر عنده <span class="ltr">z-index</span> مع <span class="ltr">position</span>، أو <span class="ltr">opacity</span> أقل من ١، أو <span class="ltr">transform</span>، أو <span class="ltr">filter</span>، بيعمل «صندوق» مستقل. أبنائه بيتقارنوا ببعض جوه الصندوق ده بس، ومش بينفعوا يطلعوا فوق حاجة بره الصندوق مهما كان الـ<span class="ltr">z-index</span> بتاعهم كبير.</p>
         <p>ده سبب أشهر مشكلة: قايمة منسدلة بـ<span class="ltr">z-index: 9999</span> بتفضل تحت عنصر تاني، لأن الأب بتاعها عنده <span class="ltr">transform</span> أو <span class="ltr">opacity</span>، فالقايمة محبوسة جوه سياق الأب.</p>
         <div class="codewrap">
@@ -121,11 +125,12 @@
 .hero { transform: translateY(0); }
 .hero .dropdown { position: absolute; z-index: 9999; }</code></pre>
         </div>
-        <h3>أرقام عملية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أرقام عملية</span></summary><div class="lsecin">
         <p>متحطش أرقام عشوائية كبيرة. نظّم الطبقات: المحتوى ١، القوايم ١٠، الهيدر الثابت ٢٠، الطبقة اللي بتغطي الصفحة ٣٠، التنبيهات ٤٠. كده أي حد يقرا الكود بيفهم الترتيب.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو <span class="ltr">z-index</span> مش شغال، ابحث في الآباء عن <span class="ltr">transform</span> أو <span class="ltr">opacity</span> أو <span class="ltr">filter</span>. أغلب الحالات سببها سياق تكديس مش رقم غلط.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">z-index: 999999</span> مش حل. لو محتاج أرقام ضخمة، يبقى فيه سياق تكديس محبوس في مكان غلط ولازم تصلح الهيكل.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -330,6 +335,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

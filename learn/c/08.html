@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 8: break وcontinue", "description": "`break` بتخرج من الحلقة فوراً، و`continue` بتتخطى باقي اللفة وتكمل اللي بعدها.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/c/08.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">break</span> بتخرج من الحلقة فوراً، و<span class="ltr">continue</span> بتتخطى باقي اللفة وتكمل اللي بعدها.</p>
-        <h3>break</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">break</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>break.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -99,7 +101,8 @@ int main(void) {
     return 0;
 }</code></pre>
         </div>
-        <h3>continue</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">continue</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>continue.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -115,7 +118,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p><span class="ltr">continue</span> بتروح للزيادة في <span class="ltr">for</span> وللشرط في <span class="ltr">while</span>. خد بالك: لو الزيادة يدوية في <span class="ltr">while</span> وجوه <span class="ltr">continue</span> قبلها، الحلقة ممكن تعلّق.</p>
-        <h3>البحث مع الخروج المبكر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">البحث مع الخروج المبكر</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>search.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -138,11 +142,12 @@ int main(void) {
     return 0;
 }</code></pre>
         </div>
-        <h3>الخروج من حلقات متداخلة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الخروج من حلقات متداخلة</span></summary><div class="lsecin">
         <p><span class="ltr">break</span> بتخرج من الحلقة الداخلية بس. للخروج من الكل، استخدم متغير علم أو <span class="ltr">goto</span> بحذر، أو انقل الحلقة لدالة وارجع منها.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> البحث مع <span class="ltr">break</span> أسرع من المرور على كل العناصر. استخدمه لما أول نتيجة كفاية.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">break</span> جوه <span class="ltr">switch</span> بتخرج من الـswitch مش من الحلقة اللي حواليه. لو عايز تخرج من الحلقة، خد بالك من مكان الـbreak.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -334,6 +339,6 @@ int main(void) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 7: حلقة for والتكرار على البيانات", "description": "`for` في Python بتلف على عناصر أي حاجة قابلة للتكرار: قايمة، نص، قاموس، أو نطاق أرقام. مفيش عدّاد يدوي زي لغات تانية.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/07.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">for</span> في Python بتلف على عناصر أي حاجة قابلة للتكرار: قايمة، نص، قاموس، أو نطاق أرقام. مفيش عدّاد يدوي زي لغات تانية.</p>
-        <h3>على قايمة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">على قايمة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>loop.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>lessons = ["HTML", "CSS", "JS"]
@@ -92,7 +94,8 @@
 for lesson in lessons:
     print(f"الدرس: {lesson}")</code></pre>
         </div>
-        <h3>على نطاق أرقام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">على نطاق أرقام</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>range.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>for i in range(3):
@@ -105,14 +108,16 @@ for i in range(10, 0, -2):
     print(i)      # 10 8 6 4 2</code></pre>
         </div>
         <p><span class="ltr">range(stop)</span> بتوقف قبل <span class="ltr">stop</span>. و<span class="ltr">range(start, stop, step)</span> بتحدد البداية والخطوة، والخطوة ممكن تكون سالبة.</p>
-        <h3>مع الفهرس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مع الفهرس</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>enumerate.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>for index, lesson in enumerate(lessons, start=1):
     print(index, lesson)</code></pre>
         </div>
         <p><span class="ltr">enumerate</span> بتديك الفهرس والقيمة مع بعض، فمش محتاج تعدّاد يدوي. ده أنضف وأقل عرضة للخطأ.</p>
-        <h3>التراكم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التراكم</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>sum.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>total = 0
@@ -120,7 +125,8 @@ for price in [250, 100, 400]:
     total += price
 print(total)   # 750</code></pre>
         </div>
-        <h3>الحلقة على نص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحلقة على نص</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>letters.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>for letter in "Python":
@@ -128,7 +134,7 @@ print(total)   # 750</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو بتجمع قايمة من حلقة، ابدأ بقايمة فاضية واعمل <span class="ltr">append</span>. ولو بتجمع رقم، ابدأ بصفر وجمع.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متعدّلش القايمة اللي بتلف عليها جواها. خد نسخة <span class="ltr">for x in items[:]</span> أو اجمع النتيجة في قايمة جديدة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -330,6 +336,6 @@ print(total)   # 750</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

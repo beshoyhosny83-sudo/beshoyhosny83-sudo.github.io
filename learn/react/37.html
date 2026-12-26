@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 37: مشروع: قايمة مهام بـReact", "description": "المشروع ده بيجمع الحالة والقوايم والفورم والتصفية في تطبيق واحد صغير كامل: إضافة، إتمام، حذف، فلترة، وعدّاد.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT15M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/37.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المشروع ده بيجمع الحالة والقوايم والفورم والتصفية في تطبيق واحد صغير كامل: إضافة، إتمام، حذف، فلترة، وعدّاد.</p>
-        <h3>الحالة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الحالة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Tasks.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const [tasks, setTasks] = useState([]);
@@ -97,7 +99,8 @@ const visible = tasks.filter((t) =&gt; {
 });</code></pre>
         </div>
         <p>القايمة المعروضة بتتحسب من الحالة، مش متخزنة في حالة تانية. كده مستحيل تختلف عن البيانات الأصلية.</p>
-        <h3>الإضافة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الإضافة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Tasks.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const [text, setText] = useState('');
@@ -110,7 +113,8 @@ function add(e) {
   setText('');
 }</code></pre>
         </div>
-        <h3>الإتمام والحذف</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الإتمام والحذف</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Tasks.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function toggle(id) {
@@ -121,7 +125,8 @@ function remove(id) {
   setTasks((list) =&gt; list.filter((t) =&gt; t.id !== id));
 }</code></pre>
         </div>
-        <h3>العرض</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">العرض</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Tasks.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;form onSubmit={add}&gt;
@@ -141,7 +146,8 @@ function remove(id) {
   ))}
 &lt;/ul&gt;</code></pre>
         </div>
-        <h3>الحالة الفاضية والعدّاد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحالة الفاضية والعدّاد</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Tasks.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>{!visible.length &amp;&amp; &lt;p&gt;مفيش مهام هنا.&lt;/p&gt;}
@@ -149,7 +155,7 @@ function remove(id) {
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي كل دالة تغيير تأخد الحالة السابقة بالدالة المحدِّثة. كده التعديلات المتتالية بتشتغل على أحدث نسخة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش الفهرس كـkey هنا. الحذف بيغيّر الفهارس، والقيم هتظهر في الصفوف الغلط.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -341,6 +347,6 @@ function remove(id) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

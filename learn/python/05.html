@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 5: طباعة النصوص وتنسيقها", "description": "أي برنامج بيتكلم مع المستخدم من خلال نص مرتب. f-strings هي الطريقة الحديثة والأنضف لتنسيق النصوص.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/05.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>أي برنامج بيتكلم مع المستخدم من خلال نص مرتب. f-strings هي الطريقة الحديثة والأنضف لتنسيق النصوص.</p>
-        <h3>الطريقة الحديثة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الطريقة الحديثة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>fstring.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>name = "بشوي"
@@ -92,7 +94,8 @@ lessons = 12
 print(f"أهلاً {name}، خلّصت {lessons} درس")</code></pre>
         </div>
         <p>حرف <span class="ltr">f</span> قبل النص بيخلي أي <span class="ltr">{ }</span> جواه يتقيّم ككود. تقدر تحط عمليات حسابية ونداءات دوال جوه الأقواس.</p>
-        <h3>التنسيق بالأرقام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التنسيق بالأرقام</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>format.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>price = 1234.5
@@ -101,7 +104,8 @@ print(f"{price:,.2f}")    # 1,234.50
 print(f"{42:03d}")        # 042
 print(f"{'نص':&gt;10}")      # مسافات قبل النص</code></pre>
         </div>
-        <h3>الطرق القديمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الطرق القديمة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>old.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>print("أهلاً " + name)          # جمع نصوص
@@ -109,7 +113,8 @@ print("أهلاً {}".format(name))  # format
 print("أهلاً %s" % name)        # النسبة المئوية</code></pre>
         </div>
         <p>الجمع بـ<span class="ltr">+</span> شغال مع النصوص بس، ومش بيحوّل الأرقام. <span class="ltr">"عندك " + 5</span> بيرمي خطأ، بينما <span class="ltr">f"عندك {5}"</span> شغال.</p>
-        <h3>الأسطر والمسافات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأسطر والمسافات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>lines.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>print("سطر أول\nسطر تاني")
@@ -119,7 +124,7 @@ print("…")</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم f-strings دايماً في الكود الجديد. أوضح وأسرع من <span class="ltr">format</span> ومن الجمع.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش <span class="ltr">print</span> جوه دالة بترجع قيمة. الطباعة مش إرجاع: الدالة اللي بتطبع وبترجع <span class="ltr">None</span> مش هتشتغل صح لما حد يستخدم نتيجتها.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -321,6 +326,6 @@ print("…")</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

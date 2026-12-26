@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 45: الجداول والنصوص الطويلة على الموبايل", "description": "الجداول أعداء التجاوب الأول. جدول بـ٦ أعمدة مستحيل يدخل في ٣٦٠ بكسل. فيه حلين، وكل واحد ليه استخدامه.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/45.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الجداول أعداء التجاوب الأول. جدول بـ٦ أعمدة مستحيل يدخل في ٣٦٠ بكسل. فيه حلين، وكل واحد ليه استخدامه.</p>
-        <h3>الحل الأول: سكرول للجدول</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الحل الأول: سكرول للجدول</span></summary><div class="lsecin">
         <p>تحط الجدول جوه حاوية بـ<span class="ltr">overflow-x: auto</span>، والجدول يبقى له <span class="ltr">min-width</span>. المستخدم بيسحب أفقي جوه الجدول بس، والصفحة نفسها مابتتحركش.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -103,7 +105,8 @@
           <pre class="code"><code>.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .table-wrap table { min-width: 640px; width: 100%; border-collapse: collapse; }</code></pre>
         </div>
-        <h3>الحل التاني: تحويل الجدول لكروت</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحل التاني: تحويل الجدول لكروت</span></summary><div class="lsecin">
         <p>على الشاشة الصغيرة، كل صف يبقى كارت، وكل خانة يبقى عندها اسمها من <span class="ltr">data-label</span> بـ<span class="ltr">::before</span>. ده أنضف للقراءة لكنه بياخد مساحة أكتر.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -122,7 +125,8 @@
   }
 }</code></pre>
         </div>
-        <h3>النصوص الطويلة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">النصوص الطويلة</span></summary><div class="lsecin">
         <p>اللينكات الطويلة أو الروابط من غير مسافات بتكسر التخطيط. <span class="ltr">overflow-wrap: anywhere</span> بتحل ده. ولو عايز النص الطويل يتقطع بثلاث نقط، ده اللي عملناه في درس <span class="ltr">overflow</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -130,7 +134,8 @@
 .prose { max-width: 68ch; line-height: 1.9; }</code></pre>
         </div>
         <p><span class="ltr">max-width: 68ch</span> بتخلي سطر النص مريح للقراءة (بين ٦٠ و٧٥ حرف). السطر الطويل جدًا بيتعب العين، خصوصًا في المحتوى العربي.</p>
-        <h3>الفيديو</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفيديو</span></summary><div class="lsecin">
         <p>الفيديو فيه نفس مشكلة الصور. الحل: عرض ١٠٠٪ مع <span class="ltr">aspect-ratio</span> أو حاوية <span class="ltr">position: relative</span> و<span class="ltr">padding-bottom: 56.25%</span> للطرق القديمة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -138,7 +143,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اختبر أي جدول على ٣٦٠ بكسل. لو الأعمدة ضاقت جدًا، حوّله لكروت على الشاشة الصغيرة — القراءة أهم من شكل الجدول.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">overflow-x: auto</span> على الصفحة كلها مش حل. الحاوية اللي فيها الجدول بس هي اللي تاخد السكرول.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -342,6 +347,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

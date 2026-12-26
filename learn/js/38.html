@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 38: قراءة الفورم: FormData والقيم", "description": "الفورم ممكن يكون فيه عشر حقول. بدل ما تقرا كل واحد لوحده، `FormData` بتجمعهم في خطوة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/38.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الفورم ممكن يكون فيه عشر حقول. بدل ما تقرا كل واحد لوحده، <span class="ltr">FormData</span> بتجمعهم في خطوة.</p>
-        <h3>القراءة المباشرة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">القراءة المباشرة</span></summary><div class="lsecin">
         <p><span class="ltr">input.value</span> بتقرا حقل واحد. لكل حقل في الفورم، وده مناسب لو الحقول قليلة أو محتاج تتحقق من كل واحد على حدة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -96,7 +98,8 @@ const pass = document.getElementById(&#x27;password&#x27;).value;">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>FormData</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">FormData</span></summary><div class="lsecin">
         <p><span class="ltr">new FormData(form)</span> بتجمع كل الحقول اللي ليها <span class="ltr">name</span>. و<span class="ltr">Object.fromEntries(fd)</span> بتحوّلها لكائن عادي تقدر تشتغل بيه.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -115,7 +118,8 @@ const pass = document.getElementById(&#x27;password&#x27;).value;">
   console.log(data);   // { name: '...', email: '...', age: '22' }
 });</code></pre>
         </div>
-        <h3>كل القيم نصوص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">كل القيم نصوص</span></summary><div class="lsecin">
         <p>القيم الجاية من الفورم نصوص دايمًا، حتى لو <span class="ltr">type="number"</span>. حوّلها بـ<span class="ltr">Number</span> قبل الحساب، وافحص <span class="ltr">NaN</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -124,7 +128,8 @@ if (Number.isNaN(age)) {
   console.log('السن لازم يكون رقم');
 }</code></pre>
         </div>
-        <h3>الملفات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الملفات</span></summary><div class="lsecin">
         <p><span class="ltr">FormData</span> بتنفع كمان لرفع الملفات: <span class="ltr">fd.append('file', input.files[0])</span>. ولو بتبعتها بـ<span class="ltr">fetch</span>، متحددش <span class="ltr">Content-Type</span> — المتصفح بيحدده مع البoundary الصح.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -132,11 +137,12 @@ if (Number.isNaN(age)) {
 fd.append('file', input.files[0]);
 await fetch('/upload', { method: 'POST', body: fd });</code></pre>
         </div>
-        <h3>إعادة الضبط</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إعادة الضبط</span></summary><div class="lsecin">
         <p><span class="ltr">form.reset()</span> بترجّع الحقول لقيمها الافتراضية. مفيدة بعد إرسال ناجح، بس خد بالك: بتمسح كل حاجة، فاستخدمها بعد ما تتأكد إن العملية نجحت.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> دايمًا حط <span class="ltr">name</span> لكل حقل محتاجه. من غير <span class="ltr">name</span> الحقل مش هيظهر في FormData خالص.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش <span class="ltr">new FormData(form)</span> مع فورم فيه أزرار ليها <span class="ltr">name</span> — الأزرار هتظهر كقيم. استخدم <span class="ltr">type="button"</span> للأزرار اللي مش للإرسال.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -349,6 +355,6 @@ await fetch('/upload', { method: 'POST', body: fd });</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

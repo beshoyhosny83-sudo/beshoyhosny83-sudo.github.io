@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 39: ترتيب العناوين: الهيكل اللي محرك البحث بيقراه", "description": "العناوين من `h1` لـ`h6` مش أحجام خطوط، هي هيكل. المستخدم بيقرا بالعين، لكن محرك البحث وقارئ الشاشة بيقروا الشجرة: العنوان الرئيسي، وتحت كل عنوان فروعه.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/26.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>العناوين من <span class="ltr">h1</span> لـ<span class="ltr">h6</span> مش أحجام خطوط، هي هيكل. المستخدم بيقرا بالعين، لكن محرك البحث وقارئ الشاشة بيقروا الشجرة: العنوان الرئيسي، وتحت كل عنوان فروعه.</p>
-        <h3>القاعدة الأساسية</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">القاعدة الأساسية</span></summary><div class="lsecin">
         <p><span class="ltr">h1</span> واحد للصفحة، وبيمثّل موضوعها. وبعده <span class="ltr">h2</span> لأقسام الموضوع، و<span class="ltr">h3</span> للتفاصيل جوه القسم. متختش مستوى عشان الحجم: لو عايز عنوان أصغر، غيّر حجمه بالـCSS ومتغيّرش الوسم.</p>
         <div class="codewrap">
           <div class="cb"><span>course.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -102,13 +104,17 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الأخطاء الشائعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأخطاء الشائعة</span></summary><div class="lsecin">
         <p>أول خطأ: أكتر من <span class="ltr">h1</span> في الصفحة، وده بيشتت الموضوع. تاني خطأ: القفز من <span class="ltr">h2</span> لـ<span class="ltr">h4</span> بدون <span class="ltr">h3</span>، وده بيكسر التسلسل. تالت خطأ: استخدام العناوين للنص العريض، فالمحرك بيفتكر إن كل الجمل دي عناوين.</p>
-        <h3>ليه محرك البحث بيهتم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه محرك البحث بيهتم</span></summary><div class="lsecin">
         <p>العناوين من أقوى الإشارات اللي بيستخدمها جوجل في فهم موضوع الصفحة. صفحة عناوينها مرتبة بتتفهم أسرع، وبتظهر في نتيجة البحث بعناوين فرعية (sitelinks) أحياناً. العنوان نفسه لازم يكون وصفي ومفيهوش حشو كلمات.</p>
-        <h3>الوصولية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الوصولية</span></summary><div class="lsecin">
         <p>قارئ الشاشة بيبني قائمة بالعناوين وبيتنقل بيها. لو العناوين مش مرتبة، المستخدم الكفيف بيتوه. فيه إضافة اسمها HeadingsMap بتوريك شجرة العناوين بسرعة، وشوفها قبل ما تنشر أي صفحة.</p>
-        <h3>نمط عملي لصفحة درس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">نمط عملي لصفحة درس</span></summary><div class="lsecin">
         <p>في صفحة درس: <span class="ltr">h1</span> عنوان الدرس، و<span class="ltr">h2</span> لكل محور كبير، و<span class="ltr">h3</span> لكل نقطة جوه المحور. والأسئلة الشائعة: <span class="ltr">h2</span> للسؤال و<span class="ltr">p</span> للإجابة — مش <span class="ltr">h3</span> لكل سطر.</p>
         <div class="codewrap">
           <div class="cb"><span>lesson.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -120,7 +126,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اكتب العناوين كأنها أسئلة أو جمل كاملة، مش كلمة واحدة. «إزاي تكتب أول صفحة» أقوى من «مقدمة».</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متحولش عنوان لمجرد نص عريض كبير. لو الجملة مش بتفتح موضوع جديد، خليها <span class="ltr">p</span> ونسّقها بـCSS.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -319,6 +325,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

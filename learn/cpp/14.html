@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 14: النسخ والنقل", "description": "C++ بتنسخ الكائنات افتراضياً عضو بعضو. لما الكائن بيملك مورد (ذاكرة مثلاً)، النسخ الافتراضي بيسبب مشكلة: مورد واحد وملكين.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/14.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>C++ بتنسخ الكائنات افتراضياً عضو بعضو. لما الكائن بيملك مورد (ذاكرة مثلاً)، النسخ الافتراضي بيسبب مشكلة: مورد واحد وملكين.</p>
-        <h3>المشكلة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">المشكلة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>shallow.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -106,7 +108,8 @@ int main() {
 }</code></pre>
         </div>
         <p>النسخ الافتراضي بينسخ المؤشر، فالكائنين بيشاوروا على نفس الذاكرة، والـdestructor بيتنادى مرتين على نفس البلوك.</p>
-        <h3>النسخ العميق</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">النسخ العميق</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>deep.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;cstring&gt;
@@ -137,7 +140,8 @@ private:
     int size_;
 };</code></pre>
         </div>
-        <h3>النقل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">النقل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>move.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;utility&gt;
@@ -152,11 +156,12 @@ private:
 };</code></pre>
         </div>
         <p><span class="ltr">std::move</span> بتحوّل الكائن لمؤقت قابل للنقل، فبيتنقل بدل ما يتنسخ. ده بيوفر نسخ كبير لما بتمرر كائنات بتخلص.</p>
-        <h3>قاعدة الصفر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قاعدة الصفر</span></summary><div class="lsecin">
         <p>أفضل حل: متديرش موارد بنفسك. استخدم <span class="ltr">std::vector</span> و<span class="ltr">std::string</span> و<span class="ltr">std::unique_ptr</span>، واترك النسخ والنقل للمترجم.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو محتاج تكتب destructor، غالباً محتاج كمان constructor نسخ وmove assignment (قاعدة الخمسة). أو الأسلم: استخدم حاويات المكتبة القياسية.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> النسخ السطحي لكائن بيملك مؤشر بيعمل تحرير مزدوج وانهيار. لو لاحظت انهيار عند نهاية البرنامج، أول شك يكون نسخ سطحي.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -348,6 +353,6 @@ private:
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

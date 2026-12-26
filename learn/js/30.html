@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 30: المصفوفات المتداخلة: بناء بيانات حقيقية", "description": "البيانات الحقيقية بتتداخل: مصفوفة وحدات، كل وحدة فيها دروس، كل درس فيه أسئلة. التعامل مع الشكل ده مهارة أساسية.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/30.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>البيانات الحقيقية بتتداخل: مصفوفة وحدات، كل وحدة فيها دروس، كل درس فيه أسئلة. التعامل مع الشكل ده مهارة أساسية.</p>
-        <h3>الشكل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الشكل</span></summary><div class="lsecin">
         <p>مصفوفة جواها كائنات، وكل كائن فيه مصفوفة تانية. عشان توصل لحاجة، بتتبع المسار: <span class="ltr">data[0].lessons[1].title</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -114,7 +116,8 @@ console.log(units[0].lessons[1].title);   // الشروط">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>المرور المتداخل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المرور المتداخل</span></summary><div class="lsecin">
         <p>لما تحتاج كل الدروس في كل الوحدات، بتلف على الوحدات وكل واحدة بترجع دروسها، وتدمج النتيجة. <span class="ltr">flatMap</span> بتعمل ده في خطوة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -122,21 +125,24 @@ console.log(units[0].lessons[1].title);   // الشروط">
 console.log(allLessons.length);            // 2
 console.log(allLessons.filter((l) =&gt; l.done).length);   // 1</code></pre>
         </div>
-        <h3>flat</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">flat</span></summary><div class="lsecin">
         <p><span class="ltr">flat()</span> بتفرد مصفوفة متداخلة مستوى واحد، و<span class="ltr">flat(2)</span> مستويين، و<span class="ltr">flat(Infinity)</span> كل المستويات. لو المصدر مش متساوي التداخل، <span class="ltr">flat(Infinity)</span> أنضف.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>console.log([1, [2, [3]]].flat());          // [1,2,[3]]
 console.log([1, [2, [3]]].flat(Infinity));  // [1,2,3]</code></pre>
         </div>
-        <h3>البحث في بيانات متداخلة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">البحث في بيانات متداخلة</span></summary><div class="lsecin">
         <p>لو محتاج تلاقي عنصر جوه وحدات، الأوضح إنك تفرد الأول بعدين تبحث، بدل حلقات متداخلة. الكود بيبقى أقصر وأسهل في التصحيح.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const target = allLessons.find((l) =&gt; l.title === 'الشروط');
 console.log(target);</code></pre>
         </div>
-        <h3>التعديل من غير كسر الأصل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعديل من غير كسر الأصل</span></summary><div class="lsecin">
         <p>لو محتاج تعدّل درس واحد في بيانات متداخلة، الأسهل والأأمن إنك تبني نسخة جديدة بـ<span class="ltr">map</span> على كل مستوى، بدل ما تعدّل في مكانك.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -149,7 +155,7 @@ console.log(target);</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قبل ما تكتب كود على بيانات متداخلة، اطبع شكلها في الكونسول واكتب المسار على ورقة. دقيقة تفكير بتوفر عشر دقايق تصحيح.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> مسار طويل زي <span class="ltr">a[0].b[1].c</span> بيكسر لو أي جزء <span class="ltr">undefined</span>. افحص بـ<span class="ltr">?.</span> (optional chaining) في البيانات اللي جاية من الخارج.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -364,6 +370,6 @@ console.log(target);</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 35: grid-template-columns: repeat و minmax", "description": "`grid-template-columns` هي أهم خاصية في Grid. فيها بتحدد شكل الأعمدة، ومنها بتيجي معظم مرونة الشبكات.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/35.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">grid-template-columns</span> هي أهم خاصية في Grid. فيها بتحدد شكل الأعمدة، ومنها بتيجي معظم مرونة الشبكات.</p>
-        <h3>repeat</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">repeat</span></summary><div class="lsecin">
         <p><span class="ltr">repeat(عدد, عرض)</span> بتكرر تعريف العمود. <span class="ltr">repeat(3, 1fr)</span> = تلات أعمدة متساوية. وتقدر تخلط: <span class="ltr">repeat(3, 1fr) 200px</span> = تلاتة متساويين وعمود ثابت ٢٠٠ بكسل.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -102,9 +104,11 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>minmax</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">minmax</span></summary><div class="lsecin">
         <p><span class="ltr">minmax(أصغر, أكبر)</span> بتحدد حد أدنى وحد أقصى للعمود. <span class="ltr">minmax(200px, 1fr)</span> معناه: مينفعش يبقى أقل من ٢٠٠ بكسل، ولو فيه مساحة ياخد أكتر.</p>
-        <h3>auto-fit و auto-fill</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">auto-fit و auto-fill</span></summary><div class="lsecin">
         <p>مع <span class="ltr">repeat(auto-fit, minmax(220px, 1fr))</span>: المتصفح بيحسب كام عمود يدخل في المساحة، وكل عمود مابين ٢٢٠ بكسل وباقي المساحة. النتيجة شبكة متجاوبة من غير media query. الفرق بين <span class="ltr">auto-fit</span> و<span class="ltr">auto-fill</span>: <span class="ltr">auto-fit</span> بيضغط الأعمدة الفاضية (الكروت بتتمدد)، و<span class="ltr">auto-fill</span> بيسيبها فاضية (الكروت بتحافظ على عرضها).</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -114,7 +118,8 @@
   gap: 16px;
 }</code></pre>
         </div>
-        <h3>الحد الأقصى للعرض</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحد الأقصى للعرض</span></summary><div class="lsecin">
         <p>لو عايز الكروت ماتكبرش أكتر من ٣٦٠ بكسل على الشاشات الكبيرة، استخدم <span class="ltr">minmax(220px, 360px)</span> مع <span class="ltr">justify-content: center</span> على الحاوية، أو خلي الحاوية نفسها <span class="ltr">max-width</span> معقول.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -127,7 +132,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قاعدة عملية: كل شبكة كروت تبدأ بـauto-fit + minmax، ولو الأعمدة طلعت كتير على الشاشة الكبيرة، زوّد الحد الأدنى.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">auto-fit</span> مع عنصر واحد بس بيخلي الكارت ياخد العرض كله، لأنه بيتمدد. لو مش عايز ده، استخدم <span class="ltr">auto-fill</span> أو حدد <span class="ltr">max-width</span> للكارت.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -331,6 +336,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 19: textarea و select و fieldset وباقي عناصر الفورم", "description": "`input` مش العنصر الوحيد في الفورم. فيه عناصر للنص الطويل والاختيار من قايمة وتجميع الحقول.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/36.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">input</span> مش العنصر الوحيد في الفورم. فيه عناصر للنص الطويل والاختيار من قايمة وتجميع الحقول.</p>
-        <h3>نص طويل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">نص طويل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>contact.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;label for="msg"&gt;رسالتك&lt;/label&gt;
@@ -96,7 +98,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p><span class="ltr">textarea</span> للنص الطويل. بيفتح بحجم <span class="ltr">rows</span> و<span class="ltr">cols</span>، وممكن يتحكم فيه بـ CSS. القيمة الافتراضية بتتكتب بين الفتح والقفل، مش في <span class="ltr">value</span>.</p>
-        <h3>القايمة المنسدلة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">القايمة المنسدلة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>register.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;label for="course"&gt;اختار الكورس&lt;/label&gt;
@@ -116,7 +119,8 @@
   &lt;/optgroup&gt;
 &lt;/select&gt;</code></pre>
         </div>
-        <h3>تجميع الحقول</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تجميع الحقول</span></summary><div class="lsecin">
         <p><span class="ltr">fieldset</span> بيلف مجموعة حقول مرتبطة، و<span class="ltr">legend</span> عنوان المجموعة. مفيد في بيانات التسجيل: بياناتك، بيانات الدخول، تفضيلاتك.</p>
         <div class="codewrap">
           <div class="cb"><span>register.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -126,7 +130,8 @@
   &lt;input id="n" name="name"&gt;
 &lt;/fieldset&gt;</code></pre>
         </div>
-        <h3>عناصر تانية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">عناصر تانية</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">datalist</span> اقتراحات بتظهر وانت بتكتب، والزائر يقدر يكتب حاجة تانية.</span></li>
           <li><span class="lbl"><span class="ltr">output</span> بيعرض نتيجة حساب جوه الفورم.</span></li>
@@ -135,7 +140,7 @@
         </ul>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">select</span> مش أحسن اختيار لو الخيارات كتير جداً أو محتاجة شرح. في الحالة دي <span class="ltr">radio</span> أو قايمة بحث أفضل.</span></div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> أي فورم فيه أكتر من ٤ حقول، قسّمه بـ <span class="ltr">fieldset</span> و<span class="ltr">legend</span>. الشكل بيبقى أهدى والفهم أسرع.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -334,6 +339,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

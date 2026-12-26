@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 46: transition: حركة ناعمة بين حالتين", "description": "`transition` بتخلي التغيير في خاصية CSS يحصل بالتدريج بدل ما يحصل فجأة. زر يغمق لما تقف عليه، كارت يرتفع شوية، قايمة تفتح بنعومة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/46.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٦ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">transition</span> بتخلي التغيير في خاصية CSS يحصل بالتدريج بدل ما يحصل فجأة. زر يغمق لما تقف عليه، كارت يرتفع شوية، قايمة تفتح بنعومة.</p>
-        <h3>الأساسيات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الأساسيات</span></summary><div class="lsecin">
         <p>أربع قيم: الخاصية، المدة، دالة التوقيت، والتأخير. <span class="ltr">transition: background 0.2s ease</span> معناها: لون الخلفية يتغير في ٢٠٠ مللي بنعومة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,18 +110,22 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>إيه اللي ينفع تتعمله transition</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إيه اللي ينفع تتعمله transition</span></summary><div class="lsecin">
         <p>أي خاصية قيمتها أرقام أو ألوان: <span class="ltr">color</span>، <span class="ltr">background</span>، <span class="ltr">opacity</span>، <span class="ltr">transform</span>، <span class="ltr">box-shadow</span>، <span class="ltr">width</span>، <span class="ltr">height</span>، <span class="ltr">padding</span>. أما <span class="ltr">display</span> فمابتنفعش (بتنتقل بين قيم مش أرقام)، ومكانها إما <span class="ltr">opacity</span> + <span class="ltr">visibility</span> أو تقنية <span class="ltr">@starting-style</span> في المتصفحات الحديثة.</p>
-        <h3>دوال التوقيت</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">دوال التوقيت</span></summary><div class="lsecin">
         <p><span class="ltr">ease</span> الافتراضية: بداية سريعة ونهاية هادية. <span class="ltr">linear</span>: سرعة ثابتة. <span class="ltr">ease-in</span> بتبدأ بطيئة. <span class="ltr">ease-out</span> بتنتهي بطيئة — ودي الأفضل للإحساس بالسرعة في الواجهات. و<span class="ltr">cubic-bezier()</span> بتديك تحكم كامل.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.card { transition: box-shadow 0.25s ease-out; }
 .card:hover { box-shadow: 0 12px 30px rgba(0,0,0,.35); }</code></pre>
         </div>
-        <h3>المدة المناسبة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المدة المناسبة</span></summary><div class="lsecin">
         <p>بين ١٥٠ و٣٠٠ مللي لأغلب التفاعلات. أقل من ١٠٠ بيبقى غير ملحوظ، وأكتر من ٥٠٠ بيحس إن الموقع بطيء. الحركة اللي بتعملها في كل حاجة بتضايق المستخدم.</p>
-        <h3>الوصولية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الوصولية</span></summary><div class="lsecin">
         <p>فيه مستخدمين حساسين للحركة. لازم تحترم إعدادهم:</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -127,11 +133,12 @@
   * { transition: none !important; animation: none !important; }
 }</code></pre>
         </div>
-        <h3>أخطاء شائعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أخطاء شائعة</span></summary><div class="lsecin">
         <p><span class="ltr">transition: all</span> بتخلي كل خاصية تتحرك، وده بيعمل حركة في حاجات مش عايزها (زي تغيّر حجم الخط) وبيبطّأ الأداء. حدد الخواص اللي بتحتاجها بس. وكمان متعملش transition على <span class="ltr">width</span> لو ينفع <span class="ltr">transform: scaleX()</span>، لأن الأول بيعمل إعادة حساب للتخطيط.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> حرّك <span class="ltr">transform</span> و<span class="ltr">opacity</span> بس في الحركات المتكررة. دول بيتعاملوا معاهم كارت الرسم (GPU) ومش بيعملوا إعادة تخطيط، فالموقع بيفضل سريع.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> transition مش هتشتغل لو العنصر بيظهر ويختفي بـdisplay. تحتاج العنصر موجود في الصفحة دايمًا، وتتحكم في <span class="ltr">opacity</span> و<span class="ltr">visibility</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -333,6 +340,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

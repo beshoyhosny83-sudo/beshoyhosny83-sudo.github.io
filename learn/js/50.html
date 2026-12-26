@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 50: مشروع: بحث فوري وفلترة نتائج", "description": "البحث الفوري معناه إن النتائج بتتغير وانت بتكتب، من غير زرار. الأساس بسيط: تقرأ النص، تفلتر المصفوفة، تعرض النتيجة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/50.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>البحث الفوري معناه إن النتائج بتتغير وانت بتكتب، من غير زرار. الأساس بسيط: تقرأ النص، تفلتر المصفوفة، تعرض النتيجة.</p>
-        <h3>البيانات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">البيانات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const items = [
@@ -101,7 +103,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>دالة الفلترة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">دالة الفلترة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function filterList(term) {
@@ -110,7 +113,8 @@
   return items.filter((item) =&gt; item.title.toLowerCase().includes(t));
 }</code></pre>
         </div>
-        <h3>توصيل الحقل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">توصيل الحقل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const input = document.getElementById('search');
@@ -118,7 +122,8 @@ input.addEventListener('input', (e) =&gt; {
   render(filterList(e.target.value));
 });</code></pre>
         </div>
-        <h3>تأخير بسيط (debounce)</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تأخير بسيط (debounce)</span></summary><div class="lsecin">
         <p>لو الفلترة تقيلة، اديها ٢٠٠ مللي قبل ما تشتغل. كل حرف جديد بيلغي المؤقت القديم، فالفلترة بتحصل بعد ما الكتابة تهدى.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -129,7 +134,8 @@ input.addEventListener('input', (e) =&gt; {
   timer = setTimeout(() =&gt; render(filterList(value)), 200);
 });</code></pre>
         </div>
-        <h3>حالة مفيش نتائج</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حالة مفيش نتائج</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function render(list) {
@@ -145,7 +151,7 @@ input.addEventListener('input', (e) =&gt; {
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> طبّع النص قبل المقارنة: <span class="ltr">trim()</span> للفراغات و<span class="ltr">toLowerCase()</span> لحالة الحروف. المقارنة الخام بتخلي «HTML» و«html» نتيجتين مختلفتين.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش <span class="ltr">innerHTML</span> لبناء النتائج، لأن نص البحث ممكن يوصل لصفحتك. <span class="ltr">textContent</span> بيعرضه كنص عادي.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -359,6 +365,6 @@ input.addEventListener('input', (e) =&gt; {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

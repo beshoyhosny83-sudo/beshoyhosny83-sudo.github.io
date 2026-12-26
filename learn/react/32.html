@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 32: تفاصيل التنقل اللي بتفرق", "description": "التنقل في تطبيق صفحة واحدة بيسيب المستخدم في نص الصفحة، ومش بيحدّث العنوان. التفاصيل الصغيرة دي بتخلي التطبيق حاسس إنه موقع حقيقي.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/32.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>التنقل في تطبيق صفحة واحدة بيسيب المستخدم في نص الصفحة، ومش بيحدّث العنوان. التفاصيل الصغيرة دي بتخلي التطبيق حاسس إنه موقع حقيقي.</p>
-        <h3>الرجوع لأول الصفحة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الرجوع لأول الصفحة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>ScrollToTop.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import { useEffect } from 'react';
@@ -100,7 +102,8 @@ function ScrollToTop() {
   return null;
 }</code></pre>
         </div>
-        <h3>عنوان الصفحة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">عنوان الصفحة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>useTitle.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function useTitle(title) {
@@ -118,7 +121,8 @@ function ScrollToTop() {
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>العنوان بيظهر في تاب المتصفح وفي نتائج البحث وفي المشاركة. صفحة من غير عنوان مميز بتضيع.</p>
-        <h3>صفحة تحميل أثناء التنقل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">صفحة تحميل أثناء التنقل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>App.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const Courses = lazy(() =&gt; import('./pages/Courses.jsx'));
@@ -127,7 +131,8 @@ function ScrollToTop() {
   &lt;Routes&gt;...&lt;/Routes&gt;
 &lt;/Suspense&gt;</code></pre>
         </div>
-        <h3>الرجوع للخلف</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الرجوع للخلف</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Back.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const navigate = useNavigate();
@@ -136,7 +141,7 @@ function ScrollToTop() {
         <p><span class="ltr">navigate(-1)</span> بترجّع خطوة في التاريخ زي زرار المتصفح. مفيدة في صفحات التفاصيل اللي جاية من قايمة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> حط <span class="ltr">ScrollToTop</span> مرة واحدة جوه الراوتر. أي مسار جديد هياخد السلوك ده تلقائياً من غير كود إضافي.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو بتستخدم تمرير داخلي (anchor) في نفس الصفحة، <span class="ltr">scrollTo(0, 0)</span> على كل تنقل ممكن يقطع تجربة المستخدم. خلي التمرير مشروط بتغيّر المسار نفسه.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -328,6 +333,6 @@ function ScrollToTop() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

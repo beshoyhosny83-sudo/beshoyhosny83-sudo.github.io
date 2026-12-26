@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 22: display: العنصر بياخد سطر لوحده ولا لأ", "description": "قبل أي كلام عن Flexbox أو Grid، لازم تفهم `display`. الخاصية دي بتحدد شكل الصندوق نفسه: بياخد سطر كامل لوحده؟ بيقعد جنب اللي جنبه؟ ولا بيلف حوالين النص؟", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/22.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>قبل أي كلام عن Flexbox أو Grid، لازم تفهم <span class="ltr">display</span>. الخاصية دي بتحدد شكل الصندوق نفسه: بياخد سطر كامل لوحده؟ بيقعد جنب اللي جنبه؟ ولا بيلف حوالين النص؟</p>
-        <h3>القيم الأساسية</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">القيم الأساسية</span></summary><div class="lsecin">
         <p><span class="ltr">block</span> زي <span class="ltr">div</span> و<span class="ltr">p</span> و<span class="ltr">h1</span>: بياخد عرض السطر كله، وبيبدأ من سطر جديد. <span class="ltr">inline</span> زي <span class="ltr">span</span> و<span class="ltr">a</span>: بياخد عرض الكلمة بس، ومابياخدش <span class="ltr">width</span> ولا <span class="ltr">height</span> ولا هوامش رأسية. <span class="ltr">inline-block</span>: بيقعد جنب اللي جنبه زي <span class="ltr">inline</span>، لكن بيتعامل معاه كصندوق كامل، فبتقدر تحدد عرضه وارتفاعه وحشوه.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -107,20 +109,23 @@
   background: #1B1B22;
 }</code></pre>
         </div>
-        <h3>ليه inline مش بياخد width؟</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه inline مش بياخد width؟</span></summary><div class="lsecin">
         <p>لأن <span class="ltr">inline</span> جزء من سطر النص، ومفهومش إنه يكون صندوق مستقل. لو حددت <span class="ltr">width</span> على عنصر <span class="ltr">inline</span>، المتصفح بيتجاهلها. وده أشهر سبب إن حد يقول «كتبت العرض ومحصلش حاجة».</p>
-        <h3>التحويل بينهم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحويل بينهم</span></summary><div class="lsecin">
         <p>أي عنصر تقدر تغيّر شكله بـ<span class="ltr">display</span>. لينك <span class="ltr">a</span> ينفع يبقى زرار بشكل كامل: <span class="ltr">display: inline-block</span> مع حشو وخلفية. و<span class="ltr">li</span> في القايمة ينفع يبقى <span class="ltr">inline-block</span> عشان تعمل منيو أفقي من غير Flexbox.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>nav li { display: inline-block; margin-inline-end: 12px; }
 nav a { display: block; padding: 8px 12px; }</code></pre>
         </div>
-        <h3>قيم تانية مهمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قيم تانية مهمة</span></summary><div class="lsecin">
         <p><span class="ltr">none</span> بيشيل العنصر من الصفحة خالص، ومش بياخد مساحة (عكس <span class="ltr">visibility: hidden</span> اللي بيخفيه ويسيب مكانه). و<span class="ltr">flex</span> و<span class="ltr">grid</span> بيخلّوا العنصر حاوية لترتيب أبنائه، وهنتكلم عنهم في الدروس الجاية.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو محتاج عنصر يقعد جنب التاني وياخد عرض وارتفاع، فكر في <span class="ltr">inline-block</span> كحل سريع، وFlexbox كحل أنضف لو فيه أكتر من عنصرين.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">inline-block</span> بيحسّ بالمسافات في الكود: لو فيه سطر جديد بين عنصرين في HTML، بيظهر فراغ بينهم. الحل: شيل المسافة أو استخدم Flexbox مع <span class="ltr">gap</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -326,6 +331,6 @@ nav a { display: block; padding: 8px 12px; }</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

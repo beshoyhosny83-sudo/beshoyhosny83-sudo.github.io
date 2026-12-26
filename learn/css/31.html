@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 31: flex-grow و flex-shrink و flex-basis", "description": "التلات خواص دول بيتحكموا في حجم العنصر المرن: ياخد مساحة زيادة؟ يتقلص لو المساحة ضاقت؟ وإيه حجمه الأساسي قبل أي توزيع؟", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/31.html">
 <meta property="og:type" content="article">
@@ -83,12 +83,16 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>التلات خواص دول بيتحكموا في حجم العنصر المرن: ياخد مساحة زيادة؟ يتقلص لو المساحة ضاقت؟ وإيه حجمه الأساسي قبل أي توزيع؟</p>
-        <h3>flex-basis</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">flex-basis</span></summary><div class="lsecin">
         <p>الحجم الأساسي للعنصر على المحور الرئيسي. قيمته ممكن تكون طول (<span class="ltr">240px</span>) أو نسبة (<span class="ltr">30%</span>) أو <span class="ltr">auto</span> (يستخدم <span class="ltr">width</span> لو موجودة، وإلا حجم المحتوى).</p>
-        <h3>flex-grow</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">flex-grow</span></summary><div class="lsecin">
         <p>وزن المساحة الزايدة. لو عندك مساحة فاضية ١٠٠ بكسل وعنصرين: واحد <span class="ltr">flex-grow: 1</span> والتاني <span class="ltr">flex-grow: 3</span>، الأول بياخد ٢٥ والتاني ٧٥. القيمة الافتراضية صفر: يعني مش بياخد مساحة زيادة.</p>
-        <h3>flex-shrink</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">flex-shrink</span></summary><div class="lsecin">
         <p>وزن التقلّص لما المساحة تقل. الافتراضي ١: كل العناصر بتتقلص بالتساوي. لو عايز عنصر مايتقلصش خالص (زي أيقونة جنب نص)، حط <span class="ltr">flex-shrink: 0</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -101,7 +105,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>لاحظ <span class="ltr">min-width: 0</span> مع النص: العناصر المرنة بترفض تتقلص أقل من حجم محتواها، والنص الطويل بيكسر التخطيط. <span class="ltr">min-width: 0</span> بيسمح بالتقلص ويخلي <span class="ltr">text-overflow</span> تشتغل.</p>
-        <h3>الاختصار flex</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاختصار flex</span></summary><div class="lsecin">
         <p><span class="ltr">flex</span> اختصار لـ<span class="ltr">grow shrink basis</span> بالترتيب. أشهر ثلاث قيم: <span class="ltr">flex: 1</span> (ياخد مساحة متساوية ويتقلص)، <span class="ltr">flex: auto</span> (حجمه الأساسي محتواه وبعدين يتوزع)، <span class="ltr">flex: none</span> (بحجمه الثابت ومش بيتقلص ولا يتمدد).</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -109,11 +114,12 @@
 .fixed { flex: none; width: 200px; }
 .auto { flex: auto; }</code></pre>
         </div>
-        <h3>أعمدة متساوية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أعمدة متساوية</span></summary><div class="lsecin">
         <p>تلات أعمدة متساوية: <span class="ltr">.col { flex: 1; }</span> على كل واحد. والنتيجة إنهم بياخدوا نفس العرض مهما اختلف محتواهم — وده اللي بيبان احترافي في الكروت.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو عنصر لازم يفضل بحجمه (أيقونة، صورة صغيرة، زرار)، حط له <span class="ltr">flex: none</span>. لو عنصر لازم ياخد الباقي، حط <span class="ltr">flex: 1</span> مع <span class="ltr">min-width: 0</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">flex: 1</span> بيعني <span class="ltr">flex: 1 1 0%</span>، يعني الأساس صفر. لو عايز الأساس يبقى حجم المحتوى، استخدم <span class="ltr">flex: 1 1 auto</span>. الفرق بيبان في النصوص والصور.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -318,6 +324,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

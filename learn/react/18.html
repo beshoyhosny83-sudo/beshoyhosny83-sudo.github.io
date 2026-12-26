@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 18: تمرير الدوال وprops drilling", "description": "الحالة في الأب والحدث في الابن البعيد: بتمرر دالة في السلسلة لحد ما توصل. الطريقة شغالة، لكن لما تطول بتبقى مزعجة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/18.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الحالة في الأب والحدث في الابن البعيد: بتمرر دالة في السلسلة لحد ما توصل. الطريقة شغالة، لكن لما تطول بتبقى مزعجة.</p>
-        <h3>التمرير المباشر</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التمرير المباشر</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>App.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function App() {
@@ -103,11 +105,14 @@ function LessonCard({ onAdd }) {
   return &lt;button type="button" onClick={() =&gt; onAdd({ id: 1 })}&gt;أضف&lt;/button&gt;;
 }</code></pre>
         </div>
-        <h3>المشكلة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المشكلة</span></summary><div class="lsecin">
         <p><span class="ltr">CoursePage</span> مش محتاج <span class="ltr">onAdd</span>، هو بس بيمررها. مع كل مستوى بيتضاف سطر بلا قيمة، وأي تغيير في الاسم بيلزم تعديل كل الملفات.</p>
-        <h3>الحل الأول: تقليل المستويات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحل الأول: تقليل المستويات</span></summary><div class="lsecin">
         <p>لو الحالة اترفعت لمستوى قريب من مكان الاستخدام، السلسلة بتقصر. ده أرخص حل وأقل تعقيد.</p>
-        <h3>الحل التاني: Context</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحل التاني: Context</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>App.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const CartContext = createContext(null);
@@ -122,11 +127,12 @@ function App() {
 }</code></pre>
         </div>
         <p>Context بتخلي أي مكوّن جوه الشجرة يقرأ القيمة من غير تمرير. مناسبة للبيانات العامة اللي بتحتاجها حاجات كتير: المستخدم، الثيم، السلة.</p>
-        <h3>تمرير مكوّن كامل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تمرير مكوّن كامل</span></summary><div class="lsecin">
         <p>أحياناً الحل الأنضف إنك تمرر المكوّن نفسه كـ<span class="ltr">children</span> بدل ما تمرر دالة عبر مستويات. المكوّن الأب بيركب الجزء اللي محتاج الحالة، والابن الأوسط ما بيعرفش حاجة عنها.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابدأ بالتمرير العادي. Context لما تلاقي نفس القيمة بتتمرر في ٣ مستويات أو أكتر، أو لما المكوّنات الوسطى بتبقى مليانة props مش بتستخدمها.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> Context مش حل لكل حاجة. لو حطيت كل الحالة فيه، كل مكوّن بيقرأ منها هيعيد العرض عند أي تغيير، والكود بيبقى غامض من غير مسار واضح للبيانات.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -318,6 +324,6 @@ function App() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

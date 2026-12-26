@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 6: الشروط: if وelif وelse", "description": "الشروط بتخلي البرنامج ياخد قرار. الشرط في Python بيتكتب من غير أقواس، وبعده نقطتين، والكود جواه بمسافة بادئة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/06.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الشروط بتخلي البرنامج ياخد قرار. الشرط في Python بيتكتب من غير أقواس، وبعده نقطتين، والكود جواه بمسافة بادئة.</p>
-        <h3>الشكل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الشكل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>grade.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>score = 85
@@ -97,7 +99,8 @@ else:
     print("محتاج مراجعة")</code></pre>
         </div>
         <p><span class="ltr">elif</span> بتتفحص بس لو اللي قبلها فشل، والترتيب مهم. لو بدأت بـ<span class="ltr">score &gt;= 70</span> الأول، الـ90 هتتحسب «جيد».</p>
-        <h3>عمليات المقارنة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">عمليات المقارنة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>compare.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>print(5 &gt; 3)     # True
@@ -105,7 +108,8 @@ print(5 == 5)    # True
 print(5 != 4)    # True
 print(3 &lt;= 3)    # True</code></pre>
         </div>
-        <h3>الربط المنطقي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الربط المنطقي</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>logic.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>age = 20
@@ -117,7 +121,8 @@ if age &gt;= 18 and has_id:
 if age &lt; 18 or not has_id:
     print("مش مسموح")</code></pre>
         </div>
-        <h3>الشروط المتداخلة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الشروط المتداخلة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>nested.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>if user:
@@ -129,7 +134,8 @@ if user and user["active"]:
     print("أهلاً")</code></pre>
         </div>
         <p>التداخل الزيادة بيصعّب القراءة. لو دخلت أكتر من مستويين، فكر في دالة منفصلة أو شرط مركب.</p>
-        <h3>قيم بتتحسب True أو False</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قيم بتتحسب True أو False</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>truthy.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>items = []
@@ -143,7 +149,7 @@ if not name:
         <p>القايمة الفاضية والنص الفاضي والصفر و<span class="ltr">None</span> كلهم بيتحسبوا <span class="ltr">False</span>. ده بيخلي الكود أقصر، بس خد بالك: <span class="ltr">0</span> و<span class="ltr">False</span> مش دايماً نفس المعنى.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اكتب الشرط بصيغة إيجابية واضحة. <span class="ltr">if not is_closed</span> أوضح من <span class="ltr">if is_closed == False</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">=</span> للتعيين و<span class="ltr">==</span> للمقارنة. كتابة <span class="ltr">if x = 5</span> بترمي خطأ، وده مفيد لأنه بيمسك الغلطة بدري.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -345,6 +351,6 @@ if not name:
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

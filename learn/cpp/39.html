@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 39: التصحيح: assert وsanitizers وCMake", "description": "أدوات التصحيح بتكشف أخطاء مش بتظهر في الترجمة: قراءة ذاكرة بعد تحريرها، فهرس بره المدى، وسلوك غير معرّف. استخدمها من أول يوم.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT15M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/39.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>أدوات التصحيح بتكشف أخطاء مش بتظهر في الترجمة: قراءة ذاكرة بعد تحريرها، فهرس بره المدى، وسلوك غير معرّف. استخدمها من أول يوم.</p>
-        <h3>assert: عقد في الكود</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">assert: عقد في الكود</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>assert.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;cassert&gt;
@@ -101,7 +103,8 @@ int main() {
 }</code></pre>
         </div>
         <p><span class="ltr">assert</span> بتوقف البرنامج لو الشرط غلط، وبتتشال تلقائياً في بناء الإصدار لما تعرّف <span class="ltr">NDEBUG</span>. استخدمها لفرضيات المبرمج، مش لفحص مدخل المستخدم.</p>
-        <h3>sanitizers</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">sanitizers</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>build.sh</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>g++ -std=c++17 -g -fsanitize=address,undefined main.cpp -o app
@@ -114,7 +117,8 @@ int main() {
           <li><span class="lbl"><span class="ltr">-Wall -Wextra</span> بتظهر تحذيرات مهمة كتير بتتجاهلها عادة.</span></li>
           <li><span class="lbl">التكلفة في السرعة مقبولة في التطوير، وشيلها في الإصدار.</span></li>
         </ul>
-        <h3>CMake</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">CMake</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>CMakeLists.txt</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>cmake_minimum_required(VERSION 3.16)
@@ -127,7 +131,8 @@ add_executable(app main.cpp course.cpp)
 target_compile_options(app PRIVATE -Wall -Wextra)</code></pre>
         </div>
         <p>بـCMake البناء بيبقى متكرر على أي جهاز: <span class="ltr">cmake -S . -B build</span> ثم <span class="ltr">cmake --build build</span>. المشروع بيكبر من غير ما تكتب أوامر طويلة كل مرة.</p>
-        <h3>ترتيب عملي للتصحيح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ترتيب عملي للتصحيح</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">شغّل بـ<span class="ltr">-Wall -Wextra</span> وصلّح التحذيرات.</span></li>
           <li><span class="lbl">شغّل بـsanitizers على السيناريو اللي بيفشل.</span></li>
@@ -136,7 +141,7 @@ target_compile_options(app PRIVATE -Wall -Wextra)</code></pre>
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> أضف هدف <span class="ltr">build</span> في CMake بيشغّل sanitizers للتطوير، وهدف <span class="ltr">release</span> بدونها. متخلطش الاتنين في هدف واحد.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> سلوك غير معرّف مش معناه «بيشتغل عادي». ممكن يشتغل على جهازك وينهار على جهاز تاني أو بعد تحديث المترجم. الـsanitizer بيكشفه.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -328,6 +333,6 @@ target_compile_options(app PRIVATE -Wall -Wextra)</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

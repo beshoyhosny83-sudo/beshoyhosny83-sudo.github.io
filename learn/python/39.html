@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 39: os وsys وبيئة التشغيل", "description": "السكربت بيشتغل في بيئة: مجلد، متغيرات، وسائط من سطر الأوامر. الوصول للبيئة بيخلي السكربت قابل للاستخدام في أماكن مختلفة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/39.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>السكربت بيشتغل في بيئة: مجلد، متغيرات، وسائط من سطر الأوامر. الوصول للبيئة بيخلي السكربت قابل للاستخدام في أماكن مختلفة.</p>
-        <h3>المجلد الحالي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">المجلد الحالي</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>cwd.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import os
@@ -95,7 +97,8 @@ print(Path.cwd())
 print(Path(__file__).parent)</code></pre>
         </div>
         <p><span class="ltr">Path(__file__).parent</span> بيدي مجلد الملف نفسه، وده أدق من المجلد الحالي لأن السكربت ممكن يتشغّل من مكان تاني.</p>
-        <h3>متغيرات البيئة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">متغيرات البيئة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>env.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import os
@@ -104,7 +107,8 @@ home = os.environ.get("HOME")
 debug = os.environ.get("DEBUG", "0") == "1"
 print(home, debug)</code></pre>
         </div>
-        <h3>وسائط سطر الأوامر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">وسائط سطر الأوامر</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>args.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import sys
@@ -117,7 +121,8 @@ filename = sys.argv[1]
 print("الملف:", filename)</code></pre>
         </div>
         <p><span class="ltr">sys.argv</span> قايمة فيها اسم السكربت وأي وسائط. <span class="ltr">sys.exit(1)</span> بتوقف السكربت بكود خطأ، وده اللي الأدوات التانية بتقراه.</p>
-        <h3>التنفيذ الآمن</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التنفيذ الآمن</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>main_guard.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import sys
@@ -131,7 +136,7 @@ if __name__ == "__main__":
         <p><span class="ltr">if __name__ == "__main__"</span> بتخلي الكود يتنفذ لما تشغّل الملف مباشرة، ومش بيتنفذ لما تيجي تستورده في ملف تاني. مهم للاختبارات.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي مدخلات السكربت تتحقق من الأول واطبع رسالة استخدام واضحة. السكربت اللي بيقول إيه الناقص أسهل في الاستخدام.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">sys.exit()</span> بترمي استثناء داخلياً. لو حاططها جوه <span class="ltr">try</span> واسع، ممكن تتمسك بالغلط وتكمل تنفيذ بعد الخروج.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -333,6 +338,6 @@ if __name__ == "__main__":
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

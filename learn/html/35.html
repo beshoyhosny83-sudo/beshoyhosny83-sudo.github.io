@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 42: pattern و min و max: تحقق دقيق من الإدخال", "description": "التحقق الأساسي (`required` و`type=\"email\"`) بيغطي حاجات كتير، لكن أحياناً عندك قاعدة خاصة: رقم قومي ١٤ رقم، كود مكوّن من ٦ حروف، عمر من ١٨ لـ٦٥. الخصائص دي بتعم", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/35.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>التحقق الأساسي (<span class="ltr">required</span> و<span class="ltr">type="email"</span>) بيغطي حاجات كتير، لكن أحياناً عندك قاعدة خاصة: رقم قومي ١٤ رقم، كود مكوّن من ٦ حروف، عمر من ١٨ لـ٦٥. الخصائص دي بتعمل الشغل من غير سطر JavaScript.</p>
-        <h3>pattern: تعبير نمطي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">pattern: تعبير نمطي</span></summary><div class="lsecin">
         <p><span class="ltr">pattern</span> بياخد تعبير نمطي (regular expression)، والمتصفح بيرفض الإدخال لو مش مطابق. التعبير بيتحسب كأنه محصور بين بداية ونهاية، فمش محتاج <span class="ltr">^</span> و<span class="ltr">$</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>form.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -97,7 +99,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>لازم تحط <span class="ltr">title</span> بيشرح الشكل المطلوب، لأن المتصفح بيعرضه في رسالة الخطأ. من غير <span class="ltr">title</span> الرسالة بتقول «الشكل غير مطابق» والمستخدم مش عارف المطلوب.</p>
-        <h3>min و max و step</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">min و max و step</span></summary><div class="lsecin">
         <p>على <span class="ltr">input type="number"</span>، <span class="ltr">min</span> و<span class="ltr">max</span> بيحددوا المدى، و<span class="ltr">step</span> بيحدد الخطوة. على <span class="ltr">type="date"</span>، <span class="ltr">min</span> و<span class="ltr">max</span> بيحددوا أول وآخر تاريخ مسموح.</p>
         <div class="codewrap">
           <div class="cb"><span>form.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -105,13 +108,15 @@
 &lt;input type="date" name="start" min="2026-01-01" max="2026-12-31"&gt;</code></pre>
         </div>
         <p>ملاحظة مهمة: <span class="ltr">min</span> و<span class="ltr">max</span> مش بيمنعوا الكتابة اليدوية بره المدى في بعض المتصفحات، لكنهم بيمنعوا الإرسال ويظهروا رسالة. وللأمان، التحقق لازم يتكرر على السيرفر دايماً.</p>
-        <h3>minlength و maxlength</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">minlength و maxlength</span></summary><div class="lsecin">
         <p>بيحددوا أقل وأكبر عدد حروف للنص. <span class="ltr">maxlength</span> بيمنع الكتابة الزيادة من الأساس، و<span class="ltr">minlength</span> بيتحقق وقت الإرسال. مفيدين في كلمة السر واسم المستخدم.</p>
         <div class="codewrap">
           <div class="cb"><span>form.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;input type="password" name="pass" minlength="8" maxlength="64" required&gt;</code></pre>
         </div>
-        <h3>حاجات مهمة للحقول</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حاجات مهمة للحقول</span></summary><div class="lsecin">
         <p><span class="ltr">autocomplete</span> بيساعد المتصفح يملأ الحقل صح: <span class="ltr">email</span>، <span class="ltr">name</span>، <span class="ltr">tel</span>، <span class="ltr">current-password</span>. و<span class="ltr">inputmode</span> بيغيّر شكل الكيبورد على الموبايل: <span class="ltr">numeric</span> للأرقام، <span class="ltr">tel</span> للتليفون. الاتنين بيحسّنوا التجربة بشكل ملحوظ.</p>
         <div class="codewrap">
           <div class="cb"><span>form.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -119,7 +124,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اختبر التعبير النمطي قبل ما تنشره: اكتب في الحقل قيمة صح وقيمة غلط، وشوف المتصفح بيقبل إيه. التعبيرات دي أسهل حاجة تتكتب غلط.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">pattern</span> مش بديل عن التحقق على السيرفر. أي حد يقدر يبعت الطلب مباشرة بدون المتصفح، فالتحقق النهائي دايماً على السيرفر.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -318,6 +323,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

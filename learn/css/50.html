@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 50: المشروع النهائي: صفحة كاملة متجاوبة", "description": "الدرس ده بيجمع كل حاجة في الكورس: متغيرات، تخطيط Grid وFlex، مكونات، حركة بسيطة، وتجاوب من ٣٦٠ بكسل للشاشة الكبيرة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT18M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/50.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٧ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الدرس ده بيجمع كل حاجة في الكورس: متغيرات، تخطيط Grid وFlex، مكونات، حركة بسيطة، وتجاوب من ٣٦٠ بكسل للشاشة الكبيرة.</p>
-        <h3>هيكل المشروع</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">هيكل المشروع</span></summary><div class="lsecin">
         <p>صفحة هبوط لكورس: هيدر، قسم ترحيبي، شبكة مميزات، قسم آراء، ودعوة للتسجيل، وفوتر.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -106,7 +108,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الأساسيات والمتغيرات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأساسيات والمتغيرات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>:root {
@@ -126,7 +129,8 @@ body {
   line-height: 1.8;
 }</code></pre>
         </div>
-        <h3>الحاوية والتخطيط</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحاوية والتخطيط</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.wrap { width: 100%; max-width: 1100px; margin: 0 auto; padding-inline: clamp(16px, 4vw, 40px); }
@@ -136,7 +140,8 @@ body {
   .hero { grid-template-columns: 1.1fr 0.9fr; }
 }</code></pre>
         </div>
-        <h3>المميزات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المميزات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.features {
@@ -153,7 +158,8 @@ body {
 }
 .feature:hover { transform: translateY(-3px); border-color: var(--gold); }</code></pre>
         </div>
-        <h3>الوصولية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الوصولية</span></summary><div class="lsecin">
         <p>تباين كافي بين النص والخلفية، <span class="ltr">:focus-visible</span> واضح للكيبورد، <span class="ltr">alt</span> لكل صورة، وحقول الفورم ليها <span class="ltr">label</span>، واحترام <span class="ltr">prefers-reduced-motion</span>. الحاجات دي مش كماليات: جزء من إن الموقع ينفع لناس كلها.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -165,13 +171,15 @@ body {
   * { transition: none !important; animation: none !important; }
 }</code></pre>
         </div>
-        <h3>قايمة المراجعة النهائية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قايمة المراجعة النهائية</span></summary><div class="lsecin">
         <p>١) مفيش سكرول أفقي على ٣٦٠ بكسل. ٢) الأزرار ٤٤ بكسل على الأقل. ٣) كل صورة ليها <span class="ltr">alt</span> و<span class="ltr">max-width: 100%</span>. ٤) الألوان متغيرات. ٥) الكلاسات بأسماء واضحة. ٦) الحركة بسيطة ومحترمة للإعدادات. ٧) الصفحة مقروءة بخط ١٦ بكسل على الأقل. ٨) الترتيب في HTML منطقي من غير <span class="ltr">order</span> معقد.</p>
-        <h3>الخطوة الجاية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الخطوة الجاية</span></summary><div class="lsecin">
         <p>بعد ما تخلص الصفحة دي، جرّب تعيد بناء صفحة كورس من المنصة بنفسك من غير ما تبص على الكود. لو قدرت، تبقى فهمت الأساسيات كفاية تنتقل لـJavaScript وتخلي الصفحة تتفاعل.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> المشروع النهائي مش امتحان، ده تمرين. لو حاجة مش راضية تشتغل، صغّر المشكلة: عنصر واحد، خاصية واحدة، وشوف النتيجة. أغلب مشاكل CSS بتتحل بالتجربة الصغيرة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متضيفش كل حاجة مرة واحدة. ابنِ القسم، شوفه على ٣٦٠ بكسل، بعدين كبّر. التعديل الصغير أسهل في التصحيح من صفحة كاملة متلخبطة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -375,6 +383,6 @@ body {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

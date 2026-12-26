@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 33: الوراثة وsuper", "description": "الوراثة بتخلي فئة تاخد خصائص وطرق فئة تانية وتضيف عليها. مفيدة لما فيه علاقة «نوع من» حقيقية.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/33.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الوراثة بتخلي فئة تاخد خصائص وطرق فئة تانية وتضيف عليها. مفيدة لما فيه علاقة «نوع من» حقيقية.</p>
-        <h3>المثال</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">المثال</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>inherit.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>class Lesson:
@@ -105,7 +107,8 @@ class VideoLesson(Lesson):
         return super().summary() + " — فيديو"</code></pre>
         </div>
         <p><span class="ltr">super()</span> بتنادي نسخة الفئة الأب. من غيرها لازم تكرر التهيئة، وأي تعديل في الأب مش هيوصل للابن.</p>
-        <h3>الاستخدام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستخدام</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>use.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>lesson = Lesson("الشروط", 9)
@@ -114,13 +117,15 @@ video = VideoLesson("الشروط", 9, "https://example.com/v/1")
 print(lesson.summary())
 print(video.summary())</code></pre>
         </div>
-        <h3>إمتى تستخدم الوراثة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى تستخدم الوراثة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">لما العلاقة «نوع من» واضحة: درس فيديو نوع من درس.</span></li>
           <li><span class="lbl">لما الأب فيه سلوك مشترك حقيقي.</span></li>
           <li><span class="lbl">لما تحتاج تعديل سلوك موجود في مكان واحد.</span></li>
         </ul>
-        <h3>إمتى ما تستخدمهاش</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى ما تستخدمهاش</span></summary><div class="lsecin">
         <p>لو العلاقة «فيه» مش «نوع من»، استخدم التركيب: الكائن بيحتوي كائن تاني كخاصية. الوراثة الزيادة بتعمل شجرة فئات معقدة بيصعب تتبعها.</p>
         <div class="codewrap">
           <div class="cb"><span>composition.py</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -134,7 +139,7 @@ print(video.summary())</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو محتاج تشارك كود مشترك من غير علاقة «نوع من»، استخدم دالة أو mixin أو تركيب. الوراثة مش أداة لإعادة استخدام أي كود.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الوراثة المتعددة والتداخل العميق بيصعّبوا التصحيح. لو شجرة الوراثة بقت أكتر من مستويين، فكر في التركيب.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -336,6 +341,6 @@ print(video.summary())</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

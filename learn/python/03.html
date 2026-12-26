@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 3: النصوص وطرق التعامل معها", "description": "النص في Python سلسلة حروف، وليه طرق جاهزة كتير بتغنيك عن كتابة حلقات يدوية.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/03.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>النص في Python سلسلة حروف، وليه طرق جاهزة كتير بتغنيك عن كتابة حلقات يدوية.</p>
-        <h3>الإنشاء</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الإنشاء</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>strings.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>first = 'نص بعلامة واحدة'
@@ -92,7 +94,8 @@ second = "نص بعلامتين"
 long = """نص
 على أكتر من سطر"""</code></pre>
         </div>
-        <h3>الطرق المهمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الطرق المهمة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>strings.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>title = "  كورس Python  "
@@ -102,14 +105,16 @@ print(title.replace("Python", "JS"))
 print("python" in title.lower())  # True
 print(len(title.strip()))</code></pre>
         </div>
-        <h3>التقسيم والوصل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التقسيم والوصل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>split.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>line = "html,css,js"
 parts = line.split(",")     # ['html', 'css', 'js']
 print(" | ".join(parts))     # html | css | js</code></pre>
         </div>
-        <h3>الفهرسة والتقطيع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفهرسة والتقطيع</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>slice.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>word = "Python"
@@ -119,7 +124,8 @@ print(word[0:3])    # Pyt
 print(word[::-1])   # nohtyP</code></pre>
         </div>
         <p>الفهرس بيبدأ من صفر، و<span class="ltr">-1</span> معناها آخر حرف. التقطيع <span class="ltr">[start:end]</span> بياخد من <span class="ltr">start</span> لحد قبل <span class="ltr">end</span>.</p>
-        <h3>النص غير قابل للتعديل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">النص غير قابل للتعديل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>immutable.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>word = "Python"
@@ -129,7 +135,7 @@ print(word)</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو بتعمل سلسلة نصية في حلقة، اجمعها في قايمة وبعدين <span class="ltr">"".join(...)</span>. الجمع بـ<span class="ltr">+</span> في كل لفة أبطأ بكتير.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">split()</span> من غير معامل بتقسم على أي مسافة وتشيل الفراغات الزيادة. <span class="ltr">split(" ")</span> بتقسم على مسافة واحدة بس، والنتيجة مختلفة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -331,6 +337,6 @@ print(word)</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

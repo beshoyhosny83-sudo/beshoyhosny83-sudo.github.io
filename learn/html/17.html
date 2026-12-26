@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 9: الصور: img و alt والتفاصيل اللي بتفرق", "description": "الصورة في HTML وسم واحد بس. المشكلة مش في الكتابة، المشكلة في التفاصيل اللي بتتنسى: الوصف، المقاس، والحجم.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/17.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الصورة في HTML وسم واحد بس. المشكلة مش في الكتابة، المشكلة في التفاصيل اللي بتتنسى: الوصف، المقاس، والحجم.</p>
-        <h3>الوسم الأساسي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الوسم الأساسي</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;img src="images/beshoy.png" alt="صورة شخصية في معرض" width="400" height="400"&gt;</code></pre>
@@ -94,13 +96,16 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p><span class="ltr">src</span> مسار الملف، و<span class="ltr">alt</span> نص بديل، و<span class="ltr">width</span> و<span class="ltr">height</span> أبعاد الصورة. الوسم مفرد، مفيش قفل.</p>
-        <h3>alt مش تفصيلة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">alt مش تفصيلة</span></summary><div class="lsecin">
         <p><span class="ltr">alt</span> بيظهر مكان الصورة لو مش حملت، وقارئ الشاشة بيقراه للي مش شايف، وجوجل بيستخدمه يفهم الصورة. الوصف الصح بيقول إيه اللي في الصورة، مش «صورة» ولا اسم الملف.</p>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو الصورة للزينة بس، سيب <span class="ltr">alt</span> فاضي: <span class="ltr">alt=""</span>. ده مش نسيان، ده قرار صح، وبيقفل قارئ الشاشة عن الصورة اللي ملهاش معنى.</span></div>
-        <h3>المقاس والحجم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المقاس والحجم</span></summary><div class="lsecin">
         <p>صورة ٤٠٠٠ بكسل بتتصغر لـ ٤٠٠ بتخلي الصفحة تقيلة من غير فايدة. صغّرها قبل الرفع. وكتب <span class="ltr">width</span> و<span class="ltr">height</span> عشان الصفحة متتنطش وهي بتحمل.</p>
         <p>وفيه صيغ أوفر من التانية: <span class="ltr">webp</span> و<span class="ltr">avif</span> بيوفروا مساحة كبيرة عن <span class="ltr">png</span> في الصور الفوتوغرافية، و<span class="ltr">svg</span> أفضل للوجوهات والأيقونات لأنها بتكبر بدون ما تفقد جودة.</p>
-        <h3>الصورة مع تعليق</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الصورة مع تعليق</span></summary><div class="lsecin">
         <p>لو الصورة ليها تعليق أو توضيح، لفيها في <span class="ltr">figure</span> وحط التعليق في <span class="ltr">figcaption</span>. ده بيربط التعليق بالصورة معنوياً.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -109,7 +114,8 @@
   &lt;figcaption&gt;شكل الصفحة بعد ما حفظنا الملف.&lt;/figcaption&gt;
 &lt;/figure&gt;</code></pre>
         </div>
-        <h3>الصورة كاملة لينك</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الصورة كاملة لينك</span></summary><div class="lsecin">
         <p>لو عايز الصورة تفتح صفحة لما تدوس عليها، لفي <span class="ltr">img</span> جوه <span class="ltr">a</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -118,7 +124,7 @@
 &lt;/a&gt;</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قاعدة سريعة: لو الصورة مهمة للمعنى، اكتب وصفها. لو مجرد شكل، سيب alt فاضي.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -317,6 +323,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

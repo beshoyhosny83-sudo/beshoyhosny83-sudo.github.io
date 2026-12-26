@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 11: النطاق (scope): المتغير بيتشاف فين", "description": "النطاق معناه: من فين تقدر توصل للمتغير. فهمه بيمنع أخطاء غريبة زي «المتغير موجود هنا ومش موجود هناك».", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/11.html">
 <meta property="og:type" content="article">
@@ -83,10 +83,13 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>النطاق معناه: من فين تقدر توصل للمتغير. فهمه بيمنع أخطاء غريبة زي «المتغير موجود هنا ومش موجود هناك».</p>
-        <h3>النطاق العالمي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">النطاق العالمي</span></summary><div class="lsecin">
         <p>أي متغير معرّف بره أي دالة أو بلوك بيبقى في النطاق العالمي، وأي حاجة في الصفحة تقدر توصله. الإكثار منه خطر: أي كود يقدر يغيّره.</p>
-        <h3>نطاق الدالة والبلوك</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">نطاق الدالة والبلوك</span></summary><div class="lsecin">
         <p><span class="ltr">let</span> و<span class="ltr">const</span> جوه <span class="ltr">{}</span> بتبقى محبوسة في البلوك ده. <span class="ltr">var</span> بتتسرّب بره البلوك لكن بتفضل محبوسة جوه الدالة — وده أحد أسباب إننا مانستخدمهاش.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -106,7 +109,8 @@ console.log(leaked);     // &#x27;بره؟&#x27;">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الدالة بتشوف اللي بره</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الدالة بتشوف اللي بره</span></summary><div class="lsecin">
         <p>الدالة تقدر تقرا المتغيرات اللي في نطاق أعلى منها. لكن اللي بره مايشوفش اللي جوه الدالة. ولو عرّفت نفس الاسم جوه، بيحجب اللي بره (shadowing).</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -118,7 +122,8 @@ function show() {
 show();
 console.log(name);     // بره</code></pre>
         </div>
-        <h3>hoisting</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">hoisting</span></summary><div class="lsecin">
         <p>تعريفات الدوال و<span class="ltr">var</span> بتترفع لأول النطاق، فتقدر تستدعي دالة قبل تعريفها في الكود. لكن <span class="ltr">let</span> و<span class="ltr">const</span> بتفضل في حالة «مش متاحة» لحد سطر التعريف، فاستخدامها قبله بيعمل خطأ.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -129,11 +134,12 @@ function greet() { console.log('أهلاً'); }
 // console.log(x);  // خطأ
 // let x = 1;</code></pre>
         </div>
-        <h3>ليه ده مهم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه ده مهم</span></summary><div class="lsecin">
         <p>لو لقيت <span class="ltr">undefined</span> في مكان غريب، أو خطأ «is not defined»، فالمشكلة في النطاق أو الترتيب. اقرا الكود من فوق لتحت واسأل: المتغير ده معرّف فين بالنسبة للمكان اللي بستخدمه فيه؟</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قلّل المتغيرات العالمية لأقل عدد. خلي كل حاجة جوه دالتها أو في نطاق مكوّنها، والكود هيبقى أسهل في التتبع.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متعرّفش متغير من غير <span class="ltr">let</span> أو <span class="ltr">const</span>: ده بيعمله عالمي بالغلط، وبيلخبط أي كود تاني بنفس الاسم.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -345,6 +351,6 @@ function greet() { console.log('أهلاً'); }
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

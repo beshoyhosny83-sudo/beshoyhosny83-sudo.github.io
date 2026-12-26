@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 13: useEffect: كود بيشتغل بعد العرض", "description": "العرض لازم يبقى نقي: يحسب الشكل من البيانات وميعملش حاجة برّه. أي شغل جانبي (طلب شبكة، مؤقت، تعديل عنوان الصفحة) مكانه في `useEffect`.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/13.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>العرض لازم يبقى نقي: يحسب الشكل من البيانات وميعملش حاجة برّه. أي شغل جانبي (طلب شبكة، مؤقت، تعديل عنوان الصفحة) مكانه في <span class="ltr">useEffect</span>.</p>
-        <h3>الشكل الأساسي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الشكل الأساسي</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>PageTitle.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import { useEffect } from 'react';
@@ -98,13 +100,15 @@ function PageTitle({ title }) {
 }</code></pre>
         </div>
         <p>الدالة بتشتغل بعد ما React تعرض المكوّن. المصفوفة <span class="ltr">[title]</span> بتقول: شغّلها تاني لما <span class="ltr">title</span> يتغير بس.</p>
-        <h3>ثلاث حالات للاعتماديات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ثلاث حالات للاعتماديات</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">[]</span> — مرة واحدة بعد أول عرض.</span></li>
           <li><span class="lbl"><span class="ltr">[a, b]</span> — بعد أول عرض، وكل مرة <span class="ltr">a</span> أو <span class="ltr">b</span> يتغيروا.</span></li>
           <li><span class="lbl">من غير مصفوفة — بعد كل عرض (نادراً ما تكون صح).</span></li>
         </ul>
-        <h3>مثال: تحميل بيانات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مثال: تحميل بيانات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Lessons.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Lessons() {
@@ -130,11 +134,12 @@ function PageTitle({ title }) {
   return &lt;ul&gt;{lessons.map((l) =&gt; &lt;li key={l.id}&gt;{l.title}&lt;/li&gt;)}&lt;/ul&gt;;
 }</code></pre>
         </div>
-        <h3>الشغل الجانبي مش في العرض</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الشغل الجانبي مش في العرض</span></summary><div class="lsecin">
         <p>لو نداء الشبكة كتبته في جسم المكوّن، بيتنفذ مع كل عرض وبيعمل طلبات لا نهائية. الـ<span class="ltr">useEffect</span> بيمنع ده لأنه بيتشغل بعد العرض وبيتحكم في تكراره.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اسأل نفسك قبل ما تكتب useEffect: «التأثير ده نتيجة إيه؟» الإجابة هي مصفوفة الاعتماديات.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> في وضع التطوير StrictMode بيشغّل التأثير مرتين عمداً عشان يكشف مشاكل التنظيف. ده طبيعي ومش بيحصل في الإنتاج.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -326,6 +331,6 @@ function PageTitle({ title }) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

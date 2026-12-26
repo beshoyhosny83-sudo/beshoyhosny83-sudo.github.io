@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 26: اللامبدا (lambda): دوال صغيرة في مكانها", "description": "اللامبدا دالة بتكتبها جوه السطر نفسه، من غير اسم. مفيدة لما تحتاج دالة صغيرة مرة واحدة، زي شرط ترتيب أو فلتر.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/26.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٣ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>اللامبدا دالة بتكتبها جوه السطر نفسه، من غير اسم. مفيدة لما تحتاج دالة صغيرة مرة واحدة، زي شرط ترتيب أو فلتر.</p>
-        <h3>الشكل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الشكل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>lambda1.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;algorithm&gt;
@@ -102,7 +104,8 @@ int main() {
 }</code></pre>
         </div>
         <p><span class="ltr">[]</span> قائمة الالتقاط، بعدها الوسائط، بعدها الجسم. اللامبدا اللي مش بتلتقط حاجة بتتحول لمؤشر دالة عادي.</p>
-        <h3>الالتقاط</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الالتقاط</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>lambda2.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;algorithm&gt;
@@ -127,7 +130,8 @@ int main() {
           <li><span class="lbl"><span class="ltr">[=]</span> تلتقط كل حاجة مستخدمة بالنسخ، <span class="ltr">[&amp;]</span> بالمرجع.</span></li>
           <li><span class="lbl"><span class="ltr">[this]</span> تلتقط الكائن الحالي جوه طريقة في فئة.</span></li>
         </ul>
-        <h3>استخدامات شائعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">استخدامات شائعة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">شرط ترتيب مخصص في <span class="ltr">sort</span>.</span></li>
           <li><span class="lbl">فلتر في <span class="ltr">find_if</span> و<span class="ltr">count_if</span>.</span></li>
@@ -136,7 +140,7 @@ int main() {
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو اللامبدا بقت طويلة أو مستخدمة في مكانين، حوّلها دالة عادية باسم واضح. الاسم بيشرح النية.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الالتقاط بالمرجع <span class="ltr">[&amp;]</span> في لامبدا بتعيش بعد نهاية الدالة = مرجع لداخل ميت. لو اللامبدا هتتخزن أو تتنقل، التقط بالنسخ أو استخدم <span class="ltr">[=]</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -328,6 +332,6 @@ int main() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

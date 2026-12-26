@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 35: الهيدرات والملفات: تقسيم مشروع كبير", "description": "لما البرنامج يكبر، بتقسمه: هيدر `.hpp` فيه التعريفات، وملف `.cpp` فيه التنفيذ. ده اللي بيمنع تكرار الكود ويقلل وقت البناء.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT15M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/35.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لما البرنامج يكبر، بتقسمه: هيدر <span class="ltr">.hpp</span> فيه التعريفات، وملف <span class="ltr">.cpp</span> فيه التنفيذ. ده اللي بيمنع تكرار الكود ويقلل وقت البناء.</p>
-        <h3>الهيدر</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الهيدر</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>course.hpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#ifndef COURSE_HPP
@@ -105,7 +107,8 @@ private:
 #endif</code></pre>
         </div>
         <p><span class="ltr">#ifndef</span> و<span class="ltr">#define</span> و<span class="ltr">#endif</span> بيمنعوا تضمين الهيدر أكتر من مرة. البديل الحديث <span class="ltr">#pragma once</span> في أول سطر.</p>
-        <h3>ملف التنفيذ</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ملف التنفيذ</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>course.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include "course.hpp"
@@ -119,7 +122,8 @@ std::size_t Course::count() const {
 }</code></pre>
         </div>
         <p>في ملف التنفيذ بتكتب <span class="ltr">Course::</span> قبل اسم الدالة عشان تقول إنها من الفئة دي. الهيدر بيتضمن بـ<span class="ltr">"</span> مش <span class="ltr">&lt;&gt;</span> لأنه ملف مشروعك.</p>
-        <h3>الملف الرئيسي والبناء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الملف الرئيسي والبناء</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>main.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include "course.hpp"
@@ -140,7 +144,8 @@ int main() {
           <li><span class="lbl">التغيير في ملف واحد بيعيد بناء ملفه بس — أسرع في المشاريع الكبيرة.</span></li>
           <li><span class="lbl">أدوات البناء (Make وCMake) بتنظم ده تلقائياً.</span></li>
         </ul>
-        <h3>قواعد عملية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قواعد عملية</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">الهيدر فيه التعريفات والـinline بس.</span></li>
           <li><span class="lbl">الهيدر ميضمّنش هيدر تاني مش محتاجه.</span></li>
@@ -149,7 +154,7 @@ int main() {
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو مشروعك فيه أكتر من ٣ ملفات، استخدم CMake من الأول. بتوفر وقت وتخلي البناء متكرر على أي جهاز.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> تعريف دالة في هيدر من غير <span class="ltr">inline</span> معناها خطأ ربط (multiple definition) لما الهيدر يتضمن في أكتر من ملف.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -341,6 +346,6 @@ int main() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

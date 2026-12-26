@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 35: إرسال بيانات: fetch مع POST", "description": "قراءة البيانات لوحدها مش كفاية: أحيانًا بتبعت بيانات للسيرفر (تسجيل، طلب، تعليق). ده بيحصل بـ`POST` مع جسم الطلب.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/35.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>قراءة البيانات لوحدها مش كفاية: أحيانًا بتبعت بيانات للسيرفر (تسجيل، طلب، تعليق). ده بيحصل بـ<span class="ltr">POST</span> مع جسم الطلب.</p>
-        <h3>الشكل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الشكل</span></summary><div class="lsecin">
         <p><span class="ltr">fetch(url, { method: 'POST', headers, body })</span>. الهيدر بيقول للسيرفر نوع البيانات، والجسم فيه البيانات كـJSON نصي.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -112,11 +114,14 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الميثودز</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الميثودز</span></summary><div class="lsecin">
         <p><span class="ltr">GET</span> للقراءة، <span class="ltr">POST</span> للإنشاء، <span class="ltr">PUT</span>/<span class="ltr">PATCH</span> للتعديل، <span class="ltr">DELETE</span> للحذف. الميثود جزء من معنى الطلب، والسيرفر بيعتمد عليه.</p>
-        <h3>الرموز</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الرموز</span></summary><div class="lsecin">
         <p>٢٠٠–٢٩٩ نجاح، ٤٠٠ خطأ من الطلب (بيانات غلط)، ٤٠١ مش مسجّل، ٤٠٣ مش مسموح، ٤٠٤ مش موجود، ٥٠٠ خطأ في السيرفر. الرمز بيساعدك تعرف المشكلة فين.</p>
-        <h3>المصادقة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المصادقة</span></summary><div class="lsecin">
         <p>لو الطلب محتاج تسجيل دخول، بتبعت توكن في الهيدر: <span class="ltr">Authorization: 'Bearer ' + token</span>. التوكن بيجي من عملية تسجيل الدخول، ومتعرضهوش في الكود أو في رابط.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -124,7 +129,8 @@
   headers: { Authorization: 'Bearer ' + token }
 });</code></pre>
         </div>
-        <h3>حماية المستخدم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حماية المستخدم</span></summary><div class="lsecin">
         <p>الزر يبقى معطّل وانت بتبعت، ويظهر «بيتم الإرسال…»، وبعد الرد يظهر نجاح أو فشل. من غير كده المستخدم هيضغط عشر مرات ويبعت عشر طلبات.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -142,7 +148,7 @@ try {
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> دايمًا افحص <span class="ltr">res.ok</span> قبل ما تقرا الجسم. صفحة خطأ HTML لو حاولت تحوّلها لـJSON هتعمل خطأ مش واضح.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متبعتش كلمة سر أو بيانات حساسة في رابط GET. الروابط بتتسجل في السجلات والمتصفح.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -354,6 +360,6 @@ try {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

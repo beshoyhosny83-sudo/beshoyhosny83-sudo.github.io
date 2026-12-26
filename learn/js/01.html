@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 1: إيه هي JavaScript وفين بتشتغل", "description": "HTML بيبني الهيكل، وCSS بتنسّقه، وJavaScript بتخلي الصفحة تتفاعل: ترد على كليك، تتحقق من فورم، تجيب بيانات، وتغيّر المحتوى من غير ما تعمل تحديث للصفحة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/01.html">
 <meta property="og:type" content="article">
@@ -83,11 +83,14 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>HTML بيبني الهيكل، وCSS بتنسّقه، وJavaScript بتخلي الصفحة تتفاعل: ترد على كليك، تتحقق من فورم، تجيب بيانات، وتغيّر المحتوى من غير ما تعمل تحديث للصفحة.</p>
-        <h3>فين بتشتغل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">فين بتشتغل</span></summary><div class="lsecin">
         <p>JavaScript بتشتغل في مكانين: جوه المتصفح (عشان تتعامل مع الصفحة والزائر)، وعلى السيرفر بـNode.js (عشان تبني خدمات وواجهات). الأساس واحد في الحالتين: نفس اللغة ونفس المفاهيم.</p>
         <p>في المتصفح، الكود بيشتغل في محرّك JavaScript المدمج، وبيوصله حاجتين: الصفحة نفسها (عناصرها) وشوية أدوات زي <span class="ltr">console</span> و<span class="ltr">fetch</span> و<span class="ltr">localStorage</span>.</p>
-        <h3>إزاي تضيف كود JavaScript لصفحة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إزاي تضيف كود JavaScript لصفحة</span></summary><div class="lsecin">
         <p>بتحط الكود جوه وسم <span class="ltr">script</span>. والأفضل إنه يبقى في ملف خارجي بامتداد <span class="ltr">.js</span> وبتحطه في آخر <span class="ltr">body</span> أو في <span class="ltr">head</span> مع <span class="ltr">defer</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -122,15 +125,18 @@
           <pre class="code"><code>// app.js
 console.log('السكربت اشتغل');</code></pre>
         </div>
-        <h3>ليه defer</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه defer</span></summary><div class="lsecin">
         <p><span class="ltr">defer</span> معناها: حمّل الملف في الخلفية، ونفّذه بعد ما الصفحة تخلص تحميل. من غيرها ممكن الكود يشتغل قبل ما العناصر تكون موجودة، وتلاقي خطأ إن العنصر <span class="ltr">null</span>. أو حط السكربت في آخر <span class="ltr">body</span>.</p>
-        <h3>أول تجربة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أول تجربة</span></summary><div class="lsecin">
         <p>افتح الصفحة، واضغط كليك يمين ثم Inspect، وروح على تبويب Console. أي <span class="ltr">console.log</span> هتشوفه هناك. الكونسول أهم أداة عندك: بتقرا الأخطاء وتجرب أوامر بسرعة.</p>
-        <h3>مش Java</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مش Java</span></summary><div class="lsecin">
         <p>الاسم مضلّل: JavaScript مش ليها علاقة بـJava. الاتنين مختلفين في كل حاجة تقريبًا، والاسم كان تسويق في التسعينات. متخلطهمش.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم الكونسول دايمًا وانت بتتعلم: اكتب سطر، شوف النتيجة، عدّل. التجربة السريعة أسرع من القراءة بس.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> من غير ما تفهم اللي بتكتبه، الكود هيشتغل مرة ويبوظ في حالة تانية. اسأل نفسك دايمًا: إيه اللي هيحصل لو القيمة دي كانت فاضية؟</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -342,6 +348,6 @@ console.log('السكربت اشتغل');</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

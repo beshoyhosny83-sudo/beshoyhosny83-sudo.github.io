@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 40: debounce و throttle: تهدئة الأحداث", "description": "حدث `input` بيشتغل مع كل حرف، و`scroll` مع كل بكسل. لو كل حدث بيعمل شغل تقيل، الصفحة بتتلخ. `debounce` و`throttle` بيحلّوا ده.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/40.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>حدث <span class="ltr">input</span> بيشتغل مع كل حرف، و<span class="ltr">scroll</span> مع كل بكسل. لو كل حدث بيعمل شغل تقيل، الصفحة بتتلخ. <span class="ltr">debounce</span> و<span class="ltr">throttle</span> بيحلّوا ده.</p>
-        <h3>debounce</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">debounce</span></summary><div class="lsecin">
         <p>بتأجّل التنفيذ لحد ما الأحداث توقف لفترة. المستخدم بيكتب: مش بننفّذ غير لما يسكت. مثالي للبحث والتحقق من حقل.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -118,7 +120,8 @@ input.addEventListener(&#x27;input&#x27;, (e) =&gt; search(e.target.value));">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>throttle</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">throttle</span></summary><div class="lsecin">
         <p>بتنفّذ مرة كل فترة حتى لو الأحداث مستمرة. مناسبة للـ<span class="ltr">scroll</span> والـ<span class="ltr">resize</span>: تنفيذ كل ٢٠٠ مللي مثلًا بدل كل حدث.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -136,13 +139,15 @@ window.addEventListener('scroll', throttle(() =&gt; {
   console.log('اتمرر', window.scrollY);
 }, 200));</code></pre>
         </div>
-        <h3>الفرق في جملة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفرق في جملة</span></summary><div class="lsecin">
         <p>debounce: «استنى لحد ما يهدى». throttle: «نفّذ مرة كل فترة». الأول للانتهاء، والتاني للاستمرار.</p>
-        <h3>الاستخدامات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستخدامات</span></summary><div class="lsecin">
         <p>debounce: بحث، تحقق من بريد، حفظ تلقائي، حساب حجم. throttle: سكرول، تحريك عناصر، تتبع المؤشر، تحديث تخطيط.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو الحدث بيحصل عشرات المرات في الثانية، فيه شغل مش لازم يتكرر. أضف debounce أو throttle من أول يوم، مش بعد ما الصفحة تتلخ.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> debounce بيأجّل التنفيذ، فلو المستخدم مستني رد فوري (زي زرار «حفظ») متستخدمهوش. الأزرار لازم تتنفّذ فورًا.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -355,6 +360,6 @@ window.addEventListener('scroll', throttle(() =&gt; {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

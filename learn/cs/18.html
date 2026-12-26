@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 18: الاستثناءات: try وcatch وfinally", "description": "الاستثناء بينقل الخطأ لأعلى بدون ما كل دالة ترجع كود خطأ. في C# بنرمي `Exception` أو نوع مشتق، ونلتقطه بـ`try/catch`.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/18.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الاستثناء بينقل الخطأ لأعلى بدون ما كل دالة ترجع كود خطأ. في C# بنرمي <span class="ltr">Exception</span> أو نوع مشتق، ونلتقطه بـ<span class="ltr">try/catch</span>.</p>
-        <h3>الرمي والالتقاط</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الرمي والالتقاط</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>TryCatch.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -116,7 +118,8 @@ class Program
 }</code></pre>
         </div>
         <p>الـ<span class="ltr">catch</span> بيمسك النوع المذكور أو أي نوع مشتق منه. الترتيب من الأخص للأعم، و<span class="ltr">catch (Exception)</span> آخر واحد.</p>
-        <h3>finally</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">finally</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Finally.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -142,7 +145,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">finally</span> بتشتغل سواء حصل استثناء أو لأ. مكان التنظيف (قفل ملف، اتصال). مع <span class="ltr">using</span> مش هتحتاجها كتير.</p>
-        <h3>أنواع قياسية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أنواع قياسية</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">ArgumentNullException</span> معامل null مش مسموح.</span></li>
           <li><span class="lbl"><span class="ltr">ArgumentOutOfRangeException</span> قيمة بره المدى.</span></li>
@@ -151,7 +155,8 @@ class Program
           <li><span class="lbl"><span class="ltr">FormatException</span> نص بصيغة غلط.</span></li>
           <li><span class="lbl"><span class="ltr">KeyNotFoundException</span> مفتاح مش موجود.</span></li>
         </ul>
-        <h3>قواعد الرمي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قواعد الرمي</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">ارمِ أخص نوع ممكن، مش <span class="ltr">Exception</span> العام.</span></li>
           <li><span class="lbl">اكتب رسالة تقول إيه حصل ومين السبب.</span></li>
@@ -161,7 +166,7 @@ class Program
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> الاستثناءات للظروف الاستثنائية فعلاً. التحقق العادي من المدخل يبقى <span class="ltr">if</span> وقيمة إرجاع واضحة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">throw ex;</span> بيمسح مكان الخطأ الأصلي (stack trace). استخدم <span class="ltr">throw;</span> لو عايز تعيد الرمي زي ما هو.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -353,6 +358,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

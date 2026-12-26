@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 40: مشروع نهائي: سجل درجات كامل", "description": "المشروع الأخير بيجمع الكورس كله: فئات، `vector`، `map`، قوالب، لامبدا، خوارزميات، ملفات، استثناءات، و`const` صح.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT18M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/40.html">
 <meta property="og:type" content="article">
@@ -83,15 +83,18 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٦ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المشروع الأخير بيجمع الكورس كله: فئات، <span class="ltr">vector</span>، <span class="ltr">map</span>، قوالب، لامبدا، خوارزميات، ملفات، استثناءات، و<span class="ltr">const</span> صح.</p>
-        <h3>المطلوب</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">المطلوب</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">Student</span> فيها اسم وقائمة درجات ومتوسط.</span></li>
           <li><span class="lbl"><span class="ltr">GradeBook</span> بتضيف طالب، وبتلاقي طالب بالاسم، وبتطبع الترتيب تنازلياً بالمتوسط.</span></li>
           <li><span class="lbl">حفظ وقراءة من ملف نصي بصيغة <span class="ltr">الاسم درجة درجة ...</span>.</span></li>
           <li><span class="lbl">استثناء لو الطالب مش موجود أو الملف مش مقروء.</span></li>
         </ul>
-        <h3>الفئات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفئات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>gradebook.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;algorithm&gt;
@@ -158,7 +161,8 @@ private:
     std::vector&lt;Student&gt; students_;
 };</code></pre>
         </div>
-        <h3>الحفظ والقراءة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحفظ والقراءة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>storage.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;fstream&gt;
@@ -188,7 +192,8 @@ void save_all(const std::vector&lt;Student&gt;&amp; students, const std::string&
 }</code></pre>
         </div>
         <p>الحفظ بصيغة نصية بسيطة بيفيد في القراءة والتصحيح. لو البيانات معقدة استخدم JSON، لكن النص كافي هنا.</p>
-        <h3>الـmain</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الـmain</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>main.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -218,14 +223,16 @@ int main() {
     return 0;
 }</code></pre>
         </div>
-        <h3>إزاي تختبره</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إزاي تختبره</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">أضف طالبين وشوف الترتيب تنازلي بالمتوسط.</span></li>
           <li><span class="lbl">جرّب طالب من غير درجات: متوسطه صفر بدون انهيار.</span></li>
           <li><span class="lbl">جرّب بحث عن اسم مش موجود: استثناء برسالة واضحة.</span></li>
           <li><span class="lbl">احفظ الملف، اقراه، وقارن البيانات.</span></li>
         </ul>
-        <h3>اللي اتعلمته في الكورس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">اللي اتعلمته في الكورس</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">أساسيات اللغة والأنواع والمراجع.</span></li>
           <li><span class="lbl">الفئات والوراثة وتعدد الأشكال.</span></li>
@@ -235,7 +242,7 @@ int main() {
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خد المشروع ده كأساس: ضيف حفظ تلقائي، أو ترتيب حسب المادة، أو واجهة نصية بسيطة. كل إضافة بتثبت اللي اتعلمته.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو التصميم بقى معقد، اسأل: مين بيملك البيانات؟ الإجابة بتحدد كل حاجة: النسخ والنقل والمراجع وأدوات التخزين.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -427,6 +434,6 @@ int main() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

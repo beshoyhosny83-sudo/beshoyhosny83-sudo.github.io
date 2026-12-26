@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 29: الاستثناءات: try وcatch وthrow", "description": "الاستثناء طريقة لنقل الخطأ لأعلى بدون ما كل دالة ترجع كود خطأ. لما حاجة مستحيلة تحصل، بترمي استثناء، واللي فوق بيقرر يتعامل إزاي.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/29.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الاستثناء طريقة لنقل الخطأ لأعلى بدون ما كل دالة ترجع كود خطأ. لما حاجة مستحيلة تحصل، بترمي استثناء، واللي فوق بيقرر يتعامل إزاي.</p>
-        <h3>الرمي والالتقاط</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الرمي والالتقاط</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>throw.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -110,7 +112,8 @@ int main() {
 }</code></pre>
         </div>
         <p>بنلتقط بالمرجع <span class="ltr">const std::exception&amp;</span> عشان نمسك أي نوع مشتق. <span class="ltr">what()</span> بترجع وصف الخطأ.</p>
-        <h3>أنواع الاستثناءات القياسية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أنواع الاستثناءات القياسية</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">std::invalid_argument</span> مدخل غلط.</span></li>
           <li><span class="lbl"><span class="ltr">std::out_of_range</span> فهرس أو تحويل بره المدى.</span></li>
@@ -118,7 +121,8 @@ int main() {
           <li><span class="lbl"><span class="ltr">std::logic_error</span> خطأ في منطق البرنامج.</span></li>
           <li><span class="lbl"><span class="ltr">std::bad_alloc</span> الذاكرة خلصت.</span></li>
         </ul>
-        <h3>الاستثناء في فئة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستثناء في فئة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>classthrow.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -150,7 +154,8 @@ int main() {
 }</code></pre>
         </div>
         <p>الفحص في الـconstructor بيمنع إنشاء كائن غير صالح من الأساس. ده أأمن من فحص بعد الإنشاء.</p>
-        <h3>noexcept والترتيب</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">noexcept والترتيب</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">noexcept</span> بتوعد إن الدالة مش هترمي؛ المترجم بيحسّن، ولو رمت هيتنادى <span class="ltr">std::terminate</span>.</span></li>
           <li><span class="lbl"><span class="ltr">catch</span> بيتمشي بالترتيب من الأخص للأعم.</span></li>
@@ -159,7 +164,7 @@ int main() {
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> مترميش استثناء لحالة متوقعة زي «المستخدم كتب حاجة غلط». للسيناريو المتوقع استخدم قيمة إرجاع واضحة، والاستثناء للحالات الاستثنائية.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الاستثناء مش بديل عن التحقق من المدخل في الواجهة. الاتنين مع بعض: تحقق واضح للمستخدم، واستثناء كخط دفاع أخير.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -351,6 +356,6 @@ int main() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

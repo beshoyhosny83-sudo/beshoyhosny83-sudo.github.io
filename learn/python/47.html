@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 47: مشروع: تحليل CSV وتقرير", "description": "مشروع بيقرا ملف نتائج، يحسب إحصائيات، ويطبع تقرير مرتب. ده الشكل اللي بيتكرر في أي شغل بيانات.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT15M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/47.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>مشروع بيقرا ملف نتائج، يحسب إحصائيات، ويطبع تقرير مرتب. ده الشكل اللي بيتكرر في أي شغل بيانات.</p>
-        <h3>القراءة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">القراءة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>report.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import csv
@@ -96,7 +98,8 @@ def load(path):
             for row in csv.DictReader(f)
         ]</code></pre>
         </div>
-        <h3>الإحصائيات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الإحصائيات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>report.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def summarize(rows):
@@ -108,7 +111,8 @@ def load(path):
         "passed": sum(1 for s in scores if s &gt;= 70),
     }</code></pre>
         </div>
-        <h3>التقرير</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التقرير</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>report.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def print_report(stats):
@@ -117,7 +121,8 @@ def load(path):
     print(f"الأفضل: {stats['best']}")
     print(f"نجح: {stats['passed']} من {stats['count']}")</code></pre>
         </div>
-        <h3>الحالات الطرفية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحالات الطرفية</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>report.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def summarize(rows):
@@ -126,7 +131,8 @@ def load(path):
     ...</code></pre>
         </div>
         <p>الملف الفاضي بيسبب <span class="ltr">ZeroDivisionError</span> في المتوسط و<span class="ltr">ValueError</span> في <span class="ltr">max</span>. معالجة الحالة الفاضية في الأول بتمنع الانهيار.</p>
-        <h3>الكتابة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الكتابة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>report.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>with open("report.txt", "w", encoding="utf-8") as f:
@@ -134,7 +140,7 @@ def load(path):
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> افصل القراءة والحساب والعرض في تلات دوال. تقدر تختبر الحساب ببيانات ثابتة، وتغيّر شكل التقرير من غير ما تلمس المنطق.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">int(row["score"])</span> بترمي <span class="ltr">ValueError</span> لو الخلية فاضية أو فيها نص. استخدم <span class="ltr">try/except</span> أو تحقق من القيمة قبل التحويل.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -336,6 +342,6 @@ def load(path):
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

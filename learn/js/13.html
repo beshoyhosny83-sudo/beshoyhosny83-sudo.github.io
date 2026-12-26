@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 13: الكائنات: بيانات ليها أسماء", "description": "المصفوفة مرتبة بالفهرس، لكن ساعات تحتاج تخزن بيانات بأسماء: اسم، بريد، سن. الكائن (object) بيعمل ده.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/13.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المصفوفة مرتبة بالفهرس، لكن ساعات تحتاج تخزن بيانات بأسماء: اسم، بريد، سن. الكائن (object) بيعمل ده.</p>
-        <h3>التعريف والوصول</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التعريف والوصول</span></summary><div class="lsecin">
         <p>الكائن بين <span class="ltr">{}</span>، وفيه أزواج مفتاح وقيمة. الوصول بنقطة <span class="ltr">user.name</span>، أو بأقواس مربعة <span class="ltr">user['name']</span> لو المفتاح متغير.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,7 +110,8 @@ console.log(user[&#x27;age&#x27;]);      // 22">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>التعديل والإضافة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعديل والإضافة</span></summary><div class="lsecin">
         <p>تقدر تضيف خاصية جديدة أو تعدّل موجودة، وتشيل بـ<span class="ltr">delete</span>. ولو الكائن معرّف بـ<span class="ltr">const</span>، التعديل مسموح — الثابت هو الاسم مش المحتوى.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -117,7 +120,8 @@ user.age = 23;
 delete user.isStudent;
 console.log(user);</code></pre>
         </div>
-        <h3>الكائنات جوه المصفوفات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الكائنات جوه المصفوفات</span></summary><div class="lsecin">
         <p>ده الشكل اللي بتجيبه أي بيانات حقيقية: مصفوفة من كائنات. كل عنصر كائن ليه نفس المفاتيح، والقيم مختلفة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -129,7 +133,8 @@ console.log(user);</code></pre>
 const done = lessons.filter((l) =&gt; l.done);
 console.log(done.length);   // 1</code></pre>
         </div>
-        <h3>المرور على المفاتيح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المرور على المفاتيح</span></summary><div class="lsecin">
         <p><span class="ltr">Object.keys(obj)</span> بترجع المفاتيح، و<span class="ltr">Object.values(obj)</span> القيم، و<span class="ltr">Object.entries(obj)</span> أزواج مفتاح وقيمة. <span class="ltr">for...in</span> بيمر على المفاتيح — بس خد بالك إنه بيشمل الموروث، فالأفضل <span class="ltr">Object.keys</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -140,7 +145,8 @@ for (const [k, v] of Object.entries(scores)) {
   console.log(k, v);
 }</code></pre>
         </div>
-        <h3>الكائنات بتتمرر بالإشارة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الكائنات بتتمرر بالإشارة</span></summary><div class="lsecin">
         <p><span class="ltr">const copy = obj</span> مش نسخة. عشان تعمل نسخة سطحية استخدم <span class="ltr">{ ...obj }</span>. ولو الكائن فيه كائنات جواه، النسخة السطحية بتشارك الكائنات الداخلية.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -151,7 +157,7 @@ console.log(a.n);   // 1</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم الكائن لما البيانات ليها معنى بالأسماء، والمصفوفة لما الترتيب مهم. البيانات الحقيقية غالبًا الاتنين مع بعض.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> قراءة خاصية مش موجودة بترجع <span class="ltr">undefined</span> مش خطأ. لو بتبني عليها، افحصها قبل الاستخدام.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -363,6 +369,6 @@ console.log(a.n);   // 1</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

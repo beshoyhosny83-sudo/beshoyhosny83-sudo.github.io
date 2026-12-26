@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 17: enums: قيم محددة بأسماء", "description": "الـenum بيحصر القيم الممكنة في أسماء واضحة بدل أرقام أو نصوص حرة. المترجم بيمنع أي قيمة بره المجموعة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/17.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الـenum بيحصر القيم الممكنة في أسماء واضحة بدل أرقام أو نصوص حرة. المترجم بيمنع أي قيمة بره المجموعة.</p>
-        <h3>تعريف واستخدام</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">تعريف واستخدام</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Enums.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -108,7 +110,8 @@ class Program
 }</code></pre>
         </div>
         <p>القيم بتترقم تلقائياً من صفر. الطباعة بتطلع الاسم مش الرقم. التحويل لرقم بتحويل صريح <span class="ltr">(int)</span>.</p>
-        <h3>قيم صريحة وFlags</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قيم صريحة وFlags</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Flags.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -135,7 +138,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">[Flags]</span> بتخلي الـenum مجموعة بتتجمع بـ<span class="ltr">|</span>. القيم لازم تكون قوى ٢ (1، 2، 4، 8...) عشان كل بت يبقى مستقل.</p>
-        <h3>التحويل من نص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحويل من نص</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>ParseEnum.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -160,7 +164,8 @@ class Program
     }
 }</code></pre>
         </div>
-        <h3>إمتى تستخدم enum</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى تستخدم enum</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">حالات محددة معروفة: <span class="ltr">Status</span>, <span class="ltr">Level</span>, <span class="ltr">DayOfWeek</span>.</span></li>
           <li><span class="lbl">بدل الأرقام السحرية في الكود.</span></li>
@@ -169,7 +174,7 @@ class Program
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي أول قيمة في enum الحالات هي <span class="ltr">None = 0</span> أو <span class="ltr">Unknown = 0</span>. القيمة الافتراضية لأي enum هي صفر، وده بيمنع حالة غامضة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">Enum.TryParse</span> بيقبل أرقام مش موجودة في الـenum (زي "99") ويرجعها كقيمة صالحة. لو المدخل من المستخدم، افحص بـ<span class="ltr">Enum.IsDefined</span> كمان.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -361,6 +366,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

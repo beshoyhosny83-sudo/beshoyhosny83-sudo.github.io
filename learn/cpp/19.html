@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 19: الفئات والأنواع: تحويلات آمنة", "description": "التحويل بين الأنواع في C++ له قواعد. معرفة التحويل الصح بتمنع أخطاء صامتة، خصوصاً مع الوراثة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/19.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>التحويل بين الأنواع في C++ له قواعد. معرفة التحويل الصح بتمنع أخطاء صامتة، خصوصاً مع الوراثة.</p>
-        <h3>التحويل الضمني</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التحويل الضمني</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>casts.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -98,7 +100,8 @@ int main() {
     return 0;
 }</code></pre>
         </div>
-        <h3>التحويل في الوراثة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحويل في الوراثة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>dynamic_cast.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -128,7 +131,8 @@ int main() {
 }</code></pre>
         </div>
         <p><span class="ltr">dynamic_cast</span> بترجع <span class="ltr">nullptr</span> لو التحويل مش صحيح. بتحتاج الفئة الأب فيها دالة افتراضية على الأقل.</p>
-        <h3>التحويلات الخمسة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحويلات الخمسة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">static_cast</span> لتحويلات معروفة وقت الترجمة.</span></li>
           <li><span class="lbl"><span class="ltr">dynamic_cast</span> لتحويل آمن في الوراثة.</span></li>
@@ -136,7 +140,8 @@ int main() {
           <li><span class="lbl"><span class="ltr">reinterpret_cast</span> لإعادة تفسير البتات (نادر وخطر).</span></li>
           <li><span class="lbl">تحويل C القديم <span class="ltr">(T)x</span> بيلغي كل الفحوصات.</span></li>
         </ul>
-        <h3>التحقق من النوع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحقق من النوع</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>typeid.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -150,7 +155,7 @@ int main() {
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم <span class="ltr">static_cast</span> و<span class="ltr">dynamic_cast</span> بدل تحويلات C. الكود بيوضح النية، والمترجم بيفحص.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">reinterpret_cast</span> و<span class="ltr">const_cast</span> أدوات متخصصة. استخدامهم في كود عادي معناه إن التصميم محتاج مراجعة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -342,6 +347,6 @@ int main() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

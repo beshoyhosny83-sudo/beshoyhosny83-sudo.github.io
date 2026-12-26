@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 5: العمليات الحسابية والمقارنات", "description": "العمليات الحسابية في JavaScript واضحة، لكن فيه نقطتين بيغلط فيهم المبتدئ: الباقي (`%`)، والفرق بين `==` و`===`.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/05.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>العمليات الحسابية في JavaScript واضحة، لكن فيه نقطتين بيغلط فيهم المبتدئ: الباقي (<span class="ltr">%</span>)، والفرق بين <span class="ltr">==</span> و<span class="ltr">===</span>.</p>
-        <h3>العمليات الأساسية</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">العمليات الأساسية</span></summary><div class="lsecin">
         <p>الجمع <span class="ltr">+</span>، الطرح <span class="ltr">-</span>، الضرب <span class="ltr">*</span>، القسمة <span class="ltr">/</span>، والباقي <span class="ltr">%</span>. الباقي مهم جدًا: بيقولك فاضل إيه بعد القسمة. بيستخدم في معرفة الزوجي والفردي، وفي التقسيم على دفعات.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -98,9 +100,11 @@ console.log(2 + 3 * 4); // 14 (الضرب الأول)">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الأولوية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأولوية</span></summary><div class="lsecin">
         <p>الضرب والقسمة قبل الجمع والطرح، ولو عايز تغيّر الترتيب استخدم أقواس. الأقواس بتوضّح النية حتى لو مش ضرورية.</p>
-        <h3>المقارنات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المقارنات</span></summary><div class="lsecin">
         <p><span class="ltr">&gt;</span> أصغر/أكبر، <span class="ltr">&gt;=</span>، <span class="ltr">&lt;</span>، <span class="ltr">&lt;=</span>. والتساوي فيه نسختين: <span class="ltr">==</span> بتقارن بعد تحويل النوع، و<span class="ltr">===</span> بتقارن النوع والقيمة مع بعض. استخدم <span class="ltr">===</span> دايمًا، لأن <span class="ltr">==</span> بتعمل مفاجآت زي إن <span class="ltr">'5' == 5</span> صح.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,7 +112,8 @@ console.log(2 + 3 * 4); // 14 (الضرب الأول)">
 console.log(5 === '5');   // false (نوعين مختلفين)
 console.log(5 !== '5');   // true</code></pre>
         </div>
-        <h3>العمليات المنطقية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">العمليات المنطقية</span></summary><div class="lsecin">
         <p><span class="ltr">&amp;&amp;</span> (و): صح لو الاتنين صح. <span class="ltr">||</span> (أو): صح لو واحد على الأقل صح. <span class="ltr">!</span> (نفي): بيعكس القيمة. بتستخدمها في الشروط المركبة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -117,7 +122,8 @@ const hasId = true;
 console.log(age &gt;= 18 &amp;&amp; hasId);   // true
 console.log(age &lt; 18 || hasId);    // true</code></pre>
         </div>
-        <h3>الزيادة والنقصان</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الزيادة والنقصان</span></summary><div class="lsecin">
         <p><span class="ltr">x++</span> بتزيد واحد، و<span class="ltr">x--</span> بتنقص واحد. و<span class="ltr">x += 5</span> معناها <span class="ltr">x = x + 5</span>. الاختصارات دي مقروءة أكتر في العدادات.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -128,7 +134,7 @@ console.log(count);  // 6</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي <span class="ltr">===</span> عادة من أول يوم. لو محتاج تحويل، حوّل بنفسك بـNumber أو String، عشان تعرف بالظبط إيه اللي بيحصل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">==</span> مع <span class="ltr">null</span> و<span class="ltr">undefined</span> بيعتبرهم متساويين. ده بيلخبط المنطق، و<span class="ltr">===</span> بتفرّق بينهم صح.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -340,6 +346,6 @@ console.log(count);  // 6</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

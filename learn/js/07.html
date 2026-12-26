@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 7: حلقة for: كرّر من غير تكرار", "description": "لو محتاج تنفّذ نفس الحاجة عشر مرات، مش هتكتبها عشر مرات. الحلقة `for` بتكرر بلوك كود عدد معروف من المرات.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/07.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٦ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لو محتاج تنفّذ نفس الحاجة عشر مرات، مش هتكتبها عشر مرات. الحلقة <span class="ltr">for</span> بتكرر بلوك كود عدد معروف من المرات.</p>
-        <h3>الشكل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الشكل</span></summary><div class="lsecin">
         <p><span class="ltr">for (البداية; الشرط; الخطوة)</span>. البداية بتعرّف العداد مرة واحدة، الشرط بيتفحص قبل كل دورة، والخطوة بتتنفّذ بعد كل دورة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,9 +102,11 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>إزاي بتشتغل بالترتيب</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إزاي بتشتغل بالترتيب</span></summary><div class="lsecin">
         <p>١) <span class="ltr">let i = 1</span>. ٢) هل <span class="ltr">i &lt;= 5</span>؟ أيوه. ٣) نفّذ الجسم. ٤) <span class="ltr">i++</span>. ٥) ارجع للشرط. ولما الشرط يبقى <span class="ltr">false</span> الحلقة بتقف.</p>
-        <h3>العد التنازلي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">العد التنازلي</span></summary><div class="lsecin">
         <p>نفس الفكرة بس بالعكس: ابدأ من رقم كبير، واشترط إنه أكبر من صفر، وقلّل بـ<span class="ltr">i--</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -111,7 +115,8 @@
 }
 console.log('انطلق');</code></pre>
         </div>
-        <h3>المرور على مصفوفة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المرور على مصفوفة</span></summary><div class="lsecin">
         <p>أشهر استخدام: المرور على عناصر مصفوفة. <span class="ltr">arr.length</span> بترجع عدد العناصر، والفهرس بيبدأ من صفر، فآخر فهرس <span class="ltr">length - 1</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -120,7 +125,8 @@ for (let i = 0; i &lt; langs.length; i++) {
   console.log(i, langs[i]);
 }</code></pre>
         </div>
-        <h3>for...of</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">for...of</span></summary><div class="lsecin">
         <p>لما مش محتاج الفهرس، <span class="ltr">for...of</span> أبسط وأقرأ: بيمر على القيم نفسها. ولما تحتاج الفهرس استخدم <span class="ltr">for</span> العادية أو <span class="ltr">forEach</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -128,11 +134,12 @@ for (let i = 0; i &lt; langs.length; i++) {
   console.log(lang);
 }</code></pre>
         </div>
-        <h3>أخطاء شائعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أخطاء شائعة</span></summary><div class="lsecin">
         <p>خطأ الحدود: <span class="ltr">&lt;</span> مش <span class="ltr">&lt;=</span> لو بتعد من صفر لـ<span class="ltr">length</span>، وإلا هتقرا عنصر مش موجود (<span class="ltr">undefined</span>). وخطأ الحلقة اللي مابتنتهيش: لو نسيت <span class="ltr">i++</span>، الشرط بيفضل صح والبرنامج بيتعلّق.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي أسماء العدادات واضحة: <span class="ltr">i</span> للفهرس، و<span class="ltr">row</span> أو <span class="ltr">item</span> لو المعنى أهم. الحلقة المتداخلة محتاجة أسماء مختلفة (<span class="ltr">i</span> و<span class="ltr">j</span>).</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متغيّرش <span class="ltr">length</span> جوه الحلقة. لو المصفوفة بتتغير وانت بتلف عليها، النتيجة بتبقى غير متوقعة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -344,6 +351,6 @@ for (let i = 0; i &lt; langs.length; i++) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

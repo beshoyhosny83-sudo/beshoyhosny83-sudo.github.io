@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 42: تنظيم المشروع: ملفات ودوال", "description": "مشروع JavaScript صغير بيبقى ملف واحد. لما يكبر، الملف الواحد بيبقى صعب. التنظيم بيخلي التعديل آمن والقراءة أسهل.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/42.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>مشروع JavaScript صغير بيبقى ملف واحد. لما يكبر، الملف الواحد بيبقى صعب. التنظيم بيخلي التعديل آمن والقراءة أسهل.</p>
-        <h3>تقسيم الملفات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">تقسيم الملفات</span></summary><div class="lsecin">
         <p>افصل حسب المسؤولية: <span class="ltr">storage.js</span> للتخزين، <span class="ltr">api.js</span> للطلبات، <span class="ltr">ui.js</span> للعرض، و<span class="ltr">app.js</span> بيربط الكل. كل ملف بيعمل حاجة واحدة.</p>
         <div class="codewrap">
           <div class="cb"><span>storage.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -123,21 +125,25 @@ const lessons = load('lessons', []);
 lessons.push({ id: 1, title: 'المتغيرات' });
 save('lessons', lessons);</code></pre>
         </div>
-        <h3>ES modules</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ES modules</span></summary><div class="lsecin">
         <p><span class="ltr">export</span> بتصدّر دالة أو قيمة، و<span class="ltr">import</span> بتجيبها. في HTML لازم السكربت يكون <span class="ltr">type="module"</span>. والمتصفح بيحمّل الملفات دي مرة واحدة ويعمل كاش لها.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;script type="module" src="app.js"&gt;&lt;/script&gt;</code></pre>
         </div>
-        <h3>الدوال الصغيرة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الدوال الصغيرة</span></summary><div class="lsecin">
         <p>الدالة اللي بتعمل حاجة واحدة بتتقرا وب تتختبر وتتصلح أسهل. لو الدالة بقت أطول من شاشة، فيها أكتر من مسؤولية — قسّمها.</p>
-        <h3>أسماء وتنظيم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أسماء وتنظيم</span></summary><div class="lsecin">
         <p>الأسماء بتقول النية: <span class="ltr">renderLessons</span> أوضح من <span class="ltr">draw</span>. والمتغيرات في أعلى نطاقها. والثوابت في مكان واحد في أول الملف.</p>
-        <h3>التعليقات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعليقات</span></summary><div class="lsecin">
         <p>علّق على «ليه»، مش «إيه». الكود بيقول إيه اللي بيحصل؛ التعليق بيقول ليه اخترت الحل ده، أو ليه فيه حالة خاصة. التعليق اللي بيكرر الكود بيبقى ضوضاء.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو لقيت نفسك بتنسخ كود من ملف لملف، ده مكان دالة مشتركة. التكرار بيبقى مشكلة أول ما تحتاج تعدّل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">type="module"</span> بيشتغل بقيود أمان (CORS) — لازم تفتح الصفحة من سيرفر، مش من ملف مباشر على الجهاز.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -349,6 +355,6 @@ save('lessons', lessons);</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

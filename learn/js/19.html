@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 19: localStorage: تفتكر المستخدم", "description": "`localStorage` مساحة تخزين في المتصفح بتفضل بعد ما تقفل الصفحة وترجع تفتحها. بتستخدمها لحاجات زي الوضع الليلي، آخر درس، أو سلة مشتريات.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/19.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">localStorage</span> مساحة تخزين في المتصفح بتفضل بعد ما تقفل الصفحة وترجع تفتحها. بتستخدمها لحاجات زي الوضع الليلي، آخر درس، أو سلة مشتريات.</p>
-        <h3>الأساسيات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الأساسيات</span></summary><div class="lsecin">
         <p>أربع عمليات: <span class="ltr">setItem(مفتاح, قيمة)</span> للحفظ، <span class="ltr">getItem(مفتاح)</span> للقراءة، <span class="ltr">removeItem(مفتاح)</span> للحذف، و<span class="ltr">clear()</span> لمسح كل حاجة. القيم بتتخزن نصوص بس.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,7 +102,8 @@ console.log(localStorage.getItem(&#x27;theme&#x27;));   // null">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>تخزين كائن</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تخزين كائن</span></summary><div class="lsecin">
         <p>لو عايز تخزن كائن أو مصفوفة، حوّلها لنص بـ<span class="ltr">JSON.stringify</span> وارجعها بـ<span class="ltr">JSON.parse</span>. من غير كده هتتخزن <span class="ltr">[object Object]</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -110,16 +113,19 @@ localStorage.setItem('progress', JSON.stringify(progress));
 const back = JSON.parse(localStorage.getItem('progress') || '{}');
 console.log(back.points);   // 40</code></pre>
         </div>
-        <h3>القيمة الافتراضية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">القيمة الافتراضية</span></summary><div class="lsecin">
         <p><span class="ltr">getItem</span> بترجع <span class="ltr">null</span> لو المفتاح مش موجود. عشان مايطلعش خطأ في <span class="ltr">JSON.parse</span>، استخدم <span class="ltr">|| '{}'</span> أو افحص القيمة الأول.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const raw = localStorage.getItem('settings');
 const settings = raw ? JSON.parse(raw) : { theme: 'dark' };</code></pre>
         </div>
-        <h3>الحدود</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحدود</span></summary><div class="lsecin">
         <p>المساحة حوالي ٥ ميجابايت لكل موقع، وبتختلف بين المتصفحات. لو امتلأت، <span class="ltr">setItem</span> بتعمل خطأ. وكمان التخزين متاح لأي كود في نفس الموقع — يعني ممنوع تخزن فيه كلمات سر أو بيانات حساسة.</p>
-        <h3>التزامن بين الأجهزة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التزامن بين الأجهزة</span></summary><div class="lsecin">
         <p><span class="ltr">localStorage</span> على الجهاز ده بس. لو عايز التقدم يظهر على كل الأجهزة، لازم تخزين على السيرفر بحساب مستخدم — وده اللي بتعمله المنصات بجد.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -131,7 +137,7 @@ const settings = raw ? JSON.parse(raw) : { theme: 'dark' };</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خزّن أقل قدر ممكن: أرقام ومعرّفات، مش نصوص طويلة. وحاول تختبر التطبيق بعد مسح التخزين، عشان تتأكد إنه بيبدأ صح من غير بيانات.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متخزّنش في localStorage أي بيانات حساسة (كلمات سر، توكنات دفع). أي كود في الصفحة يقدر يقراها.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -343,6 +349,6 @@ const settings = raw ? JSON.parse(raw) : { theme: 'dark' };</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

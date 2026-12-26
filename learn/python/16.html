@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 16: الدوال: تعريف واستخدام وإرجاع", "description": "الدالة بتجمع كود ليها اسم، بتاخد مدخلات وبترجع نتيجة. تكرار نفس الكود في مكانين هو أول علامة على الحاجة لدالة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/16.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الدالة بتجمع كود ليها اسم، بتاخد مدخلات وبترجع نتيجة. تكرار نفس الكود في مكانين هو أول علامة على الحاجة لدالة.</p>
-        <h3>الشكل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الشكل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>func.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def greet(name):
@@ -94,7 +96,8 @@ message = greet("بشوي")
 print(message)</code></pre>
         </div>
         <p><span class="ltr">def</span> بتعرّف، والنقطتين بتبدأ جسم الدالة، و<span class="ltr">return</span> بترجع القيمة. الدالة اللي مفيهاش <span class="ltr">return</span> بترجع <span class="ltr">None</span>.</p>
-        <h3>أكتر من معامل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أكتر من معامل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>params.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def area(width, height):
@@ -103,7 +106,8 @@ print(message)</code></pre>
 print(area(3, 4))          # 12
 print(area(height=4, width=3))  # 12 بالاسم</code></pre>
         </div>
-        <h3>return بتوقف التنفيذ</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">return بتوقف التنفيذ</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>early.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def check(age):
@@ -114,7 +118,8 @@ print(area(height=4, width=3))  # 12 بالاسم</code></pre>
 print(check(20))</code></pre>
         </div>
         <p>أول <span class="ltr">return</span> بتتنفذ بتخرج من الدالة. الكود بعدها ما بيشتغلش، وده بيسمح بالرجوع المبكر بدل تداخل الشروط.</p>
-        <h3>دالة بدون إرجاع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">دالة بدون إرجاع</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>no_return.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def show(items):
@@ -124,7 +129,8 @@ print(check(20))</code></pre>
 result = show([1, 2])
 print(result)   # None</code></pre>
         </div>
-        <h3>التوثيق</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التوثيق</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>docstring.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def area(width, height):
@@ -135,7 +141,7 @@ help(area)</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي الدالة تعمل حاجة واحدة، واسمها يوصفها: <span class="ltr">calculate_total</span> مش <span class="ltr">process</span>. الدالة الصغيرة سهلة الاختبار وإعادة الاستخدام.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">print</span> مش <span class="ltr">return</span>. الدالة اللي بتطبع وبترجع <span class="ltr">None</span> مش هتشتغل لما تحاول تجمع نتيجتها أو تستخدمها في حساب.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -337,6 +343,6 @@ help(area)</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

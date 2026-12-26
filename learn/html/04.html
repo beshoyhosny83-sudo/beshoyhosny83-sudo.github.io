@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 3: العناوين: h1 لحد h6 بالترتيب الصح", "description": "HTML فيها ست مستويات للعناوين، من `h1` الأكبر لـ `h6` الأصغر. الفكرة مش الشكل، الفكرة الترتيب. العنوان بيقول للمتصفح والقارئ وجوجل: ده موضوع، واللي تحته جزء منه", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT10M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/04.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>HTML فيها ست مستويات للعناوين، من <span class="ltr">h1</span> الأكبر لـ <span class="ltr">h6</span> الأصغر. الفكرة مش الشكل، الفكرة الترتيب. العنوان بيقول للمتصفح والقارئ وجوجل: ده موضوع، واللي تحته جزء منه.</p>
-        <h3>الست مستويات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الست مستويات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>course.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;h1&gt;كورس HTML كامل&lt;/h1&gt;
@@ -104,13 +106,16 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>المتصفح بيرسم لكل مستوى حجم وخط افتراضي. بس الأهم إن كل مستوى بيبني هيكل الصفحة. القارئ اللي بيستخدم قارئ شاشة بيقدر ينط من عنوان للتاني، فلو العنوان مختار غلط، التنقل بيبقى متعب.</p>
-        <h3>قاعدة الترتيب</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قاعدة الترتيب</span></summary><div class="lsecin">
         <p>الترتيب من الكبير للصغير، بدون تخطي مستويات. يعني <span class="ltr">h1</span> بعده <span class="ltr">h2</span> بعده <span class="ltr">h3</span>. لو لقيت نفسك محتاج <span class="ltr">h4</span> ومفيش <span class="ltr">h3</span>، يبقى هيكل الصفحة محتاج إعادة نظر، مش محتاج حجم أصغر.</p>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش العناوين عشان تغيّر حجم الخط. لو عايز نص كبير، ده شغل CSS. العنوان اللي متختار صح هو اللي معناه صح.</span></div>
-        <h3>كام h1 في الصفحة؟</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">كام h1 في الصفحة؟</span></summary><div class="lsecin">
         <p>عملياً، واحد <span class="ltr">h1</span> لكل صفحة بيلخص موضوعها. الصفحة ممكن يكون فيها عشرات <span class="ltr">h2</span>، كل واحد قسم. الموضوع ده مش قاعدة صارمة في المتصفح، لكنه بيسهّل الفهم على الجميع.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قبل ما تكتب أي كود، اكتب هيكل صفحتك بالعناوين بس. لو الهيكل مفهوم لوحده، يبقى الصفحة مترتبة.</span></div>
-        <h3>مثال هيكل صفحة كاملة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مثال هيكل صفحة كاملة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;h1&gt;بيشوي حسني فور بروجرامينج&lt;/h1&gt;
@@ -122,7 +127,7 @@
     &lt;h3&gt;إزاي تبدأ&lt;/h3&gt;</code></pre>
         </div>
         <p>لاحظ إن المستوى الرابع مش موجود، وده طبيعي. الهيكل نضيف لأن كل مستوى تحت اللي فوقه مباشرة.</p>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -321,6 +326,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

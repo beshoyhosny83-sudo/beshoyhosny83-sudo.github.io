@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 47: animation و keyframes: حركة متعددة الخطوات", "description": "`transition` بتحرك بين حالتين. `animation` بتعمل حركة بمراحل متعددة، وتقدر تشغّلها لوحدها من غير تفاعل، وتكررها بلا نهاية.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/47.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">transition</span> بتحرك بين حالتين. <span class="ltr">animation</span> بتعمل حركة بمراحل متعددة، وتقدر تشغّلها لوحدها من غير تفاعل، وتكررها بلا نهاية.</p>
-        <h3>التعريف</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التعريف</span></summary><div class="lsecin">
         <p>بتعرّف الحركة بـ<span class="ltr">@keyframes</span> مع اسم، وبتحدد الحالة في ٠٪ و٥٠٪ و١٠٠٪. وبعدين تستدعيها على العنصر بـ<span class="ltr">animation</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,7 +110,8 @@
   animation: pulse 1.8s ease-in-out infinite;
 }</code></pre>
         </div>
-        <h3>قيم animation</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قيم animation</span></summary><div class="lsecin">
         <p>الاسم، المدة، التوقيت، التأخير، عدد التكرارات (<span class="ltr">infinite</span> أو رقم)، الاتجاه (<span class="ltr">alternate</span> بيعكس كل دورة)، وحالة البداية والنهاية (<span class="ltr">forwards</span> بيخلي العنصر يفضل على آخر حالة).</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -121,14 +124,16 @@
 }</code></pre>
         </div>
         <p><span class="ltr">both</span> اختصار ذكي: بيطبّق حالة البداية قبل ما الحركة تبدأ، وحالة النهاية بعد ما تخلص. من غيرها العنصر بيظهر فجأة الأول.</p>
-        <h3>حركة عند التحميل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حركة عند التحميل</span></summary><div class="lsecin">
         <p>أشهر استخدام: العناصر تظهر واحدة ورا التانية بـ<span class="ltr">animation-delay</span> متزايد. خد بالك: تأخير كبير بيخلي المستخدم يستنى محتوى مخفي، فخليه أقل من ٤٠٠ مللي.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.card:nth-child(2) { animation-delay: 0.08s; }
 .card:nth-child(3) { animation-delay: 0.16s; }</code></pre>
         </div>
-        <h3>الوصولية والأداء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الوصولية والأداء</span></summary><div class="lsecin">
         <p>نفس قاعدة <span class="ltr">transition</span>: احترم <span class="ltr">prefers-reduced-motion</span>. وحرّك <span class="ltr">transform</span> و<span class="ltr">opacity</span> بس. الحركة اللي بتشتغل بلا نهاية على عناصر كتير بتاكل بطارية الموبايل، فخليها على عنصر واحد أو اتنين.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -138,7 +143,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قبل ما تكتب حركة، اسأل: بتوصل معلومة ولا بتزيّن بس؟ الحركة اللي بتوضّح تغيير حالة (تحميل، نجاح، خطأ) مفيدة. الحركة الزخرفية الزايدة بتشتت.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">animation</span> مع <span class="ltr">!important</span> أو على كل العناصر بـ<span class="ltr">*</span> بيبطّأ الصفحة. اكتب حركة محددة للعنصر اللي محتاجها.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -340,6 +345,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

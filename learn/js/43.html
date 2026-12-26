@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 43: دالة تبني كارت من بيانات", "description": "أي قايمة في أي موقع بتتعرض بنفس الشكل مع بيانات مختلفة. الحل: دالة بتاخد بيانات وبترجع عنصر جاهز، وتستخدمها في حلقة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/43.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>أي قايمة في أي موقع بتتعرض بنفس الشكل مع بيانات مختلفة. الحل: دالة بتاخد بيانات وبترجع عنصر جاهز، وتستخدمها في حلقة.</p>
-        <h3>الفكرة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الفكرة</span></summary><div class="lsecin">
         <p>دالة <span class="ltr">createCard(item)</span> بتبني عنصر، تحط فيه القيم، وبترجعه. وبعدين <span class="ltr">map</span> على المصفوفة و<span class="ltr">append</span> للنتيجة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -128,9 +130,11 @@
 list.textContent = '';
 lessons.map(createCard).forEach((card) =&gt; list.append(card));</code></pre>
         </div>
-        <h3>ليه createElement مش innerHTML</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه createElement مش innerHTML</span></summary><div class="lsecin">
         <p><span class="ltr">createElement</span> + <span class="ltr">textContent</span> آمن: النص بيتكتب كنص، ومش بيتفسّر كHTML. لو البيانات جاية من مستخدم، <span class="ltr">innerHTML</span> بتبقى ثغرة. وكمان <span class="ltr">createElement</span> بيخليك تربط أحداث بسهولة.</p>
-        <h3>تفريغ القايمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تفريغ القايمة</span></summary><div class="lsecin">
         <p>قبل ما تعرض قايمة جديدة، فرّغ القديمة: <span class="ltr">list.textContent = ''</span> أو <span class="ltr">list.replaceChildren()</span>. من غير التفريغ، العناصر بتتراكم مع كل تحديث.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -139,7 +143,8 @@ lessons.map(createCard).forEach((card) =&gt; list.append(card));</code></pre>
   list.replaceChildren(...lessons.map(createCard));
 }</code></pre>
         </div>
-        <h3>حالة فاضية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حالة فاضية</span></summary><div class="lsecin">
         <p>لو المصفوفة فاضية، اعرض رسالة بدل صندوق فاضي: «مفيش دروس هنا لسه». الحالة الفاضية جزء من التصميم مش استثناء.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -148,11 +153,12 @@ lessons.map(createCard).forEach((card) =&gt; list.append(card));</code></pre>
   return;
 }</code></pre>
         </div>
-        <h3>نفس الدالة لكل مكان</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">نفس الدالة لكل مكان</span></summary><div class="lsecin">
         <p>نفس الدالة بتستخدمها في الصفحة الرئيسية وصفحة الكورس وصفحة البحث. الفايدة إن أي تعديل في شكل الكارت بيحصل في مكان واحد.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي دالة البناء تاخد البيانات وبس، ومتقراش من <span class="ltr">localStorage</span> جواها. الفصل ده بيخليها قابلة للاستخدام في أي مكان.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو بتضيف مستمع حدث لكل كارت، عدد المستمعات بيكبر مع كل إعادة عرض. استخدم تفويض الأحداث على الحاوية.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -364,6 +370,6 @@ lessons.map(createCard).forEach((card) =&gt; list.append(card));</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

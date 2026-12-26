@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 13: الوراثة وvirtual وoverride", "description": "الوراثة بتخلي فئة توسّع فئة تانية: بترث أعضائها وتضيف أو تعدّل سلوك. C# بتسمح بوراثة فئة واحدة بس.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/13.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الوراثة بتخلي فئة توسّع فئة تانية: بترث أعضائها وتضيف أو تعدّل سلوك. C# بتسمح بوراثة فئة واحدة بس.</p>
-        <h3>فئة مشتقة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">فئة مشتقة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Inherit.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -132,7 +134,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">base(title)</span> بتنادي constructor الأب. <span class="ltr">virtual</span> بتسمح بإعادة التعريف، و<span class="ltr">override</span> في الابن بتنفذها. النداء بيتحدد حسب النوع الفعلي وقت التشغيل.</p>
-        <h3>base وnew</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">base وnew</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Base.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -162,7 +165,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">base.Kind()</span> بتنادي نسخة الأب. <span class="ltr">new</span> بتخفي العضو بدل ما تعيد تعريفه، وهي غالباً غلط مقصود لأنها بتكسر تعدد الأشكال.</p>
-        <h3>قواعد مهمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قواعد مهمة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">الوراثة بتبقى <span class="ltr">class Child : Parent</span>.</span></li>
           <li><span class="lbl"><span class="ltr">override</span> لازم يكون فيه <span class="ltr">virtual</span> أو <span class="ltr">abstract</span> في الأب.</span></li>
@@ -170,11 +174,12 @@ class Program
           <li><span class="lbl"><span class="ltr">sealed</span> بتمنع الوراثة من الفئة أو من الطريقة.</span></li>
           <li><span class="lbl"><span class="ltr">object</span> هي جذر كل الفئات في C#.</span></li>
         </ul>
-        <h3>الاستخدام الصح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستخدام الصح</span></summary><div class="lsecin">
         <p>الوراثة مناسبة لما يكون فيه علاقة «هو نوع من» فعلاً. لو العلاقة «بيستخدم» أو «فيه»، استخدم التكوين (composition) بحقل جوه الفئة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قبل ما تورّث، اسأل: هل الفئة الابنة نوع خاص من الأب فعلاً؟ لو الإجابة مش واضحة، التكوين أأمن.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الوراثة العميقة (٣ مستويات وأكتر) بتصعّب التتبع. فضّل التكوين والإنترفيسز على سلاسل وراثة طويلة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -366,6 +371,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

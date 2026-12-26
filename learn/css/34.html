@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 34: Grid: أول شبكة حقيقية", "description": "Grid بيقسّم الحاوية لشبكة صفوف وأعمدة، وبيتحكم في الاتنين مع بعض. لو Flexbox بيفكر في سطر، Grid بيفكر في لوحة كاملة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/34.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>Grid بيقسّم الحاوية لشبكة صفوف وأعمدة، وبيتحكم في الاتنين مع بعض. لو Flexbox بيفكر في سطر، Grid بيفكر في لوحة كاملة.</p>
-        <h3>التفعيل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التفعيل</span></summary><div class="lsecin">
         <p><span class="ltr">display: grid</span> على الحاوية، وبعدها <span class="ltr">grid-template-columns</span> لتحديد الأعمدة. أي عدد من الأعمدة، وبأي عرض. العناصر بتتملأ الشبكة من أول خانة، صف ورا صف.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,7 +110,8 @@
   gap: 12px;
 }</code></pre>
         </div>
-        <h3>الوحدات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الوحدات</span></summary><div class="lsecin">
         <p>أهم وحدة في Grid هي <span class="ltr">fr</span> (جزء من المساحة المتاحة). <span class="ltr">1fr 2fr</span> معناه العمود الأول ياخد ثلث المساحة والتاني التلتين. و<span class="ltr">fr</span> بتتعامل مع المساحة المتبقية بعد الثوابت والمسافات، فمش محتاج تحسب.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -118,17 +121,19 @@
   gap: 16px;
 }</code></pre>
         </div>
-        <h3>repeat</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">repeat</span></summary><div class="lsecin">
         <p>لو عايز ٤ أعمدة متساوية، <span class="ltr">repeat(4, 1fr)</span> أسهل من كتابة <span class="ltr">1fr</span> أربع مرات. ولو عايز عدد يتغير حسب العرض، فيه <span class="ltr">auto-fit</span> و<span class="ltr">minmax</span> وهنشوفهم في درس المشروع.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }</code></pre>
         </div>
-        <h3>Grid ولا Flex؟</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">Grid ولا Flex؟</span></summary><div class="lsecin">
         <p>لو عندك صف واحد أو عمود واحد: Flex أبسط. لو عندك صفوف وأعمدة مع بعض (معرض صور، تخطيط صفحة، كروت في شبكة): Grid أنسب وأقل كود. والاتنين بيتستخدموا مع بعض: Grid للتخطيط الكبير وFlex جوه كل خانة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابدأ بـ<span class="ltr">grid-template-columns: repeat(auto-fit, minmax(240px, 1fr))</span> لأي شبكة كروت. ده أسرع سطر بيعمل شبكة متجاوبة من غير media queries.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> Grid بيشتغل على الأبناء المباشرين بس. لو عنصر محتاج يمتد على عمودين، لازم يكون ابن مباشر للحاوية أو تستخدم <span class="ltr">display: contents</span> (بحذر).</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -333,6 +338,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

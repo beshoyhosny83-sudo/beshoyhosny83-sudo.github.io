@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 8: while و do...while", "description": "`for` مناسبة لما تعرف عدد المرات. `while` مناسبة لما مش عارف: بتفضل تلف طول ما الشرط صح.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/08.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">for</span> مناسبة لما تعرف عدد المرات. <span class="ltr">while</span> مناسبة لما مش عارف: بتفضل تلف طول ما الشرط صح.</p>
-        <h3>while</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">while</span></summary><div class="lsecin">
         <p>بتفحص الشرط الأول، ولو صح بتنفّذ الجسم، وبعدين ترجع تفحص تاني. لو الشرط غلط من الأول، الجسم مابيتنفّذش خالص.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -102,7 +104,8 @@ while (count &lt; 3) {
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>do...while</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">do...while</span></summary><div class="lsecin">
         <p>بتنفّذ الجسم مرة واحدة على الأقل، وبعدين تفحص الشرط. مفيدة لما لازم تعمل حاجة قبل ما تعرف إذا كانت محتاجة تتكرر (زي عرض قايمة وانتظار اختيار).</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -112,9 +115,11 @@ do {
   n++;
 } while (n &lt; 5);</code></pre>
         </div>
-        <h3>خطر الحلقة اللانهائية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">خطر الحلقة اللانهائية</span></summary><div class="lsecin">
         <p>لو الشرط فضل صح ومفيش حاجة بتغيّره، البرنامج بيتعلّق والمتصفح بيقف. لازم يكون جوه الحلقة حاجة بتقرّب الشرط من الانتهاء. ولو حصل، المتصفح بيسألك توقف الصفحة.</p>
-        <h3>break وcontinue</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">break وcontinue</span></summary><div class="lsecin">
         <p><span class="ltr">break</span> بتخرج من الحلقة خالص. <span class="ltr">continue</span> بتتخطى الدورة الحالية وتكمل اللي بعدها. مفيدين بس استخدمهم بحساب، لأنهم بيصعّبوا تتبع الكود.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -124,11 +129,12 @@ do {
   console.log(i);
 }</code></pre>
         </div>
-        <h3>إمتى إيه</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى إيه</span></summary><div class="lsecin">
         <p>عدد معروف من التكرار → <span class="ltr">for</span>. شرط بيتغير في وقت غير معروف (لحد ما المستخدم يدوس إلغاء) → <span class="ltr">while</span>. محتاج تنفيذ مرة على الأقل → <span class="ltr">do...while</span>.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو لقيت نفسك بتكتب while مع عداد بيزيد في الآخر، فكر لو <span class="ltr">for</span> أوضح. القراءة أهم من الاختصار.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">while (true)</span> من غير <span class="ltr">break</span> = تعليق مؤكد. لو محتاج حلقة بلا نهاية مقصودة، حط شرط خروج واضح.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -340,6 +346,6 @@ do {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

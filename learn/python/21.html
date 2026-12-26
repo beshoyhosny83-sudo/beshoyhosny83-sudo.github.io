@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 21: بناء تقارير نصية مرتبة", "description": "البرنامج الحقيقي بيطبع تقارير: أعمدة متساوية، أرقام مصفوفة، ونصوص مقطوعة لو طويلة. الحاجات دي بتتعمل بتنسيق f-string.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/21.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>البرنامج الحقيقي بيطبع تقارير: أعمدة متساوية، أرقام مصفوفة، ونصوص مقطوعة لو طويلة. الحاجات دي بتتعمل بتنسيق f-string.</p>
-        <h3>محاذاة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">محاذاة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>report.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>rows = [("HTML", 50), ("CSS", 50), ("JavaScript", 60)]
@@ -93,7 +95,8 @@ for name, count in rows:
     print(f"{name:&lt;12}{count:&gt;4}")</code></pre>
         </div>
         <p><span class="ltr">&lt;12</span> معناها اترك ١٢ خانة ومحاذاة لليسار، و<span class="ltr">&gt;4</span> محاذاة لليمين في ٤ خانات. الأرقام بتتصف تحت بعضها فالتقرير بيبقى مقروء.</p>
-        <h3>أرقام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أرقام</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>numbers.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>value = 0.756
@@ -101,14 +104,16 @@ print(f"{value:.1%}")     # 75.6%
 print(f"{1234567:,}")     # 1,234,567
 print(f"{42:05d}")        # 00042</code></pre>
         </div>
-        <h3>تقطيع النص الطويل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تقطيع النص الطويل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>trim.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>title = "مقدمة في البرمجة بلغة بايثون"
 short = title[:15] + "…" if len(title) &gt; 15 else title
 print(short)</code></pre>
         </div>
-        <h3>أسطر متعددة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أسطر متعددة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>multi.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>lines = [
@@ -118,7 +123,8 @@ print(short)</code></pre>
 print("\n".join(lines))</code></pre>
         </div>
         <p><span class="ltr">join</span> على قايمة أسطر أنضف من الطباعة المتكررة، وسهل تحويله لملف بعدين: نفس النص بيتكتب مرة واحدة.</p>
-        <h3>جداول نصية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">جداول نصية</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>table.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def row(cells, widths):
@@ -128,7 +134,7 @@ print(row(["الدرس", "الدقائق"], [12, 8]))</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابني التقرير كقايمة أسطر وبعدين اطبعها أو اكتبها في ملف. كده نفس الكود بيخدم الشاشة والملف.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> المحاذاة بتفشل مع النصوص العربية المخلوطة بأرقام في بعض الطرفيات، لأن عرض الحرف العربي مش ثابت. لو التقرير مهم، اختبره في المكان اللي هيظهر فيه.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -330,6 +336,6 @@ print(row(["الدرس", "الدقائق"], [12, 8]))</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

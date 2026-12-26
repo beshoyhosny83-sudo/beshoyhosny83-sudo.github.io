@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 34: التعليقات ومسافات الكود: إزاي تنظم ملفك", "description": "التعليق كلام في الكود المتصفح بيتجاهله تماماً، مش بيظهر للزائر. بنستخدمه لتلات حاجات: نعلّم أقسام الملف، نوضّح سطر معقّد، ونوقف كود مؤقتاً بدون ما نمسحه.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT9M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/11.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>التعليق كلام في الكود المتصفح بيتجاهله تماماً، مش بيظهر للزائر. بنستخدمه لتلات حاجات: نعلّم أقسام الملف، نوضّح سطر معقّد، ونوقف كود مؤقتاً بدون ما نمسحه.</p>
-        <h3>شكل التعليق</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">شكل التعليق</span></summary><div class="lsecin">
         <p>التعليق في HTML بيتكتب بين <span class="ltr">&lt;!--</span> و<span class="ltr">--&gt;</span>، وينفع يكون في سطر واحد أو في كذا سطر. مش بيتعرض في الصفحة، لكنه موجود في مصدر الصفحة.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -104,9 +106,11 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>التعليق مش مكان أسرار</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعليق مش مكان أسرار</span></summary><div class="lsecin">
         <p>أي حد بيفتح الصفحة ويشوف مصدرها بيقرا تعليقاتك. متكتبش فيها كلمة سر ولا مفتاح API ولا ملاحظة عن عميل. ولو الكود ده على GitHub، التعليق بيبقى في تاريخ المشروع للأبد.</p>
-        <h3>المسافات: المتصفح بيختصرها</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المسافات: المتصفح بيختصرها</span></summary><div class="lsecin">
         <p>أي عدد من المسافات أو الأسطر بين الكلمات بيتعرض كمسافة واحدة. عشان كده تقدر تقسّم كودك على أسطر بشكل مريح، والمتصفح مش هيتأثر. المسافات دي اسمها whitespace.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -116,7 +120,8 @@
 &lt;!-- هتظهر: كلمة كلمة كلمة --&gt;</code></pre>
         </div>
         <p>الاستثناء الوحيد اللي شفته: <span class="ltr">pre</span>. جواها المسافات والأسطر بتتحفظ زي ما هي، عشان كده الكود بيتعرض صح.</p>
-        <h3>الترتيب والمسافة البادئة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الترتيب والمسافة البادئة</span></summary><div class="lsecin">
         <p>حط كل عنصر ابن جوه أبوه بمسافتين زيادة. مش إجبار على المتصفح، لكنه بيخليك تشوف الشجرة بعينك: فين العنصر بيبدأ وفين بيقفل. وأول ما الشجرة تتلخبط، الأخطاء بتزيد.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -129,7 +134,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قبل ما تسلّم أي صفحة، امسح التعليقات المؤقتة اللي فيها كود ميت. سيب بس التعليقات اللي بتشرح قرار.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> التعليق مينفعش يتداخل: <span class="ltr">&lt;!-- &lt;!-- --&gt; --&gt;</span> غلط. لو محتاج تعطّل جزء فيه تعليق، شيله بالكامل أو غيّر طريقة التعطيل.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -328,6 +333,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

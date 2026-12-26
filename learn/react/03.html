@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 3: تشغيل مشروع React على جهازك", "description": "أي مشروع React محتاج خطوة تحويل قبل المتصفح: JSX بيتحول لJavaScript عادي. أداة Vite بتعمل ده وبتشغّل سيرفر تطوير فيه تحديث تلقائي.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/03.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>أي مشروع React محتاج خطوة تحويل قبل المتصفح: JSX بيتحول لJavaScript عادي. أداة Vite بتعمل ده وبتشغّل سيرفر تطوير فيه تحديث تلقائي.</p>
-        <h3>الخطوات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الخطوات</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">npm create vite@latest my-app -- --template react</span></span></li>
           <li><span class="lbl"><span class="ltr">cd my-app</span></span></li>
@@ -92,14 +94,16 @@
           <li><span class="lbl"><span class="ltr">npm run dev</span></span></li>
         </ul>
         <p>بعد آخر أمر هيطلع لك لينك زي <span class="ltr">http://localhost:5173</span>. افتحه، وكل تعديل بتحفظه بيظهر في المتصفح على طول.</p>
-        <h3>الملفات المهمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الملفات المهمة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">index.html</span> فيه <span class="ltr">&lt;div id="root"&gt;&lt;/div&gt;</span> — نقطة البداية.</span></li>
           <li><span class="lbl"><span class="ltr">src/main.jsx</span> بيوصل React بالصفحة.</span></li>
           <li><span class="lbl"><span class="ltr">src/App.jsx</span> المكوّن الأساسي اللي بتكتب فيه.</span></li>
           <li><span class="lbl"><span class="ltr">package.json</span> فيه الأوامر والمكتبات.</span></li>
         </ul>
-        <h3>نقطة الدخول</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">نقطة الدخول</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>main.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import { StrictMode } from 'react';
@@ -113,7 +117,8 @@ createRoot(document.getElementById('root')).render(
 );</code></pre>
         </div>
         <p><span class="ltr">createRoot</span> بتاخد عنصر الصفحة، و<span class="ltr">render</span> بتحط جواه شجرة المكوّنات. <span class="ltr">StrictMode</span> بيشغّل تحذيرات إضافية في التطوير عشان تلاقي المشاكل بدري، ومش بيأثر على النسخة النهائية.</p>
-        <h3>الأمر النهائي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأمر النهائي</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Root.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import App from './App.jsx';
@@ -122,11 +127,12 @@ export default function Root() {
   return &lt;App /&gt;;
 }</code></pre>
         </div>
-        <h3>البناء للنشر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">البناء للنشر</span></summary><div class="lsecin">
         <p><span class="ltr">npm run build</span> بتحط الملفات الجاهزة في مجلد <span class="ltr">dist</span>، و<span class="ltr">npm run preview</span> بتشغلها محلياً عشان تتأكد إنها شغالة زي الإنتاج.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> شغّل المشروع وانت بتتعلم. كل مثال في الكورس تقدر تلصقه في <span class="ltr">App.jsx</span> وتشوف نتيجته في نفس اللحظة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو ظهر خطأ في الطرفية عن <span class="ltr">React</span> مش معرّف، اتأكد إنك بتستورد اللي بتستخدمه، أو إن نسخة React حديثة بتشتغل من غير استيراد صريح.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -318,6 +324,6 @@ export default function Root() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 26: try/except: التعامل مع الأخطاء", "description": "الخطأ المتوقع جزء من البرنامج، مش كارثة. الملف ممكن يكون ناقص، والإدخال ممكن يكون غلط. `try/except` بتخليك تتعامل مع الحالة بدل ما البرنامج يقع.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/26.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الخطأ المتوقع جزء من البرنامج، مش كارثة. الملف ممكن يكون ناقص، والإدخال ممكن يكون غلط. <span class="ltr">try/except</span> بتخليك تتعامل مع الحالة بدل ما البرنامج يقع.</p>
-        <h3>الشكل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الشكل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>try.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>try:
@@ -96,7 +98,8 @@ except ZeroDivisionError:
     print("مش ممكن نقسم على صفر")</code></pre>
         </div>
         <p>كل <span class="ltr">except</span> بتمسك نوع خطأ محدد. مسك أنواع مختلفة بيدي رسائل مختلفة للمستخدم، وده أهم من رسالة عامة.</p>
-        <h3>أخطاء متعددة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أخطاء متعددة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>multi_except.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>try:
@@ -104,7 +107,8 @@ except ZeroDivisionError:
 except (ValueError, TypeError):
     value = 0</code></pre>
         </div>
-        <h3>رسالة الخطأ</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">رسالة الخطأ</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>err_msg.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>try:
@@ -112,7 +116,8 @@ except (ValueError, TypeError):
 except FileNotFoundError as err:
     print("المشكلة:", err)</code></pre>
         </div>
-        <h3>أخطر غلطة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أخطر غلطة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>bad.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>try:
@@ -121,11 +126,12 @@ except Exception:
     pass    # بيمسك كل حاجة وبيسكت</code></pre>
         </div>
         <p><span class="ltr">except Exception: pass</span> بيخفي كل الأخطاء، حتى الأخطاء البرمجية الحقيقية. الكود بيفضل شغال بشكل غلط وانت مش عارف. امسك النوع اللي تتوقعه بس.</p>
-        <h3>ترتيب المسك</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ترتيب المسك</span></summary><div class="lsecin">
         <p>امسك النوع الأخص الأول. <span class="ltr">except Exception</span> في الآخر لو محتاج شبكة أمان، ومش قبل الأنواع المحددة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اسأل: إيه أسوأ حاجة ممكن تحصل لو الكود ده فشل؟ لو الجواب «البرنامج يقع»، امسك الخطأ. لو «حاجة غلط بتحصل بهدوء»، متكتمهوش.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الـ<span class="ltr">try</span> الواسع بيغطي كود كتير، فمش هتعرف أي سطر سبب الخطأ. خلي كتلة الـtry صغيرة على العملية اللي ممكن تفشل بس.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -327,6 +333,6 @@ except Exception:
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

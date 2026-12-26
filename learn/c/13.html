@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 13: المؤشرات والمصفوفات", "description": "اسم المصفوفة في C بيتحول لعنوان أول عنصر. يعني `scores` و`&scores[0]` نفس العنوان، والوصول بالفهرس هو حساب على المؤشر.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/c/13.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>اسم المصفوفة في C بيتحول لعنوان أول عنصر. يعني <span class="ltr">scores</span> و<span class="ltr">&amp;scores[0]</span> نفس العنوان، والوصول بالفهرس هو حساب على المؤشر.</p>
-        <h3>العنوان</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">العنوان</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>array_ptr.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -100,7 +102,8 @@ int main(void) {
     return 0;
 }</code></pre>
         </div>
-        <h3>حساب المؤشر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حساب المؤشر</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>walk.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -116,7 +119,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p><span class="ltr">scores + i</span> بتحرك المؤشر بعدد عناصر مش بايتات. المترجم بيضرب في حجم النوع، فالحركة صح مهما كان حجم <span class="ltr">int</span>.</p>
-        <h3>دالة على مصفوفة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">دالة على مصفوفة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>sum_array.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -136,11 +140,12 @@ int main(void) {
 }</code></pre>
         </div>
         <p>المصفوفة بتتمرر كعنوان، فالدالة ما بتعرفش حجمها. لازم تمرر العدد كمعامل منفصل. ده سبب وجود <span class="ltr">count</span> في كل دالة بتشتغل على مصفوفة.</p>
-        <h3>الحدود</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحدود</span></summary><div class="lsecin">
         <p>المؤشر مش عارف حدود المصفوفة. <span class="ltr">*(scores + 5)</span> في مصفوفة ٣ عناصر بيقرا ذاكرة مش بتاعته، ومفيش أي تحذير.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم الفهرس <span class="ltr">values[i]</span> في الكود العادي لأنه أوضح. استخدم حساب المؤشر لما تحتاج تمر بخطوة أو تتحرك داخل نص.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">sizeof(array)</span> جوه دالة بترجع حجم المؤشر مش المصفوفة. احسب العدد في مكان التعريف ومرره كمعامل.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -332,6 +337,6 @@ int main(void) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

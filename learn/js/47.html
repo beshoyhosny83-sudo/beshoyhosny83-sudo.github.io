@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 47: أداء الواجهة: شغل أقل ونتیجه أسرع", "description": "الصفحة البطيئة بتضايق المستخدم وتضر السيو. أغلب البطء مش من JavaScript نفسها، بل من شغل متكرر مش لازم.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/47.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الصفحة البطيئة بتضايق المستخدم وتضر السيو. أغلب البطء مش من JavaScript نفسها، بل من شغل متكرر مش لازم.</p>
-        <h3>قلّل التعديل على DOM</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">قلّل التعديل على DOM</span></summary><div class="lsecin">
         <p>كل تعديل بيخلي المتصفح يعيد حساب التخطيط. بدل ما تضيف عنصر عنصر، ابني كل حاجة مرة واحدة وحطها في الآخر.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -106,9 +108,11 @@ list.append(frag);">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>اقرا بعدين اكتب</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">اقرا بعدين اكتب</span></summary><div class="lsecin">
         <p>لو بتقرا <span class="ltr">offsetHeight</span> أو <span class="ltr">getBoundingClientRect</span> جوه حلقة بتعدّل فيها الـDOM، المتصفح بيعيد الحساب كل مرة. اجمع القراءات الأول، بعدين نفّذ التعديلات.</p>
-        <h3>أجّل الشغل التقيل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أجّل الشغل التقيل</span></summary><div class="lsecin">
         <p>حسابات تقيلة على <span class="ltr">scroll</span> أو <span class="ltr">input</span> بتوقف الصفحة. استخدم <span class="ltr">debounce</span>/<span class="ltr">throttle</span>، أو <span class="ltr">requestAnimationFrame</span> للحركات.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -122,9 +126,11 @@ window.addEventListener('scroll', () =&gt; {
   });
 });</code></pre>
         </div>
-        <h3>متعملش شغل مش مستخدم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">متعملش شغل مش مستخدم</span></summary><div class="lsecin">
         <p>متبنيش قسم مش ظاهر، ومتحمّلش صورة مش في الشاشة (<span class="ltr">loading="lazy"</span>)، ومتشغّلش طلب مع كل حرف (<span class="ltr">debounce</span>). الشغل اللي المستخدم مش شايفه هو اللي بيبطّأ اللي شايفه.</p>
-        <h3>القياس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">القياس</span></summary><div class="lsecin">
         <p>استخدم <span class="ltr">console.time</span> و<span class="ltr">performance.now()</span> لقياس الأجزاء، وتبويب Performance في أدوات المطور لرؤية الشغل الفعلي. متحسّنش من غير قياس، ممكن تحسّن حاجة مش مؤثرة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -134,7 +140,7 @@ console.log('الرسم خد', (performance.now() - t0).toFixed(1), 'مللي');
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو الصفحة بطيئة، شوف الأول حجم الصور والخطوط. غالبًا المشكلة هناك مش في الكود.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متعملش تحسين مبكر لكل حاجة. قِس الأول، وحسّن اللي بيبان في القياس. التحسين الأعمى بيصعّب الكود من غير فايدة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -347,6 +353,6 @@ console.log('الرسم خد', (performance.now() - t0).toFixed(1), 'مللي');
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

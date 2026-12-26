@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 23: أساسيات SEO: إزاي تخلي صفحتك تتفهم", "description": "SEO مش حيلة، هو نتيجة كود نضيف ومحتوى واضح. اللي هتعمله في HTML هو نص الشغل، والباقي محتوى وروابط.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/41.html">
 <meta property="og:type" content="article">
@@ -83,20 +83,26 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٦ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>SEO مش حيلة، هو نتيجة كود نضيف ومحتوى واضح. اللي هتعمله في HTML هو نص الشغل، والباقي محتوى وروابط.</p>
-        <h3>الهيكل قبل أي حاجة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الهيكل قبل أي حاجة</span></summary><div class="lsecin">
         <p>عنوان <span class="ltr">h1</span> واحد بيوصف الصفحة، وعناوين فرعية مرتبة تحته، وفقرة لكل فكرة. الهيكل ده هو اللي بيفهم منه محرك البحث موضوع الصفحة.</p>
-        <h3>العنوان والوصف</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">العنوان والوصف</span></summary><div class="lsecin">
         <p>عنوان الصفحة الأفضل يكون فيه الكلمة المفتاحية واسم الموقع، وطوله معقول. والوصف يبقى جملة واحدة مفيدة بتقول إيه اللي هيلاقيه الزائر.</p>
-        <h3>الروابط</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الروابط</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">نص اللينك يقول هو رايح فين، مش «اضغط هنا».</span></li>
           <li><span class="lbl">متستخدمش لينكات مكسورة، بتضر السمعة.</span></li>
           <li><span class="lbl">اللينك الداخلي بين صفحاتك بيوزع الأهمية.</span></li>
         </ul>
-        <h3>الصور</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الصور</span></summary><div class="lsecin">
         <p>اسم ملف وصفي، و<span class="ltr">alt</span> واضح، ومقاس مناسب. الصورة اللي اسمها <span class="ltr">IMG_2931.jpg</span> ملهاش أي فايدة.</p>
-        <h3>معلومات إضافية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">معلومات إضافية</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>course.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;meta property="og:title" content="كورس HTML بالعربي"&gt;
@@ -113,14 +119,15 @@
         </div>
         <p>وسوم Open Graph هي اللي بتحدد شكل اللينك لما حد يشاركه على واتساب أو فيسبوك: العنوان، الوصف، والصورة.</p>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متكررش نفس العنوان والوصف على كل الصفحات. جوجل بيعتبر ده محتوى مكرر، والنتيجة إن صفحاتك بتتجاهل.</span></div>
-        <h3>الروابط القانونية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الروابط القانونية</span></summary><div class="lsecin">
         <p>لو عندك نسخة واحدة رسمية من الصفحة، حط <span class="ltr">link rel="canonical"</span> باللينك الرسمي، عشان محرك البحث يعرف يختار.</p>
         <div class="codewrap">
           <div class="cb"><span>course.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;link rel="canonical" href="https://example.com/course-html"&gt;</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اكتب صفحتك لبني آدم الأول. لو إنسان فهمها بسرعة، جوجل هيفهمها.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -319,6 +326,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

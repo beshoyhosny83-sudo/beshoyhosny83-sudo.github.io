@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 36: الأخطاء: Error Boundary وشبكة الأمان", "description": "خطأ في العرض بيوقّع الشجرة كلها، والمستخدم بيشوف صفحة بيضا. Error Boundary بتمسك الخطأ وبتعرض بديل مفهوم.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/36.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>خطأ في العرض بيوقّع الشجرة كلها، والمستخدم بيشوف صفحة بيضا. Error Boundary بتمسك الخطأ وبتعرض بديل مفهوم.</p>
-        <h3>مكوّن الحدود</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">مكوّن الحدود</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>ErrorBoundary.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import { Component } from 'react';
@@ -109,20 +111,23 @@ class ErrorBoundary extends Component {
 }</code></pre>
         </div>
         <p>لسه كلاس، لأن React مش بتوفر نسخة hooks للحدود. المكوّن ده الوحيد اللي بيفضل كلاس في أغلب المشاريع.</p>
-        <h3>الاستخدام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستخدام</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>App.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;ErrorBoundary&gt;
   &lt;LessonContent lesson={lesson} /&gt;
 &lt;/ErrorBoundary&gt;</code></pre>
         </div>
-        <h3>اللي الحدود مش بتمسكه</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">اللي الحدود مش بتمسكه</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">أخطاء الأحداث (لازم try/catch جوه الدالة).</span></li>
           <li><span class="lbl">أخطاء طلبات الشبكة غير المعالجة (لازم catch).</span></li>
           <li><span class="lbl">أخطاء في السيرفر (مش بتوصل للمتصفح).</span></li>
         </ul>
-        <h3>التعامل مع أخطاء الطلبات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعامل مع أخطاء الطلبات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>load.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>async function load() {
@@ -149,7 +154,7 @@ class ErrorBoundary extends Component {
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> حط Error Boundary حوالين الأجزاء الكبيرة (صفحة، محرر، مودال) مش حوالين كل عنصر. كده خطأ في جزء مش بيوقّع الصفحة كلها.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الخطأ في التطوير بيظهر كشاشة حمرا واضحة، وده مقصود. في الإنتاج الحدود هي اللي بتشتغل، فاختبرها قبل النشر.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -341,6 +346,6 @@ class ErrorBoundary extends Component {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

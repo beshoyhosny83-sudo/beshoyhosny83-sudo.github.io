@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 29: Map و Set", "description": "`Map` و`Set` نوعين بيانات إضافيين: Map تخزين بمفتاح أي نوع، وSet مجموعة قيم بدون تكرار.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/29.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">Map</span> و<span class="ltr">Set</span> نوعين بيانات إضافيين: Map تخزين بمفتاح أي نوع، وSet مجموعة قيم بدون تكرار.</p>
-        <h3>Map</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">Map</span></summary><div class="lsecin">
         <p>زي الكائن بس المفاتيح ممكن تكون أي حاجة (حتى كائن)، وبيحافظ على ترتيب الإضافة. <span class="ltr">set</span> للإضافة، <span class="ltr">get</span> للقراءة، <span class="ltr">has</span> للفحص، و<span class="ltr">delete</span> للحذف.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,7 +110,8 @@ map.delete(&#x27;css&#x27;);">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>المرور على Map</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المرور على Map</span></summary><div class="lsecin">
         <p><span class="ltr">Map</span> بتشتغل مع <span class="ltr">for...of</span> وبتدي <span class="ltr">[key, value]</span>، و<span class="ltr">keys()</span> و<span class="ltr">values()</span> و<span class="ltr">entries()</span> متاحة. مفيدة لما تحتاج تحافظ على ترتيب الإضافة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -116,7 +119,8 @@ map.delete(&#x27;css&#x27;);">
   console.log(k, v);
 }</code></pre>
         </div>
-        <h3>Set</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">Set</span></summary><div class="lsecin">
         <p>مجموعة قيم فريدة. لو ضفت قيمة موجودة، مابيتعملش حاجة. أسرع طريقة تشيل التكرار من مصفوفة: <span class="ltr">[...new Set(arr)]</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -124,18 +128,20 @@ map.delete(&#x27;css&#x27;);">
 const unique = [...new Set(tags)];
 console.log(unique);   // ['html','css']</code></pre>
         </div>
-        <h3>الفحص السريع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفحص السريع</span></summary><div class="lsecin">
         <p><span class="ltr">Set</span> مفيدة للفحص: <span class="ltr">set.has(x)</span> أسرع من <span class="ltr">arr.includes(x)</span> في القوايم الكبيرة، لأن البحث في Set مباشر مش مرور على كل العناصر.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const allowed = new Set(['html', 'css']);
 console.log(allowed.has('css'));   // true</code></pre>
         </div>
-        <h3>إمتى إيه</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى إيه</span></summary><div class="lsecin">
         <p>كائن عادي: بيانات ثابتة معروفة الأسماء. Map: مفاتيح متغيرة أو مش نصوص أو تحتاج تحافظ على الترتيب وعدد. Set: قايمة قيم فريدة أو فحص سريع.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو بتعمل قايمة تحقق (بلوك/سماح) أو تشيل تكرار، Set هي الأداة. لو بتبني قاموس بيانات بمفاتيح متغيرة، Map.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">JSON.stringify</span> على Map أو Set بترجع <span class="ltr">{}</span> — مش بيتحولوا لJSON. حوّلهم لمصفوفة الأول لو محتاج تخزنهم.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -347,6 +353,6 @@ console.log(allowed.has('css'));   // true</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

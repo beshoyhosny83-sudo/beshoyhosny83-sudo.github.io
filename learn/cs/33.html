@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 33: مجموعات متقدمة: Queue وStack وLinkedList", "description": "`List` مش كافية لكل حالة. `Queue` للطابور (أول داخل أول خارج)، و`Stack` للمكدس (آخر داخل أول خارج)، و`LinkedList` للإدخال والحذف في النص.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/33.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">List</span> مش كافية لكل حالة. <span class="ltr">Queue</span> للطابور (أول داخل أول خارج)، و<span class="ltr">Stack</span> للمكدس (آخر داخل أول خارج)، و<span class="ltr">LinkedList</span> للإدخال والحذف في النص.</p>
-        <h3>Queue</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">Queue</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Queue.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -106,7 +108,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">Enqueue</span> بتضيف في الآخر، <span class="ltr">Dequeue</span> بتشيل من الأول، و<span class="ltr">Peek</span> بتشوف الأول بدون شيل.</p>
-        <h3>Stack</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">Stack</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Stack.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -128,7 +131,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">Stack</span> زي زر الرجوع في المتصفح: آخر حاجة دخلت هي أول حاجة تخرج. <span class="ltr">Pop</span> بتشيل وترجع.</p>
-        <h3>LinkedList</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">LinkedList</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>LinkedList.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -150,7 +154,8 @@ class Program
     }
 }</code></pre>
         </div>
-        <h3>مقارنة سريعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مقارنة سريعة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">List</span>: وصول بالفهرس سريع، إدخال في النص بطيء.</span></li>
           <li><span class="lbl"><span class="ltr">LinkedList</span>: إدخال وحذف سريع لو عندك العقدة، بدون فهرس.</span></li>
@@ -160,7 +165,7 @@ class Program
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اختار الحاوية حسب العملية الأكثر تكراراً في برنامجك، مش حسب الاسم المألوف.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">Dequeue</span> أو <span class="ltr">Pop</span> على مجموعة فاضية بيرمي <span class="ltr">InvalidOperationException</span>. افحص <span class="ltr">Count</span> أو استخدم <span class="ltr">TryDequeue</span>/<span class="ltr">TryPop</span> (في <span class="ltr">ConcurrentQueue</span> و<span class="ltr">Stack.TryPop</span> حسب النوع).</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -352,6 +357,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

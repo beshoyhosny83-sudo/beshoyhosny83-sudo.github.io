@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 22: قراءة الملفات", "description": "قراءة ملف في Python بسيطة: تفتح، تقرا، تقفل. وأفضل طريقة بتقفل الملف تلقائياً حتى لو حصل خطأ.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/22.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>قراءة ملف في Python بسيطة: تفتح، تقرا، تقفل. وأفضل طريقة بتقفل الملف تلقائياً حتى لو حصل خطأ.</p>
-        <h3>الطريقة الصح</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الطريقة الصح</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>read.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>with open("notes.txt", encoding="utf-8") as f:
@@ -93,7 +95,8 @@
 print(content)</code></pre>
         </div>
         <p><span class="ltr">with</span> بتقفل الملف بعد ما الكتلة تخلص، حتى لو حصل استثناء. من غيرها لازم <span class="ltr">f.close()</span> وإلا الملف يفضل مفتوح.</p>
-        <h3>سطر سطر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">سطر سطر</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>lines.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>with open("notes.txt", encoding="utf-8") as f:
@@ -101,7 +104,8 @@ print(content)</code></pre>
         print(line.rstrip())</code></pre>
         </div>
         <p>كل سطر بييجي وفي آخره <span class="ltr">\n</span>. استخدم <span class="ltr">rstrip()</span> عشان تشيله، وإلا الطباعة هتطلع بأسطر مضاعفة.</p>
-        <h3>كل الأسطر في قايمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">كل الأسطر في قايمة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>readlines.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>with open("notes.txt", encoding="utf-8") as f:
@@ -109,9 +113,11 @@ print(content)</code></pre>
 
 print(len(lines))</code></pre>
         </div>
-        <h3>الترميز</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الترميز</span></summary><div class="lsecin">
         <p>حدد <span class="ltr">encoding="utf-8"</span> دايماً. من غيرها Python بتستخدم ترميز النظام، والنص العربي ممكن يتقري غلط على ويندوز.</p>
-        <h3>ملف مش موجود</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ملف مش موجود</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>missing.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>try:
@@ -123,7 +129,7 @@ except FileNotFoundError:
         <p>فتح ملف مش موجود بيرمي <span class="ltr">FileNotFoundError</span>. غلّفه بـ<span class="ltr">try/except</span> لو الملف اختياري، أو اتحقق بـ<span class="ltr">Path.exists()</span> قبل الفتح.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي قراءة الملف في دالة بترجع قايمة أسطر أو نص. كده تقدر تختبر المنطق بمدخلات ثابتة من غير ملفات.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">f.read()</span> على ملف كبير بيحمّل كله في الذاكرة. للملفات الضخمة، الف على الأسطر أو اقرا بأحجام محددة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -325,6 +331,6 @@ except FileNotFoundError:
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

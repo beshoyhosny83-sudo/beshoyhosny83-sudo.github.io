@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 26: overflow: لما المحتوى يبقى أكبر من الصندوق", "description": "أي صندوق ليه ارتفاع أو عرض محدد، والمحتوى جواه ممكن يبقى أكبر منه. `overflow` بتحدد يحصل إيه في الحالة دي.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/26.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>أي صندوق ليه ارتفاع أو عرض محدد، والمحتوى جواه ممكن يبقى أكبر منه. <span class="ltr">overflow</span> بتحدد يحصل إيه في الحالة دي.</p>
-        <h3>القيم</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">القيم</span></summary><div class="lsecin">
         <p><span class="ltr">visible</span> الافتراضي: المحتوى بيطلع بره الصندوق وباين. <span class="ltr">hidden</span>: بيتقطع ومش باين، ومش بتقدر توصل له بالسكرول. <span class="ltr">scroll</span>: بيتحط شريط تمرير دايمًا حتى لو مش محتاج. <span class="ltr">auto</span>: شريط تمرير بس لو محتاج — ده اللي بتستخدمه في ٩٩٪ من الحالات.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,14 +102,16 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>overflow-x و overflow-y</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">overflow-x و overflow-y</span></summary><div class="lsecin">
         <p>تقدر تحدد كل اتجاه لوحده. <span class="ltr">overflow-x: auto</span> مع <span class="ltr">overflow-y: hidden</span> بيدّيك سكرول أفقي بس، وده مناسب لجدول عريض على الموبايل.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.table-wrap { overflow-x: auto; }
 .table-wrap table { min-width: 640px; }</code></pre>
         </div>
-        <h3>قطع النص بثلاث نقط</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قطع النص بثلاث نقط</span></summary><div class="lsecin">
         <p>لو عايز سطر واحد بس والنص الطويل يتقطع بـ«…»، محتاج تلات خواص مع بعض: <span class="ltr">white-space: nowrap</span> عشان مينزلش سطر، و<span class="ltr">overflow: hidden</span>، و<span class="ltr">text-overflow: ellipsis</span>. لو ناقص واحدة، مش هيشتغل.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -127,11 +131,12 @@
   overflow: hidden;
 }</code></pre>
         </div>
-        <h3>أثر جانبي مهم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أثر جانبي مهم</span></summary><div class="lsecin">
         <p><span class="ltr">overflow: hidden</span> على أب بيمنع <span class="ltr">position: sticky</span> جواه من الشغل، وبيمنع الظلال والقوايم المنسدلة من إنها تطلع بره الصندوق. لو حاجة اختفت فجأة، شوف الأب عنده <span class="ltr">overflow</span> ولا لأ.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم <span class="ltr">overflow: auto</span> بدل <span class="ltr">scroll</span>، لأن <span class="ltr">scroll</span> بيحط شريط تمرير حتى لو المحتوى مش محتاج، وده بيبان وحش على الموبايل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">overflow-x: auto</span> على الصفحة كلها معناه إن فيه عنصر أعرض من الشاشة. الأصلح تلاقي العنصر وتصلحه، مش تحط سكرول للصفحة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -334,6 +339,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

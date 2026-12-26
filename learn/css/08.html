@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 8: الوحدات: px و% وrem وem وvh", "description": "كل قيمة في CSS ليها وحدة، واختيار الوحدة بيحدد إزاي التصميم بيتصرف على شاشات وأحجام خط مختلفة. ده أهم درس في المرحلة دي، لأن أغلب مشاكل الموبايل سببها وحدة غلط.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT15M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/08.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>كل قيمة في CSS ليها وحدة، واختيار الوحدة بيحدد إزاي التصميم بيتصرف على شاشات وأحجام خط مختلفة. ده أهم درس في المرحلة دي، لأن أغلب مشاكل الموبايل سببها وحدة غلط.</p>
-        <h3>px: البكسل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">px: البكسل</span></summary><div class="lsecin">
         <p>وحدة ثابتة. <span class="ltr">16px</span> نفس الحجم على أي شاشة (مع اختلاف كثافة البكسل). مناسبة للحدود والتفاصيل الصغيرة، ومش مناسبة للخطوط ولا للمسافات الكبيرة، لأنها مش بتكبر مع إعدادات المستخدم.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -96,7 +98,8 @@ border-radius: 12px;">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>rem: نسبة لجذر الصفحة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">rem: نسبة لجذر الصفحة</span></summary><div class="lsecin">
         <p><span class="ltr">rem</span> بتتحسب من حجم خط <span class="ltr">html</span> (افتراضيًا 16px). <span class="ltr">2rem</span> = 32px. لو المستخدم كبّر الخط في المتصفح، كل حاجة بـrem بتكبر معاه. دي أفضل وحدة للخطوط والمسافات.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -104,9 +107,11 @@ border-radius: 12px;">
 h1 { font-size: 2.5rem; }   /* 40px */
 p { margin-bottom: 1.25rem; } /* 20px */</code></pre>
         </div>
-        <h3>em: نسبة للأب</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">em: نسبة للأب</span></summary><div class="lsecin">
         <p><span class="ltr">em</span> بتتحسب من حجم خط العنصر الأب. <span class="ltr">1.2em</span> جوه فقرة حجمها 20px = 24px. مرنة، لكنها بتتراكم في التداخل: عنصر جوه عنصر جوه عنصر بيكبروا بسرعة. استخدمها بحساب.</p>
-        <h3>% وvw وvh</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">% وvw وvh</span></summary><div class="lsecin">
         <p><span class="ltr">%</span> بتتحسب من الأب (العرض من عرض الأب، الارتفاع من ارتفاعه). <span class="ltr">vw</span> و<span class="ltr">vh</span> نسبة لعرض وارتفاع نافذة العرض: <span class="ltr">100vw</span> عرض الشاشة كامل، و<span class="ltr">50vh</span> نص ارتفاعها. مفيدة للأقسام اللي بتاخد الشاشة كاملة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -119,11 +124,12 @@ p { margin-bottom: 1.25rem; } /* 20px */</code></pre>
   max-width: 32rem;
 }</code></pre>
         </div>
-        <h3>اختيار الوحدة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">اختيار الوحدة</span></summary><div class="lsecin">
         <p>قاعدة عملية: <span class="ltr">rem</span> للخطوط والمسافات، <span class="ltr">%</span> و<span class="ltr">max-width</span> للعروض، <span class="ltr">vh</span> للأقسام اللي بتاخد الشاشة، و<span class="ltr">px</span> للحدود والظلال. ولو محتاج حجم يتغير بسلاسة بين حدين، استخدم <span class="ltr">clamp()</span> — وهنشوفها في وحدة الريسبونسف.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو الأرقام في تصميمك بالبكسل، اقسمها على ١٦ عشان تحوّلها لـrem: 24px = 1.5rem، 32px = 2rem، 48px = 3rem.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">100vh</span> على الموبايل بتتحسب بارتفاع الشاشة الكامل بما فيه شريط العنوان، فالمحتوى بيطلع تحته. الحل: <span class="ltr">min-height: 100svh</span> أو <span class="ltr">100dvh</span> في المتصفحات الحديثة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -325,6 +331,6 @@ p { margin-bottom: 1.25rem; } /* 20px */</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

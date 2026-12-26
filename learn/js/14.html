@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 14: map و filter و reduce", "description": "التلات دوال دول بيغطّوا أغلب شغل المصفوفات: تحويل، اختيار، وتجميع. لو فهمتهم، هتكتب كود أقصر بكتير من الحلقات.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/14.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٦ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>التلات دوال دول بيغطّوا أغلب شغل المصفوفات: تحويل، اختيار، وتجميع. لو فهمتهم، هتكتب كود أقصر بكتير من الحلقات.</p>
-        <h3>map: تحويل كل عنصر</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">map: تحويل كل عنصر</span></summary><div class="lsecin">
         <p>بترجع مصفوفة جديدة بنفس الطول، وكل عنصر فيها ناتج الدالة على العنصر الأصلي. المصفوفة الأصلية مابتتغيرش.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -98,7 +100,8 @@ console.log(withTax);   // [114, 228]">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>filter: اختيار عناصر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">filter: اختيار عناصر</span></summary><div class="lsecin">
         <p>بترجع مصفوفة جديدة بالعناصر اللي الدالة رجّعت لها <span class="ltr">true</span>. الطول ممكن يقل أو يبقى صفر.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -106,7 +109,8 @@ console.log(withTax);   // [114, 228]">
 const done = lessons.filter((l) =&gt; l.done);
 console.log(done);   // [{ n: 'HTML', done: true }]</code></pre>
         </div>
-        <h3>reduce: تجميع قيمة واحدة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">reduce: تجميع قيمة واحدة</span></summary><div class="lsecin">
         <p>بتمر على العناصر وبتحمل معاها قيمة متراكمة. المعامل الأول دالة <span class="ltr">(المجموع, العنصر)</span>، والتاني القيمة الابتدائية. من غير القيمة الابتدائية، أول عنصر بيبقى البداية وممكن تطلع نتيجة غريبة على مصفوفة فاضية.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -114,7 +118,8 @@ console.log(done);   // [{ n: 'HTML', done: true }]</code></pre>
 const total = nums.reduce((sum, n) =&gt; sum + n, 0);
 console.log(total);   // 60</code></pre>
         </div>
-        <h3>سلسلة عمليات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">سلسلة عمليات</span></summary><div class="lsecin">
         <p>أقوى استخدام: تربطهم مع بعض. فلترة ثم تحويل ثم جمع، في سطرين مقروءين.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -131,7 +136,8 @@ const paidTotal = orders
 
 console.log(paidTotal);   // 650</code></pre>
         </div>
-        <h3>find وsome وevery</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">find وsome وevery</span></summary><div class="lsecin">
         <p><span class="ltr">find</span> بترجع أول عنصر يحقق الشرط (أو <span class="ltr">undefined</span>)، و<span class="ltr">some</span> بترجع <span class="ltr">true</span> لو فيه عنصر واحد على الأقل، و<span class="ltr">every</span> بترجع <span class="ltr">true</span> لو كلهم. دول أسرع من فلترة ثم قراءة أول عنصر.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -140,11 +146,12 @@ console.log(users.find((u) =&gt; u.active));   // { name: 'ب', active: true }
 console.log(users.some((u) =&gt; u.active));   // true
 console.log(users.every((u) =&gt; u.active));  // false</code></pre>
         </div>
-        <h3>الأصل مابيتغيرش</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأصل مابيتغيرش</span></summary><div class="lsecin">
         <p>الدوال دي كلها بترجع مصفوفة أو قيمة جديدة، ومابتعدّلش الأصل. الخاصية دي بتخلي الكود أأمن وأسهل في التتبع.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو محتاج تعدّل عناصر مصفوفة، <span class="ltr">map</span>. لو محتاج تشيل عناصر، <span class="ltr">filter</span>. لو محتاج رقم واحد من الكل، <span class="ltr">reduce</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">reduce</span> من غير قيمة ابتدائية على مصفوفة فاضية بيعمل خطأ. حط <span class="ltr">0</span> أو القيمة المناسبة دايمًا.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -356,6 +363,6 @@ console.log(users.every((u) =&gt; u.active));  // false</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

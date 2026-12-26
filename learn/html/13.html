@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 7: الروابط: a و href وكل أنواع اللينكات", "description": "اللينك هو اللي بيفرق صفحة عن ورقة. الوسم `a` هو اللي بيعمل كده، والخاصية `href` هي اللي بتقول رايح فين. من غير `href`، `a` بيبقى نص عادي.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/13.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>اللينك هو اللي بيفرق صفحة عن ورقة. الوسم <span class="ltr">a</span> هو اللي بيعمل كده، والخاصية <span class="ltr">href</span> هي اللي بتقول رايح فين. من غير <span class="ltr">href</span>، <span class="ltr">a</span> بيبقى نص عادي.</p>
-        <h3>لينك لصفحة تانية</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">لينك لصفحة تانية</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;a href="about.html"&gt;عن المنصة&lt;/a&gt;</code></pre>
@@ -94,14 +96,16 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>لو الصفحة في نفس الفولدر، اكتب اسم الملف بس. ولو في فولدر جوه، اكتب المسار. والمسار ده موضوع الدرس الجاي بالتفصيل.</p>
-        <h3>لينك لموقع بره</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">لينك لموقع بره</span></summary><div class="lsecin">
         <p>لينك خارجي لازم يبدأ بـ <span class="ltr">https://</span> كامل، وإلا المتصفح هيدوّر عليه في فولدرك ويفشل.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener"&gt;شوف أعمالي&lt;/a&gt;</code></pre>
         </div>
         <p><span class="ltr">target="_blank"</span> بيفتح اللينك في تبويب جديد. و<span class="ltr">rel="noopener"</span> بيقفل باب أمني معروف: الصفحة الجديدة متقدرش تتحكم في صفحتك. الاتنين مع بعض دايمًا.</p>
-        <h3>لينك جوه نفس الصفحة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">لينك جوه نفس الصفحة</span></summary><div class="lsecin">
         <p>لو عايز اللينك ينط لقسم في نفس الصفحة، اعطي القسم <span class="ltr">id</span>، وخلي اللينك <span class="ltr">#</span> والـ id.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -110,18 +114,20 @@
 &lt;h2 id="pricing"&gt;الأسعار&lt;/h2&gt;</code></pre>
         </div>
         <p>والطريقة دي بتستخدم كتير في فهرس صفحة طويلة، أو في زرار «ارجع لفوق».</p>
-        <h3>لينك إيميل وتليفون</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">لينك إيميل وتليفون</span></summary><div class="lsecin">
         <p>فيه صيغ مخصوصة: <span class="ltr">mailto:</span> بيفتح برنامج البريد، و<span class="ltr">tel:</span> بيتصل بالرقم على الموبايل.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;a href="mailto:beshoyhosny83@gmail.com"&gt;ابعتلي إيميل&lt;/a&gt;
 &lt;a href="tel:+201551454381"&gt;اتصل بيا&lt;/a&gt;</code></pre>
         </div>
-        <h3>اللينك الحقيقي مش زرار</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">اللينك الحقيقي مش زرار</span></summary><div class="lsecin">
         <p>لما تعمل لينك، خلي النص يقول هو رايح فين. «اضغط هنا» مش مفيد، لأن اللي بيستخدم قارئ شاشة بيلاقي قايمة لينكات كلها «اضغط هنا». اكتب «شوف كورس HTML» بدل كده.</p>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متعملش لينك حوالين نص طويل جداً. خلي اللينك على الكلمات المهمة بس.</span></div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> أي لينك خارجي هتضيفه، جرّبه بعد ما تنشره. لينك مكسور أسوأ من مفيش لينك.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -320,6 +326,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

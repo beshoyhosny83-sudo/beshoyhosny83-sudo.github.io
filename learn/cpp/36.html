@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 36: const صح: نية واضحة وكود أأمن", "description": "`const` بتقول للمترجم وللقارئ إن القيمة دي مش هتتغير. استخدامها صح بيمنع أخطاء وبيفتح تحسينات للمترجم.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/36.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٣ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">const</span> بتقول للمترجم وللقارئ إن القيمة دي مش هتتغير. استخدامها صح بيمنع أخطاء وبيفتح تحسينات للمترجم.</p>
-        <h3>const مع المتغيرات والمراجع</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">const مع المتغيرات والمراجع</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>const1.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -104,7 +106,8 @@ int main() {
 }</code></pre>
         </div>
         <p><span class="ltr">const std::string&amp;</span> معناها: مفيش نسخ (أسرع) ومفيش تعديل (أأمن). دي التوقيع اللي هتستخدمه كتير للمدخلات النصية.</p>
-        <h3>const في الفئات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">const في الفئات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>const2.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -129,7 +132,8 @@ int main() {
 }</code></pre>
         </div>
         <p>الدالة اللي مش بتغيّر الكائن لازم تتعلّم <span class="ltr">const</span> بعد اسمها. بدونها مش هتقدر تناديها على كائن <span class="ltr">const</span> ولا على مرجع <span class="ltr">const&amp;</span>.</p>
-        <h3>قواعد عملية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قواعد عملية</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">المدخلات الكبيرة: <span class="ltr">const T&amp;</span>.</span></li>
           <li><span class="lbl">المدخلات الصغيرة (int وdouble): بالقيمة.</span></li>
@@ -139,7 +143,7 @@ int main() {
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابدأ بـconst في كل حاجة ممكنة. الأسهل إنك تشيلها بعدين لو احتجت، وأصعب إنك تضيفها في مشروع كبير.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">const</span> على مؤشر مش زي <span class="ltr">const</span> على القيمة المشار إليها. <span class="ltr">const int* p</span> مش هتغيّر القيمة، و<span class="ltr">int* const p</span> مش هتغيّر المؤشر نفسه.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -331,6 +335,6 @@ int main() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

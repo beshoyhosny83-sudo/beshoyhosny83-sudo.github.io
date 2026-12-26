@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 1: C++ إيه وإيه الفرق عن C", "description": "C++ هي C مع إضافات: فئات، قوالب، مكتبة قياسية واسعة، وإدارة ذاكرة أأمن. نفس السرعة تقريباً، وتعبير أقوى.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/01.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>C++ هي C مع إضافات: فئات، قوالب، مكتبة قياسية واسعة، وإدارة ذاكرة أأمن. نفس السرعة تقريباً، وتعبير أقوى.</p>
-        <h3>أول برنامج</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">أول برنامج</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>hello.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -95,13 +97,15 @@ int main() {
 }</code></pre>
         </div>
         <p><span class="ltr">std::cout</span> هي مخرج النص، و<span class="ltr">&lt;&lt;</span> بتحط القيمة في المخرج. <span class="ltr">std::endl</span> بتنزل سطر وتفرّغ المخزن.</p>
-        <h3>الترجمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الترجمة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">g++ hello.cpp -o hello</span> بتترجم.</span></li>
           <li><span class="lbl"><span class="ltr">./hello</span> بتشغّل.</span></li>
           <li><span class="lbl">نفس أدوات C تقريباً: <span class="ltr">-Wall -Wextra -std=c++17</span>.</span></li>
         </ul>
-        <h3>الإضافات الأساسية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الإضافات الأساسية</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">فئات ووراثة أسهل من struct اليدوية.</span></li>
           <li><span class="lbl"><span class="ltr">std::string</span> نص بيكبر لوحده.</span></li>
@@ -109,7 +113,8 @@ int main() {
           <li><span class="lbl">قوالب بتكتب كود لأي نوع.</span></li>
           <li><span class="lbl">مؤشرات ذكية بتحرر الذاكرة تلقائياً.</span></li>
         </ul>
-        <h3>مثال سريع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مثال سريع</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>intro.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -125,7 +130,7 @@ int main() {
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو جاي من C، ابدأ بالفرق العملي: النصوص والفيكتور والمؤشرات الذكية. دي اللي بتوفر أكبر وقت.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> C++ فيها تفاصيل كتير اختيارية. متحاولش تتعلم كل حاجة مرة واحدة؛ ابدأ بالجزء اللي بيحل مشكلة عندك فعلاً.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -317,6 +322,6 @@ int main() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 17: الظلال: box-shadow و text-shadow", "description": "الظل بيدي إحساس بالعمق: العنصر بيبان طالع من الصفحة. الظل الزيادة بيدّي إحساس بالرخص، والظل المدروس بيدي فخامة. الفرق في الشفافية والتمويه.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/17.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الظل بيدي إحساس بالعمق: العنصر بيبان طالع من الصفحة. الظل الزيادة بيدّي إحساس بالرخص، والظل المدروس بيدي فخامة. الفرق في الشفافية والتمويه.</p>
-        <h3>الصيغة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الصيغة</span></summary><div class="lsecin">
         <p><span class="ltr">box-shadow: x y blur spread color</span>. الإزاحة الأفقية والرأسية، ثم التمويه، ثم الانتشار (اختياري)، ثم اللون. الإزاحة الرأسية الموجبة بتحط الظل تحت، وده اللي بيدي إحساس إن العنصر مرفوع.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -98,7 +100,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>ظل واحد ولا أكتر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ظل واحد ولا أكتر</span></summary><div class="lsecin">
         <p>ممكن تحط أكتر من ظل بفاصلة. الظل القريب الخفيف بيدي تحديد، والبعيد الواسع بيدي عمق. الجمع بينهم بيدي نتيجة أقرب للواقع من ظل واحد.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,7 +111,8 @@
     0 16px 40px rgba(0,0,0,.35);
 }</code></pre>
         </div>
-        <h3>inset: الظل الداخلي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">inset: الظل الداخلي</span></summary><div class="lsecin">
         <p>كلمة <span class="ltr">inset</span> بتحط الظل جوه العنصر، وبتستخدم لعمل إحساس بالحفر أو لإبراز حدود حقل داخل حاوية.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -116,7 +120,8 @@
   box-shadow: inset 0 1px 3px rgba(0,0,0,.5);
 }</code></pre>
         </div>
-        <h3>الظل الملون</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الظل الملون</span></summary><div class="lsecin">
         <p>الظل مش لازم يبقى أسود. ظل بلون العنصر نفسه بشفافية منخفضة بيدي إحساس بتوهّج ناعم، وده مناسب للأزرار الذهبية في ثيمنا.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -126,11 +131,12 @@
   box-shadow: 0 8px 24px rgba(212,175,55,.28);
 }</code></pre>
         </div>
-        <h3>الأداء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأداء</span></summary><div class="lsecin">
         <p>الظلال الكبيرة على عناصر كتير بتقلل أداء التمرير، خصوصاً على الموبايل. لو عندك عشرين كارد بظل ضخم، قلّل التمويه أو استخدم حدود بدل الظل في الشاشات الصغيرة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> للإحساس بالفخامة: ظل قريب جداً (١–٢ بكسل) بأسود شفاف ٤٠٪ + ظل بعيد واسع بشفافية ٢٥٪. مش ظل واحد غامق.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الظل مش بديل عن الحد. في الثيم الداكن، الظل الأسود على خلفية سودا مش بيبان خالص — استخدم حد فاتح شفاف عشان تفصل العناصر.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -333,6 +339,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

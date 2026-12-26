@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 3: المحددات: النوع والكلاس والآي دي", "description": "المحدد هو اللي بيقول للتنسيق: أنا على مين. عندك تلات أنواع أساسية، وكل نوع ليه استخدام. الفرق بينهم مش شكلي، هو اللي بيحدد إزاي تكبر الصفحة من غير ما تتلخبط.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/03.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المحدد هو اللي بيقول للتنسيق: أنا على مين. عندك تلات أنواع أساسية، وكل نوع ليه استخدام. الفرق بينهم مش شكلي، هو اللي بيحدد إزاي تكبر الصفحة من غير ما تتلخبط.</p>
-        <h3>محدد النوع (type selector)</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">محدد النوع (type selector)</span></summary><div class="lsecin">
         <p>بتكتب اسم الوسم نفسه، والتنسيق بيتطبق على كل عناصر النوع ده في الصفحة. مناسب للحاجات العامة زي الخط الأساسي للنص، ومش مناسب لحاجة معيّنة واحدة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -98,7 +100,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>محدد الكلاس (class)</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">محدد الكلاس (class)</span></summary><div class="lsecin">
         <p>الكلاس بيتكتب في HTML جوه خاصية <span class="ltr">class</span>، وفي CSS بيتكتب بنقطة قبله. العنصر الواحد يقدر يشيل أكتر من كلاس (بينهم مسافة)، والكلاس الواحد بيتطبق على عناصر كتير. ده المحدد اللي هتستخدمه في ٩٠٪ من شغلك.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -116,7 +119,8 @@
   font-size: 18px;
 }</code></pre>
         </div>
-        <h3>محدد الآي دي (id)</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">محدد الآي دي (id)</span></summary><div class="lsecin">
         <p>الآي دي بيتكتب في HTML جوه <span class="ltr">id</span>، وفي CSS بيتكتب بشباك <span class="ltr">#</span> قبله. الفرق الجوهري: الآي دي لازم يكون فريد في الصفحة كلها، مينفعش يتكرر. عشان كده بنستخدمه للعناصر المميزة زي <span class="ltr">#main</span> أو <span class="ltr">#siteHeader</span>، مش للتنسيق المتكرر.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -126,7 +130,8 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قاعدة سهلة: كلاس للتنسيق، آي دي للربط والتمييز. ولو محتاج تكرار التنسيق على عنصرين، يبقى كلاس من غير تفكير.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش الآي دي في التنسيق اللي هيتكرر. لو احتجت تعمل نفس الشكل لعنصرين بآي دي مختلف، هتضطر تكرر الكود، وأول تعديل هتنسى واحد منهم.</span></div>
-        <h3>المحدد العام ومحدد المجموعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المحدد العام ومحدد المجموعة</span></summary><div class="lsecin">
         <p>النجمة <span class="ltr">*</span> معناها كل العناصر، وبتستخدم في إعادة الضبط. والفاصلة بين محددين معناها «الاتنين»، زي <span class="ltr">h1, h2, h3</span> — وده بيوفر تكرار نفس التصريحات.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -137,7 +142,7 @@ h1, h2, h3 {
   margin: 0 0 10px;
 }</code></pre>
         </div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -340,6 +345,6 @@ h1, h2, h3 {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

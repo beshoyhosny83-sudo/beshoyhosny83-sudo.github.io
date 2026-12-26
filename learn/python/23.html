@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 23: كتابة الملفات وإضافتها", "description": "الكتابة ليها أوضاع: `w` بيستبدل المحتوى، و`a` بيضيف في الآخر. اختيار الوضع الغلط بيمسح بيانات المستخدم.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/23.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الكتابة ليها أوضاع: <span class="ltr">w</span> بيستبدل المحتوى، و<span class="ltr">a</span> بيضيف في الآخر. اختيار الوضع الغلط بيمسح بيانات المستخدم.</p>
-        <h3>كتابة جديدة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">كتابة جديدة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>write.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>with open("out.txt", "w", encoding="utf-8") as f:
@@ -92,13 +94,15 @@
     f.write("السطر التاني\n")</code></pre>
         </div>
         <p><span class="ltr">"w"</span> بتمسح الملف القديم لو موجود. لو عايز تحتفظ بالمحتوى وتضيف، استخدم <span class="ltr">"a"</span>.</p>
-        <h3>إضافة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إضافة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>append.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>with open("out.txt", "a", encoding="utf-8") as f:
     f.write("سطر جديد\n")</code></pre>
         </div>
-        <h3>كتابة قايمة أسطر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">كتابة قايمة أسطر</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>writelines.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>lines = ["سطر أول", "سطر تاني"]
@@ -106,7 +110,8 @@ with open("out.txt", "w", encoding="utf-8") as f:
     f.writelines(line + "\n" for line in lines)</code></pre>
         </div>
         <p><span class="ltr">writelines</span> مش بتضيف أسطر جديدة لوحدها. لازم تضيف <span class="ltr">\n</span> بنفسك، وإلا كل الأسطر هتلزق في سطر واحد.</p>
-        <h3>المسار</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المسار</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>path_write.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>from pathlib import Path
@@ -118,7 +123,7 @@ out.write_text("نص", encoding="utf-8")</code></pre>
         <p><span class="ltr">Path</span> بتتعامل مع المسارات بشكل آمن على كل الأنظمة. <span class="ltr">mkdir(parents=True, exist_ok=True)</span> بتعمل المجلدات الناقصة من غير ما ترمي خطأ لو موجودة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو محتاج تكتب ملف جديد كل مرة، <span class="ltr">"w"</span> مناسب. لو بتسجل أحداث متتابعة، <span class="ltr">"a"</span> أدق وأأمن.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الكتابة في ملف مهم بـ<span class="ltr">"w"</span> من غير نسخة احتياطية خطر. اكتب في ملف مؤقت وبعدين استبدل، لو البيانات مهمة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -320,6 +325,6 @@ out.write_text("نص", encoding="utf-8")</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

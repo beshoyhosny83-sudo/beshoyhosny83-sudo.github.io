@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 49: مشروع: قايمة مهام بتتحفظ في المتصفح", "description": "المشروع ده بيجمع كل حاجة اتعلمتها: مصفوفة بيانات، عرض بـ`createElement`، أحداث، وحفظ في `localStorage`. القايمة بتفضل موجودة بعد إعادة تحميل الصفحة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/49.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المشروع ده بيجمع كل حاجة اتعلمتها: مصفوفة بيانات، عرض بـ<span class="ltr">createElement</span>، أحداث، وحفظ في <span class="ltr">localStorage</span>. القايمة بتفضل موجودة بعد إعادة تحميل الصفحة.</p>
-        <h3>الشكل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الشكل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;div class="app"&gt;
@@ -107,7 +109,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>البيانات والحفظ</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">البيانات والحفظ</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const KEY = 'tasks';
@@ -117,7 +120,8 @@ function save() {
   localStorage.setItem(KEY, JSON.stringify(tasks));
 }</code></pre>
         </div>
-        <h3>الإضافة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الإضافة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>document.getElementById('form').addEventListener('submit', (e) =&gt; {
@@ -131,7 +135,8 @@ function save() {
   render();
 });</code></pre>
         </div>
-        <h3>العرض</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">العرض</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function item(task) {
@@ -159,7 +164,8 @@ function render() {
 }
 render();</code></pre>
         </div>
-        <h3>الحذف والتبديل بمستمع واحد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحذف والتبديل بمستمع واحد</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>document.getElementById('list').addEventListener('click', (e) =&gt; {
@@ -178,7 +184,7 @@ render();</code></pre>
         <p>المستمع على <span class="ltr">ul</span> مش على كل زرار. ده تفويض الأحداث: مستمع واحد بيشتغل مع أي عدد من العناصر، وحتى مع العناصر اللي بتتضاف بعدين.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي <span class="ltr">render()</span> هي المصدر الوحيد للشكل. أي تغيير في البيانات بينتهي بـ<span class="ltr">save(); render();</span> فالواجهة ما بتخرجش عن البيانات.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">JSON.parse</span> على نص تالف بيرمي خطأ ويوقف السكربت. غلّفها بـ<span class="ltr">try/catch</span> وارجع لمصفوفة فاضية لو التخزين اتخرب.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -390,6 +396,6 @@ render();</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

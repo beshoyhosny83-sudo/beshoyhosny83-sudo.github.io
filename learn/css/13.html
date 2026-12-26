@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 13: محاذاة النص وتزيينه: text-align و text-decoration", "description": "المحاذاة والتزيين تفاصيل صغيرة بتفرق كتير في الشكل النهائي. وسوء استخدامهم من أشهر أسباب الصفحات اللي بتبان «مش مضبوطة».", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/13.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٣ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المحاذاة والتزيين تفاصيل صغيرة بتفرق كتير في الشكل النهائي. وسوء استخدامهم من أشهر أسباب الصفحات اللي بتبان «مش مضبوطة».</p>
-        <h3>text-align</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">text-align</span></summary><div class="lsecin">
         <p><span class="ltr">start</span> و<span class="ltr">end</span> هما الأفضل لأنهم بيتبعوا اتجاه الصفحة: في العربي <span class="ltr">start</span> يعني يمين، وفي الإنجليزي شمال. <span class="ltr">right</span> و<span class="ltr">left</span> ثابتين ومش بيتأثروا بالاتجاه، فبيكسروا الصفحات متعددة اللغات.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -99,7 +101,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>متستخدمش <span class="ltr">justify</span> في العربي على شاشات ضيقة: بيخلق مسافات غريبة بين الكلمات وبيكسر الإيقاع. لو مستخدمه، ضيف <span class="ltr">text-align-last: start</span> أو سيبه للنصوص العريضة بس.</p>
-        <h3>text-decoration</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">text-decoration</span></summary><div class="lsecin">
         <p>بتضيف خط تحت النص أو فوقه أو تشيله. أشهر استخدام: شيل الخط من اللينكات في القوائم (<span class="ltr">text-decoration: none</span>). ولو شلته، لازم تعوّض التمييز بتغيير لون أو وزن عند <span class="ltr">:hover</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -116,7 +119,8 @@ a:hover { text-decoration: underline; }
   text-underline-offset: 4px;
 }</code></pre>
         </div>
-        <h3>text-shadow</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">text-shadow</span></summary><div class="lsecin">
         <p>ظل خفيف بيحسّن قراءة النص فوق صورة. الصيغة: الإزاحة الأفقية، الرأسية، التمويه، واللون. خليه خفيف جداً، لأن الظل القوي بيوحّل النص.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -126,7 +130,7 @@ a:hover { text-decoration: underline; }
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو شلت الخط تحت اللينك، حسّن التمييز: لون مختلف أو وزن أثقل. اللينك اللي مش باين إنه لينك مشكلة وصولية حقيقية.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش <span class="ltr">text-align: justify</span> على العربي في عمود ضيق. المسافات هتبان غير منتظمة، وأحياناً الكلمات هتتباعد بشكل غريب.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -329,6 +333,6 @@ a:hover { text-decoration: underline; }
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

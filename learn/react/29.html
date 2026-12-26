@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 29: React Router: صفحات في تطبيق واحد", "description": "تطبيق React صفحة واحدة، والتنقل بين الصفحات بيحصل من غير تحميل جديد. React Router بتربط الرابط بمكوّن، فكل مسار بيعرض مكوّنه.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/29.html">
 <meta property="og:type" content="article">
@@ -83,10 +83,13 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>تطبيق React صفحة واحدة، والتنقل بين الصفحات بيحصل من غير تحميل جديد. React Router بتربط الرابط بمكوّن، فكل مسار بيعرض مكوّنه.</p>
-        <h3>التثبيت</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التثبيت</span></summary><div class="lsecin">
         <p>ثبّت المكتبة بأمر <span class="ltr">npm install react-router-dom</span>، وبعدها غلّف التطبيق بـ<span class="ltr">BrowserRouter</span> وحدد المسارات.</p>
-        <h3>المسارات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المسارات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>App.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import { BrowserRouter, Routes, Route } from 'react-router-dom';
@@ -103,7 +106,8 @@ function App() {
   );
 }</code></pre>
         </div>
-        <h3>التنقل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التنقل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Nav.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import { Link, NavLink } from 'react-router-dom';
@@ -120,7 +124,8 @@ function Nav() {
 }</code></pre>
         </div>
         <p><span class="ltr">Link</span> بتغيّر الرابط من غير إعادة تحميل الصفحة. لو استخدمت <span class="ltr">&lt;a href&gt;</span>, المتصفح بيعمل طلب جديد وبيضيع حالة التطبيق.</p>
-        <h3>التنقل من كود</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التنقل من كود</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>SaveButton.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import { useNavigate } from 'react-router-dom';
@@ -134,14 +139,15 @@ function SaveButton() {
   );
 }</code></pre>
         </div>
-        <h3>صفحة 404</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">صفحة 404</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>App.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;Route path="*" element={&lt;NotFound /&gt;} /&gt;</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> حدد مسار <span class="ltr">*</span> من الأول. من غيره، أي رابط غلط بيعرض صفحة فاضية والمستخدم مش فاهم حصل إيه.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> على السيرفر لازم كل المسارات ترجع <span class="ltr">index.html</span>. من غير الإعداد ده، تحديث الصفحة على مسار داخلي بيرجع 404 من السيرفر.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -333,6 +339,6 @@ function SaveButton() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

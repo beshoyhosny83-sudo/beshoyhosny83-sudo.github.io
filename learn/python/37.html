@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 37: البيئات الافتراضية: مشروع مستقل", "description": "البيئة الافتراضية مجلد فيه نسخة بايثون ومكتبات المشروع لوحده. كل مشروع بيبقى معزول عن التاني.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/37.html">
 <meta property="og:type" content="article">
@@ -83,17 +83,21 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>البيئة الافتراضية مجلد فيه نسخة بايثون ومكتبات المشروع لوحده. كل مشروع بيبقى معزول عن التاني.</p>
-        <h3>الإنشاء</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الإنشاء</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">python3 -m venv .venv</span> لإنشاء البيئة.</span></li>
           <li><span class="lbl"><span class="ltr">source .venv/bin/activate</span> على لينكس وماك.</span></li>
           <li><span class="lbl"><span class="ltr">.venv\Scripts\activate</span> على ويندوز.</span></li>
           <li><span class="lbl"><span class="ltr">deactivate</span> للخروج.</span></li>
         </ul>
-        <h3>بعد التنشيط</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">بعد التنشيط</span></summary><div class="lsecin">
         <p>أي <span class="ltr">pip install</span> بعد التنشيط بيروح للبيئة دي بس. وهتلاقي اسم البيئة ظاهر في بداية سطر الطرفية.</p>
-        <h3>الملفات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الملفات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>env_check.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code># requirements.txt
@@ -105,9 +109,11 @@ from pathlib import Path
 
 print(Path(".venv").exists())</code></pre>
         </div>
-        <h3>متشاركش البيئة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">متشاركش البيئة</span></summary><div class="lsecin">
         <p>مجلد <span class="ltr">.venv</span> بيتحط في <span class="ltr">.gitignore</span>، ومحدش بيشاركه. اللي بيشارك هو <span class="ltr">requirements.txt</span>، وكل واحد بيبني بيئته.</p>
-        <h3>الأسرار</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأسرار</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>secrets.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import os
@@ -119,7 +125,7 @@ if not API_KEY:
         <p>المفاتيح بتتحط في متغيرات البيئة أو ملف <span class="ltr">.env</span> مش في الكود. ملف <span class="ltr">.env</span> كمان بيتحط في <span class="ltr">.gitignore</span>.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اعمل بيئة افتراضية لكل مشروع من أول يوم. لو بدأت من غيرها، هتلاقي نفسك بتصلّح تعارض نسخ بعد شهور.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو <span class="ltr">python</span> و<span class="ltr">pip</span> بيشاوروا على نسخ مختلفة، المكتبات بتتثبت في مكان والكود بيقرا من مكان تاني. استخدم <span class="ltr">python -m pip</span> لضمان التطابق.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -321,6 +327,6 @@ if not API_KEY:
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

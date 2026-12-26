@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 4: محددات العلاقات: جوه، وابن، وجنب", "description": "لما الصفحة تكبر، بتحتاج تنسّق عنصر بشروط: «الفقرات اللي جوه الكارد بس»، أو «العنصر اللي جاي بعد العنوان مباشرة». محددات العلاقات بتعملك ده من غير ما تضيف كلاسات", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/04.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لما الصفحة تكبر، بتحتاج تنسّق عنصر بشروط: «الفقرات اللي جوه الكارد بس»، أو «العنصر اللي جاي بعد العنوان مباشرة». محددات العلاقات بتعملك ده من غير ما تضيف كلاسات جديدة لكل عنصر.</p>
-        <h3>محدد النسل (descendant)</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">محدد النسل (descendant)</span></summary><div class="lsecin">
         <p>بتكتب المحددين وبينهم مسافة، والمعنى: العنصر التاني في أي مستوى جوه الأول، مهما كان العمق. <span class="ltr">.menu a</span> معناها أي لينك جوه أي حاجة جوه <span class="ltr">.menu</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,7 +102,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>محدد الابن المباشر (child)</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">محدد الابن المباشر (child)</span></summary><div class="lsecin">
         <p>بعلامة <span class="ltr">&gt;</span> بين المحددين، والمعنى: العنصر التاني لازم يكون ابن مباشر للأول، مش جوه عنصر تالت. الفرق مهم: لو عندك <span class="ltr">.menu &gt; li</span> التنسيق مش هيوصل لقوائم متداخلة جوه <span class="ltr">li</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,7 +111,8 @@
   display: inline-block;
 }</code></pre>
         </div>
-        <h3>المتجاورة والأخوة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المتجاورة والأخوة</span></summary><div class="lsecin">
         <p>علامة <span class="ltr">+</span> معناها العنصر اللي جاي بعد المحدد الأول مباشرة، و<span class="ltr">~</span> معناها أي عنصر من نفس النوع جاي بعده. استخدامهم الشائع: تنسيق الفقرة اللي بعد عنوان، أو إضافة مسافة بين عنصرين متتاليين.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -119,13 +123,15 @@ h2 ~ figure {
   margin-top: 18px;
 }</code></pre>
         </div>
-        <h3>مجموعة مع علاقة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مجموعة مع علاقة</span></summary><div class="lsecin">
         <p>ينفع تجمع: <span class="ltr">.card h3, .card h4</span> بيدّي نفس التنسيق للعنوانين جوه الكارد. وممكن تجمع العلاقات: <span class="ltr">.card &gt; .body p</span> معناها الفقرات جوه <span class="ltr">.body</span> اللي ابن مباشر لـ<span class="ltr">.card</span>.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابدأ بأبسط محدد بيعمل الشغل، وزوّد تفصيل بس لما تحتاج. محدد معقّد زيادة بيصعّب التعديل بعدين، وبيبقى صعب تعرف هو جاي منين.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> المسافة الزايدة بتغيّر المعنى: <span class="ltr">.menu a</span> مش زي <span class="ltr">.menu&gt;a</span>. و<span class="ltr">.menu  a</span> بمسافتين نفس <span class="ltr">.menu a</span>، المسافات المتكررة بتتحسب واحدة.</span></div>
-        <h3>إزاي تتأكد إن المحدد وصّل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إزاي تتأكد إن المحدد وصّل</span></summary><div class="lsecin">
         <p>في أدوات المطوّر، علّم على العنصر وشوف تبويب Styles: هيظهرلك كل قاعدة واصلة له واسم الملف والسطر. ولو المحدد مش واصل، مش هتلاقي القاعدة أصلاً في اللستة.</p>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -331,6 +337,6 @@ h2 ~ figure {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

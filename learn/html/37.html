@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 43: fieldset و legend: تنظيم الفورم الكبير", "description": "فورم فيه ١٥ حقل بيلخبط المستخدم. التجميع بيحوّله لأجزاء صغيرة مفهومة. وفي HTML عندك وسوم مخصوصة للتجميع، مش مجرد عناوين شكلية.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/37.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>فورم فيه ١٥ حقل بيلخبط المستخدم. التجميع بيحوّله لأجزاء صغيرة مفهومة. وفي HTML عندك وسوم مخصوصة للتجميع، مش مجرد عناوين شكلية.</p>
-        <h3>fieldset و legend</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">fieldset و legend</span></summary><div class="lsecin">
         <p><span class="ltr">fieldset</span> بيجمّع مجموعة حقول مرتبطة، و<span class="ltr">legend</span> عنوان المجموعة وبيتعرض جوه إطار الـ<span class="ltr">fieldset</span> نفسه. الارتباط ده مهم لقارئ الشاشة: لما المستخدم يدخل على حقل، بينطق له اسم المجموعة.</p>
         <div class="codewrap">
           <div class="cb"><span>contact.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -103,7 +105,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>افتراضيًا <span class="ltr">fieldset</span> ليه إطار وخط. تقدر تشيلهم بـCSS لو التصميم مش محتاجهم، لكن متشيلش الوسم نفسه لأن فايدته دلالية.</p>
-        <h3>الاختيار من متعدد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاختيار من متعدد</span></summary><div class="lsecin">
         <p>مجموعة أزرار الراديو ليها نفس الـ<span class="ltr">name</span> عشان المتصفح يفهم إنها اختيار واحد من مجموعة. ولفّها في <span class="ltr">fieldset</span> بـ<span class="ltr">legend</span> بيخلي السؤال واضح.</p>
         <div class="codewrap">
           <div class="cb"><span>contact.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -114,7 +117,8 @@
   &lt;label&gt;&lt;input type="radio" name="grade" value="3"&gt; تالتة ثانوي&lt;/label&gt;
 &lt;/fieldset&gt;</code></pre>
         </div>
-        <h3>تعطيل مجموعة كاملة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تعطيل مجموعة كاملة</span></summary><div class="lsecin">
         <p>خاصية <span class="ltr">disabled</span> على <span class="ltr">fieldset</span> بتعطّل كل الحقول اللي جواه مرة واحدة. مفيدة لما جزء من الفورم مش متاح غير بعد خطوة معيّنة، وبتوفر عليك تعطيل كل حقل لوحده.</p>
         <div class="codewrap">
           <div class="cb"><span>checkout.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -123,11 +127,12 @@
   &lt;label&gt;رقم الكارت &lt;input type="text" name="card"&gt;&lt;/label&gt;
 &lt;/fieldset&gt;</code></pre>
         </div>
-        <h3>ترتيب الحقول</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ترتيب الحقول</span></summary><div class="lsecin">
         <p>خلّي ترتيب الحقول منطقي: من العام للخاص، ومن السهل للصعب. ومتحطش حقل إجباري في آخر الفورم بعد حقول اختيارية كتير، لأن المستخدم بيزهق. وأي حقل إجباري علّمه بوضوح.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم <span class="ltr">fieldset</span> لكل مجموعة من ٣ حقول أو أكتر ليها موضوع مشترك. أقل من كده، التجميع بيبقى زيادة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">legend</span> لازم يكون أول عنصر جوه <span class="ltr">fieldset</span>. لو حطيته في النص أو الآخر، بعض المتصفحات بتعرضه غلط وقارئ الشاشة ممكن ميشوفهوش.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -326,6 +331,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

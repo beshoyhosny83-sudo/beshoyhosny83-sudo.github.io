@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 57: async وawait وPromise.all", "description": "`async` و`await` بيخلوا كود الشبكة يتقرأ من فوق لتحت كأنه متزامن، من غير سلاسل `.then`. النتيجة نفسها، والقراءة أسهل.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/57.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٣ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">async</span> و<span class="ltr">await</span> بيخلوا كود الشبكة يتقرأ من فوق لتحت كأنه متزامن، من غير سلاسل <span class="ltr">.then</span>. النتيجة نفسها، والقراءة أسهل.</p>
-        <h3>نفس الدالة بالطريقتين</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">نفس الدالة بالطريقتين</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>api.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function loadOld(url) {
@@ -114,7 +116,8 @@ async function loadNew(url) {
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>أي دالة <span class="ltr">async</span> بترجع Promise دايماً، حتى لو رجّعت رقم عادي. القيمة اللي بترجعها بتبقى القيمة اللي الـPromise بتتحل بيها.</p>
-        <h3>الأخطاء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأخطاء</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>async function load() {
@@ -128,7 +131,8 @@ async function loadNew(url) {
 }</code></pre>
         </div>
         <p><span class="ltr">await</span> على Promise مرفوضة بترمي استثناء، فبتتمسك بـ<span class="ltr">try/catch</span> عادي. ونسيان <span class="ltr">await</span> معناه إنك بتتعامل مع Promise بدل القيمة، وده أشهر خطأ.</p>
-        <h3>طلبات متوازية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">طلبات متوازية</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>api.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>async function loadAll(ids) {
@@ -146,7 +150,7 @@ async function loadNew(url) {
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو عندك طلبات مشتركة في نفس الوقت، شغّلها بـPromise.all. الطلبات المتسلسلة بتضاعف وقت الانتظار من غير فايدة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">forEach</span> مش بتستنى الـasync جواها. لو محتاج تستنى، استخدم <span class="ltr">for...of</span> مع <span class="ltr">await</span> أو <span class="ltr">Promise.all</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -360,6 +364,6 @@ async function loadNew(url) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

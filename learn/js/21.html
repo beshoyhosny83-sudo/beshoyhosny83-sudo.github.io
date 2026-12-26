@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 21: الأخطاء: try وcatch", "description": "البرامج بتغلط: شبكة بتفصل، JSON تالف، عنصر مش موجود. بدل ما الصفحة تقف، بتمسك الخطأ وتتعامل معاه.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/21.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>البرامج بتغلط: شبكة بتفصل، JSON تالف، عنصر مش موجود. بدل ما الصفحة تقف، بتمسك الخطأ وتتعامل معاه.</p>
-        <h3>الصيغة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الصيغة</span></summary><div class="lsecin">
         <p><span class="ltr">try { }</span> فيه الكود اللي ممكن يغلط، و<span class="ltr">catch (e) { }</span> بيستقبل الخطأ، و<span class="ltr">finally { }</span> بيتنفّذ في كل الحالات (مفيد للتنظيف).</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,9 +110,11 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الخطأ كائن</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الخطأ كائن</span></summary><div class="lsecin">
         <p><span class="ltr">e.message</span> وصف المشكلة، و<span class="ltr">e.name</span> نوعها (<span class="ltr">TypeError</span>, <span class="ltr">SyntaxError</span>)، و<span class="ltr">e.stack</span> مسار الاستدعاء. في التطوير اطبع <span class="ltr">e</span> كله، وفي الإنتاج اعرض رسالة مفيدة للمستخدم من غير تفاصيل تقنية.</p>
-        <h3>ترميه بنفسك</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ترميه بنفسك</span></summary><div class="lsecin">
         <p>تقدر تعمل خطأ بنفسك بـ<span class="ltr">throw new Error('رسالة')</span>. مفيد لما البيانات مش منطقية، زي إن الدالة محتاجة رقم ووصلها نص.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -125,13 +129,15 @@ try {
   console.log(e.message);
 }</code></pre>
         </div>
-        <h3>الأخطاء المتوقعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأخطاء المتوقعة</span></summary><div class="lsecin">
         <p><span class="ltr">TypeError</span>: بتقرا خاصية من <span class="ltr">undefined</span>. <span class="ltr">SyntaxError</span>: كود أو JSON غلط. <span class="ltr">ReferenceError</span>: متغير مش معرّف. لما تعرف النوع، بتعرف السبب أسرع.</p>
-        <h3>إمتى تستخدمه</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى تستخدمه</span></summary><div class="lsecin">
         <p><span class="ltr">try/catch</span> للعمليات اللي ممكن تفشل لأسباب خارجية: طلب شبكة، قراءة تخزين، تحويل نص. مش بديل عن كتابة كود صح، ومش بيتحط حوالين البرنامج كله.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> في <span class="ltr">catch</span> دايمًا اعمل حاجة: سجّل الخطأ، أو اعرض رسالة، أو ارجع قيمة افتراضية. <span class="ltr">catch</span> فاضي بيخفي المشكلة وبيصعّب اكتشافها.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">catch (e) {}</span> من غير أي كود معناه إن الخطأ هيختفي من غير أثر. ده أسوأ من إن الصفحة تعمل خطأ ظاهر.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -343,6 +349,6 @@ try {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

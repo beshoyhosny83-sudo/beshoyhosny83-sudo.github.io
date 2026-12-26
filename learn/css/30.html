@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 30: flex-wrap و gap: الالتفاف والمسافات", "description": "افتراضيًا Flexbox بيحاول يحشر كل العناصر في سطر واحد، وبيقلّصهم لو المساحة مش كفاية. على الموبايل ده بيعمل عناصر ضيقة جدًا ومش مقروءة. الحل: `flex-wrap`.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/30.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>افتراضيًا Flexbox بيحاول يحشر كل العناصر في سطر واحد، وبيقلّصهم لو المساحة مش كفاية. على الموبايل ده بيعمل عناصر ضيقة جدًا ومش مقروءة. الحل: <span class="ltr">flex-wrap</span>.</p>
-        <h3>flex-wrap</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">flex-wrap</span></summary><div class="lsecin">
         <p><span class="ltr">nowrap</span> الافتراضي: سطر واحد دايمًا. <span class="ltr">wrap</span>: العناصر بتنزل سطر جديد لما المساحة تخلص. <span class="ltr">wrap-reverse</span>: نفس الفكرة بس الأسطر بترتيب معكوس.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -102,7 +104,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>gap</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">gap</span></summary><div class="lsecin">
         <p><span class="ltr">gap</span> بتحدد المسافة بين العناصر والأسطر في سطر واحد. قيمتها واحدة للاتجاهين، أو قيمتين (صفوف ثم أعمدة). بتشتغل في Flexbox وGrid، ومش بتحط مسافة على الأطراف — وده اللي بيفضّلها على الهوامش.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -112,9 +115,11 @@
   gap: 16px 20px; /* صفوف 16px، أعمدة 20px */
 }</code></pre>
         </div>
-        <h3>الفرق بين gap والهامش</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفرق بين gap والهامش</span></summary><div class="lsecin">
         <p>لو استخدمت <span class="ltr">margin</span> على كل عنصر، هتحتاج تلغي هامش آخر عنصر في كل سطر، وده بيتغير مع عدد العناصر. <span class="ltr">gap</span> بتحل ده من غير أي حسابات. القاعدة: <span class="ltr">gap</span> للمسافة بين العناصر، والهامش للمسافة بين مجموعات.</p>
-        <h3>الالتفاف مع أعراض ثابتة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الالتفاف مع أعراض ثابتة</span></summary><div class="lsecin">
         <p>لو عايز كروت بعرض ثابت تنزل سطر جديد لما تخلص المساحة، حدد <span class="ltr">flex: 0 0 260px</span> مع <span class="ltr">flex-wrap: wrap</span>. لو عايزها تتمدد، استخدم <span class="ltr">flex: 1 1 260px</span> — وهنشرح الأرقام دي في الدرس الجاي.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -122,7 +127,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> أي حاوية فيها عناصر متكررة (تاجات، كروت، أزرار) لازم يكون فيها <span class="ltr">flex-wrap: wrap</span>، وإلا هتتكسر على الشاشات الصغيرة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">flex-wrap: wrap</span> مع <span class="ltr">align-content</span> الافتراضي <span class="ltr">stretch</span> ممكن يوزّع الأسطر على ارتفاع الحاوية بشكل غريب. لو الأسطر متباعدة، حدد <span class="ltr">align-content: flex-start</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -327,6 +332,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

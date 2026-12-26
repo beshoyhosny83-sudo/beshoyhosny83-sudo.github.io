@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 35: لينكات الإيميل والتليفون: mailto و tel", "description": "لينك مش لازم يودّي لصفحة. ممكن يفتح برنامج الإيميل، أو يتصل برقم، أو يفتح واتساب. الشكل واحد: وسم `a` مع `href`، لكن قيمة `href` ليها بروتوكول مختلف.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/15.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٣ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لينك مش لازم يودّي لصفحة. ممكن يفتح برنامج الإيميل، أو يتصل برقم، أو يفتح واتساب. الشكل واحد: وسم <span class="ltr">a</span> مع <span class="ltr">href</span>، لكن قيمة <span class="ltr">href</span> ليها بروتوكول مختلف.</p>
-        <h3>mailto: يفتح الإيميل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">mailto: يفتح الإيميل</span></summary><div class="lsecin">
         <p>لو حطيت <span class="ltr">mailto:</span> قبل العنوان، الضغط على اللينك بيفتح برنامج البريد عنده وبيحط العنوان جاهز. وممكن تضيف موضوع الرسالة كمان بـ<span class="ltr">subject</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>contact.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -97,14 +99,16 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>الجزء اللي بعد علامة الاستفهام اسمه query string، وبيتبعت كباراميترات. لو الموضوع فيه مسافات، المتصفح بيكودّها تلقائيًا، لكن لو بتكتبها بإيدك حط <span class="ltr">%20</span> مكان المسافة.</p>
-        <h3>tel: يتصل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">tel: يتصل</span></summary><div class="lsecin">
         <p><span class="ltr">tel:</span> بيفتح تطبيق الاتصال بالرقم. على الموبايل ده بيبقى مفيد جداً، وعلى الكمبيوتر ممكن يفتح سكايب أو ميفتحش حاجة لو مفيش تطبيق. اكتب الرقم بصيغة دولية من غير مسافات.</p>
         <div class="codewrap">
           <div class="cb"><span>contact.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;a href="tel:+201551454381"&gt;+20 155 145 4381&lt;/a&gt;</code></pre>
         </div>
         <p>لاحظ إن النص الظاهر ممكن يكون مقروء (فيها مسافات)، لكن الرقم في <span class="ltr">href</span> لازم يكون نضيف: علامة زائد وكود الدولة والرقم بس.</p>
-        <h3>روابط التواصل التانية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">روابط التواصل التانية</span></summary><div class="lsecin">
         <p>واتساب: لينك زي <span class="ltr">https://wa.me/201551454381</span> بيفتح محادثة مع الرقم. تلجرام: <span class="ltr">https://t.me/username</span>. دي لينكات عادية بـ<span class="ltr">https</span>، مش بروتوكول خاص.</p>
         <div class="codewrap">
           <div class="cb"><span>contact.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -112,7 +116,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي لينك الإيميل في الفوتر دايماً، لأنه أول حاجة بيدوّر عليها العميل. وحط جنبه لينك تليفون للشغل السريع.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لينك <span class="ltr">mailto</span> بيفتح برنامج البريد عند الزائر، ومش بيبعت رسالة لوحده. ولو الزائر مش عامل إعداد بريد على جهازه، ممكن ميحصلش حاجة — عشان كده وجود فورم على الموقع مهم.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -311,6 +315,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

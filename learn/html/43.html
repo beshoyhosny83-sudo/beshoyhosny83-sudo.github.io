@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 24: العربي و RTL: إزاي تخلي صفحتك عربية صح", "description": "الصفحة العربية محتاجة تلات حاجات: اتجاه صح، لغة معلنة، وخط بيقرا. من غيرهم الصفحة بتشتغل، لكنها بتزعّج.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/43.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الصفحة العربية محتاجة تلات حاجات: اتجاه صح، لغة معلنة، وخط بيقرا. من غيرهم الصفحة بتشتغل، لكنها بتزعّج.</p>
-        <h3>الاتجاه</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الاتجاه</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;html lang="ar" dir="rtl"&gt;
@@ -100,7 +102,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p><span class="ltr">dir="rtl"</span> بيقلب اتجاه الصفحة: النص من اليمين، والقوايم، والمسافات. وبعد كده كل حاجة بتتماشى معاه لوحدها.</p>
-        <h3>النص اللاتيني جوه العربي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">النص اللاتيني جوه العربي</span></summary><div class="lsecin">
         <p>لما تكتب كود أو كلمة إنجليزية جوه جملة عربية، ترتيب الحروف والأقواس بيتلخبط. الحل إنك تعزل الجزء ده باتجاهه.</p>
         <div class="codewrap">
           <div class="cb"><span>lesson.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,9 +111,11 @@
 &lt;span class="ltr"&gt;const x = 5;&lt;/span&gt;</code></pre>
         </div>
         <p>في المنصة دي بنستخدم class اسمه <span class="ltr">ltr</span> بيحط الاتجاه والخط المناسب في سطر واحد. الفكرة واحدة: أي جزء لاتيني لازم يكون معزول.</p>
-        <h3>الأرقام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأرقام</span></summary><div class="lsecin">
         <p>الأرقام العربية والأرقام اللاتينية الاتنين مقبولين. المهم تختار واحدة وتلتزم بيها. في المنصة بنستخدم الأرقام العربية في النصوص واللاتينية في الكود.</p>
-        <h3>الخط</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الخط</span></summary><div class="lsecin">
         <p>خط النظام الافتراضي مش دايمًا مناسب للعربي. استخدم خط عربي واضح زي Cairo أو Tajawal، وحمّله من ملفك بدل ما تعتمد على النت.</p>
         <div class="codewrap">
           <div class="cb"><span>assets/style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -123,7 +128,7 @@ body{ font-family: Cairo, sans-serif; }</code></pre>
         </div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متحطش خط إنجليزي كخط أساسي لصفحة عربية. الحروف هتظهر بشكل مش مريح، والأرقام هتبان غريبة.</span></div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> افتح صفحتك، واقراها بصوت عالي. لو حسيت إن عينك بتتعب في تتبع السطور، المشكلة في الخط أو المسافات.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -322,6 +327,6 @@ body{ font-family: Cairo, sans-serif; }</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

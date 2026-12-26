@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 40: المشروع النهائي: تطبيق كامل بـasync وJSON", "description": "المشروع الأخير بيجمع كل الكورس: فئات، إنترفيسز، حقن، إعدادات، تسجيل، async، HTTP، JSON، ومعالجة أخطاء.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT18M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/40.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المشروع الأخير بيجمع كل الكورس: فئات، إنترفيسز، حقن، إعدادات، تسجيل، async، HTTP، JSON، ومعالجة أخطاء.</p>
-        <h3>المطلوب</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">المطلوب</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">ISettingsSource</span> بيرجع رابط الـAPI.</span></li>
           <li><span class="lbl"><span class="ltr">ILogger</span> للتسجيل.</span></li>
@@ -92,7 +94,8 @@
           <li><span class="lbl"><span class="ltr">Report</span> بيطبع ملخص بترتيب الدروس.</span></li>
           <li><span class="lbl">الأخطاء بتتسجل وبتترمي بشكل واضح.</span></li>
         </ul>
-        <h3>الإنترفيسز والتنفيذ</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الإنترفيسز والتنفيذ</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Client.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -150,7 +153,8 @@ class LessonClient
 }</code></pre>
         </div>
         <p>الفئة بتستقبل <span class="ltr">HttpClient</span> و<span class="ltr">ILogger</span> من بره، فتقدر تختبرها بنسخة وهمية. <span class="ltr">throw;</span> بتحفظ التتبع الأصلي بعد التسجيل.</p>
-        <h3>التقرير والـMain</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التقرير والـMain</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Program.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -196,7 +200,8 @@ class Program
     }
 }</code></pre>
         </div>
-        <h3>التحسينات اللي بعدها</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحسينات اللي بعدها</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">قراءة الرابط من الإعدادات أو متغير بيئة.</span></li>
           <li><span class="lbl">إعادة المحاولة عند فشل الشبكة.</span></li>
@@ -204,7 +209,8 @@ class Program
           <li><span class="lbl">اختبارات بـxUnit للـ<span class="ltr">Report</span> بمجموعة ثابتة.</span></li>
           <li><span class="lbl">حاوية DI بدل التركيب اليدوي في <span class="ltr">Main</span>.</span></li>
         </ul>
-        <h3>اللي اتعلمته في الكورس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">اللي اتعلمته في الكورس</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">الأنواع والتحويلات والنصوص.</span></li>
           <li><span class="lbl">الشروط والحلقات والمجموعات.</span></li>
@@ -215,7 +221,7 @@ class Program
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خد المشروع ده كأساس: ضيف إعدادات، اختبارات، وحفظ تقارير. كل إضافة بتثبت جزء من اللي اتعلمته.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متخلطش التسجيل بمنطق العمل: لو التسجيل بقى جزء من الشروط، الكود هيبقى صعب اختباره. سجّل ورجّع/ارمي، ومتعملش قرارات في السجل.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -407,6 +413,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

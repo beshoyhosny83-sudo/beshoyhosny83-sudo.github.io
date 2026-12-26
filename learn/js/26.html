@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 26: sort وترتيب المصفوفات", "description": "`sort` بترتّب المصفوفة في مكانها (بتعدّلها). وسلوكها الافتراضي فيه مفاجأة لازم تعرفها.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/26.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">sort</span> بترتّب المصفوفة في مكانها (بتعدّلها). وسلوكها الافتراضي فيه مفاجأة لازم تعرفها.</p>
-        <h3>السلوك الافتراضي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">السلوك الافتراضي</span></summary><div class="lsecin">
         <p>من غير دالة مقارنة، <span class="ltr">sort</span> بتحوّل العناصر لنصوص وترتبها أبجديًا. عشان كده <span class="ltr">[10, 9, 100]</span> بتطلع <span class="ltr">[10, 100, 9]</span> — لأن <span class="ltr">'10'</span> أصغر من <span class="ltr">'9'</span> أبجديًا.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -94,7 +96,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>دالة المقارنة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">دالة المقارنة</span></summary><div class="lsecin">
         <p>بتاخد عنصرين وبترجع رقم: سالب يعني الأول قبل التاني، موجب يعني العكس، صفر يعني متساويين. عشان ترتب أرقام تصاعدي: <span class="ltr">(a, b) =&gt; a - b</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -102,7 +105,8 @@
 console.log([...nums].sort((a, b) =&gt; a - b));   // [9, 10, 100]
 console.log([...nums].sort((a, b) =&gt; b - a));   // [100, 10, 9]</code></pre>
         </div>
-        <h3>ترتيب الكائنات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ترتيب الكائنات</span></summary><div class="lsecin">
         <p>لما العناصر كائنات، بتقارن خاصية معينة: ترتيب الدروس بالعنوان، أو الطلبة بالدرجات. وللنصوص العربية، استخدم <span class="ltr">localeCompare</span> بدل <span class="ltr">&gt;</span> و<span class="ltr">&lt;</span> عشان الترتيب يبقى صح.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -113,9 +117,11 @@ const byTitle = [...lessons].sort((a, b) =&gt; a.t.localeCompare(b.t, 'ar'));
 
 console.log(byN[0].t);   // المتغيرات</code></pre>
         </div>
-        <h3>من غير تعديل الأصل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">من غير تعديل الأصل</span></summary><div class="lsecin">
         <p><span class="ltr">sort</span> بتعدّل المصفوفة نفسها. لو محتاج الأصل زي ما هو، اعمل نسخة الأول: <span class="ltr">[...arr].sort(...)</span> أو <span class="ltr">arr.slice().sort(...)</span>.</p>
-        <h3>reverse</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">reverse</span></summary><div class="lsecin">
         <p><span class="ltr">reverse</span> بتعكس الترتيب في مكانها كمان. غالبًا تحتاج الاتنين مع بعض: ترتيب تصاعدي ثم عكس.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -125,7 +131,7 @@ console.log(arr);   // [1,2,3] الأصل زي ما هو</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> دايمًا اكتب دالة مقارنة صريحة. حتى لو الأرقام بسيطة، <span class="ltr">(a,b)=&gt;a-b</span> بتوضّح النية وبتمنع المفاجأة الأبجدية.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">sort</span> على مصفوفة جاية من مصدر مشترك بتغيّرها لكل حاجة تانية بتستخدمها. خد نسخة لو مش متأكد.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -337,6 +343,6 @@ console.log(arr);   // [1,2,3] الأصل زي ما هو</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

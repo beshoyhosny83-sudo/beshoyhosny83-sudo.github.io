@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 18: أنواع input: من نص لكلمة سر لتاريخ وملف", "description": "`input` وسم واحد، وخاصية `type` هي اللي بتغيّر شكله وسلوكه بالكامل. اختيار النوع الصح بيوفر على الزائر وقت كبير، وبيقلل الأخطاء.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/33.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">input</span> وسم واحد، وخاصية <span class="ltr">type</span> هي اللي بتغيّر شكله وسلوكه بالكامل. اختيار النوع الصح بيوفر على الزائر وقت كبير، وبيقلل الأخطاء.</p>
-        <h3>الأنواع الأساسية</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الأنواع الأساسية</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>register.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;input type="text" placeholder="اسمك"&gt;
@@ -110,7 +112,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>كل نوع بيغيّر لوحة المفاتيح على الموبايل. <span class="ltr">email</span> بيجيب حرف @، و<span class="ltr">number</span> بيجيب أرقام، و<span class="ltr">tel</span> بيجيب لوحة اتصال. التفصيلة دي بتفرق في التجربة أكتر من أي لون.</p>
-        <h3>الاختيار من متعدد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاختيار من متعدد</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>register.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;label&gt;&lt;input type="radio" name="level" value="beginner" checked&gt; مبتدئ&lt;/label&gt;
@@ -119,7 +122,8 @@
 &lt;label&gt;&lt;input type="checkbox" name="agree" value="yes"&gt; موافق على الشروط&lt;/label&gt;</code></pre>
         </div>
         <p><span class="ltr">radio</span> بيختار واحدة بس من مجموعة، ولازم كلهم يكونوا نفس <span class="ltr">name</span>. <span class="ltr">checkbox</span> بيختار أكتر من واحدة، وكل واحد <span class="ltr">name</span> مختلف.</p>
-        <h3>الملفات والأزرار</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الملفات والأزرار</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>register.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;input type="file" accept="image/png,image/jpeg"&gt;
@@ -129,7 +133,8 @@
 &lt;input type="submit" value="إرسال"&gt;</code></pre>
         </div>
         <p><span class="ltr">hidden</span> بيحمل قيمة الزائر مش شايفها، زي مصدر التسجيل. و<span class="ltr">file</span> لازم معاه <span class="ltr">accept</span> عشان يحدد الأنواع المسموحة.</p>
-        <h3>نصائح اختيار النوع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">نصائح اختيار النوع</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">بريد؟ <span class="ltr">email</span>. رقم تليفون؟ <span class="ltr">tel</span>. تاريخ؟ <span class="ltr">date</span>.</span></li>
           <li><span class="lbl">كلمة سر؟ <span class="ltr">password</span> مع <span class="ltr">autocomplete</span> مناسب.</span></li>
@@ -137,7 +142,7 @@
         </ul>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">placeholder</span> مش بديل عن <span class="ltr">label</span>. النص بيختفي أول ما الزائر يكتب، واللي مش شايف مش بيشوفه أصلاً.</span></div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> كل حقل اكتبه بنوعه الصح، وبعدين جرّب الفورم على الموبايل. هتلاحظ الفرق في لوحة المفاتيح فوراً.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -336,6 +341,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

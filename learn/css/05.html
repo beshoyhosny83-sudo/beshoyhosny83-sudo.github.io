@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 5: محددات الحالة والخصائص: hover وfirst-child", "description": "فيه محددات مش بتختار عنصر بمكانه، بتختاره بحالته أو بخصائصه. دي اللي بتخلي الصفحة تتفاعل من غير JavaScript: لينك بيتغير لما تقف عليه، وأول عنصر في قائمة شكله مخ", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/05.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٣ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>فيه محددات مش بتختار عنصر بمكانه، بتختاره بحالته أو بخصائصه. دي اللي بتخلي الصفحة تتفاعل من غير JavaScript: لينك بيتغير لما تقف عليه، وأول عنصر في قائمة شكله مختلف.</p>
-        <h3>الحالات (pseudo-classes)</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الحالات (pseudo-classes)</span></summary><div class="lsecin">
         <p>الحالة بتتكتب بنقطتين قبلها. <span class="ltr">:hover</span> لما الماوس يقف على العنصر، و<span class="ltr">:focus</span> لما العنصر ياخد تركيز بالكيبورد، و<span class="ltr">:active</span> وقت الضغط، و<span class="ltr">:visited</span> للينك اللي اتزار.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -105,7 +107,8 @@ button:focus {
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>قاعدة مهمة: <span class="ltr">:hover</span> مش متاح على الموبايل لأن مفيش ماوس. أي معلومة أساسية بتظهر بـhover بس هتضيع على نص الزوار. خليها تحسين مش أساس.</p>
-        <h3>المكان في القائمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المكان في القائمة</span></summary><div class="lsecin">
         <p><span class="ltr">:first-child</span> و<span class="ltr">:last-child</span> بيختاروا أول وآخر ابن، و<span class="ltr">:nth-child(n)</span> بيختار رقم معين. <span class="ltr">nth-child(odd)</span> للفردي، و<span class="ltr">even</span> للزوجي، و<span class="ltr">3n</span> كل تالت عنصر.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -116,7 +119,8 @@ tr:nth-child(even) {
   background: #F5F5F5;
 }</code></pre>
         </div>
-        <h3>محددات الخصائص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">محددات الخصائص</span></summary><div class="lsecin">
         <p>بتختار العناصر حسب خصائصها. <span class="ltr">input[type="email"]</span> بيختار حقول الإيميل بس، و<span class="ltr">a[target="_blank"]</span> بيختار اللينكات اللي بتفتح في تبويب جديد، و<span class="ltr">[href^="https"]</span> بيختار اللينكات اللي بتبدأ بـhttps.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -129,7 +133,7 @@ a[href^="https"]::after {
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> محددات الخصائص مفيدة جداً في الفورمات: تنسّق كل حقل حسب نوعه من غير ما تضيف كلاس لكل حقل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">:first-child</span> معناها أول ابن لأبوه، مش أول عنصر من نوع معيّن. لو عايز أول <span class="ltr">p</span> جوه حاوية فيها عناصر تانية، استخدم <span class="ltr">p:first-of-type</span> أو حط كلاس.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -332,6 +336,6 @@ a[href^="https"]::after {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

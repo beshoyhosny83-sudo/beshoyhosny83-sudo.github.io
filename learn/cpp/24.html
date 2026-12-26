@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 24: المكرّرات (iterators) وrange-for", "description": "المكرّر مؤشر عام بيمشي جوه أي حاوية. `range-for` بيخفيه عنك في الحالات البسيطة، لكن المكرّر الصريح لازم لما تحتاج موقع أو حذف.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/24.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٣ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المكرّر مؤشر عام بيمشي جوه أي حاوية. <span class="ltr">range-for</span> بيخفيه عنك في الحالات البسيطة، لكن المكرّر الصريح لازم لما تحتاج موقع أو حذف.</p>
-        <h3>range-for</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">range-for</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>rangefor.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -107,7 +109,8 @@ int main() {
 }</code></pre>
         </div>
         <p><span class="ltr">int s</span> نسخة، و<span class="ltr">int&amp; s</span> مرجع بيتعدل في الأصل. لو مش هتعدل استخدم <span class="ltr">const int&amp;</span> وتوفر نسخ.</p>
-        <h3>مكرّر صريح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مكرّر صريح</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>iter.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -127,7 +130,8 @@ int main() {
 }</code></pre>
         </div>
         <p><span class="ltr">begin</span> و<span class="ltr">end</span> بيمثلوا نصف مفتوح <span class="ltr">[first, last)</span>. الوصول للعنصر بـ<span class="ltr">*it</span>، والتقدّم بـ<span class="ltr">++it</span>.</p>
-        <h3>الحذف وقت المرور</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحذف وقت المرور</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>erase.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -151,7 +155,7 @@ int main() {
         <p><span class="ltr">erase</span> بترجع المكرّر اللي بعد المحذوف، فمتزودش <span class="ltr">++</span> بعدها. في C++20 فيه <span class="ltr">std::erase_if</span> بتعمل ده في سطر.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم <span class="ltr">auto</span> للمكرّرات عشان متكتبش <span class="ltr">std::vector&lt;int&gt;::iterator</span> كل مرة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> أي تعديل بيغيّر حجم vector (زي push_back) ممكن يلغي المكرّرات القديمة. بعد التعديل ابدأ مكرّر جديد.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -343,6 +347,6 @@ int main() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

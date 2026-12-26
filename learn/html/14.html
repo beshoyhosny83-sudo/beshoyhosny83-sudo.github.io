@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 8: المسارات: إزاي المتصفح بيلاقي ملفك", "description": "لينك مكسور أو صورة مش ظاهرة، السبب في أغلب الوقت مسار غلط. المسار هو عنوان الملف جوه مشروعك، ولازم يكون مطابق لحرف واحد.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT10M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/14.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لينك مكسور أو صورة مش ظاهرة، السبب في أغلب الوقت مسار غلط. المسار هو عنوان الملف جوه مشروعك، ولازم يكون مطابق لحرف واحد.</p>
-        <h3>مسار نسبي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">مسار نسبي</span></summary><div class="lsecin">
         <p>المسار النسبي بيتحسب من مكان الملف اللي انت فيه. لو الصفحة والملف في نفس الفولدر، اكتب الاسم بس.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -107,7 +109,8 @@
           <div class="cb"><span>pages/contact.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;img src="../images/logo.png" alt="اللوجو"&gt;</code></pre>
         </div>
-        <h3>مسار مطلق</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مسار مطلق</span></summary><div class="lsecin">
         <p>المسار المطلق بيبدأ من الجذر أو من دومين كامل. النوع التاني هو اللي بتستخدمه للينكات الخارجية.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -115,12 +118,14 @@
 &lt;img src="https://example.com/logo.png" alt="لوجو"&gt;</code></pre>
         </div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش مسار مطلق من جهازك زي <span class="ltr">C:\Users\...</span>. هيشتغل عندك بس، وهيبقى مكسور عند أي حد تاني.</span></div>
-        <h3>الحروف الكبيرة والصغيرة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحروف الكبيرة والصغيرة</span></summary><div class="lsecin">
         <p>سيرفرات كتير حساسة لحالة الحروف. <span class="ltr">Photo.PNG</span> و<span class="ltr">photo.png</span> عندها نفس الملف، وعند السيرفر ملفين مختلفين. سمّي ملفاتك بحروف صغيرة وكلمات مفصولة بشرطة، وهتتجنب مشكلة مش هتفهمها غير بعد النشر.</p>
-        <h3>الصفحة الافتراضية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الصفحة الافتراضية</span></summary><div class="lsecin">
         <p>لما حد يفتح لينك فولدر من غير اسم ملف، السيرفر بيدوّر على <span class="ltr">index.html</span>. عشان كده الصفحة الرئيسية دايمًا بالاسم ده.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي كل ملفاتك في فولدر واحد منظم: صفحة، فولدر صور، فولدر تنسيق، فولدر كود. الفوضى بتصنع مسارات مكسورة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -319,6 +324,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

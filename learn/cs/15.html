@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 15: struct وrecord والفرق بينهم", "description": "`class` نوع مرجعي على الـheap، و`struct` نوع قيمي بيتنسخ بقيمته. و`record` نوع بيقارن بالقيمة وبيوفر كود أقل.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/15.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">class</span> نوع مرجعي على الـheap، و<span class="ltr">struct</span> نوع قيمي بيتنسخ بقيمته. و<span class="ltr">record</span> نوع بيقارن بالقيمة وبيوفر كود أقل.</p>
-        <h3>struct</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">struct</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Structs.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -115,7 +117,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">b = a</span> بتنسخ القيم. تعديل <span class="ltr">b</span> مش بيأثر على <span class="ltr">a</span> خالص. الفئة عكس كده: النسخ بيشير لنفس الكائن.</p>
-        <h3>record</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">record</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Records.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -136,14 +139,16 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">record</span> بيقارن الحقول بالقيمة (<span class="ltr">a == b</span> بترجع true)، و<span class="ltr">with</span> بتعمل نسخة بتعديل واحد. مثالي لنماذج البيانات والرسائل.</p>
-        <h3>المقارنة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المقارنة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">class</span>: مرجعي، المقارنة بالهوية، النسخ بالمؤشر.</span></li>
           <li><span class="lbl"><span class="ltr">struct</span>: قيمي، المقارنة محتاجة تنفيذ <span class="ltr">Equals</span>، النسخ كامل.</span></li>
           <li><span class="lbl"><span class="ltr">record</span>: مرجعي غالباً، المقارنة بالقيمة، <span class="ltr">with</span> للنسخ المعدّل.</span></li>
           <li><span class="lbl"><span class="ltr">record struct</span>: قيمي مع مقارنة بالقيمة.</span></li>
         </ul>
-        <h3>إمتى تختار إيه</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى تختار إيه</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">كائن ليه هوية وسلوك وحالة متغيرة؟ <span class="ltr">class</span>.</span></li>
           <li><span class="lbl">قيمة صغيرة ثابتة زي نقطة أو لون؟ <span class="ltr">struct</span>.</span></li>
@@ -152,7 +157,7 @@ class Program
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو الكائن مجرد بيانات بتمر بين الطبقات، <span class="ltr">record</span> بيوفر عليك كتابة Equals وToString ونسخ التعديل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">struct</span> متغيّر (mutable) مصدر أخطاء: النسخ بيحصل من غير ما تحس، والتعديل بيضيع. خلي الـstruct غير متغيّر.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -344,6 +349,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

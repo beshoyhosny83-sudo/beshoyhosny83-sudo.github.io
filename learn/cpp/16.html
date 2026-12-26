@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 16: الوراثة: توسيع فئة موجودة", "description": "الوراثة بتخلي فئة تاخد واجهة فئة تانية وتضيف أو تعدّل. استخدمها لما تكون العلاقة «نوع من» حقيقية.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/16.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الوراثة بتخلي فئة تاخد واجهة فئة تانية وتضيف أو تعدّل. استخدمها لما تكون العلاقة «نوع من» حقيقية.</p>
-        <h3>الشكل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الشكل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>inherit.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -119,7 +121,8 @@ private:
 };</code></pre>
         </div>
         <p><span class="ltr">protected</span> بتسمح للفئات الوارثة بالوصول للحقل، وتمنعه عن برّه. و<span class="ltr">override</span> بتأكد إنك بتعيد تعريف دالة موجودة، والمترجم بينبّه لو مش موجودة.</p>
-        <h3>الاستخدام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستخدام</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>use.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -130,18 +133,20 @@ int main() {
     return 0;
 }</code></pre>
         </div>
-        <h3>الأخطاء الشائعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأخطاء الشائعة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">نسيان <span class="ltr">virtual</span> على الـdestructor في الفئة الأب.</span></li>
           <li><span class="lbl">وراثة لمجرد إعادة استخدام كود.</span></li>
           <li><span class="lbl">تعريف دالة بنفس الاسم بدون <span class="ltr">override</span> فمش بتحصل إعادة تعريف.</span></li>
           <li><span class="lbl">استخدام <span class="ltr">protected</span> كأنه عام.</span></li>
         </ul>
-        <h3>الوراثة العامة مقابل الخاصة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الوراثة العامة مقابل الخاصة</span></summary><div class="lsecin">
         <p><span class="ltr">public</span> هي الشائعة: العلاقة «نوع من» بتظهر للخارج. <span class="ltr">private</span> و<span class="ltr">protected</span> نادرة، وممكن تعني إن التجميع كان أنسب.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> حط <span class="ltr">virtual ~Lesson() = default;</span> في أي فئة هتتورث. من غيرها، حذف كائن مشتق من مؤشر للأب بيسرّب موارد الابن.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الوراثة المتعددة والتداخل العميق بيصعّبوا التتبع. لو شجرة الوراثة بقت أعمق من مستويين، فكر في التجميع.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -333,6 +338,6 @@ int main() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

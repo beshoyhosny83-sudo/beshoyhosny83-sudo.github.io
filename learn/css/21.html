@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 21: margin وانهيار الهوامش: المشكلة اللي بتخبّط الكل", "description": "الهامش بيفصل العناصر، لكنه بيتصرف بشكل غريب في حالة واحدة: لما عنصرين رأسيين متتاليين ليهم هوامش، المتصفح بياخد الأكبر منهم مش مجموعهم. ده اسمه انهيار الهوامش.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/21.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الهامش بيفصل العناصر، لكنه بيتصرف بشكل غريب في حالة واحدة: لما عنصرين رأسيين متتاليين ليهم هوامش، المتصفح بياخد الأكبر منهم مش مجموعهم. ده اسمه انهيار الهوامش.</p>
-        <h3>الانهيار</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الانهيار</span></summary><div class="lsecin">
         <p>لو عندك فقرة تحتها ٣٠ بكسل، وعنوان فوقه ٢٠ بكسل، المسافة بينهم هتبقى ٣٠ مش ٥٠. المتصفح بياخد الأكبر. وده مش خطأ، ده سلوك معتمد في CSS.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -98,9 +100,11 @@ p  { margin-top: 30px; }
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>إمتى بيحصل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى بيحصل</span></summary><div class="lsecin">
         <p>بيحصل بين العناصر الرأسية المتجاورة، وبين الأب وأول ابن لو مفيش حشو أو حد بينهم. ومش بيحصل مع Flex وGrid، ولا مع عناصر عائمة، ولا لو فيه حشو أو حد فاصل.</p>
-        <h3>الحلول العملية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحلول العملية</span></summary><div class="lsecin">
         <p>أول حل: استخدم <span class="ltr">gap</span> مع Flex أو Grid بدل الهوامش، وبكده تتحكم في المسافة بدقة. تاني حل: خلّي الهوامش في اتجاه واحد بس (تحت كل عنصر) عشان تمنع التعارض من الأساس. تالت حل: استخدم <span class="ltr">padding</span> على الحاوية بدل هامش الابن الأول.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -111,7 +115,8 @@ p  { margin-top: 30px; }
 }
 .stack &gt; * { margin: 0; }</code></pre>
         </div>
-        <h3>الهامش السالب</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الهامش السالب</span></summary><div class="lsecin">
         <p>الهامش ممكن يبقى بالسالب، وساعتها بيسحب العنصر للداخل أو للأعلى. بيستخدم في الحيل البصرية زي تداخل الكاردات، لكنه بيصعّب القراءة على المبتدئ — استخدمه بحساب.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -119,7 +124,7 @@ p  { margin-top: 30px; }
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قاعدة سهلة تمنع ٩٠٪ من مشاكل الهوامش: <span class="ltr">margin</span> في اتجاه واحد بس (عادة تحت)، والمسافات بين العناصر بـ<span class="ltr">gap</span> في Flex/Grid.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الانهيار ممكن يخلّي عنصر جوه حاوية يطلع بهامشه بره الحاوية، وده بيلخبط الخلفيات. الحل: <span class="ltr">padding</span> على الحاوية أو <span class="ltr">display: flow-root</span> عليها.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -322,6 +327,6 @@ p  { margin-top: 30px; }
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

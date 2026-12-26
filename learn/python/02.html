@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 2: المتغيرات والأنواع الأساسية", "description": "المتغير اسم بيشاور على قيمة. في Python مش بتعلن نوع المتغير، النوع بيتبقى من القيمة نفسها.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/02.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المتغير اسم بيشاور على قيمة. في Python مش بتعلن نوع المتغير، النوع بيتبقى من القيمة نفسها.</p>
-        <h3>الأنواع الأساسية</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الأنواع الأساسية</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>types.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>name = "بشوي"      # نص str
@@ -93,20 +95,23 @@ height = 1.75      # عدد عشري float
 is_student = True  # منطقي bool
 nothing = None     # لا شيء</code></pre>
         </div>
-        <h3>معرفة النوع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">معرفة النوع</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>types.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>print(type(name))    # &lt;class 'str'&gt;
 print(type(age))     # &lt;class 'int'&gt;
 print(isinstance(age, int))  # True</code></pre>
         </div>
-        <h3>أسماء المتغيرات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أسماء المتغيرات</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">حروف صغيرة وكبيرة وأرقام و<span class="ltr">_</span>، ومتبدأش برقم.</span></li>
           <li><span class="lbl">بنكتبها بـ<span class="ltr">snake_case</span>: <span class="ltr">user_name</span> مش <span class="ltr">userName</span>.</span></li>
           <li><span class="lbl">الاسم بيوصف المحتوى: <span class="ltr">total_price</span> أحسن من <span class="ltr">x</span>.</span></li>
         </ul>
-        <h3>التحويل بين الأنواع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحويل بين الأنواع</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>convert.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>number = int("42")       # 42
@@ -115,7 +120,8 @@ text = str(100)          # "100"
 flag = bool(0)           # False</code></pre>
         </div>
         <p><span class="ltr">input()</span> بترجع نص دايماً، فلو عايز رقم لازم تحوّله بنفسك. أغلب أخطاء المبتدئين بتيجي من هنا.</p>
-        <h3>إعادة التعيين</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إعادة التعيين</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>counter.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>count = 1
@@ -124,7 +130,7 @@ print(count)        # 2</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي اسم المتغير يوصف معناه مش نوعه. <span class="ltr">total</span> أوضح من <span class="ltr">number2</span>، و<span class="ltr">is_ready</span> أوضح من <span class="ltr">flag</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الأرقام العشرية في Python ليها دقة محدودة: <span class="ltr">0.1 + 0.2</span> بيطلع <span class="ltr">0.30000000000000004</span>. للحسابات المالية استخدم <span class="ltr">Decimal</span> أو اشتغل بالقروش كأعداد صحيحة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -326,6 +332,6 @@ print(count)        # 2</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

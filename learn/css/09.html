@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 9: التصحيح السريع: DevTools وأشهر أخطاء CSS", "description": "CSS مش بتطلع رسالة خطأ. القاعدة الغلط بتتجاهل بصمت، والنتيجة إن التصميم بيطلع ناقص وانت مش عارف ليه. الدرس ده بيعلّمك إزاي تلاقي السبب في دقيقة بدل ساعة تخمين.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/09.html">
 <meta property="og:type" content="article">
@@ -83,11 +83,14 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>CSS مش بتطلع رسالة خطأ. القاعدة الغلط بتتجاهل بصمت، والنتيجة إن التصميم بيطلع ناقص وانت مش عارف ليه. الدرس ده بيعلّمك إزاي تلاقي السبب في دقيقة بدل ساعة تخمين.</p>
-        <h3>أدوات المطوّر: تبويب Elements</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">أدوات المطوّر: تبويب Elements</span></summary><div class="lsecin">
         <p>كليك يمين على أي عنصر ثم Inspect، هيفتح تبويب Elements وجنبه تبويب Styles فيه كل قاعدة واصلة للعنصر: اسم الملف، ورقم السطر، وكل القواعد اللي بتتنافس. اللي متشطّب عليه ده اللي بيكسب.</p>
         <p>ممكن تعدّل القيم من هناك وتشوف النتيجة فورًا، والتعديل ده مؤقت ومش بيتحفظ في الملف. استخدمه للتجربة، وبعد ما تلاقي القيمة الصح اكتبها في ملفك.</p>
-        <h3>الخاصية المتشطبة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الخاصية المتشطبة</span></summary><div class="lsecin">
         <p>لو خاصية ظاهرة بخط فوقها، معناها إن قاعدة أقوى غلبتها أو إنها غلط إملائي. وفي الحالة التانية المتصفح بيرسم جنبها مثلث تحذير. اضغط عليه هيقولك المشكلة بالظبط.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -105,7 +108,8 @@ color: red;">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>أشهر خمس أخطاء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أشهر خمس أخطاء</span></summary><div class="lsecin">
         <p>أولاً: فاصلة منقوطة ناقصة، فالتصريحين بيتحسبوا واحد. تانياً: قوس مقفول ناقص، فالقواعد اللي بعده بتتحسب جواه. تالتاً: اسم كلاس في HTML مش مطابق للي في CSS (حرف كبير أو شرطة بدل underscore). رابعاً: المسار غلط فملف الـCSS مش متحمّل أصلاً. خامساً: الأولويات، وقاعدة تانية بتغلبك.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -114,13 +118,15 @@ color: red;">
 .card_item { }   /* مش هيتطبق أبداً */
 .card-item { }   /* صح */</code></pre>
         </div>
-        <h3>اختبار سريع: هل الملف متحمّل؟</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">اختبار سريع: هل الملف متحمّل؟</span></summary><div class="lsecin">
         <p>لو التصميم كله مش شغال، افتح تبويب Network واعمل تحديث. لو ملف <span class="ltr">style.css</span> مش ظاهر أو حالته 404، فالمشكلة في المسار مش في الكود. لو ظاهر بحالة 200، يبقى الملف متحمّل والمشكلة في المحددات.</p>
-        <h3>خطوات تصحيح مرتبة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">خطوات تصحيح مرتبة</span></summary><div class="lsecin">
         <p>ابدأ من الكبير للصغير: هل الملف متحمّل؟ هل العنصر متنسّق بأي حاجة؟ إيه القاعدة اللي بتكسب؟ بعدها اكتب التصحيح. الترتيب ده بيمنعك من إنك تغيّر كود سليم وانت بتدوّر على سبب مش موجود فيه.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> في DevTools فيه زر لتحويل أي لون من hex لـhsl وتجربة الظلال بسهولة. استخدمه بدل ما تكتب قيم وتخمّن.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متضيفش <span class="ltr">!important</span> ولا تزوّد قوة المحدد عشان تحل مشكلة. الحل الصح إنك تعرف القاعدة اللي بتغلبك، مش إنك تتغلب عليها بعافية.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -329,6 +335,6 @@ color: red;">
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

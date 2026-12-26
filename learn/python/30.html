@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 30: التصحيح: قراءة الخطأ وطباعة الحالة", "description": "التصحيح مهارة قراءة. رسالة الخطأ بتقول النوع والسطر، والباقي عليك تفهم إيه اللي حصل.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/30.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>التصحيح مهارة قراءة. رسالة الخطأ بتقول النوع والسطر، والباقي عليك تفهم إيه اللي حصل.</p>
-        <h3>قراءة traceback</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">قراءة traceback</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>traceback.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code># Traceback (most recent call last):
@@ -95,14 +97,16 @@
 # ZeroDivisionError: division by zero</code></pre>
         </div>
         <p>اقرا من الآخر: آخر سطر بيقول نوع الخطأ، والسطر اللي قبله بيقول مكانه في كودك. الأسطر اللي فوق هي الطريق اللي وصل بيك للمكان ده.</p>
-        <h3>طباعة الحالة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">طباعة الحالة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>debug_print.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def load(n):
     print("n =", n, "النوع:", type(n))
     return 10 / n</code></pre>
         </div>
-        <h3>assert</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">assert</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>assert.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def average(numbers):
@@ -110,7 +114,8 @@
     return sum(numbers) / len(numbers)</code></pre>
         </div>
         <p><span class="ltr">assert</span> بتوقف التنفيذ لو الشرط غلط. مناسبة للتحقق من افتراضات الكود في التطوير، مش للتحقق من مدخلات المستخدم.</p>
-        <h3>logging</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">logging</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>logging.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import logging
@@ -120,7 +125,8 @@ logging.info("بدأ التحميل")
 logging.warning("الملف ناقص، هنستخدم الافتراضي")</code></pre>
         </div>
         <p><span class="ltr">print</span> للتجربة السريعة، و<span class="ltr">logging</span> للكود الحقيقي: مستويات، وقت، وملف لو محتاج. وتسيب إعداداته في مكان واحد.</p>
-        <h3>خطوات التصحيح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">خطوات التصحيح</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">اقرا الخطأ كامل قبل ما تعدّل.</span></li>
           <li><span class="lbl">اتأكد من نوع القيمة في المكان ده.</span></li>
@@ -130,7 +136,7 @@ logging.warning("الملف ناقص، هنستخدم الافتراضي")</code
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو الخطأ مش واضح، اطبع المدخلات قبل السطر اللي بيرمي. أغلب الأخطاء بتبان في شكل القيمة اللي وصلت.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متسيبش <span class="ltr">print</span> للتجربة في الكود النهائي. لو محتاج تسجيل، استخدم <span class="ltr">logging</span> بمستوى مناسب.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -332,6 +338,6 @@ logging.warning("الملف ناقص، هنستخدم الافتراضي")</code
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 49: مشروع ٢: صفحة سيرة ذاتية (CV)", "description": "صفحة سيرة ذاتية على النت بتفرق عن ملف PDF: اللينك بتاعها بيتفتح في أي مكان، وبتتحدث في ثانية، وجوجل بيقراها. في المشروع ده هتعملها HTML نضيف من غير أي مكتبة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT15M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/48.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>صفحة سيرة ذاتية على النت بتفرق عن ملف PDF: اللينك بتاعها بيتفتح في أي مكان، وبتتحدث في ثانية، وجوجل بيقراها. في المشروع ده هتعملها HTML نضيف من غير أي مكتبة.</p>
-        <h3>الهيكل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الهيكل</span></summary><div class="lsecin">
         <p>الهيدر: اسمك ومسمّاك وطرق التواصل. بعدين ملخص قصير، ثم الخبرات، ثم المهارات، ثم التعليم. كل قسم <span class="ltr">section</span> بعنوان <span class="ltr">h2</span>، وكل وظيفة <span class="ltr">article</span> بعنوان <span class="ltr">h3</span> وتواريخها.</p>
         <div class="codewrap">
           <div class="cb"><span>cv.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,7 +110,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الخبرات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الخبرات</span></summary><div class="lsecin">
         <p>لكل وظيفة: المسمّى، الشركة، الفترة، وبعدين ٢–٣ نقاط بإنجازات محددة. «طوّرت ٥ مواقع ورفعت سرعة التحميل ٤٠٪» أقوى من «كنت مسؤول عن تطوير المواقع».</p>
         <div class="codewrap">
           <div class="cb"><span>cv.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -124,15 +127,18 @@
   &lt;/article&gt;
 &lt;/section&gt;</code></pre>
         </div>
-        <h3>المهارات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المهارات</span></summary><div class="lsecin">
         <p>قائمة <span class="ltr">ul</span> بسيطة، مقسّمة لو أردت: لغات، أدوات، ومهارات ناعمة. متكتبش شريط تقدم ٩٠٪ من غير مصدر — الناس بقت بتضحك عليها. اكتب المهارة، وخلاص.</p>
-        <h3>حاجات بتبوّظ السيرة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حاجات بتبوّظ السيرة</span></summary><div class="lsecin">
         <p>صورة كبيرة بتاخد نص الصفحة، جدول لتنسيق الأعمدة (استخدم CSS)، ملف PDF بس من غير صفحة HTML، وإيميل مكتوب كنص مش لينك. الحاجات دي بتبعد اللي بيقرا.</p>
-        <h3>النشر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">النشر</span></summary><div class="lsecin">
         <p>ارفع الصفحة على Vercel أو GitHub Pages، وخلّي اللينك في السيرة اللي بتبعتها. ولما تحدّثها، اللينك بيفضل واحد. وحط <span class="ltr">&lt;meta name="description"&gt;</span> باسمك ومجالك عشان تظهر بشكل محترم في البحث.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قبل ما تنشر، افتح الصفحة على الموبايل. معظم اللي بيقرا السيرة بيفتحها من اللينك اللي في رسالة واتساب، يعني من الموبايل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متحطش رقم تليفونك وعنوانك بالتفصيل لو الصفحة مفهرسة ومتاحة للكل. الإيميل كفاية، ورقم التليفون اختياري حسب استخدامك.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -331,6 +337,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

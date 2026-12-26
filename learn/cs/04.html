@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 4: التحويلات: Parse وTryParse وConvert", "description": "المدخلات بتيجي كنص دايماً (من المستخدم أو ملف). C# مش بتحول لوحدها، فمحتاج تحويل صريح مع فحص.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/04.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المدخلات بتيجي كنص دايماً (من المستخدم أو ملف). C# مش بتحول لوحدها، فمحتاج تحويل صريح مع فحص.</p>
-        <h3>التحويل المباشر</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التحويل المباشر</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Parse.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -102,7 +104,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">Parse</span> بترمي استثناء لو النص مش صالح. مناسبة لما تكون متأكد من المدخل (زي قيمة ثابتة في الكود).</p>
-        <h3>التحويل الآمن</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحويل الآمن</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>TryParse.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -125,7 +128,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">TryParse</span> بترجع <span class="ltr">bool</span> وبتحط النتيجة في <span class="ltr">out</span>. مفيش استثناء، وده الشكل الصح لمدخل المستخدم.</p>
-        <h3>Convert والتحويل الصريح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">Convert والتحويل الصريح</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Convert.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -149,11 +153,12 @@ class Program
           <li><span class="lbl"><span class="ltr">Math.Round(price)</span> بتقرّب لأقرب صحيح.</span></li>
           <li><span class="lbl"><span class="ltr">42.ToString()</span> بتحول رقم لنص.</span></li>
         </ul>
-        <h3>الثقافة (culture)</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الثقافة (culture)</span></summary><div class="lsecin">
         <p>الفاصلة العشرية بتختلف بين الثقافات: 19.5 في الإنجليزية و19,5 في بعض اللغات. لو بتقرا ملف، حدد الثقافة صراحة: <span class="ltr">double.Parse(text, CultureInfo.InvariantCulture)</span>.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قاعدة: مدخل مستخدم → <span class="ltr">TryParse</span>. قيمة داخلية معروفة → <span class="ltr">Parse</span>. تحويل بين أنواع رقمية → تحويل صريح.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">int.Parse(null)</span> بترمي استثناء، و<span class="ltr">Convert.ToInt32(null)</span> بترجع 0. الفرق ده بيسيب أخطاء صامتة لو مش واخد بالك.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -345,6 +350,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

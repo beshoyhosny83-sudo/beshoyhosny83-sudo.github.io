@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 28: Destructuring: تفكيك البيانات", "description": "التفكيك (destructuring) طريقة تاخد قيم من مصفوفة أو كائن في متغيرات بأسمائها، في سطر واحد.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/28.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>التفكيك (destructuring) طريقة تاخد قيم من مصفوفة أو كائن في متغيرات بأسمائها، في سطر واحد.</p>
-        <h3>من كائن</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">من كائن</span></summary><div class="lsecin">
         <p>بتكتب أسماء المفاتيح بين <span class="ltr">{}</span>. ولو عايز اسم متغير مختلف، <span class="ltr">{ name: userName }</span>. ولو المفتاح مش موجود، القيمة <span class="ltr">undefined</span> وبتقدر تحط افتراضي.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -104,7 +106,8 @@ console.log(userName, city);">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>من مصفوفة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">من مصفوفة</span></summary><div class="lsecin">
         <p>بتكتب أسماء بين <span class="ltr">[]</span> بالترتيب. <span class="ltr">const [first, second] = arr</span>. وللتخطي: <span class="ltr">const [, second] = arr</span>. والباقي بـ<span class="ltr">...rest</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -115,7 +118,8 @@ console.log(first, third);   // HTML JS
 const [head, ...others] = langs;
 console.log(others);   // ['CSS','JS']</code></pre>
         </div>
-        <h3>في معاملات الدالة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">في معاملات الدالة</span></summary><div class="lsecin">
         <p>أشهر استخدام عملي: تفكيك الكائن في تعريف الدالة، فتبقى الأسماء واضحة من غير ترتيب معاملات.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -124,7 +128,8 @@ console.log(others);   // ['CSS','JS']</code></pre>
 }
 console.log(showCard({ title: 'الشروط' }));</code></pre>
         </div>
-        <h3>في الحلقات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">في الحلقات</span></summary><div class="lsecin">
         <p>مع <span class="ltr">Object.entries</span> بتفكك الزوج لـ<span class="ltr">[key, value]</span> في الحلقة، وده بيخلي الكود أوضح من <span class="ltr">entry[0]</span> و<span class="ltr">entry[1]</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -133,11 +138,12 @@ for (const [course, score] of Object.entries(scores)) {
   console.log(`${course}: ${score}`);
 }</code></pre>
         </div>
-        <h3>القيم الافتراضية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">القيم الافتراضية</span></summary><div class="lsecin">
         <p>الافتراضي بيشتغل لو القيمة <span class="ltr">undefined</span> بس. لو القيمة <span class="ltr">null</span>، الافتراضي مش بيشتغل — وده فرق بيغلط فيه الناس.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم التفكيك في أول الدالة عشان توضّح إيه اللي بتستخدمه من الكائن. الكود بيبقى أقرأ بكتير من <span class="ltr">user.name</span> مكررة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> التفكيك من <span class="ltr">undefined</span> بيعمل خطأ: <span class="ltr">const { a } = undefined</span>. افحص القيمة أو استخدم <span class="ltr">|| {}</span> الأول.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -349,6 +355,6 @@ for (const [course, score] of Object.entries(scores)) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

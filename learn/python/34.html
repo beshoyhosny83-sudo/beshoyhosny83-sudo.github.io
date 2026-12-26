@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 34: المميزات الخاصة: الطباعة والمقارنة", "description": "لما تطبع كائن، Python بتطبع شكله الافتراضي الغامض. الطرق الخاصة بتخلي الطباعة والمقارنة معنى واضح.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/34.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لما تطبع كائن، Python بتطبع شكله الافتراضي الغامض. الطرق الخاصة بتخلي الطباعة والمقارنة معنى واضح.</p>
-        <h3>الطباعة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الطباعة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>dunder.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>class Lesson:
@@ -101,7 +103,8 @@
 print(Lesson("الدوال", 14))</code></pre>
         </div>
         <p><span class="ltr">__str__</span> للمستخدم، و<span class="ltr">__repr__</span> للمطور. لو <span class="ltr">__str__</span> مش موجودة، الطباعة بتستخدم <span class="ltr">__repr__</span>. و<span class="ltr">__repr__</span> لازم تكون واضحة بما يكفي لإعادة إنشاء الكائن.</p>
-        <h3>المقارنة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المقارنة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>eq.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>class Lesson:
@@ -114,7 +117,8 @@ print(Lesson("الدوال", 14))</code></pre>
 print(Lesson("الدوال") == Lesson("الدوال"))   # True</code></pre>
         </div>
         <p>من غير <span class="ltr">__eq__</span>، المقارنة بتقارن الهوية في الذاكرة، فكائنين بنفس البيانات بيبقوا غير متساويين.</p>
-        <h3>الطول والحجم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الطول والحجم</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>len.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>class Course:
@@ -126,11 +130,12 @@ print(Lesson("الدوال") == Lesson("الدوال"))   # True</code></pre>
 
 print(len(Course([1, 2, 3])))   # 3</code></pre>
         </div>
-        <h3>الاستخدام في الاختبار</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستخدام في الاختبار</span></summary><div class="lsecin">
         <p><span class="ltr">__repr__</span> الواضحة بتخلي فشل الاختبار مفهوم: بدل <span class="ltr">&lt;object at 0x7f...&gt;</span> هتشوف قيم الحقول، وتعرف السبب في ثانية.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابدأ بـ<span class="ltr">__repr__</span> لكل فئة بيانات. بتحسّن التصحيح والتسجيل، وتكلفتها سطر واحد.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو عرّفت <span class="ltr">__eq__</span>، الكائن بيفقد إمكانية استخدامه كمفتاح قاموس إلا لو عرّفت <span class="ltr">__hash__</span> كمان. خد بالك لو بتستخدم الكائن في set.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -332,6 +337,6 @@ print(len(Course([1, 2, 3])))   # 3</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

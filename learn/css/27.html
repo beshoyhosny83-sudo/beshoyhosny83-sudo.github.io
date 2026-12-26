@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 27: Flexbox: الحاوية والمحور الرئيسي", "description": "Flexbox نظام ترتيب في بعد واحد: سطر أو عمود. بتفعّله على الحاوية بـ`display: flex`، وبعدها كل ابن مباشر ليها بيتوزّع حسب قواعد Flex.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/27.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>Flexbox نظام ترتيب في بعد واحد: سطر أو عمود. بتفعّله على الحاوية بـ<span class="ltr">display: flex</span>، وبعدها كل ابن مباشر ليها بيتوزّع حسب قواعد Flex.</p>
-        <h3>حاوية وأبناء</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">حاوية وأبناء</span></summary><div class="lsecin">
         <p>العنصر اللي عليه <span class="ltr">display: flex</span> اسمه الحاوية (flex container). أبنائه المباشرين بس هما العناصر المرنة (flex items). الأبناء اللي جوه أبناء تانيين مش داخلين في الحساب.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -109,24 +111,27 @@
   gap: 12px;
 }</code></pre>
         </div>
-        <h3>المحور الرئيسي والمحور المتعامد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المحور الرئيسي والمحور المتعامد</span></summary><div class="lsecin">
         <p>Flexbox بيتكلم عن محورين: المحور الرئيسي (main axis) اللي العناصر بتترتب عليه، والمحور المتعامد (cross axis) اللي عمودي عليه. افتراضيًا المحور الرئيسي أفقي من اليمين للشمال في الصفحة العربية.</p>
         <p>خاصية <span class="ltr">flex-direction</span> بتحدد اتجاه المحور الرئيسي: <span class="ltr">row</span> أفقي، <span class="ltr">column</span> رأسي، و<span class="ltr">row-reverse</span> و<span class="ltr">column-reverse</span> بيعكسوا الاتجاه. لما تغيّر <span class="ltr">flex-direction</span>، كل الخواص التانية بتتقلب معاها، لأنها بتشتغل بالنسبة للمحور مش بالنسبة للشاشة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.col { display: flex; flex-direction: column; gap: 8px; }</code></pre>
         </div>
-        <h3>سلوك افتراضي مهم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">سلوك افتراضي مهم</span></summary><div class="lsecin">
         <p>العناصر المرنة بتتقلص عشان تدخل في السطر، ومابتنزلش سطر جديد لوحدها. لو عايزهم ينزلوا سطر جديد، ده بيتحكم فيه <span class="ltr">flex-wrap</span>، وهنشوفه في درس قادم. وكمان <span class="ltr">margin: auto</span> على عنصر مرن بيدفعه لآخر الحاوية — أسهل طريقة تعمل مسافة مرنة بين مجموعتين.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.row .push { margin-inline-start: auto; }</code></pre>
         </div>
-        <h3>ليه Flexbox مش Grid</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه Flexbox مش Grid</span></summary><div class="lsecin">
         <p>Flexbox مصمم للترتيب في بعد واحد: منيو، صف أزرار، كارت فيه صورة ونص. Grid مصمم لشبكة في بعدين (صفوف وأعمدة مع بعض). لو بتفكر «صف واحد» فده Flex، ولو بتفكر «شبكة» فده Grid.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> دايمًا ابدأ بـ<span class="ltr">gap</span> للمسافات بدل الهوامش. أنضف، وبيشتغل مع الاتجاهين، ومش بيعمل هامش زيادة على الأطراف.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">display: flex</span> على الحاوية بيلغي تأثير <span class="ltr">float</span> على الأبناء، وبيخلي <span class="ltr">vertical-align</span> مش شغال. لو عناصر قديمة اتلخبطت بعد ما حوّلت لأب مرن، ده السبب.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -332,6 +337,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

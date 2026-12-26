@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 15: النسخ والمراجع والترتيب المتقدم", "description": "في Python المتغير اسم بيشاور على كائن. النسخ السطحي بينسخ المستوى الأول بس، والعميق بينسخ كل حاجة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/15.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>في Python المتغير اسم بيشاور على كائن. النسخ السطحي بينسخ المستوى الأول بس، والعميق بينسخ كل حاجة.</p>
-        <h3>المشكلة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">المشكلة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>shallow.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>original = [[1, 2], [3, 4]]
@@ -92,7 +94,8 @@ copy = original.copy()
 copy[0].append(99)
 print(original[0])   # [1, 2, 99] — الأصل اتغير!</code></pre>
         </div>
-        <h3>الحل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>deep.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import copy
@@ -101,7 +104,8 @@ deep = copy.deepcopy(original)
 deep[0].append(7)
 print(original[0])   # ما اتغيرش</code></pre>
         </div>
-        <h3>الترتيب بمفتاح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الترتيب بمفتاح</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>sort_key.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>lessons = [
@@ -113,13 +117,15 @@ by_time = sorted(lessons, key=lambda l: l["minutes"])
 print(by_time[0]["title"])   # الشروط</code></pre>
         </div>
         <p><span class="ltr">key</span> بتاخد دالة بترجع القيمة اللي نرتّب بيها. <span class="ltr">lambda l: l["minutes"]</span> بتقول: رتّب حسب الدقائق مش حسب القاموس نفسه.</p>
-        <h3>ترتيب تنازلي ومتعدد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ترتيب تنازلي ومتعدد</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>sort_multi.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>sorted(lessons, key=lambda l: l["minutes"], reverse=True)
 sorted(lessons, key=lambda l: (-l["minutes"], l["title"]))</code></pre>
         </div>
-        <h3>المقارنة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المقارنة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>refs.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>a = [1, 2]
@@ -129,7 +135,7 @@ d = list(a)      # نسخة سطحية كمان</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو بتتعامل مع بيانات متداخلة وهتعدّل جواها، استخدم <span class="ltr">deepcopy</span>. لو بتقرا بس، النسخة السطحية كفاية.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">copy.copy</span> على قايمة فيها قوايم بتنسخ المستوى الأول بس. التعديل في القوايم الداخلية بيظهر في الأصل.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -331,6 +337,6 @@ d = list(a)      # نسخة سطحية كمان</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 12: العناوين و& و*", "description": "كل متغير ليه عنوان في الذاكرة. `&` بتجيب العنوان، و`*` بتقرا القيمة الموجودة في العنوان. ده أساس المؤشرات.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/c/12.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>كل متغير ليه عنوان في الذاكرة. <span class="ltr">&amp;</span> بتجيب العنوان، و<span class="ltr">*</span> بتقرا القيمة الموجودة في العنوان. ده أساس المؤشرات.</p>
-        <h3>العنوان</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">العنوان</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>pointer.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -100,7 +102,8 @@ int main(void) {
     return 0;
 }</code></pre>
         </div>
-        <h3>التعديل من خلال المؤشر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعديل من خلال المؤشر</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>write_ptr.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -114,7 +117,8 @@ int main(void) {
     return 0;
 }</code></pre>
         </div>
-        <h3>التعديل في دالة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعديل في دالة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>byref.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -131,7 +135,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p>لما تحتاج دالة تعدّل متغير من المتصل، مرر عنوانه. ده النمط الأساسي في C بدل الإرجاع المتعدد.</p>
-        <h3>مؤشر فاضي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مؤشر فاضي</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>null.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -151,7 +156,7 @@ int main(void) {
         <p>المؤشر غير المهيأ أو الفاضي لو اتعمله dereference بيكسر البرنامج. افحص <span class="ltr">NULL</span> قبل القراءة من أي مؤشر ممكن يكون فاضي.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اقرا <span class="ltr">int *ptr = &amp;value;</span> كده: ptr مؤشر على int، ومحتواه عنوان value. الاسم بيمشي مع النوع مش مع النجمة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متحاولش تقرا من مؤشر غير مهيأ. <span class="ltr">int *p; *p = 5;</span> بيكتب في مكان عشوائي في الذاكرة، وممكن يوقّع البرنامج أو يخرّب بيانات.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -343,6 +348,6 @@ int main(void) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

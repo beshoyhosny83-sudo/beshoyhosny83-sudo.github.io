@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 4: الفقرات والنصوص: p و br و hr", "description": "العنوان بيقول الفكرة، والفقرة بتشرحها. `p` هو وسم الفقرة، وأبسط وسم هتستخدمه أكتر من أي حاجة تانية.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/05.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>العنوان بيقول الفكرة، والفقرة بتشرحها. <span class="ltr">p</span> هو وسم الفقرة، وأبسط وسم هتستخدمه أكتر من أي حاجة تانية.</p>
-        <h3>الفقرات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الفقرات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;p&gt;ده أول درس في الكورس، وفيه هنفهم إزاي الصفحة بتتبني.&lt;/p&gt;
@@ -96,7 +98,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>المتصفح بيحط مسافة فوق كل فقرة وتحتها لوحده، ومش محتاج منك أي حاجة. ولاحظ إن كل فكرة في فقرة لوحدها، مش كل الكلام في فقرة واحدة طويلة.</p>
-        <h3>المسافات مش بتتحسب</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المسافات مش بتتحسب</span></summary><div class="lsecin">
         <p>لو كتبت عشرة مسافات بين كلمتين، المتصفح بيعرضها مسافة واحدة. ولو نزلت سطر جديد في الكود، المتصفح مش بينزل سطر في الصفحة. الكود اللي بتكتبه منسق لنفسك، والمتصفح بيقراه كله كلمة ورا كلمة.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -104,7 +107,8 @@
 وسطر جديد في الكود&lt;/p&gt;</code></pre>
         </div>
         <p>النتيجة في الصفحة: «كلمة وكلمة وسطر جديد في الكود» في نفس السطر. عشان كده في الدرس ده هتعرف الوسوم اللي بتتحكم في ده.</p>
-        <h3>br و hr</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">br و hr</span></summary><div class="lsecin">
         <p><span class="ltr">br</span> بينزل سطر جديد جوه نفس الفقرة، و<span class="ltr">hr</span> بيرسم خط أفقي بيفصل بين قسمين. الاتنين وسوم مفردة، ملهاش قفل.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -113,10 +117,11 @@
 &lt;p&gt;قسم جديد بعد الخط&lt;/p&gt;</code></pre>
         </div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش <span class="ltr">br</span> عشان تعمل مسافات بين الأقسام. لو عايز مسافة، ده شغل CSS. <span class="ltr">br</span> لحاجة واحدة بس: نص لازم ينزل سطر، زي عنوان أو قصيدة.</span></div>
-        <h3>الفكرة العملية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفكرة العملية</span></summary><div class="lsecin">
         <p>الصفحة النضيفة فيها فقرة لكل فكرة، وعنوان لكل مجموعة أفكار. اللي بيقرا بيحب ده، واللي بيستخدم قارئ شاشة بيقدر يتنقل. واللي بيعدّل بعدك بيفهم بسرعة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اكتب الفقرة، وبعد ما تخلصها، اسأل نفسك: هل دي فكرة واحدة؟ لو فيها فكرتين، اقسمها.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -315,6 +320,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

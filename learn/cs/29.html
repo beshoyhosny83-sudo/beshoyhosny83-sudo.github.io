@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 29: pattern matching: فحص ذكي للأنواع", "description": "pattern matching بتخليك تفحص النوع والقيمة والشكل في تعبير واحد، بدل سلسلة `if` مع تحويلات.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/29.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٣ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>pattern matching بتخليك تفحص النوع والقيمة والشكل في تعبير واحد، بدل سلسلة <span class="ltr">if</span> مع تحويلات.</p>
-        <h3>is مع متغير</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">is مع متغير</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>IsPattern.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -108,7 +110,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">is int number</span> بيفحص النوع وبيسند المتغير في نفس الخطوة. <span class="ltr">is not</span> بيلغي الفحص بوضوح.</p>
-        <h3>switch مع أنماط</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">switch مع أنماط</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>SwitchPattern.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -136,7 +139,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">when</span> بتضيف شرط على النمط. الترتيب مهم: الأخص الأول، و<span class="ltr">_</span> آخر واحد.</p>
-        <h3>أنماط الخصائص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أنماط الخصائص</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>PropertyPattern.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -169,7 +173,7 @@ class Program
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> <span class="ltr">switch</span> مع أنماط بيحول سلسلة if الطويلة لجدول واضح، والمترجم بيساعدك تلقط الحالات الناقصة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> ترتيب الأنماط مهم: نمط عام قبل نمط أخص بيخلي الأخص غير قابل للوصول، وده خطأ ترجمة في C#.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -361,6 +365,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

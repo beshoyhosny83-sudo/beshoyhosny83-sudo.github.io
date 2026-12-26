@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 49: مشروع: هيكل واختبارات", "description": "المشروع المنظم بيتقسم ملفات: منطق، واجهة، واختبارات. ده اللي بيخلي المشروع يكبر من غير ما ينهار.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/49.html">
 <meta property="og:type" content="article">
@@ -83,15 +83,18 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المشروع المنظم بيتقسم ملفات: منطق، واجهة، واختبارات. ده اللي بيخلي المشروع يكبر من غير ما ينهار.</p>
-        <h3>الهيكل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الهيكل</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">project/</span> المجلد الأساسي.</span></li>
           <li><span class="lbl"><span class="ltr">project/app/</span> كود التطبيق.</span></li>
           <li><span class="lbl"><span class="ltr">project/tests/</span> الاختبارات.</span></li>
           <li><span class="lbl"><span class="ltr">requirements.txt</span> و<span class="ltr">README.md</span>.</span></li>
         </ul>
-        <h3>المنطق</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المنطق</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>stats.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code># app/stats.py
@@ -104,7 +107,8 @@ def average(numbers):
 def passed(scores, minimum=70):
     return sum(1 for s in scores if s &gt;= minimum)</code></pre>
         </div>
-        <h3>الاختبار</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاختبار</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>test_stats.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import unittest
@@ -122,13 +126,15 @@ class TestStats(unittest.TestCase):
     def test_passed_counts(self):
         self.assertEqual(passed([90, 60, 75]), 2)</code></pre>
         </div>
-        <h3>التشغيل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التشغيل</span></summary><div class="lsecin">
         <p>من جذر المشروع: <span class="ltr">python3 -m unittest discover -s tests</span>. الأمر بيلاقي كل الملفات اللي بتبدأ بـ<span class="ltr">test_</span> ويشغّل الاختبارات.</p>
-        <h3>README</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">README</span></summary><div class="lsecin">
         <p>اكتب في <span class="ltr">README.md</span>: المشروع بيعمل إيه، إزاي يتثبت ويتشغّل، وإزاي تتشغل الاختبارات. أي حد جديد (أو انت بعد شهر) هتحتاج الأسطر دي.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اكتب اختبار لكل دالة فيها منطق. الواجهة (طباعة، ملفات، شبكة) مش محتاجة تغطية كاملة، لكن المنطق لازم.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الملف اللي فيه كود التشغيل والتجربة لازم يبقى تحت <span class="ltr">if __name__ == "__main__"</span>، وإلا الاختبارات هتشغّل كود مش مطلوب وقت الاستيراد.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -330,6 +336,6 @@ class TestStats(unittest.TestCase):
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

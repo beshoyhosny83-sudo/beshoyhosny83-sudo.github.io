@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 46: الوصولية في JavaScript", "description": "الوصولية مش حاجة إضافية، هي إن الموقع ينفع لناس كلها: مستخدمي الكيبورد، وقارئ الشاشة، وأصحاب الحساسية للحركة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/46.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الوصولية مش حاجة إضافية، هي إن الموقع ينفع لناس كلها: مستخدمي الكيبورد، وقارئ الشاشة، وأصحاب الحساسية للحركة.</p>
-        <h3>التركيز</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التركيز</span></summary><div class="lsecin">
         <p>لما تفتح مودال أو تنقل بين تبويبات، انقل التركيز للمكان الجديد: <span class="ltr">element.focus()</span>. ولما تقفل، رجّع التركيز للزرار اللي فتحه. من غير كده، المستخدم الكفيف بيتوه في الصفحة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,7 +110,8 @@ function closeMenu() {
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الكيبورد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الكيبورد</span></summary><div class="lsecin">
         <p>أي حاجة بتتعمل بالماوس لازم تتعمل بالكيبورد. لو الزرار <span class="ltr">div</span> مع <span class="ltr">onclick</span>، مش هيتنقل له بالـTab. استخدم <span class="ltr">button</span> و<span class="ltr">a</span> و<span class="ltr">input</span> الأصلية، وهي بتشتغل تلقائيًا.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -116,20 +119,23 @@ function closeMenu() {
 &lt;!-- مش --&gt;
 &lt;div class="btn" onclick="open()"&gt;افتح&lt;/div&gt;</code></pre>
         </div>
-        <h3>aria-live</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">aria-live</span></summary><div class="lsecin">
         <p>لو بتحدّث جزء من الصفحة من غير تنقّل (نتيجة بحث، رسالة نجاح)، حطه في عنصر <span class="ltr">aria-live="polite"</span> عشان قارئ الشاشة يعلن التغيير.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;p id="status" role="status" aria-live="polite"&gt;&lt;/p&gt;</code></pre>
         </div>
-        <h3>الحركة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحركة</span></summary><div class="lsecin">
         <p>احترم إعداد المستخدم بـ<span class="ltr">prefers-reduced-motion</span> في CSS. ولو الحركة بتعملها JavaScript، افحص الإعداد بـ<span class="ltr">matchMedia</span> وقلّل الحركة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (!reduce) animate();</code></pre>
         </div>
-        <h3>الصور والنصوص البديلة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الصور والنصوص البديلة</span></summary><div class="lsecin">
         <p>لو بتضيف صور من JavaScript، حط <span class="ltr">alt</span> وصفي. ولو الصورة زخرفية، <span class="ltr">alt=""</span>. ولو بتضيف زرار أيقونة من غير نص، حط <span class="ltr">aria-label</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -139,7 +145,7 @@ img.alt = 'غلاف الدرس: المتغيرات';</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> جرّب تستخدم الصفحة بالكيبورد بس: Tab وEnter وEsc. لو وقفت في مكان، يبقى فيه مشكلة وصولية.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">display: none</span> بيخفي من قارئ الشاشة كمان. لو عايز تخفي بصريًا وتسيبها للقارئ، استخدم كلاس «sr-only» مش <span class="ltr">display: none</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -352,6 +358,6 @@ img.alt = 'غلاف الدرس: المتغيرات';</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 30: IDisposable وusing: تنظيف مضمون", "description": "الملفات والاتصالات والمقابض موارد لازم تتقفل. `IDisposable` + `using` بتضمن التنظيف حتى لو حصل استثناء.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/30.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٣ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الملفات والاتصالات والمقابض موارد لازم تتقفل. <span class="ltr">IDisposable</span> + <span class="ltr">using</span> بتضمن التنظيف حتى لو حصل استثناء.</p>
-        <h3>فئة بتنظف نفسها</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">فئة بتنظف نفسها</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Disposable.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -126,7 +128,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">using</span> بتنادي <span class="ltr">Dispose()</span> في آخر البلوك مهما حصل. الفئة اللي بتملك مورد لازم تنفذ <span class="ltr">IDisposable</span>.</p>
-        <h3>using declaration</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">using declaration</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>UsingDecl.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -144,7 +147,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">using</span> بدون بلوك بتنظف في آخر نطاق الدالة. أقصر وأوضح لما يكون المورد واحد.</p>
-        <h3>النمط الكامل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">النمط الكامل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>FullPattern.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -192,7 +196,7 @@ class Program
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> أي فئة بتمسك مورد (ملف، اتصال، قفل) لازم تنفذ <span class="ltr">IDisposable</span>. اللي بيستخدمها يكتبها في <span class="ltr">using</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> استخدام كائن بعد <span class="ltr">Dispose</span> سلوك غير صالح. ارمي <span class="ltr">ObjectDisposedException</span> عشان تمسك الخطأ بدري زي المثال.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -384,6 +388,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

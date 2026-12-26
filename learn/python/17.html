@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 17: المعاملات الافتراضية والمسمّاة", "description": "المعامل الافتراضي بيخلي الدالة تشتغل لو القيمة مش متمررة. والمعامل المسمّى بيوضح الكود وقت النداء.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/17.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المعامل الافتراضي بيخلي الدالة تشتغل لو القيمة مش متمررة. والمعامل المسمّى بيوضح الكود وقت النداء.</p>
-        <h3>قيمة افتراضية</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">قيمة افتراضية</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>default.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def greet(name, greeting="أهلاً"):
@@ -94,9 +96,11 @@ print(greet("بشوي"))
 print(greet("بشوي", "صباح الخير"))
 print(greet(name="بشوي", greeting="مرحبا"))</code></pre>
         </div>
-        <h3>الترتيب</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الترتيب</span></summary><div class="lsecin">
         <p>المعاملات اللي ليها قيم افتراضية لازم تيجي بعد اللي مفيهاش. <span class="ltr">def f(a=1, b)</span> خطأ في التعريف نفسه.</p>
-        <h3>الفخ الشهير</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفخ الشهير</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>mutable_default.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def add_item(item, items=[]):    # غلط
@@ -115,7 +119,8 @@ print(add_item("b"))   # ['a', 'b'] — نفس القايمة!</code></pre>
     items.append(item)
     return items</code></pre>
         </div>
-        <h3>keyword-only</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">keyword-only</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>kwonly.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def create(title, *, minutes=10):
@@ -126,7 +131,7 @@ create("الدوال", minutes=14)   # لازم بالاسم</code></pre>
         <p>النجمة <span class="ltr">*</span> بتمنع تمرير المعاملات بعدها بالموقع، فبتجبر المستخدم يكتب اسم المعامل. ده بيقلل الأخطاء في الدوال اللي معاملاتها كتير.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> متستخدمش قيم متعددة (قايمة أو قاموس) كقيمة افتراضية. <span class="ltr">None</span> وبعدها إنشاء جوه الدالة هو النمط الآمن.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> تمرير قيمة بالموقع لمعامل ليه قيمة افتراضية ممكن يخليك تمرر غلط لو ترتيب المعاملات اتغير. استخدم الأسماء في الدوال المهمة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -328,6 +333,6 @@ create("الدوال", minutes=14)   # لازم بالاسم</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

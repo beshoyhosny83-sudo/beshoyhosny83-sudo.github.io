@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 36: pip وتثبيت المكتبات", "description": "Python القياسية فيها كتير، لكن المكتبات الخارجية بتوفر شغل جاهز: طلبات HTTP، تحليل بيانات، صور، وويب.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/36.html">
 <meta property="og:type" content="article">
@@ -83,15 +83,18 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>Python القياسية فيها كتير، لكن المكتبات الخارجية بتوفر شغل جاهز: طلبات HTTP، تحليل بيانات، صور، وويب.</p>
-        <h3>التثبيت</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التثبيت</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">pip install requests</span> لتثبيت مكتبة.</span></li>
           <li><span class="lbl"><span class="ltr">pip list</span> لعرض المثبت.</span></li>
           <li><span class="lbl"><span class="ltr">pip show requests</span> لتفاصيل نسخة.</span></li>
           <li><span class="lbl"><span class="ltr">pip uninstall requests</span> للإزالة.</span></li>
         </ul>
-        <h3>في الكود</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">في الكود</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>use_lib.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import requests
@@ -101,7 +104,8 @@ response.raise_for_status()
 lessons = response.json()
 print(len(lessons))</code></pre>
         </div>
-        <h3>النسخ</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">النسخ</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>version.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code># تثبيت نسخة محددة
@@ -111,11 +115,12 @@ import requests
 print(requests.__version__)</code></pre>
         </div>
         <p>حدد النسخة في المشاريع المهمة. تحديث مكتبة ممكن يغيّر سلوك الكود من غير ما تعدّل حاجة، والنسخة المثبتة بتمنع المفاجآت.</p>
-        <h3>تسجيل الاعتماديات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تسجيل الاعتماديات</span></summary><div class="lsecin">
         <p><span class="ltr">pip freeze &gt; requirements.txt</span> بيكتب كل المكتبات ونسخها. وأي حد تاني بيثبتها بأمر <span class="ltr">pip install -r requirements.txt</span>.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ثبّت المكتبة في بيئة افتراضية للمشروع، مش في بايثون النظام. كده مشروعين بنسخ مختلفة مايتعارضوش.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متشغّلش <span class="ltr">pip install</span> على مكتبة مش معروفة من غير ما تتأكد من مصدرها. أي مكتبة بتشتغل بكودها على جهازك وبياناتك.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -317,6 +322,6 @@ print(requests.__version__)</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

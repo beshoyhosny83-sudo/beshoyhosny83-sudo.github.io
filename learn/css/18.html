@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 18: صندوق العنصر: المحتوى والحشو والحدود والهامش", "description": "كل عنصر في الصفحة، من أصغر كلمة لأكبر قسم، هو صندوق مستطيل. الصندوق ده فيه أربع طبقات من جوه لبره: المحتوى، ثم الحشو، ثم الحدود، ثم الهامش. فهم الطبقات دي هو ٩٠", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/18.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>كل عنصر في الصفحة، من أصغر كلمة لأكبر قسم، هو صندوق مستطيل. الصندوق ده فيه أربع طبقات من جوه لبره: المحتوى، ثم الحشو، ثم الحدود، ثم الهامش. فهم الطبقات دي هو ٩٠٪ من التحكم في المسافات.</p>
-        <h3>الطبقات الأربع</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الطبقات الأربع</span></summary><div class="lsecin">
         <p>المحتوى هو النص أو الصورة. الحشو (<span class="ltr">padding</span>) مسافة جوه الصندوق بين المحتوى والحدود. الحدود (<span class="ltr">border</span>) الخط اللي حوالين الصندوق. والهامش (<span class="ltr">margin</span>) مسافة بره الصندوق بتفصله عن اللي جنبه.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -102,7 +104,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الفرق العملي بين padding وmargin</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفرق العملي بين padding وmargin</span></summary><div class="lsecin">
         <p>الحشو بيكبر مساحة الخلفية والحدود، لأنه جزء من العنصر. الهامش بيبقى بره، والخلفية مش بتوصله. لو العنصر ليه لون خلفية وعايز المسافة تبقى بنفس اللون، استخدم الحشو. ولو عايز تفصله عن جاره، استخدم الهامش.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -118,7 +121,8 @@
   margin-inline-end: 8px; /* فاصل بين الزرارين */
 }</code></pre>
         </div>
-        <h3>حساب الحجم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حساب الحجم</span></summary><div class="lsecin">
         <p>افتراضيًا، العرض اللي بتحدده هو عرض المحتوى بس. الحشو والحدود بيتزادوا عليه. عنصر <span class="ltr">width: 300px</span> بحشو ٢٠ بكسل من كل ناحية وحد ١ بكسل هيبقى عرضه الحقيقي ٣٤٢ بكسل. ده اللي بيلخبط أغلب المبتدئين.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -129,7 +133,8 @@
   border: 1px solid #000;
 }</code></pre>
         </div>
-        <h3>اختصارات الحشو والهامش</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">اختصارات الحشو والهامش</span></summary><div class="lsecin">
         <p>قيمة واحدة للكل، أو قيمتين (رأسي ثم أفقي)، أو أربع قيم بالترتيب: فوق، يمين، تحت، شمال. و<span class="ltr">margin: 0 auto</span> بتوسّط العنصر أفقيًا لو ليه عرض محدد.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -140,7 +145,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو محتار تبدأ من فين: ابدأ بالحشو للعناصر اللي ليها خلفية أو حدود، والهامش للفصل بين الكتل. وبعدها شوف الشكل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الهامش مش بيتحسب في عرض العنصر، فمش بيمنع السكرول الأفقي. العنصر اللي عرضه ١٠٠٪ وليه هامش أفقي هيعمل سكرول على الموبايل.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -342,6 +347,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

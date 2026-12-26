@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 47: الكيبورد والتباين: اختبار الصفحة بعين تانية", "description": "فيه ناس بتستخدم الموقع من غير ماوس خالص، وناس تانية عندها حساسية للألوان أو ضعف نظر. الاختبارين اللي في الدرس ده بيكشفوا أغلب المشاكل في دقايق.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/46.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>فيه ناس بتستخدم الموقع من غير ماوس خالص، وناس تانية عندها حساسية للألوان أو ضعف نظر. الاختبارين اللي في الدرس ده بيكشفوا أغلب المشاكل في دقايق.</p>
-        <h3>اختبار الكيبورد</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">اختبار الكيبورد</span></summary><div class="lsecin">
         <p>افتح صفحتك واستخدم Tab بس. لازم تشوف: كل لينك وزرار بياخد تركيز واضح، الترتيب منطقي من فوق لتحت، ومفيش عنصر بياخد تركيز ومش ظاهر. ولازم تقدر توصل لكل حاجة مهمة من غير ماوس.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -101,9 +103,11 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>متشيلش الـoutline من غير ما تحط بديل. <span class="ltr">outline: none</span> من غير بديل معناها إن مستخدم الكيبورد مش عارف هو واقف فين — ودي من أشهر مشاكل الوصولية.</p>
-        <h3>الترتيب والتركيز</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الترتيب والتركيز</span></summary><div class="lsecin">
         <p>ترتيب التركيز بيتبع ترتيب العناصر في HTML، مش مكانها على الشاشة. لو رتبت العناصر بـ<span class="ltr">position</span> أو <span class="ltr">flex</span> بشكل مختلف عن الترتيب في الكود، مستخدم الكيبورد هيتنقل بشكل غير منطقي. الحل: رتّب الـHTML بالمنطق، والتصميم يتبع.</p>
-        <h3>التباين</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التباين</span></summary><div class="lsecin">
         <p>نسبة التباين (contrast ratio) بتقيس الفرق بين لون النص ولون الخلفية. الحد الأدنى المقبول للنص العادي ٤.٥:١، وللنص الكبير ٣:١. رمادي فاتح على خلفية بيضاء بيكسر القاعدة دي بسرعة، وبيبقى غير مقروء في الشمس.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -113,13 +117,15 @@ color: #999; background: #fff;   /* ٢.٨:١ */
 /* تباين مقبول */
 color: #595959; background: #fff; /* ٧:١ */</code></pre>
         </div>
-        <h3>أدوات الفحص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أدوات الفحص</span></summary><div class="lsecin">
         <p>في أدوات المطوّر، تبويب Lighthouse بيعمل تقرير وصولية كامل بدرجة وملاحظات. وموقع WebAIM Contrast Checker بيحسب نسبة التباين لأي لونين. وفي إضافة axe DevTools بتلاقي المشاكل جوه الصفحة نفسها.</p>
-        <h3>حاجات بتتنسي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حاجات بتتنسي</span></summary><div class="lsecin">
         <p>الصور اللي فيها نص (زي بانر مكتوب في صورة) مش بتتكبر مع إعدادات المتصفح. الأزرار الصغيرة صعب تضغطها بإصبع أو بإيد بترتجف. والفيديو من غير ترجمة بيبقى بلا فايدة للي مش سامع. الحاجات دي مش رفاهية، هي فرق بين حد يقدر يستخدم موقعك وحد لأ.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اختبار ٣٠ ثانية: اضغط Tab من أول الصفحة لآخرها، وبعدين صغّر الشاشة لـ٣٦٠، وبعدين شوف الصفحة في الشمس. اللي هيبان في التلاتة ده أغلب مشاكل الوصولية.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> التباين الضعيف مش مشكلة جمالية. نص رمادي فاتح على أسود ممكن يبان حلو على شاشتك، وعند حد تاني بيبقى غير مقروء تماماً.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -321,6 +327,6 @@ color: #595959; background: #fff; /* ٧:١ */</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

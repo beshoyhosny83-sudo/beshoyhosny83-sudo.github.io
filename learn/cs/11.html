@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 11: الفئات والخصائص (properties)", "description": "الفئة بتجمع بيانات (حقول) وسلوك (دوال) في نوع واحد. الخصائص (properties) هي الطريقة الرسمية في C# لعرض البيانات بشكل آمن.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/11.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الفئة بتجمع بيانات (حقول) وسلوك (دوال) في نوع واحد. الخصائص (properties) هي الطريقة الرسمية في C# لعرض البيانات بشكل آمن.</p>
-        <h3>فئة بسيطة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">فئة بسيطة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Lesson.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -108,7 +110,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">{ get; set; }</span> خاصية تلقائية: المترجم بينشئ الحقل المخفي. <span class="ltr">=&gt;</span> خاصية محسوبة بترجع تعبير بدون تخزين.</p>
-        <h3>خصائص بتحكم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">خصائص بتحكم</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Validated.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -144,7 +147,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">value</span> هو القيمة الجاية من النداء. التحقق في الـ<span class="ltr">set</span> بيمنع أي قيمة غلط تدخل الكائن من أي مكان.</p>
-        <h3>أنواع الوصول</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أنواع الوصول</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">get</span> بس: للقراءة فقط من بره.</span></li>
           <li><span class="lbl"><span class="ltr">set</span> بس: للكتابة فقط (نادر).</span></li>
@@ -178,7 +182,8 @@ class Program
     }
 }</code></pre>
         </div>
-        <h3>الحقول مقابل الخصائص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحقول مقابل الخصائص</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">الحقل <span class="ltr">public</span> بيكشف التخزين الداخلي ومينفعش تتحكم فيه.</span></li>
           <li><span class="lbl">الخاصية بتسمح بتحقق لاحق وتغيير التخزين بدون كسر الكود.</span></li>
@@ -187,7 +192,7 @@ class Program
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> ابدأ بالخصائص التلقائية <span class="ltr">{ get; set; }</span>. أضف تحقق لما تحتاجه، مش من أول سطر، عشان متعقّدش الكود من غير سبب.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">public</span> على كل حاجة معناه إن أي كود بيقدر يخرّب حالة الكائن. اكشف أقل قدر ممكن.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -379,6 +384,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

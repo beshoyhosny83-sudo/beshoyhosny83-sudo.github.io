@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 31: حماية المسارات: صفحات لأصحاب الحساب", "description": "بعض الصفحات مش للكل: لوحة الطالب، الشهادة، إعدادات الحساب. الحماية في React بتبقى مكوّن بيفحص الجلسة ويقرر يعرض الصفحة أو يحوّل.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/31.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>بعض الصفحات مش للكل: لوحة الطالب، الشهادة، إعدادات الحساب. الحماية في React بتبقى مكوّن بيفحص الجلسة ويقرر يعرض الصفحة أو يحوّل.</p>
-        <h3>مكوّن الحماية</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">مكوّن الحماية</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>RequireAuth.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import { Navigate, useLocation } from 'react-router-dom';
@@ -98,7 +100,8 @@ function RequireAuth({ user, children }) {
   return children;
 }</code></pre>
         </div>
-        <h3>الاستخدام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستخدام</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>App.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;Routes&gt;
@@ -114,18 +117,20 @@ function RequireAuth({ user, children }) {
 &lt;/Routes&gt;</code></pre>
         </div>
         <p><span class="ltr">replace</span> بتمنع الرجوع للصفحة المحمية في التاريخ. و<span class="ltr">state={{ from }}</span> بتخلي صفحة الدخول تعرف ترجّع المستخدم لفين بعد النجاح.</p>
-        <h3>الرجوع بعد الدخول</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الرجوع بعد الدخول</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Login.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const location = useLocation();
 const from = location.state?.from || '/';
 navigate(from, { replace: true });</code></pre>
         </div>
-        <h3>الحماية الحقيقية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحماية الحقيقية</span></summary><div class="lsecin">
         <p>الحماية في المتصفح تجربة استخدام بس. أي بيانات حساسة لازم السيرفر يمنعها، لأن المستخدم يقدر يعدّل الكود في متصفحه. الشهادة في المنصة مثلاً بتتولد على السيرفر بعد التحقق من النتيجة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي حالة المستخدم في Context مرة واحدة، واستخدم <span class="ltr">useUser()</span> في مكوّن الحماية. كده كل المسارات بتقرأ من نفس المصدر.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متخزّنش توكن الدخول في <span class="ltr">localStorage</span> لو فيه بديل آمن زي كوكي HttpOnly. أي سكربت في الصفحة يقدر يقرا التخزين المحلي.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -317,6 +322,6 @@ navigate(from, { replace: true });</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

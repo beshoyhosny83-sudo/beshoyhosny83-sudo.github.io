@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 31: الفئات: بناء نوع خاص بيك", "description": "الفئة (class) بتجمع بيانات وسلوك في كائن واحد. بدل قاموس فيه حقول ودوال منفصلة، بتعمل نوع بيوصف الحاجة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/31.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الفئة (class) بتجمع بيانات وسلوك في كائن واحد. بدل قاموس فيه حقول ودوال منفصلة، بتعمل نوع بيوصف الحاجة.</p>
-        <h3>أول فئة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">أول فئة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>class.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>class Lesson:
@@ -100,14 +102,16 @@ lesson = Lesson("الدوال", 14)
 print(lesson.summary())</code></pre>
         </div>
         <p><span class="ltr">__init__</span> بتشتغل تلقائياً عند الإنشاء وبتحدد الحقول. <span class="ltr">self</span> هي الكائن نفسه، ولازم تكون أول معامل في كل طريقة.</p>
-        <h3>إيه اللي بيحصل عند الإنشاء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إيه اللي بيحصل عند الإنشاء</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">Lesson("الدوال", 14)</span> بتنشئ كائن جديد.</span></li>
           <li><span class="lbl"><span class="ltr">__init__</span> بتتنادى بالكائن والقيم.</span></li>
           <li><span class="lbl">الحقول بتتحط على الكائن.</span></li>
           <li><span class="lbl">الكائن بيترجع جاهز للاستخدام.</span></li>
         </ul>
-        <h3>الطرق</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الطرق</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>counter.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>class Counter:
@@ -122,11 +126,12 @@ c = Counter()
 c.increment()
 print(c.value)   # 1</code></pre>
         </div>
-        <h3>قاموس ولا فئة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قاموس ولا فئة</span></summary><div class="lsecin">
         <p>القاموس مناسب لبيانات عابرة من API أو ملف. الفئة مناسبة لما البيانات ليها قواعد وسلوك متكرر: حساب الإجمالي، التحقق من صحة الحقول، أو تحويل لصيغة تانية.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي الفئة تعمل حاجة واحدة. لو عدد طرقها كبر أو فيها طرق مش بتستخدم حقولها، دي إشارة إن فيها أكتر من مسؤولية.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش <span class="ltr">self</span> كاسم لمتغير تاني جوه الطريقة. <span class="ltr">self</span> اسم تقليدي لكن معناه الكائن، وتغييره بيلخبط أي حد يقرا الكود.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -328,6 +333,6 @@ print(c.value)   # 1</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

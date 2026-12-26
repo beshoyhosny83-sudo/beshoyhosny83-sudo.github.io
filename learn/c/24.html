@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 24: const وstatic والنطاق", "description": "`const` بتمنع التعديل، و`static` بتحدد عمر المتغير ونطاقه. الاتنين بيقللوا الأخطاء وبينقلوا النية للمترجم.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/c/24.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">const</span> بتمنع التعديل، و<span class="ltr">static</span> بتحدد عمر المتغير ونطاقه. الاتنين بيقللوا الأخطاء وبينقلوا النية للمترجم.</p>
-        <h3>const</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">const</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>const.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -101,7 +103,8 @@ int main(void) {
     return 0;
 }</code></pre>
         </div>
-        <h3>static جوه دالة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">static جوه دالة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>static_local.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -119,7 +122,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p>المتغير <span class="ltr">static</span> جوه دالة بيتعمل مرة واحدة ويفضل موجود طول البرنامج. مفيد للعدادات، لكنه بيخلي الدالة ليها حالة مخفية.</p>
-        <h3>static على مستوى الملف</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">static على مستوى الملف</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>static_fn.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -134,7 +138,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p><span class="ltr">static</span> على دالة أو متغير عام معناه إنه خاص بالملف ده، ومش بيتشاف من ملفات تانية. ده بيقلل التعارض في المشاريع الكبيرة.</p>
-        <h3>النطاق</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">النطاق</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">متغير جوه دالة: من لحظة تعريفه لآخر الكتلة.</span></li>
           <li><span class="lbl">متغير عام: من تعريفه لآخر الملف.</span></li>
@@ -143,7 +148,7 @@ int main(void) {
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم <span class="ltr">const</span> في كل معامل مش هتعدّله، و<span class="ltr">static</span> لأي دالة مساعدة داخلية. ده بيوثّق النية ويمنع أخطاء كتير.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">const</span> على مؤشر ممكن تعني حاجتين: <span class="ltr">const char *p</span> (المحتوى ثابت) أو <span class="ltr">char *const p</span> (المؤشر ثابت). الفرق في مكان النجمة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -335,6 +340,6 @@ int main(void) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

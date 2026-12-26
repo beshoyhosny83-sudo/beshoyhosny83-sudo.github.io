@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 4: قواعد JSX اللي بتوقف المبتدئين", "description": "أغلب أخطاء أول أسبوع في React مش منطق، هي JSX. القواعد قليلة، ولو عرفتها بتوفر على نفسك ساعات.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/04.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>أغلب أخطاء أول أسبوع في React مش منطق، هي JSX. القواعد قليلة، ولو عرفتها بتوفر على نفسك ساعات.</p>
-        <h3>عنصر واحد بس</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">عنصر واحد بس</span></summary><div class="lsecin">
         <p>الدالة بترجع عنصر واحد. لو محتاج ترجّع أكتر من عنصر، غلّفهم في <span class="ltr">&lt;div&gt;</span> أو في Fragment.</p>
         <div class="codewrap">
           <div class="cb"><span>Header.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -98,7 +100,8 @@
 }</code></pre>
         </div>
         <p><span class="ltr">&lt;&gt;...&lt;/&gt;</span> مش بتضيف عنصر في الصفحة، هي بس بتجمع العناصر عشان الـreturn يقبلهم.</p>
-        <h3>الوسوم الفاضية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الوسوم الفاضية</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Divider.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Divider() {
@@ -110,7 +113,8 @@
   );
 }</code></pre>
         </div>
-        <h3>الشرط جوه JSX</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الشرط جوه JSX</span></summary><div class="lsecin">
         <p>مفيش <span class="ltr">if</span> جوه JSX، لكن فيه تعبير شرطي <span class="ltr">? :</span> و<span class="ltr">&amp;&amp;</span>. والدوال العادية زي <span class="ltr">map</span> شغالة عادي.</p>
         <div class="codewrap">
           <div class="cb"><span>Note.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -122,7 +126,8 @@
   );
 }</code></pre>
         </div>
-        <h3>التعليقات والمسافات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعليقات والمسافات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Help.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Help() {
@@ -136,7 +141,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو الأخطاء كترت، قسّم الـJSX لمكوّنات صغيرة. الملف الطويل بيخفي مكان الخطأ.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متنساش الأقواس حوالين الـreturn لو كتبته في سطر جديد. <span class="ltr">return</span> لوحدها في سطر وبعده JSX بترجع <span class="ltr">undefined</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -328,6 +333,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

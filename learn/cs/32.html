@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 32: StringBuilder: نصوص بتتبني بسرعة", "description": "`string` غير قابل للتغيير: كل جمع بينشئ نص جديد. في الحلقات الطويلة ده بيكلف ذاكرة ووقت، و`StringBuilder` بتحل ده.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/32.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">string</span> غير قابل للتغيير: كل جمع بينشئ نص جديد. في الحلقات الطويلة ده بيكلف ذاكرة ووقت، و<span class="ltr">StringBuilder</span> بتحل ده.</p>
-        <h3>البناء التدريجي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">البناء التدريجي</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Builder.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -107,7 +109,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">Append</span> بترجع نفس الـbuilder فتقدر تسلسل النداءات. <span class="ltr">ToString()</span> بتحول للنص النهائي مرة واحدة.</p>
-        <h3>عمليات مفيدة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">عمليات مفيدة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>BuilderOps.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -129,7 +132,8 @@ class Program
     }
 }</code></pre>
         </div>
-        <h3>إمتى تستخدم إيه</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى تستخدم إيه</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">نص ثابت أو جمع بسيط مرة واحدة؟ <span class="ltr">string</span> و<span class="ltr">+</span> كافيين.</span></li>
           <li><span class="lbl">حلقة بتجمع نصوص كتير؟ <span class="ltr">StringBuilder</span>.</span></li>
@@ -137,7 +141,8 @@ class Program
           <li><span class="lbl">تحتاج تنسيق معقد؟ <span class="ltr">string.Format</span> أو interpolation ثم <span class="ltr">Append</span>.</span></li>
           <li><span class="lbl"><span class="ltr">StringBuilder</span> مش thread-safe.</span></li>
         </ul>
-        <h3>الأداء عملياً</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الأداء عملياً</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Bench.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -163,7 +168,7 @@ class Program
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو بتجمع نص جوه حلقة، ابدأ بـ<span class="ltr">StringBuilder</span> من غير تفكير. الفرق بيبان من أول ألف تكرار.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">StringBuilder</span> مش سحر: لو محتاج نص نهائي بس، <span class="ltr">ToString()</span> بتنسخ. استخدمها في الحلقات مش في كل مكان.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -355,6 +360,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

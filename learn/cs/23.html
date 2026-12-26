@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 23: async وawait: كود غير معطّل", "description": "العمليات زي الشبكة والملفات بتاخد وقت. `async/await` بتخلي البرنامج يشتغل على حاجة تانية أثناء الانتظار بدل ما يوقف الخيط كله.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT15M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/23.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>العمليات زي الشبكة والملفات بتاخد وقت. <span class="ltr">async/await</span> بتخلي البرنامج يشتغل على حاجة تانية أثناء الانتظار بدل ما يوقف الخيط كله.</p>
-        <h3>دالة async</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">دالة async</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Async.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -106,7 +108,8 @@ class Program
 }</code></pre>
         </div>
         <p>الدالة اللي فيها <span class="ltr">await</span> لازم تكون <span class="ltr">async</span> ونوع إرجاعها <span class="ltr">Task</span> أو <span class="ltr">Task&lt;T&gt;</span>. <span class="ltr">await</span> بتوقف الدالة دي بس، مش البرنامج كله.</p>
-        <h3>المكسب الحقيقي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المكسب الحقيقي</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Parallel.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -134,7 +137,8 @@ class Program
 }</code></pre>
         </div>
         <p>الاتنين بيشتغلوا مع بعض، فالوقت الكلي قريب من ٣٠٠ مللي مش ٦٠٠. <span class="ltr">Task.WhenAll</span> بتنتظرهم كلهم وترجع لما يخلصوا.</p>
-        <h3>قواعد مهمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قواعد مهمة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">متعملش <span class="ltr">.Result</span> أو <span class="ltr">.Wait()</span> على مهمة async — ده بيقفل الخيط وممكن يعمل deadlock.</span></li>
           <li><span class="lbl"><span class="ltr">async void</span> للحدث (event handler) بس، وغير كده <span class="ltr">async Task</span>.</span></li>
@@ -142,7 +146,8 @@ class Program
           <li><span class="lbl">الدالة اللي مش بتحتاج await متعملهاش async.</span></li>
           <li><span class="lbl"><span class="ltr">Task.Delay</span> مش زي <span class="ltr">Thread.Sleep</span>: الأولانية مش بتقفل الخيط.</span></li>
         </ul>
-        <h3>التعامل مع الأخطاء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعامل مع الأخطاء</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>AsyncErrors.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -171,7 +176,7 @@ class Program
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> فكر في <span class="ltr">await</span> كأنها «سيبه يكمل وارجع لي بعدين». الكود بعدها بيتنفذ لما المهمة تخلص، والخيط بيتحرر في النص.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">async void</span> بيخفي الاستثناءات: مش هتقدر تنتظرها ولا تلتقط خطأها بسهولة. استخدمها للـevent handlers بس.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -363,6 +368,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

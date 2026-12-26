@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 34: Equals وGetHashCode: المساواة الصح", "description": "المساواة في C# ليها معنيين: نفس المرجع، أو نفس القيمة. لو عايز الاتنين يتعاملوا كمتساويين، لازم تنفذ `Equals` و`GetHashCode` بشكل متوافق.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/34.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المساواة في C# ليها معنيين: نفس المرجع، أو نفس القيمة. لو عايز الاتنين يتعاملوا كمتساويين، لازم تنفذ <span class="ltr">Equals</span> و<span class="ltr">GetHashCode</span> بشكل متوافق.</p>
-        <h3>المساواة الافتراضية</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">المساواة الافتراضية</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>StringsEqual.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -103,7 +105,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">string</span> بتعيد تعريف المساواة فتقارن المحتوى. الفئات العادية بتقارن المرجع افتراضياً، وده مصدر مفاجآت.</p>
-        <h3>تنفيذ المساواة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تنفيذ المساواة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Equality.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -148,7 +151,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">IEquatable&lt;T&gt;</span> بتوفر مقارنة بدون boxing. <span class="ltr">GetHashCode</span> لازم يعتمد على نفس الحقول اللي في <span class="ltr">Equals</span>، وإلا البحث في <span class="ltr">HashSet</span> و<span class="ltr">Dictionary</span> هيبقى غلط.</p>
-        <h3>قواعد لازم تتبعها</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قواعد لازم تتبعها</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">لو <span class="ltr">Equals</span> بترجع true، لازم <span class="ltr">GetHashCode</span> تكون متساوية.</span></li>
           <li><span class="lbl">لو <span class="ltr">Equals</span> بترجع false، الـhash ممكن يتساوى (تصادم) وده مسموح.</span></li>
@@ -156,7 +160,8 @@ class Program
           <li><span class="lbl"><span class="ltr">record</span> بيعمل ده تلقائياً بالقيمة.</span></li>
           <li><span class="lbl">استخدم <span class="ltr">HashCode.Combine</span> لتفادي تكرار بسيط.</span></li>
         </ul>
-        <h3>المشغلين</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المشغلين</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>RecordEquality.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -178,7 +183,7 @@ class Program
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو الكائن مجرد بيانات، استخدم <span class="ltr">record</span> وخد المساواة جاهزة. لو محتاج تتحكم فيها، نفّذ <span class="ltr">IEquatable&lt;T&gt;</span> مع <span class="ltr">GetHashCode</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> نسيان <span class="ltr">GetHashCode</span> بعد تعديل <span class="ltr">Equals</span> بيسبب سلوك غريب: عنصر موجود في <span class="ltr">HashSet</span> مش بيتلاقى. الاتنين لازم يتغيروا مع بعض.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -370,6 +375,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

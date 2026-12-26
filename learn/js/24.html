@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 24: fetch: تجيب بيانات من خدمة", "description": "`fetch` بتطلب بيانات من عنوان على الإنترنت وترجع وعد (Promise) بالنتيجة. ده أساس أي صفحة بتعرض بيانات من خدمة خارجية.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT15M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/24.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">fetch</span> بتطلب بيانات من عنوان على الإنترنت وترجع وعد (Promise) بالنتيجة. ده أساس أي صفحة بتعرض بيانات من خدمة خارجية.</p>
-        <h3>الطلب الأساسي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الطلب الأساسي</span></summary><div class="lsecin">
         <p><span class="ltr">fetch(url)</span> بترجع Promise، وبعدها <span class="ltr">.then(res =&gt; res.json())</span> لتحويل الرد لبيانات، وبعدها <span class="ltr">.then(data =&gt; ...)</span> لاستخدامها. و<span class="ltr">.catch</span> لو حصل خطأ شبكة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -106,7 +108,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>async وawait</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">async وawait</span></summary><div class="lsecin">
         <p>الشكل الأنضف: <span class="ltr">async function</span> وبعدها <span class="ltr">await fetch(...)</span>. الكود بيبقى مقروء من فوق لتحت زي أي كود عادي، وبتستخدم <span class="ltr">try/catch</span> للأخطاء.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -121,9 +124,11 @@
   }
 }</code></pre>
         </div>
-        <h3>res.ok مهم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">res.ok مهم</span></summary><div class="lsecin">
         <p><span class="ltr">fetch</span> مابتعتبرش ردود ٤٠٤ و٥٠٠ أخطاء — بترجع <span class="ltr">ok: false</span> وانت اللي لازم تفحص. من غير الفحص، هتحاول تحوّل صفحة خطأ لـJSON وتلاقي خطأ غريب.</p>
-        <h3>العرض في الصفحة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">العرض في الصفحة</span></summary><div class="lsecin">
         <p>بعد ما البيانات توصل، ابني العناصر واعرضها. دايمًا غلّف النص بـ<span class="ltr">textContent</span>، ومتستخدمش <span class="ltr">innerHTML</span> مع بيانات خارجية.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -147,11 +152,12 @@ async function load() {
 
 load();</code></pre>
         </div>
-        <h3>حالات لازم تتعامل معاها</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حالات لازم تتعامل معاها</span></summary><div class="lsecin">
         <p>حالة تحميل، حالة نجاح، حالة فشل، وحالة «مفيش بيانات». أي واحد منهم ناقص بيخلي المستخدم قدام شاشة فاضية مش فاهم فيها إيه.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> في التطوير، اطبع شكل الرد الفعلي في الكونسول قبل ما تبني عليه. الشكل بيختلف من خدمة لخدمة، والتخمين بيضيّع وقت.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الطلبات بتفشل: شبكة ضعيفة، خدمة واقعة، مهلة انتهت. أي <span class="ltr">fetch</span> من غير <span class="ltr">try/catch</span> أو <span class="ltr">.catch</span> بيسيب المستخدم من غير أي تفسير.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -363,6 +369,6 @@ load();</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 23: position: relative و absolute و fixed و sticky", "description": "`position` بتخرج العنصر من التدفق العادي للصفحة أو بتعدّل مكانه. فيه خمس قيم، وكل واحدة ليها استخدام واضح.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/23.html">
 <meta property="og:type" content="article">
@@ -83,12 +83,16 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">position</span> بتخرج العنصر من التدفق العادي للصفحة أو بتعدّل مكانه. فيه خمس قيم، وكل واحدة ليها استخدام واضح.</p>
-        <h3>static: الافتراضي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">static: الافتراضي</span></summary><div class="lsecin">
         <p>كل عنصر في الصفحة <span class="ltr">static</span> من غير ما تكتب حاجة. معناها إنه بيمشي في التدفق الطبيعي، و<span class="ltr">top</span> و<span class="ltr">left</span> و<span class="ltr">right</span> و<span class="ltr">bottom</span> مش بيأثروا عليه خالص.</p>
-        <h3>relative</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">relative</span></summary><div class="lsecin">
         <p><span class="ltr">relative</span> بيسيب مكان العنصر في التدفق زي ما هو، وبيتحرك هو ظاهريًا بـ<span class="ltr">top</span> و<span class="ltr">left</span> من مكانه الأصلي. العناصر التانية مش بتتأثر بحركته، فمكانه القديم بيفضل محجوز. وأهم استخدام له: إنه يبقى «مرجع» للعناصر <span class="ltr">absolute</span> اللي جواه.</p>
-        <h3>absolute</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">absolute</span></summary><div class="lsecin">
         <p><span class="ltr">absolute</span> بيخرج العنصر من التدفق خالص (مش بياخد مساحة)، وبيتحدد مكانه بالنسبة لأقرب أب عنده <span class="ltr">position</span> غير <span class="ltr">static</span>. لو مفيش أب كده، بيتحدد بالنسبة للصفحة كلها. ده أساس أي عنصر متراكب: شارة على صورة، قايمة منسدلة، أيقونة جوه زرار.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -118,7 +122,8 @@
 }</code></pre>
         </div>
         <p>لاحظ <span class="ltr">inset-inline-start</span>: نفس فكرة <span class="ltr">left</span> لكن بتحترم اتجاه الصفحة. في صفحة عربية (RTL) بتبقى على اليمين، وفي صفحة إنجليزية على الشمال. استخدمها بدل <span class="ltr">left</span> و<span class="ltr">right</span> في أي موقع عربي.</p>
-        <h3>fixed</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">fixed</span></summary><div class="lsecin">
         <p><span class="ltr">fixed</span> بيخرج من التدفق وبيتثبت بالنسبة لنافذة المتصفح، فبيفضل في مكانه وانت بتنزل في الصفحة. الهيدر الثابت والزرار العائم بيستخدموه. خد بالك: لو فيه أب عنده <span class="ltr">transform</span> أو <span class="ltr">filter</span> أو <span class="ltr">perspective</span>، العنصر الـ<span class="ltr">fixed</span> بيتثبت بالنسبة للأب ده مش للشاشة، وده بيلخبط ناس كتير.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -128,7 +133,8 @@
   inset-inline-end: 24px;
 }</code></pre>
         </div>
-        <h3>sticky</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">sticky</span></summary><div class="lsecin">
         <p><span class="ltr">sticky</span> خليط: العنصر بيتصرف عادي في التدفق، ولما توصل نقطة معينة في السكرول بيتثبت. لازم تحدد له <span class="ltr">top</span> (أو <span class="ltr">bottom</span>) عشان تعرف امتى يثبت. وعشان يشتغل، لازم محدش في الآباء يكون عنده <span class="ltr">overflow: hidden</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -139,7 +145,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> القاعدة العملية: <span class="ltr">relative</span> للأب اللي عايز تحدد جواه حاجة، و<span class="ltr">absolute</span> للحاجة نفسها، و<span class="ltr">sticky</span> للعناوين اللي تفضل باينة وانت بتنزل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو <span class="ltr">absolute</span> مش راضي يتحرك صح، السبب غالبًا إن مفيش أب عنده <span class="ltr">position: relative</span>، فالعنصر بيتحدد بالنسبة للصفحة كلها وبيطلع في مكان غريب.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -344,6 +350,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

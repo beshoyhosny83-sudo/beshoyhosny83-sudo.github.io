@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 38: section و article و aside: إمتى تستخدم مين", "description": "تلات وسوم بيتلخبطوا مع بعض، والفرق بينهم مش شكلي: كل واحد بيقول للمتصفح ومحرك البحث وقارئ الشاشة معنى مختلف. غلط الاختيار بينهم مش بيكسر الصفحة، لكنه بيضيّع الم", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/24.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>تلات وسوم بيتلخبطوا مع بعض، والفرق بينهم مش شكلي: كل واحد بيقول للمتصفح ومحرك البحث وقارئ الشاشة معنى مختلف. غلط الاختيار بينهم مش بيكسر الصفحة، لكنه بيضيّع المعنى.</p>
-        <h3>article: حاجة تقف لوحدها</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">article: حاجة تقف لوحدها</span></summary><div class="lsecin">
         <p><span class="ltr">article</span> محتوى مستقل بمعنى إنك لو خدته وحطيته في مكان تاني، هيبقى مفهوم لوحده: مقال، بوست، كارت منتج، تعليق. والقاعدة العملية: لو ليه عنوان وعنوانه لوحده بيفهمك المحتوى، يبقى <span class="ltr">article</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>blog.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,7 +102,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>section: جزء من حاجة أكبر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">section: جزء من حاجة أكبر</span></summary><div class="lsecin">
         <p><span class="ltr">section</span> قسم جوه محتوى أكبر، وبيجمّع محتوى ليه نفس الموضوع. مش مستقل لوحده، ومحتاج عنوان (<span class="ltr">h2</span> أو <span class="ltr">h3</span>) عشان يبقى ليه معنى. لو مفيش عنوان ومفيش موضوع مشترك، متستخدمهوش.</p>
         <div class="codewrap">
           <div class="cb"><span>course.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -112,7 +115,8 @@
   &lt;/ul&gt;
 &lt;/section&gt;</code></pre>
         </div>
-        <h3>aside: محتوى على الجنب</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">aside: محتوى على الجنب</span></summary><div class="lsecin">
         <p><span class="ltr">aside</span> محتوى مرتبط بالموضوع الأساسي بس مش جزء منه: معلومات جانبية، روابط ذات صلة، إعلان، صندوق نصيحة. لو شيلته المحتوى الأساسي بيفضل مفهوم — وده اختبار سريع: شيله، لو المحتوى ناقص يبقى مش aside.</p>
         <div class="codewrap">
           <div class="cb"><span>lesson.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -121,7 +125,8 @@
   &lt;p&gt;اختبر صفحتك على شاشة ٣٦٠ بكسل قبل ما ترفعها.&lt;/p&gt;
 &lt;/aside&gt;</code></pre>
         </div>
-        <h3>الترتيب الطبيعي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الترتيب الطبيعي</span></summary><div class="lsecin">
         <p>الشكل المعتاد لصفحة مقال: <span class="ltr">main</span> جواه <span class="ltr">article</span>، وجوه <span class="ltr">article</span> كذا <span class="ltr">section</span> لكل جزء من المقال، وجنبه <span class="ltr">aside</span>. الصفحة الرئيسية: <span class="ltr">main</span> جواه <span class="ltr">section</span> لكل قسم من أقسام الصفحة، وكل قسم فيه <span class="ltr">article</span> لكل كارت محتوى.</p>
         <div class="codewrap">
           <div class="cb"><span>post.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -134,11 +139,12 @@
   &lt;aside&gt;&lt;h2&gt;مواضيع ذات صلة&lt;/h2&gt;&lt;/aside&gt;
 &lt;/main&gt;</code></pre>
         </div>
-        <h3>اختبار سريع</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">اختبار سريع</span></summary><div class="lsecin">
         <p>اسأل نفسك تلات أسئلة بالترتيب: المحتوى ده مستقل بمعناه؟ يبقى <span class="ltr">article</span>. جزء من موضوع أكبر وليه عنوان؟ يبقى <span class="ltr">section</span>. على الجنب ومساعد؟ يبقى <span class="ltr">aside</span>. لو الإجابات كلها لأ، يبقى <span class="ltr">div</span> عادي.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو محتار بين section وdiv، استخدم div. div محايد ومش بيغلط، لكن section من غير عنوان بيبقى ضوضاء في الهيكل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش section كبديل عن div في التصميم. الوسوم الدلالية ليها معنى، ولو استخدمتها كحاوية تنسيق بس، الهيكل بيبقى مضلّل.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -337,6 +343,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

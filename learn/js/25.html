@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 25: قوالب النصوص (template literals)", "description": "لو بتجمع نصوص بمتغيرات، `+` بتخلي الكود مليان علامات. قوالب النصوص (backtick) بتنضّف ده خالص.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/25.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لو بتجمع نصوص بمتغيرات، <span class="ltr">+</span> بتخلي الكود مليان علامات. قوالب النصوص (backtick) بتنضّف ده خالص.</p>
-        <h3>التركيب</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التركيب</span></summary><div class="lsecin">
         <p>النص بين علامتين backtick <span class="ltr">، وأي متغير جوه </span>${}<span class="ltr"> بيتحول لقيمته. أي تعبير جوه </span>${}<span class="ltr"> بيتحسب، مش بس متغيرات.</span></p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,7 +102,8 @@ console.log(`المجموع: ${count * 2}`);">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>أسطر متعددة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أسطر متعددة</span></summary><div class="lsecin">
         <p>من غير backtick، السطر الجديد محتاج <span class="ltr">\n</span>. مع القوالب، بتكتب السطر زي ما هو والنص بيحتفظ بالتنسيق.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -112,7 +115,8 @@ console.log(`المجموع: ${count * 2}`);">
 `;
 console.log(card);</code></pre>
         </div>
-        <h3>استخدام عملي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">استخدام عملي</span></summary><div class="lsecin">
         <p>بناء HTML من بيانات، رسائل خطأ فيها تفاصيل، وعناوين ديناميكية. القوالب بتخلي النص مقروء وانت بتقراه كأنه النتيجة النهائية.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -127,13 +131,15 @@ const html = lessons
 
 console.log(html);</code></pre>
         </div>
-        <h3>خد بالك من الأمان</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">خد بالك من الأمان</span></summary><div class="lsecin">
         <p>لو بتحط نص جاي من مستخدم جوه قالب HTML وتبعته لـ<span class="ltr">innerHTML</span>، ممكن يبقى فيه كود خبيث. الحل: استخدم <span class="ltr">textContent</span>، أو نظّف النص، أو ابني العناصر بـ<span class="ltr">createElement</span>.</p>
-        <h3>علامة backtick جوه النص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">علامة backtick جوه النص</span></summary><div class="lsecin">
         <p>لو محتاج backtick جوه القالب، اكتبه بهروب: <span class="ltr"></span> \<span class="ltr"> </span><span class="ltr">. ولو محتاج </span>${<span class="ltr"> كنص عادي، اكتب </span>\${<span class="ltr">.</span></p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم القوالب لأي نص فيه متغير واحد على الأقل. <span class="ltr">'أهلاً ' + name</span> أطول وأصعب في القراءة من <span class="ltr"></span> <span class="ltr">أهلاً ${name}</span> <span class="ltr"></span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> قالب فيه نص من مستخدم + <span class="ltr">innerHTML</span> = ثغرة XSS. القوالب سهّلت الكتابة، وماسهّلتش الأمان.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -345,6 +351,6 @@ console.log(html);</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

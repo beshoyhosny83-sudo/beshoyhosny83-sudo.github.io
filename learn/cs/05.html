@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 5: الشروط وswitch", "description": "الشروط بتحدد مسار التنفيذ. C# فيها `if/else` التقليدية و`switch` العبارة و`switch` التعبير الحديث.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/05.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الشروط بتحدد مسار التنفيذ. C# فيها <span class="ltr">if/else</span> التقليدية و<span class="ltr">switch</span> العبارة و<span class="ltr">switch</span> التعبير الحديث.</p>
-        <h3>if وelse</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">if وelse</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>If.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -111,7 +113,8 @@ class Program
 }</code></pre>
         </div>
         <p>الشرط لازم يكون <span class="ltr">bool</span> صريح. C# مش بتقبل رقم مكان الشرط زي C، وده بيمنع أخطاء كتير.</p>
-        <h3>switch تعبير</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">switch تعبير</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>SwitchExpr.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -135,7 +138,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">switch</span> التعبير بيرجع قيمة، و<span class="ltr">_</span> معناها «أي حالة تانية». أنضف من سلسلة if طويلة وبيضمن إن كل الحالات متغطية.</p>
-        <h3>switch على نص أو enum</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">switch على نص أو enum</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>SwitchCase.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -168,7 +172,8 @@ class Program
           <li><span class="lbl"><span class="ltr">default</span> بتمسك أي حالة مش مذكورة.</span></li>
           <li><span class="lbl">من C# 8 تقدر تستخدم <span class="ltr">switch</span> تعبير في معظم الحالات.</span></li>
         </ul>
-        <h3>العمليات المنطقية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">العمليات المنطقية</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Logic.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -194,7 +199,7 @@ class Program
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو عندك أكتر من شرطين على نفس المتغير، <span class="ltr">switch</span> تعبير بيبقى أوضح من if متسلسلة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> نسيان <span class="ltr">break</span> في <span class="ltr">switch</span> العبارة بيدي خطأ ترجمة في C# (مش سلوك صامت زي C)، وده مكسب أمان.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -386,6 +391,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

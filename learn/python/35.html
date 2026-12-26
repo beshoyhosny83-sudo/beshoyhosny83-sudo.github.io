@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 35: dataclasses وproperty", "description": "فئات البيانات البسيطة بتتكتب كل مرة بـ`__init__` و`__repr__` و`__eq__`. `dataclass` بتعملهم تلقائياً.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/35.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>فئات البيانات البسيطة بتتكتب كل مرة بـ<span class="ltr">__init__</span> و<span class="ltr">__repr__</span> و<span class="ltr">__eq__</span>. <span class="ltr">dataclass</span> بتعملهم تلقائياً.</p>
-        <h3>dataclass</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">dataclass</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>dataclass.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>from dataclasses import dataclass, field
@@ -102,7 +104,8 @@ print(lesson)
 print(lesson == Lesson("الدوال", 14))   # True</code></pre>
         </div>
         <p><span class="ltr">field(default_factory=list)</span> بيعمل قايمة جديدة لكل كائن. القيمة الافتراضية المباشرة <span class="ltr">[]</span> كانت هتشارك نفس القايمة بين كل الكائنات.</p>
-        <h3>property</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">property</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>property.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>class Lesson:
@@ -117,7 +120,8 @@ lesson = Lesson(840)
 print(lesson.minutes)   # 14</code></pre>
         </div>
         <p><span class="ltr">@property</span> بتخلي الطريقة تتقرا كأنها خصيصة، من غير أقواس. مفيدة للقيم المحسوبة من حقول تانية.</p>
-        <h3>setter</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">setter</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>setter.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>class Lesson:
@@ -134,11 +138,12 @@ print(lesson.minutes)   # 14</code></pre>
             raise ValueError("مش ممكن قيمة سالبة")
         self.minutes = value * 60</code></pre>
         </div>
-        <h3>إمتى dataclass</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى dataclass</span></summary><div class="lsecin">
         <p>استخدم <span class="ltr">dataclass</span> لما الفئة أساساً بيانات بحقول، من غير منطق معقد. لو فيه قواعد كتير أو سلوك، فئة عادية أوضح.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> <span class="ltr">dataclass(frozen=True)</span> بتعمل كائن غير قابل للتعديل، وده مفيد للقيم اللي لازم تفضل ثابتة زي الإعدادات.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متحطش قيم متعددة زي <span class="ltr">[]</span> أو <span class="ltr">{}</span> كقيمة افتراضية في dataclass. استخدم <span class="ltr">field(default_factory=...)</span> وإلا كل الكائنات هتشارك نفس القايمة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -340,6 +345,6 @@ print(lesson.minutes)   # 14</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

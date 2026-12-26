@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 24: تقسيم الكود: lazy وSuspense", "description": "كل ما التطبيق يكبر، ملف الـJavaScript بيكبر معاه، والزائر بينزّل كود صفحات مش هيفتحها. التقسيم بيحمّل الجزء المطلوب بس.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/24.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>كل ما التطبيق يكبر، ملف الـJavaScript بيكبر معاه، والزائر بينزّل كود صفحات مش هيفتحها. التقسيم بيحمّل الجزء المطلوب بس.</p>
-        <h3>التحميل عند الحاجة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التحميل عند الحاجة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>LessonPage.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import { lazy, Suspense } from 'react';
@@ -105,7 +107,8 @@ function LessonPage({ open }) {
 }</code></pre>
         </div>
         <p><span class="ltr">lazy</span> بترجع مكوّناً بيحمّل ملفه عند أول عرض. <span class="ltr">Suspense</span> بتعرض <span class="ltr">fallback</span> وقت التحميل. من غير <span class="ltr">Suspense</span>، React هترمي خطأ.</p>
-        <h3>تقسيم حسب المسار</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تقسيم حسب المسار</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>routes.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const Home = lazy(() =&gt; import('./pages/Home.jsx'));
@@ -113,18 +116,20 @@ const Courses = lazy(() =&gt; import('./pages/Courses.jsx'));
 const Exam = lazy(() =&gt; import('./pages/Exam.jsx'));</code></pre>
         </div>
         <p>تقسيم حسب المسار هو الأنفع في أغلب المواقع: الزائر بينزّل كود الصفحة اللي بيفتحها بس. الصفحة الرئيسية بتتحمل أسرع، والصفحات التانية بتتحمل لما تفتح.</p>
-        <h3>حاجات تستاهل التقسيم</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حاجات تستاهل التقسيم</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">محرر أكواد أو مكتبة رسم.</span></li>
           <li><span class="lbl">صفحات داخلية مش الكل بيفتحها.</span></li>
           <li><span class="lbl">مودالات كبيرة.</span></li>
           <li><span class="lbl">مكتبات تقيلة زي خرائط أو تقارير.</span></li>
         </ul>
-        <h3>متقسّمش زيادة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">متقسّمش زيادة</span></summary><div class="lsecin">
         <p>كل ملف منفصل = طلب شبكة إضافي. تقسيم كل مكوّن صغير بيبطّأ التطبيق بدل ما يسرّعه. قسّم عند حدود واضحة: صفحة، نافذة، مكتبة كبيرة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> شوف حجم الملفات في تقرير البناء (<span class="ltr">npm run build</span>) وشوف أكبر ملف. هو ده أول مكان يستاهل التقسيم.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">lazy</span> محتاجة أن الملف يكون export default، أو تحدد الـnamed export بنفسك: <span class="ltr">lazy(() =&gt; import('./X.jsx').then(m =&gt; ({ default: m.X })))</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -316,6 +321,6 @@ const Exam = lazy(() =&gt; import('./pages/Exam.jsx'));</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

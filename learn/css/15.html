@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 15: التباين: إزاي تتأكد إن النص مقروء فعلًا", "description": "التباين هو الفرق بين لون النص ولون الخلفية. لو الفرق قليل، النص بيختفي — مش على شاشتك، عند الناس اللي بتقرا في الشمس أو عندهم ضعف نظر أو شاشة رخيصة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/15.html">
 <meta property="og:type" content="article">
@@ -83,10 +83,13 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>التباين هو الفرق بين لون النص ولون الخلفية. لو الفرق قليل، النص بيختفي — مش على شاشتك، عند الناس اللي بتقرا في الشمس أو عندهم ضعف نظر أو شاشة رخيصة.</p>
-        <h3>الأرقام اللي تهم</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الأرقام اللي تهم</span></summary><div class="lsecin">
         <p>معيار WCAG بيطلب نسبة تباين ٤.٥:١ على الأقل للنص العادي، و٣:١ للنص الكبير (٢٤ بكسل أو ١٨.٦٦ عريض). وللعناصر التفاعلية زي الحدود والأيقونات المهمة: ٣:١.</p>
-        <h3>إزاي تحسبها</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إزاي تحسبها</span></summary><div class="lsecin">
         <p>الحساب معتمد على سطوع الألوان النسبي. مش محتاج تحسبها بإيدك: افتح WebAIM Contrast Checker، حط لون النص والخلفية، وشوف النسبة والتقييم (Pass/Fail). جرّب لحد ما توصل لدرجة مقبولة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -108,7 +111,8 @@ background: #fff;">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الثيم الداكن</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الثيم الداكن</span></summary><div class="lsecin">
         <p>في الثيم الداكن، النص الرمادي الفاتح على الأسود بيكسر القاعدة بسرعة. خلي النص الأساسي قريب من الأبيض (<span class="ltr">#EDEDF2</span>)، والنص الثانوي مش أقل من <span class="ltr">#9A9AA8</span>، والحدود أوضح شوية من اللي بتحبه عينك.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -120,11 +124,12 @@ background: #fff;">
   color: #9A9AA8;        /* نص ثانوي */
 }</code></pre>
         </div>
-        <h3>التباين مش اللون بس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التباين مش اللون بس</span></summary><div class="lsecin">
         <p>الفرق في الحجم والوزن بيساعد كمان. نص صغير رمادي بتباين ٤.٥ مقبول نظريًا، لكنه متعب. لو النص مهم، كبّره أو غلّظه بدل ما تلعب في اللون.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قبل ما تنشر، شوف الصفحة في وضع الإضاءة العالية على الموبايل، أو صوّرها وقلّل سطوع الصورة. اللي بيفضل مقروء ده هو اللي مضمون.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> التباين الضعيف مش اختيار جمالي. حد من كل ١٢ راجل عنده مشكلة في تمييز الألوان، ونص رمادي على رمادي بيبقى غير موجود بالنسبة له.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -327,6 +332,6 @@ background: #fff;">
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

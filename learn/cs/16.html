@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 16: nullable: القيمة اللي ممكن تكون فاضية", "description": "في C# الأنواع الرقمية مش بتقبل `null` افتراضياً. لما تحتاج «قيمة أو مفيش»، بتستخدم `int?` للنوع القيمي، و`string?` للنوع المرجعي.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/16.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>في C# الأنواع الرقمية مش بتقبل <span class="ltr">null</span> افتراضياً. لما تحتاج «قيمة أو مفيش»، بتستخدم <span class="ltr">int?</span> للنوع القيمي، و<span class="ltr">string?</span> للنوع المرجعي.</p>
-        <h3>نوع قيمي قابل للـnull</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">نوع قيمي قابل للـnull</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Nullable.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -111,7 +113,8 @@ class Program
           <li><span class="lbl"><span class="ltr">??</span> بتدي بديل لو القيمة null.</span></li>
           <li><span class="lbl"><span class="ltr">??=</span> بتسند بديل لو المتغير null.</span></li>
         </ul>
-        <h3>null conditional</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">null conditional</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>NullConditional.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -134,7 +137,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">?.</span> بتوقف السلسلة كلها وترجع <span class="ltr">null</span> بدل ما ترمي <span class="ltr">NullReferenceException</span>. استخدمها مع <span class="ltr">??</span> عشان تدي قيمة افتراضية.</p>
-        <h3>نمط الفحص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">نمط الفحص</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>PatternCheck.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -152,7 +156,8 @@ class Program
     }
 }</code></pre>
         </div>
-        <h3>قواعد عملية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قواعد عملية</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">استخدم <span class="ltr">int?</span> لما الغياب معنى حقيقي، مش كبديل عن قيمة افتراضية.</span></li>
           <li><span class="lbl"><span class="ltr">??</span> بديل سريع، لكن لو الغياب حالة مهمة افحص بـ<span class="ltr">HasValue</span>.</span></li>
@@ -162,7 +167,7 @@ class Program
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> أي دالة ممكن ترجع «مفيش»، خلي نوع إرجاعها <span class="ltr">int?</span> أو <span class="ltr">Lesson?</span>. ده بيوضح النية للمترجم وللقارئ.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">maybeCount.Value</span> على قيمة فاضية بيرمي <span class="ltr">InvalidOperationException</span>. استخدم <span class="ltr">??</span> أو افحص <span class="ltr">HasValue</span> الأول.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -354,6 +359,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

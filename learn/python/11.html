@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 11: tuples: قايمة ما بتتغيرش", "description": "الـtuple زي القايمة لكن مش قابلة للتعديل بعد الإنشاء. مناسبة للبيانات الثابتة اللي لازم تفضل زي ما هي.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/11.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الـtuple زي القايمة لكن مش قابلة للتعديل بعد الإنشاء. مناسبة للبيانات الثابتة اللي لازم تفضل زي ما هي.</p>
-        <h3>الإنشاء</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الإنشاء</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>tuple.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>point = (3, 5)
@@ -92,7 +94,8 @@ colors = ("أحمر", "أخضر")
 single = (7,)     # فاصلة ضرورية لعنصر واحد</code></pre>
         </div>
         <p><span class="ltr">(7)</span> دي رقم بين أقواس، مش tuple. العنصر الواحد لازم يبقى فيه فاصلة: <span class="ltr">(7,)</span>.</p>
-        <h3>الاستخدام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستخدام</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>unpack.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>point = (3, 5)
@@ -102,14 +105,16 @@ print(x, y)
 print(point[0])
 print(len(point))</code></pre>
         </div>
-        <h3>الفايدة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفايدة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">أمان: مفيش تعديل بالغلط.</span></li>
           <li><span class="lbl">سرعة أعلى شوية من القايمة.</span></li>
           <li><span class="lbl">تقدر تكون مفتاح في قاموس (القايمة لأ).</span></li>
           <li><span class="lbl">بترجع أكتر من قيمة من دالة بشكل طبيعي.</span></li>
         </ul>
-        <h3>إرجاع أكتر من قيمة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إرجاع أكتر من قيمة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>minmax.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>def min_max(numbers):
@@ -119,7 +124,8 @@ low, high = min_max([4, 9, 1])
 print(low, high)   # 1 9</code></pre>
         </div>
         <p>الدالة بترجع tuple فعلياً، والتفكيك بيوزع القيم على متغيرين. ده النمط الأشهر لاستخدام tuples.</p>
-        <h3>التحويل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحويل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>convert.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>items = tuple([1, 2, 3])
@@ -127,7 +133,7 @@ back = list(items)</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو البيانات مجموعة قيم ثابتة زي إحداثيات أو إعدادات، استخدم tuple. لو هتتغير، قايمة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الـtuple نفسها ما بتتغيرش، لكن لو جواها قايمة، القايمة دي ممكن تتعدل. الثبات هنا على مستوى العناصر المباشرة بس.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -329,6 +335,6 @@ back = list(items)</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

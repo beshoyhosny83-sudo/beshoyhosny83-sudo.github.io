@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 34: constexpr: حساب وقت الترجمة", "description": "`constexpr` بتقول للمترجم: القيمة دي ممكن تتحسب وقت الترجمة. النتيجة بتبقى ثابتة ومفيش أي تكلفة وقت التشغيل.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/34.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">constexpr</span> بتقول للمترجم: القيمة دي ممكن تتحسب وقت الترجمة. النتيجة بتبقى ثابتة ومفيش أي تكلفة وقت التشغيل.</p>
-        <h3>قيم ثابتة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">قيم ثابتة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>constexpr1.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -99,7 +101,8 @@ int main() {
 }</code></pre>
         </div>
         <p><span class="ltr">const</span> معناها «مش هتتغير»، و<span class="ltr">constexpr</span> معناها «بتتحسب وقت الترجمة». أي <span class="ltr">constexpr</span> هي <span class="ltr">const</span>، والعكس مش صحيح.</p>
-        <h3>دوال constexpr</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">دوال constexpr</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>constexpr2.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -121,7 +124,8 @@ int main() {
 }</code></pre>
         </div>
         <p>الدالة <span class="ltr">constexpr</span> بتشتغل في الحالتين: وقت الترجمة لو المدخل ثابت، ووقت التشغيل لو المدخل متغير. نفس الكود، بدون نسختين.</p>
-        <h3>if constexpr</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">if constexpr</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>ifconstexpr.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -144,7 +148,8 @@ int main() {
 }</code></pre>
         </div>
         <p><span class="ltr">if constexpr</span> بتختار الفرع وقت الترجمة، فالفرع اللي مش متطابق مبيترجمش أصلاً. دي أداة أساسية في القوالب.</p>
-        <h3>فوايد عملية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">فوايد عملية</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">أرقام سحرية بتتحول لثوابت مسمّاة.</span></li>
           <li><span class="lbl">حسابات ثابتة بتتم مرة واحدة وقت البناء.</span></li>
@@ -153,7 +158,7 @@ int main() {
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> أي رقم مهم في الكود يستحق <span class="ltr">constexpr</span> باسم واضح. الكود بيقرا أسرع والأخطاء بتقل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">constexpr</span> مش «أسرع دايماً»: هي وعد إن الحساب ممكن يتم وقت الترجمة. لو المدخل متغير، بترجع لحساب عادي.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -345,6 +350,6 @@ int main() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

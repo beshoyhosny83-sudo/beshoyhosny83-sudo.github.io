@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 22: Math و Date: أدوات جاهزة", "description": "فيه أدوات جاهزة في JavaScript بتوفر وقت كبير: حسابات رياضية وتواريخ. مش محتاج مكتبة لأغلب الحاجات البسيطة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/22.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>فيه أدوات جاهزة في JavaScript بتوفر وقت كبير: حسابات رياضية وتواريخ. مش محتاج مكتبة لأغلب الحاجات البسيطة.</p>
-        <h3>Math</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">Math</span></summary><div class="lsecin">
         <p><span class="ltr">Math.round</span> بتقرّب لأقرب صحيح، <span class="ltr">Math.floor</span> لتحت، <span class="ltr">Math.ceil</span> لفوق، و<span class="ltr">Math.random</span> رقم عشوائي بين ٠ و١. و<span class="ltr">Math.max</span> و<span class="ltr">Math.min</span> بين قيم.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,14 +102,16 @@ console.log(Math.max(3, 9, 2));  // 9">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>رقم عشوائي في مدى</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">رقم عشوائي في مدى</span></summary><div class="lsecin">
         <p>عشان تجيب رقم صحيح بين ١ و١٠: <span class="ltr">Math.floor(Math.random() * 10) + 1</span>. من غير <span class="ltr">floor</span> هيطلع كسر، ومن غير <span class="ltr">+1</span> هيبدأ من صفر.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const dice = Math.floor(Math.random() * 6) + 1;
 console.log(dice);   // من 1 لـ6</code></pre>
         </div>
-        <h3>Date</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">Date</span></summary><div class="lsecin">
         <p><span class="ltr">new Date()</span> الوقت الحالي، و<span class="ltr">new Date('2026-01-22')</span> تاريخ محدد. <span class="ltr">getFullYear</span> و<span class="ltr">getMonth</span> و<span class="ltr">getDate</span> بتقرا الأجزاء — وخد بالك: الشهور بتبدأ من صفر، فشهر ١ هو <span class="ltr">0</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -116,7 +120,8 @@ console.log(now.getFullYear());
 console.log(now.getMonth() + 1);   // الشهر الحقيقي
 console.log(now.getDate());</code></pre>
         </div>
-        <h3>التنسيق</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التنسيق</span></summary><div class="lsecin">
         <p><span class="ltr">toLocaleDateString('ar-EG')</span> بتنسّق التاريخ بالعربي. و<span class="ltr">toISOString</span> بترجعه بصيغة موحّدة (<span class="ltr">YYYY-MM-DDTHH:mm:ss.sssZ</span>) — مناسبة للتخزين والمقارنة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -124,7 +129,8 @@ console.log(now.getDate());</code></pre>
 console.log(d.toLocaleDateString('ar-EG'));
 console.log(d.toISOString().slice(0, 10));   // 2026-01-22</code></pre>
         </div>
-        <h3>حساب الفرق</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حساب الفرق</span></summary><div class="lsecin">
         <p>طرح تاريخين بيرجع رقم بالملي ثانية. عشان تحوّله لأيام: اقسم على (١٠٠٠ × ٦٠ × ٦٠ × ٢٤). ده أساس عدّادات الأيام المتبقية.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -135,7 +141,7 @@ console.log(days);   // 10</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خزّن التواريخ بصيغة ISO، ونسّقها للعرض بـ<span class="ltr">toLocaleDateString</span>. كده المقارنة سهلة والعرض مفهوم.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> شهور <span class="ltr">Date</span> بتبدأ من صفر. لو عرضت <span class="ltr">getMonth()</span> مباشرة، هتلاقي الشهر ناقص واحد دايمًا.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -347,6 +353,6 @@ console.log(days);   // 10</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

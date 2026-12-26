@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 20: lambda وmap وfilter", "description": "`lambda` دالة صغيرة في سطر، من غير اسم. بتستخدم لما تحتاج دالة بسيطة مرة واحدة، زي مفتاح ترتيب أو شرط فلترة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/20.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">lambda</span> دالة صغيرة في سطر، من غير اسم. بتستخدم لما تحتاج دالة بسيطة مرة واحدة، زي مفتاح ترتيب أو شرط فلترة.</p>
-        <h3>الشكل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الشكل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>lambda.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>double = lambda n: n * 2
@@ -95,13 +97,15 @@ def double(n):
     return n * 2</code></pre>
         </div>
         <p>الـlambda بترجع تعبير واحد بس. مفيش <span class="ltr">return</span> مكتوبة، ومفيش أكتر من سطر. لو محتاج منطق أكتر، اكتب دالة عادية.</p>
-        <h3>مع sorted</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">مع sorted</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>lambda_sort.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>words = ["بيت", "مدرسة", "كتاب"]
 print(sorted(words, key=lambda w: len(w)))</code></pre>
         </div>
-        <h3>map وfilter</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">map وfilter</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>map_filter.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>numbers = [1, 2, 3, 4]
@@ -113,7 +117,8 @@ print(doubled)   # [2, 4, 6, 8]
 print(evens)     # [2, 4]</code></pre>
         </div>
         <p><span class="ltr">map</span> بتطبّق دالة على كل عنصر، و<span class="ltr">filter</span> بتسيب العناصر اللي الشرط بيرجع فيها <span class="ltr">True</span>. النتيجة لازم تتحول لقايمة لو محتاجها.</p>
-        <h3>الاختصار أوضح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاختصار أوضح</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>comp_better.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code># أوضح وأسرع في القراءة
@@ -123,7 +128,7 @@ evens = [n for n in numbers if n % 2 == 0]</code></pre>
         <p>الاختصار (comprehension) بيغني عن <span class="ltr">map</span> و<span class="ltr">filter</span> في أغلب الحالات، وأسهل في القراءة. استخدم <span class="ltr">map</span> و<span class="ltr">filter</span> لو الدالة موجودة أصلاً.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم lambda في مفتاح الترتيب والفلترة البسيطة. لو الـlambda بقت طويلة أو متداخلة، حوّلها لدالة مسماة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">map</span> و<span class="ltr">filter</span> في Python 3 بيرجعوا iterators مش قوايم. لو طبعتهم مباشرة هتشوف كائن، ولازم <span class="ltr">list()</span> عشان تشوف العناصر.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -325,6 +330,6 @@ evens = [n for n in numbers if n % 2 == 0]</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

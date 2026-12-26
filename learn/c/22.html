@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 22: calloc وrealloc: مصفوفة بتكبر", "description": "`calloc` بتحجز وتصفّر، و`realloc` بتغيّر حجم بلوك محجوز مع الحفاظ على المحتوى القديم.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/c/22.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">calloc</span> بتحجز وتصفّر، و<span class="ltr">realloc</span> بتغيّر حجم بلوك محجوز مع الحفاظ على المحتوى القديم.</p>
-        <h3>calloc</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">calloc</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>calloc.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -107,7 +109,8 @@ int main(void) {
     return 0;
 }</code></pre>
         </div>
-        <h3>realloc</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">realloc</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>realloc.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdio.h&gt;
@@ -137,7 +140,8 @@ int main(void) {
 }</code></pre>
         </div>
         <p><span class="ltr">realloc</span> ممكن ترجع نفس العنوان أو عنوان جديد. لو رجعت <span class="ltr">NULL</span>، البلوك القديم لسه صالح، فمتضيّعش المؤشر القديم قبل ما تتأكد.</p>
-        <h3>النمو التدريجي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">النمو التدريجي</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>grow.c</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;stdlib.h&gt;
@@ -165,11 +169,12 @@ int main(void) {
 }</code></pre>
         </div>
         <p>مضاعفة السعة كل مرة بتخلي عدد عمليات realloc صغير، وده النمط اللي بتستخدمه المكتبات في القوايم الديناميكية.</p>
-        <h3>التصفير بعد النمو</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التصفير بعد النمو</span></summary><div class="lsecin">
         <p>الجزء الجديد من <span class="ltr">realloc</span> مش مصفّر. لو محتاج أصفار، صفّره بنفسك بـ<span class="ltr">memset</span> أو احجز بـ<span class="ltr">calloc</span> وانسخ.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> افصل بين الحجم المستخدم والسعة المحجوزة. كده تعرف امتى تكبّر، ومش بتحجز ذاكرة زيادة مع كل عنصر.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">realloc(ptr, 0)</span> سلوكها غير مضمون في المعايير القديمة. للحجم صفر، حرر الذاكرة بـ<span class="ltr">free</span> بدل realloc.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -361,6 +366,6 @@ int main(void) {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

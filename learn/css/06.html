@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 6: الأولويات: لما تنسيقين يتعارضوا مين بيكسب", "description": "لما تكتب تنسيقين لنفس العنصر بنفس الخاصية، واحد بس بيكسب. اللي بيحدد مين هو ثلاث حاجات بالترتيب: الأهمية (`!important`)، ثم قوة المحدد، ثم الترتيب في الملف.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/06.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لما تكتب تنسيقين لنفس العنصر بنفس الخاصية، واحد بس بيكسب. اللي بيحدد مين هو ثلاث حاجات بالترتيب: الأهمية (<span class="ltr">!important</span>)، ثم قوة المحدد، ثم الترتيب في الملف.</p>
-        <h3>درجات القوة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">درجات القوة</span></summary><div class="lsecin">
         <p>المحددات ليها وزن: محدد النوع زي <span class="ltr">p</span> أخف وزنًا، الكلاس <span class="ltr">.note</span> أقوى، والآي دي <span class="ltr">#main</span> أقوى منهم. القاعدة العملية: آي دي &gt; كلاس &gt; نوع. وأي عدد من النوع مش بيغلب كلاس واحد.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -99,7 +101,8 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p>لو عنصر عنده <span class="ltr">id="main"</span> وكلاس <span class="ltr">note</span>، والاتنين فيهم <span class="ltr">color</span>، الآي دي بيكسب. ولو عندك عنصرين بنفس القوة، اللي متكتب آخر في الملف بيكسب — وده اسمه «التتالي» في اسم CSS.</p>
-        <h3>الترتيب بيحل التعادل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الترتيب بيحل التعادل</span></summary><div class="lsecin">
         <p>مثال: كلاسين على نفس العنصر وفيهم نفس الخاصية. اللي في الملف بعد التاني بيكسب، مش اللي في HTML الأول. ترتيب الكلاسات في خاصية class مش مؤثر.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -107,7 +110,8 @@
 .blue { color: blue; }
 /* العنصر class="red blue" هيطلع أزرق لأن .blue متكتب بعد .red */</code></pre>
         </div>
-        <h3>!important</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">!important</span></summary><div class="lsecin">
         <p>بيكسر كل القواعد وبيخلي التصريح يكسب أي حاجة. استخدمه في حالات نادرة جداً (تجاوز مكتبة خارجية مثلاً)، لأنه بيخلي التصحيح صعب: بعد ما تحطه في مكانين، مش هتعرف مين بيكسب إيه.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -115,11 +119,12 @@
   color: #B00020 !important;
 }</code></pre>
         </div>
-        <h3>إزاي تكتب محددات قوية بس نظيفة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إزاي تكتب محددات قوية بس نظيفة</span></summary><div class="lsecin">
         <p>خلي قوة محدداتك منخفضة ومتساوية: كلاسات بس، من غير آي دي في التنسيق، ومن غير تداخل عميق زي <span class="ltr">.page .wrap .card .body p</span>. المحدد الأقوى بيصعّب التعديل بعدين، وبيخليك تلجأ لـ<span class="ltr">!important</span>.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو محددك مش شغال، متزودش قوته على طول. افتح DevTools وشوف القاعدة اللي بتغلبه — غالباً هتلاقي كلاس أعمق أو تنسيق جاي بعدك.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">!important</span> مش بيحل المشكلة، بيأجّلها. كل مرة تحطه، انت بتخلي التعديل الجاي أصعب.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -322,6 +327,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 9: std::map وset", "description": "`std::map` قاموس مرتب بالمفاتيح، و`std::set` مجموعة قيم فريدة مرتبة. الاتنين بيدوروا بسرعة (O(log n)).", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C++ بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cpp/09.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">std::map</span> قاموس مرتب بالمفاتيح، و<span class="ltr">std::set</span> مجموعة قيم فريدة مرتبة. الاتنين بيدوروا بسرعة (O(log n)).</p>
-        <h3>map</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">map</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>map.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -105,7 +107,8 @@ int main() {
 }</code></pre>
         </div>
         <p><span class="ltr">lessons["js"]</span> بتضيف المفتاح لو مش موجود. للبحث بدون إضافة استخدم <span class="ltr">find</span> أو <span class="ltr">contains</span>.</p>
-        <h3>البحث</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">البحث</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>map_find.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -125,7 +128,8 @@ int main() {
     return 0;
 }</code></pre>
         </div>
-        <h3>set</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">set</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>set.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -145,7 +149,8 @@ int main() {
     return 0;
 }</code></pre>
         </div>
-        <h3>unordered_map</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">unordered_map</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>unordered.cpp</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>#include &lt;iostream&gt;
@@ -165,7 +170,7 @@ int main() {
         <p><span class="ltr">unordered_map</span> مش بترتب المفاتيح، لكن البحث فيها أسرع في المتوسط. لو مش محتاج ترتيب، استخدمها.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو محتاج ترتيب المفاتيح، <span class="ltr">map</span>. لو محتاج سرعة ومش محتاج ترتيب، <span class="ltr">unordered_map</span>.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">map[key]</span> بتضيف عنصر افتراضي لو المفتاح مش موجود. في دالة <span class="ltr">const</span> مينفعش تستخدمها، استخدم <span class="ltr">find</span> أو <span class="ltr">at</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -357,6 +362,6 @@ int main() {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

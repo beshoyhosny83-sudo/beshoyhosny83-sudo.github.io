@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 25: HttpClient: كلام مع API", "description": "`HttpClient` بتطلب من سيرفر وتقرا الرد. في C# كل الطلبات غير متزامنة، فمش بتقفل البرنامج وانت مستني.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس C# بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT15M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/cs/25.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">HttpClient</span> بتطلب من سيرفر وتقرا الرد. في C# كل الطلبات غير متزامنة، فمش بتقفل البرنامج وانت مستني.</p>
-        <h3>طلب GET</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">طلب GET</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>HttpGet.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -103,7 +105,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">GetStringAsync</span> بترجع النص. لو محتاج حالة الرد والهيدرز، استخدم <span class="ltr">GetAsync</span> واقرا <span class="ltr">StatusCode</span> و<span class="ltr">Content</span>.</p>
-        <h3>قراءة الرد بالتفصيل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قراءة الرد بالتفصيل</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>HttpStatus.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -127,7 +130,8 @@ class Program
     }
 }</code></pre>
         </div>
-        <h3>إرسال JSON</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إرسال JSON</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>HttpPost.cs</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>using System;
@@ -151,7 +155,8 @@ class Program
 }</code></pre>
         </div>
         <p><span class="ltr">StringContent</span> بتحط النص مع نوع المحتوى. النوع <span class="ltr">application/json</span> مهم عشان السيرفر يفهم إنه JSON.</p>
-        <h3>قواعد الاستخدام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قواعد الاستخدام</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">HttpClient</span> بيتعمل مرة واحدة ويعيش طول عمر التطبيق (أو يُدار بمصنع).</span></li>
           <li><span class="lbl">متعملش <span class="ltr">new HttpClient()</span> في كل طلب؛ ده بيستهلك sockets.</span></li>
@@ -161,7 +166,7 @@ class Program
         </ul>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> في التطبيقات الحقيقية استخدم <span class="ltr">IHttpClientFactory</span> (مع Dependency Injection) لإدارة الاتصالات وإعادة المحاولة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الطلبات الخارجية ممكن ترجع ٤٠٤ أو ٥٠٠ أو HTML مش JSON. افحص الحالة وتعامل مع الاستثناء <span class="ltr">HttpRequestException</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -353,6 +358,6 @@ class Program
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

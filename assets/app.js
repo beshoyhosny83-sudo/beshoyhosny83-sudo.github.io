@@ -1374,6 +1374,21 @@
     });
   }
 
+  /* ---------- أقسام الدرس: افتح/اقفل الكل ---------- */
+  var lsecAll = document.getElementById('lsecAll');
+  if (lsecAll) {
+    var lsecs = [].slice.call(document.querySelectorAll('details.lsec'));
+    var allOpen = function () { return lsecs.length && lsecs.every(function (d) { return d.open; }); };
+    var label = function () { lsecAll.textContent = allOpen() ? 'اقفل كل الأقسام' : 'افتح كل الأقسام'; };
+    lsecAll.addEventListener('click', function () {
+      var open = !allOpen();
+      lsecs.forEach(function (d) { d.open = open; });
+      label();
+    });
+    lsecs.forEach(function (d) { d.addEventListener('toggle', label); });
+    label();
+  }
+
   /* ---------- تسجيل Service Worker ---------- */
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {

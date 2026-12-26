@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 14: جلب بيانات آمن: تحميل وخطأ وإلغاء", "description": "طلب الشبكة ممكن ينجح، أو يفشل، أو يرجع بعد ما المستخدم مشي من الصفحة. الكود الصح بيتعامل مع التلاتة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/14.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>طلب الشبكة ممكن ينجح، أو يفشل، أو يرجع بعد ما المستخدم مشي من الصفحة. الكود الصح بيتعامل مع التلاتة.</p>
-        <h3>حالة كاملة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">حالة كاملة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>LessonPage.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function LessonPage({ id }) {
@@ -113,9 +115,11 @@
   return &lt;h1&gt;{state.data.title}&lt;/h1&gt;;
 }</code></pre>
         </div>
-        <h3>ليه AbortController</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه AbortController</span></summary><div class="lsecin">
         <p>لو المستخدم بدّل الدرس بسرعة، الطلب القديم ممكن يرجع بعد الجديد ويكتب فوقه. الإلغاء في دالة التنظيف بيمنع النتيجة القديمة من إنها توصل.</p>
-        <h3>زرار إعادة المحاولة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">زرار إعادة المحاولة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>LessonPage.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const [tries, setTries] = useState(0);
@@ -127,11 +131,12 @@ useEffect(() =&gt; {
 return &lt;button type="button" onClick={() =&gt; setTries(tries + 1)}&gt;جرّب تاني&lt;/button&gt;;</code></pre>
         </div>
         <p>الاعتمادية <span class="ltr">tries</span> بتخلي التأثير يتنفذ تاني لما تتغير. ده أبسط نمط لإعادة المحاولة من غير تكرار الكود.</p>
-        <h3>الطلب مش بيتعمل مرتين</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الطلب مش بيتعمل مرتين</span></summary><div class="lsecin">
         <p>لو حطيت <span class="ltr">state</span> جوه الاعتماديات، التأثير هيتشغل مع كل تحديث حالة ويدخل في حلقة. حط بس القيم اللي الطلب بيعتمد عليها: المعرّف أو الفلتر.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اجمع حالة الطلب في كائن واحد (<span class="ltr">loading, error, data</span>). كده مستحيل تعرض حالة متناقضة زي «بيتحمّل» مع بيانات موجودة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">fetch</span> مش بترمي خطأ على 404 أو 500. لازم تفحص <span class="ltr">res.ok</span>، وإلا هتعرض رد خطأ كأنه بيانات.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -323,6 +328,6 @@ return &lt;button type="button" onClick={() =&gt; setTries(tries + 1)}&gt;جرّ
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

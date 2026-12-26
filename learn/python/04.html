@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 4: الأرقام والعمليات الحسابية", "description": "العمليات الحسابية في Python واضحة، لكن فيه فرق مهم بين القسمة العادية وقسمة الأعداد الصحيحة.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس Python بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/python/04.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>العمليات الحسابية في Python واضحة، لكن فيه فرق مهم بين القسمة العادية وقسمة الأعداد الصحيحة.</p>
-        <h3>العمليات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">العمليات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>math.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>print(7 + 2)    # 9
@@ -96,7 +98,8 @@ print(7 % 2)    # 1
 print(7 ** 2)   # 49</code></pre>
         </div>
         <p><span class="ltr">/</span> بترجع عدد عشري دايماً، و<span class="ltr">//</span> بترجع الجزء الصحيح، و<span class="ltr">%</span> بترجع الباقي. الباقي مفيد في معرفة الزوجي والفردي وفي التقسيم على صفحات.</p>
-        <h3>الاختصارات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاختصارات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>short.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>total = 10
@@ -105,7 +108,8 @@ total -= 3    # 12
 total *= 2    # 24
 total //= 5   # 4</code></pre>
         </div>
-        <h3>التقريب</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التقريب</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>round.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>print(round(3.14159, 2))   # 3.14
@@ -113,9 +117,11 @@ print(abs(-7))             # 7
 print(max(3, 9, 4))        # 9
 print(min(3, 9, 4))        # 3</code></pre>
         </div>
-        <h3>أولوية العمليات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أولوية العمليات</span></summary><div class="lsecin">
         <p>الأقواس الأول، وبعدها الأس، وبعدها الضرب والقسمة، وبعدها الجمع والطرح. لو مش متأكد، حط أقواس: <span class="ltr">(a + b) / 2</span> أوضح من الاعتماد على الترتيب.</p>
-        <h3>حساب نسبة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">حساب نسبة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>percent.py</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>done = 7
@@ -125,7 +131,7 @@ print(str(percent) + "%")   # 70%</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو محتاج دقة مالية، اشتغل بالقروش كأعداد صحيحة أو استخدم <span class="ltr">Decimal</span>. الأعداد العشرية العادية بتجمع أخطاء صغيرة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> القسمة على صفر بترمي <span class="ltr">ZeroDivisionError</span> وبتوقف البرنامج. اتحقق من المقام قبل القسمة لو القيمة جاية من المستخدم.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -327,6 +333,6 @@ print(str(percent) + "%")   # 70%</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

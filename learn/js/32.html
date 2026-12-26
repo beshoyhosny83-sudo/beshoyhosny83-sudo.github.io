@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 32: الفئات (classes): قوالب للكائنات", "description": "لما تحتاج تعمل كذا كائن بنفس الشكل ونفس الدوال، الفئة (class) بتنظّم ده: تعريف واحد، ونسخ كتير.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/32.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لما تحتاج تعمل كذا كائن بنفس الشكل ونفس الدوال، الفئة (class) بتنظّم ده: تعريف واحد، ونسخ كتير.</p>
-        <h3>التعريف</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">التعريف</span></summary><div class="lsecin">
         <p><span class="ltr">class</span> وبعدها اسم، وفيها <span class="ltr">constructor</span> بيتنفّذ عند الإنشاء، ودوال (methods) بتتشارك بين كل النسخ.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -118,7 +120,8 @@ console.log(l.summary());">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>this جوه الفئة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">this جوه الفئة</span></summary><div class="lsecin">
         <p><span class="ltr">this</span> بيشاور على النسخة اللي بتشتغل عليها. لو مررت ميثود كمعامل (زي معالج حدث) من غير ما تربطها، <span class="ltr">this</span> بيضيع. الحل: <span class="ltr">bind</span> أو سهمية جوه الميثود أو تغليف الاستدعاء.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -131,7 +134,8 @@ const inc = c.inc.bind(c);
 inc();
 console.log(c.n);   // 1</code></pre>
         </div>
-        <h3>خصائص وطرق ثابتة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">خصائص وطرق ثابتة</span></summary><div class="lsecin">
         <p><span class="ltr">static</span> بتعرّف حاجة على الفئة نفسها مش على النسخ. مفيدة لدوال مساعدة أو إعدادات عامة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -140,7 +144,8 @@ console.log(c.n);   // 1</code></pre>
 }
 console.log(Money.format(250));   // 250 جنيه</code></pre>
         </div>
-        <h3>getters وsetters</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">getters وsetters</span></summary><div class="lsecin">
         <p><span class="ltr">get</span> و<span class="ltr">set</span> بيخلوا الوصول للخاصية بشكل دالة، من غير ما المستخدم يكتب أقواس. مفيدين للتحقق من القيمة أو حساب قيمة مش مخزّنة.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -152,11 +157,12 @@ console.log(Money.format(250));   // 250 جنيه</code></pre>
 const u = new User('  بيشوي  ');
 console.log(u.name);   // 'بيشوي'</code></pre>
         </div>
-        <h3>إمتى تستخدم class</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى تستخدم class</span></summary><div class="lsecin">
         <p>لو عندك بيانات وسلوك مرتبطين، وكذا نسخة بنفس الشكل. لو محتاج بس تجميع بيانات، كائن عادي كفاية. ومتستخدمش class لمجرد دالة واحدة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي الـconstructor بيحط بيانات بس، والحساب في الميثودز. الفئة اللي بتحسب حاجات كتير في الإنشاء بتبقى صعبة الاختبار.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متفترضش إن class هي «الطريقة الصح». أغلب كود JavaScript الحديث بيستخدم دوال وكائنات بسيطة، والفئات بتفيد في حالات محددة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -368,6 +374,6 @@ console.log(u.name);   // 'بيشوي'</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

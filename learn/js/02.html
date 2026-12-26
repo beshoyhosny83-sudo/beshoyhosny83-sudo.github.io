@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 2: console وربط الكود بالصفحة", "description": "في الدرس ده هتتعلم تقرا وتكتب في الصفحة من JavaScript: تطبع في الكونسول، وتغيّر نص عنصر موجود.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/02.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>في الدرس ده هتتعلم تقرا وتكتب في الصفحة من JavaScript: تطبع في الكونسول، وتغيّر نص عنصر موجود.</p>
-        <h3>الطباعة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الطباعة</span></summary><div class="lsecin">
         <p><span class="ltr">console.log</span> بتطبع أي قيمة. <span class="ltr">console.error</span> للغلطات، و<span class="ltr">console.table</span> لعرض مصفوفة أو كائن في جدول مقروء. الطباعة مش للمستخدم، دي لك وانت بتشتغل.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -98,7 +100,8 @@ console.table([&#x27;HTML&#x27;, &#x27;CSS&#x27;, &#x27;JS&#x27;]);">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الوصول لعنصر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الوصول لعنصر</span></summary><div class="lsecin">
         <p><span class="ltr">document.getElementById('id')</span> بترجع العنصر اللي عنده الـid ده، أو <span class="ltr">null</span> لو مش موجود. <span class="ltr">document.querySelector('.cls')</span> بترجع أول عنصر مطابق لأي محدد CSS.</p>
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -112,9 +115,11 @@ t.textContent = 'عنوان جديد';
 
 document.querySelector('.lead').textContent = 'فقرة اتغيرت';</code></pre>
         </div>
-        <h3>textContent وinnerHTML</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">textContent وinnerHTML</span></summary><div class="lsecin">
         <p><span class="ltr">textContent</span> بتغيّر النص بس، وآمنة. <span class="ltr">innerHTML</span> بتفسّر النص كـHTML، فلو جواها كود من مستخدم ممكن يبقى خطر. استخدم <span class="ltr">textContent</span> إلا لو محتاج تضيف وسوم فعلًا.</p>
-        <h3>لو العنصر مش موجود</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">لو العنصر مش موجود</span></summary><div class="lsecin">
         <p>لو الـid غلط، <span class="ltr">getElementById</span> بترجع <span class="ltr">null</span>، ولو حاولت تقرا منها خاصية هيطلع خطأ <span class="ltr">Cannot read properties of null</span>. عشان كده دايمًا اسأل: العنصر موجود فعلًا؟</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -124,7 +129,7 @@ console.log(box);            // null
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قبل ما تكتب سطر بيغيّر عنصر، اكتب console.log للعنصر وشوفه في الكونسول. لو طلع null، المشكلة في الـid أو إن السكربت بيشتغل قبل الصفحة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">innerHTML</span> مع نص جاي من مستخدم = ثغرة XSS. أي نص من حد تاني يتكتب بـ<span class="ltr">textContent</span>.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -337,6 +342,6 @@ console.log(box);            // null
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

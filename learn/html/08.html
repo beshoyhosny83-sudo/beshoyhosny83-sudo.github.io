@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 31: الاقتباسات: blockquote و cite و q", "description": "لما تقتبس كلام حد، HTML عندها وسوم بتقول «ده كلام مش كلامي». الفرق بينها وبين علامات التنصيص إن الوسم بيوصف المعنى، والمتصفح وقارئ الشاشة ومحرك البحث بيفهموا إن", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/08.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لما تقتبس كلام حد، HTML عندها وسوم بتقول «ده كلام مش كلامي». الفرق بينها وبين علامات التنصيص إن الوسم بيوصف المعنى، والمتصفح وقارئ الشاشة ومحرك البحث بيفهموا إن ده اقتباس.</p>
-        <h3>blockquote: اقتباس طويل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">blockquote: اقتباس طويل</span></summary><div class="lsecin">
         <p><span class="ltr">blockquote</span> للاقتباسات الطويلة، وبتتعرض كبلوك منفصل. جوّاها بتحط الفقرات العادية. والمصدر بيتحط في عنصر <span class="ltr">cite</span> أو في خاصية <span class="ltr">cite</span> على الوسم نفسه.</p>
         <div class="codewrap">
           <div class="cb"><span>article.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,19 +102,22 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>cite: اسم المصدر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">cite: اسم المصدر</span></summary><div class="lsecin">
         <p><span class="ltr">cite</span> بتستخدم لاسم العمل أو المصدر: اسم كتاب، اسم مقال، اسم موقع. المتصفح بيعرضها مائلة. ملاحظة مهمة: <span class="ltr">cite</span> مش للاسم الشخصي، ومفيش وسم خاص باسم المؤلف، فبتكتبه نص عادي.</p>
         <div class="codewrap">
           <div class="cb"><span>article.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;p&gt;&lt;cite&gt;مقدمة في الخوارزميات&lt;/cite&gt; — كتاب بيشرح الأساسيات بلغة بسيطة.&lt;/p&gt;</code></pre>
         </div>
-        <h3>q: اقتباس قصير جوه السطر</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">q: اقتباس قصير جوه السطر</span></summary><div class="lsecin">
         <p><span class="ltr">q</span> للاقتباس القصير جوه جملة. المتصفح بيحط حوالين النص علامات تنصيص حسب لغة الصفحة، فمش محتاج تكتبهم بنفسك — ولو كتبتهم هيتكرروا.</p>
         <div class="codewrap">
           <div class="cb"><span>article.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;p&gt;قال المهندس إن &lt;q&gt;أصعب حاجة في المشروع هي أول سطر&lt;/q&gt; وبعدها كل حاجة بتمشي.&lt;/p&gt;</code></pre>
         </div>
-        <h3>الاقتباس الطويل بلغة تانية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاقتباس الطويل بلغة تانية</span></summary><div class="lsecin">
         <p>لو الاقتباس بإنجليزي جوه صفحة عربية، حط عليه <span class="ltr">lang="en"</span> و<span class="ltr">dir="ltr"</span>. كده قارئ الشاشة بينطق صح، والمتصفح بيرتب النص صح، والاقتباس مش بيتلخبط مع اتجاه الصفحة.</p>
         <div class="codewrap">
           <div class="cb"><span>article.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -122,7 +127,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو الاقتباس طويل أوي، ممكن تحطه في <span class="ltr">details</span> عشان يتفتح لما القارئ يطلب. لكن الاقتباس الأساسي في الدرس سيبه ظاهر.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متحطش اقتباس طويل جوه <span class="ltr">p</span>، لأن <span class="ltr">blockquote</span> بلوك ومش بينفع جوه فقرة. ده بيكسر الهيكل والمتصفح بيصلّحه بطريقته.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -321,6 +326,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

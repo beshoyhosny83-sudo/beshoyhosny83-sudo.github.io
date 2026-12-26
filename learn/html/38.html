@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 44: GET و POST: البيانات بتوصل إزاي", "description": "لما المستخدم يدوس إرسال، المتصفح بيجمع قيم الحقول وبيبعتهم للسيرفر بطريقة محددة في خاصية `method`. الطريقة دي بتغيّر شكل البيانات، وأثرها على الأمان واللينك.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/38.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>لما المستخدم يدوس إرسال، المتصفح بيجمع قيم الحقول وبيبعتهم للسيرفر بطريقة محددة في خاصية <span class="ltr">method</span>. الطريقة دي بتغيّر شكل البيانات، وأثرها على الأمان واللينك.</p>
-        <h3>action و method</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">action و method</span></summary><div class="lsecin">
         <p><span class="ltr">action</span> عنوان السيرفر اللي هيستقبل البيانات، و<span class="ltr">method</span> طريقة الإرسال. لو مش محددين، الافتراضي <span class="ltr">GET</span> و<span class="ltr">action</span> هو نفس الصفحة — وده مصدر لخبط كبير.</p>
         <div class="codewrap">
           <div class="cb"><span>contact.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,7 +102,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>GET: البيانات في اللينك</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">GET: البيانات في اللينك</span></summary><div class="lsecin">
         <p>في <span class="ltr">GET</span> البيانات بتتحول لباراميترات في اللينك بعد علامة استفهام: <span class="ltr">?name=ali&amp;email=ali%40mail.com</span>. الفايدة إن اللينك بيبقى قابل للمشاركة والحفظ، والعيب إن البيانات ظاهرة في اللينك وفي سجل المتصفح، وليها حد أقصى للطول.</p>
         <p>استخدم <span class="ltr">GET</span> في البحث والفلترة والترقيم — أي حاجة عايز اللينك فيها يوصف النتيجة. ومتستخدمهوش لكلمة سر أو بيانات شخصية.</p>
         <div class="codewrap">
@@ -111,9 +114,11 @@
 &lt;/form&gt;
 &lt;!-- النتيجة: /search?q=html --&gt;</code></pre>
         </div>
-        <h3>POST: البيانات في جسم الطلب</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">POST: البيانات في جسم الطلب</span></summary><div class="lsecin">
         <p>في <span class="ltr">POST</span> البيانات بتتبعت في جسم الطلب، ومش بتظهر في اللينك. أطول، وأأمن شكلياً، ومش بيتحفظ في سجل المتصفح. استخدمه لأي حاجة بتغيّر حاجة على السيرفر: تسجيل، تعليق، طلب، دفع.</p>
-        <h3>enctype ورفع الملفات</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">enctype ورفع الملفات</span></summary><div class="lsecin">
         <p>لو الفورم فيه رفع ملف، لازم <span class="ltr">enctype="multipart/form-data"</span> وإلا الملف بيتبعت كاسم بس.</p>
         <div class="codewrap">
           <div class="cb"><span>upload.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -122,11 +127,12 @@
   &lt;button type="submit"&gt;رفع&lt;/button&gt;
 &lt;/form&gt;</code></pre>
         </div>
-        <h3>أخطاء شائعة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أخطاء شائعة</span></summary><div class="lsecin">
         <p>الغلطة الأولى: فورم بيسجّل مستخدمين بـ<span class="ltr">GET</span> فكلمة السر بتظهر في اللينك. التانية: نسيان <span class="ltr">name</span> على الحقل، فالقيمة مش بتتبعت أصلاً. التالتة: زرار جوه الفورم من غير <span class="ltr">type="button"</span> فيتصرف كزرار إرسال ويبعت الفورم وانت مش قاصد.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> قاعدة سريعة: بيقرا بس؟ GET. بيغيّر حاجة؟ POST. وكل حقل عايزه يوصل لازم يكون ليه name.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> POST مش تشفير. البيانات بتبقى مقروءة على الشبكة إلا لو الموقع شغال HTTPS. من غير HTTPS، GET وPOST الاتنين مكشوفين.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -325,6 +331,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

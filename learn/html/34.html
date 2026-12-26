@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 20: التحقق من الفورم قبل الإرسال", "description": "المتصفح بيقدر يرفض بيانات غلط قبل ما تتبعت، من غير سطر JavaScript واحد. الخصائص دي بتوفر وقت الزائر وبتقلل الأخطاء.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/34.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>المتصفح بيقدر يرفض بيانات غلط قبل ما تتبعت، من غير سطر JavaScript واحد. الخصائص دي بتوفر وقت الزائر وبتقلل الأخطاء.</p>
-        <h3>الحقل المطلوب</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الحقل المطلوب</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>register.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;input type="email" name="email" required&gt;</code></pre>
@@ -94,20 +96,23 @@
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
         <p><span class="ltr">required</span> بتمنع الإرسال لو الحقل فاضي، والمتصفح بيطلع رسالة توضيح بلغة الجهاز.</p>
-        <h3>أطوال وحدود</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أطوال وحدود</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>register.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;input type="text" name="user" minlength="3" maxlength="20"&gt;
 &lt;input type="number" name="age" min="10" max="99" step="1"&gt;</code></pre>
         </div>
         <p><span class="ltr">minlength</span> و<span class="ltr">maxlength</span> للنص، و<span class="ltr">min</span> و<span class="ltr">max</span> و<span class="ltr">step</span> للأرقام والتواريخ. المتصفح بيمنع الإرسال لو القيمة بره المدى.</p>
-        <h3>نمط مخصص</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">نمط مخصص</span></summary><div class="lsecin">
         <p><span class="ltr">pattern</span> بياخد تعبير نمطي، والحقل مش هيتقبل غير لو النص طابق. ده مثال رقم مصري.</p>
         <div class="codewrap">
           <div class="cb"><span>register.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;input type="tel" name="phone" pattern="01[0-9]{9}" title="رقم مصري من 11 رقم يبدأ بـ 01" required&gt;</code></pre>
         </div>
-        <h3>تلميحات للكتابة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">تلميحات للكتابة</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl"><span class="ltr">placeholder</span> نص مثال جوه الحقل، بيختفي أول ما يكتب.</span></li>
           <li><span class="lbl"><span class="ltr">autocomplete</span> بتساعد المتصفح يملأ الحقل تلقائياً، زي <span class="ltr">email</span> و<span class="ltr">name</span>.</span></li>
@@ -115,10 +120,11 @@
           <li><span class="lbl"><span class="ltr">inputmode</span> بتحدد نوع لوحة المفاتيح على الموبايل.</span></li>
         </ul>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> التحقق في المتصفح مش بديل عن التحقق في السيرفر. أي حد يقدر يتخطاه. اعتبره راحة للزائر، مش حماية.</span></div>
-        <h3>شكل الرسائل</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">شكل الرسائل</span></summary><div class="lsecin">
         <p>المتصفح بيستخدم لغة الجهاز في الرسائل، ومش بيتظبط بالـ CSS. لو عايز رسالة من عندك، لازم JavaScript. بس في ٩٠٪ من الحالات الرسالة الافتراضية كفاية.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> حط <span class="ltr">required</span> على كل حقل أساسي، و<span class="ltr">type</span> الصح على كل حقل، وسيب الباقي للمتصفح.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -317,6 +323,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

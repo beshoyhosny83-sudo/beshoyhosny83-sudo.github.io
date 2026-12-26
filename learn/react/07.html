@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 7: العرض الشرطي: إظهار وإخفاء الأجزاء", "description": "الواجهة بتعرض حاجات مختلفة حسب الحالة: تحميل، خطأ، بيانات، فاضي. JSX بيديك ثلاث طرق واضحة للتعامل مع الحالات دي.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/07.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الواجهة بتعرض حاجات مختلفة حسب الحالة: تحميل، خطأ، بيانات، فاضي. JSX بيديك ثلاث طرق واضحة للتعامل مع الحالات دي.</p>
-        <h3>&amp;&amp; لإظهار شرطي</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">&amp;&amp; لإظهار شرطي</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Inbox.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Inbox({ messages }) {
@@ -96,7 +98,8 @@
 }</code></pre>
         </div>
         <p>لو الشرط <span class="ltr">false</span>، React مش بتعرض حاجة. خد بالك من الأرقام: <span class="ltr">0 &amp;&amp; &lt;p&gt;</span> بتعرض <span class="ltr">0</span>، لأن الصفر قيمة بتتعرض. اكتب الشرط بشكل منطقي: <span class="ltr">messages.length &gt; 0</span>.</p>
-        <h3>التعبير الثلاثي لاختيار واحد من اتنين</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التعبير الثلاثي لاختيار واحد من اتنين</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Status.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>function Status({ online }) {
@@ -107,7 +110,8 @@
   );
 }</code></pre>
         </div>
-        <h3>الرجوع المبكر أنضف</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الرجوع المبكر أنضف</span></summary><div class="lsecin">
         <p>لو الحالة مختلفة تماماً، ارجع من أول الدالة. الكود بعد كده بيبقى للحالة العادية بس، وده أسهل في القراءة من تداخل الشروط.</p>
         <div class="codewrap">
           <div class="cb"><span>LessonView.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -124,11 +128,12 @@
   );
 }</code></pre>
         </div>
-        <h3>null مش دايماً صح</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">null مش دايماً صح</span></summary><div class="lsecin">
         <p>ترجيع <span class="ltr">null</span> بيخفي المكوّن بس بيسيب مكانه في الشجرة. لو محتاج تخفي عنصر جوه قايمة، <span class="ltr">null</span> مناسب. لو محتاج تمنع تحميل بيانات أصلاً، غيّر الشروط قبل النداء.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> اكتب الحالات بالترتيب اللي المستخدم بيشوفها: تحميل، خطأ، فاضي، بيانات. الترتيب ده بيمنع نسيان حالة.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متستخدمش <span class="ltr">&amp;&amp;</span> مع قيمة ممكن تكون صفر أو نص فاضي، لأنها بتظهر في الصفحة بدل ما تختفي.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -320,6 +325,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

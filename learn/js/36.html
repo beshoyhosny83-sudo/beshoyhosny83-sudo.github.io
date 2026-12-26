@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 36: DOM: التنقل بين العناصر", "description": "مش دايمًا هتختار عنصر بمحدد. ساعات تحتاج توصل لعنصر من مكان عنصر تاني: الأب، الأبناء، أو الأخ.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/36.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>مش دايمًا هتختار عنصر بمحدد. ساعات تحتاج توصل لعنصر من مكان عنصر تاني: الأب، الأبناء، أو الأخ.</p>
-        <h3>العلاقات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">العلاقات</span></summary><div class="lsecin">
         <p><span class="ltr">parentElement</span> الأب، <span class="ltr">children</span> الأبناء (عناصر بس)، <span class="ltr">firstElementChild</span> و<span class="ltr">lastElementChild</span> أول وآخر ابن، و<span class="ltr">nextElementSibling</span> و<span class="ltr">previousElementSibling</span> الأخ واللي قبله.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,9 +102,11 @@ console.log(card.nextElementSibling);">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>children مش childNodes</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">children مش childNodes</span></summary><div class="lsecin">
         <p><span class="ltr">childNodes</span> بيرجع كل العقد، بما فيها النصوص والمسافات — وغالبًا مش ده اللي محتاجه. <span class="ltr">children</span> بيرجع العناصر بس، وده اللي بتستخدمه في ٩٩٪ من الحالات.</p>
-        <h3>المرور على الأبناء</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المرور على الأبناء</span></summary><div class="lsecin">
         <p><span class="ltr">children</span> قايمة بتشتغل مع <span class="ltr">for...of</span>، وتقدر تحولها لمصفوفة <span class="ltr">[...el.children]</span> عشان تستخدم <span class="ltr">map</span> و<span class="ltr">filter</span>.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -111,7 +115,8 @@ console.log(card.nextElementSibling);">
   li.dataset.index = i;
 });</code></pre>
         </div>
-        <h3>التحقق قبل الاستخدام</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحقق قبل الاستخدام</span></summary><div class="lsecin">
         <p>أي واحدة من دول بترجع <span class="ltr">null</span> لو مفيش عنصر. قبل ما تقرا منها خاصية، افحصها. و<span class="ltr">?.</span> بتختصر الفحص.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -120,7 +125,8 @@ if (next) next.classList.add('next');
 // أو
 card.nextElementSibling?.classList.add('next');</code></pre>
         </div>
-        <h3>الاستخدام العملي</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاستخدام العملي</span></summary><div class="lsecin">
         <p>لما تدوس على زرار جوه كارت وعايز توصل للكارت نفسه: <span class="ltr">e.target.closest('.card')</span>. <span class="ltr">closest</span> بتطلع لفوق لحد ما تلاقي أول أب مطابق — أداة أساسية في تفويض الأحداث.</p>
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -132,7 +138,7 @@ card.nextElementSibling?.classList.add('next');</code></pre>
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو بتدوّر على عنصر ومش لاقيه، اطبع <span class="ltr">.parentElement</span> و<span class="ltr">.children</span> في الكونسول. الشجرة بتوضّح العلاقات أسرع من التخمين.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">nextSibling</span> بيرجع عقدة نصية (مسافة) مش عنصر. استخدم <span class="ltr">nextElementSibling</span> لو عايز العنصر.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -345,6 +351,6 @@ card.nextElementSibling?.classList.add('next');</code></pre>
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

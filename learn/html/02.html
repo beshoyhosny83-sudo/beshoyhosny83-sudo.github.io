@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 29: بيئة العمل: المحرر، المجلد، والملفات", "description": "قبل ما تكتب أول سطر، محتاج مكان تكتب فيه ومكان تحفظ فيه. الحاجات دي بسيطة، لكن أغلب تعطّل المبتدئ بيحصل فيها: ملف بامتداد غلط، أو ملفات متفرقة على الديسكتوب، أو", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT12M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/02.html">
 <meta property="og:type" content="article">
@@ -83,11 +83,14 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٥ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>قبل ما تكتب أول سطر، محتاج مكان تكتب فيه ومكان تحفظ فيه. الحاجات دي بسيطة، لكن أغلب تعطّل المبتدئ بيحصل فيها: ملف بامتداد غلط، أو ملفات متفرقة على الديسكتوب، أو صفحة بتفتح ومش لاقية صورها.</p>
-        <h3>المحرر: VS Code</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">المحرر: VS Code</span></summary><div class="lsecin">
         <p>أي محرر نصوص بيعمل الشغل، حتى Notepad. لكن VS Code مجاني وبيلوّن الكود وبيقولك على الغلطات وبيوفّر عليك وقت. حمّله من موقعه الرسمي، وثبّته، وخلاص.</p>
         <p>في VS Code محتاج تعرف تلات حاجات بس في البداية: إزاي تفتح مجلد (File ثم Open Folder)، إزاي تعمل ملف جديد (Ctrl+N وبعدها احفظ بامتداد صح)، وإزاي تفتح الصفحة في المتصفح (كليك يمين على اسم الملف ثم Reveal in File Explorer ثم دوس على الملف).</p>
-        <h3>المجلد: مشروع واحد في مكان واحد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المجلد: مشروع واحد في مكان واحد</span></summary><div class="lsecin">
         <p>كل موقع ليه مجلد واحد، وكل ملفاته جواه. الفولدر الرئيسي فيه <span class="ltr">index.html</span>، وجنبه <span class="ltr">style.css</span>، وجنبه مجلد <span class="ltr">images</span> للصور. لو الملفات متفرقة، الروابط النسبية هتتكسر أول ما تحرّك حاجة.</p>
         <div class="codewrap">
           <div class="cb"><span>شكل المجلد</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -99,15 +102,18 @@
     logo.png</code></pre>
         </div>
         <p>اسم الفولدر والمفاتيح كلها بالإنجليزي من غير مسافات: <span class="ltr">my-site</span> أو <span class="ltr">beshoy_site</span>. المسافات والحروف العربية في الأسماء بتشتغل على جهازك، وبتبوظ لما ترفع الموقع على سيرفر.</p>
-        <h3>الامتدادات: هي اللي بتقول للمتصفح إيه ده</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الامتدادات: هي اللي بتقول للمتصفح إيه ده</span></summary><div class="lsecin">
         <p>الملف اللي اسمه <span class="ltr">index.html</span> المتصفح بيعرضه كصفحة. نفس المحتوى في ملف اسمه <span class="ltr">index.txt</span> هيظهر كنص عادي بالكود بتاعه. الامتداد مش شكل، هو تعريف للنوع. وخلّي بالك من ويندوز: بيخفي الامتدادات افتراضيًا، فممكن تعمل ملف اسمه <span class="ltr">index.html.txt</span> وانت فاكر إنه HTML.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> في ويندوز: من File Explorer، تبويب View، فعّل File name extensions. الخطوة دي هتوفر عليك ساعات.</span></div>
-        <h3>إزاي تشوف شغلك</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إزاي تشوف شغلك</span></summary><div class="lsecin">
         <p>دوس على الملف دوسة مزدوجة، هيتفتح في المتصفح. بعد أي تعديل، احفظ (Ctrl+S) واعمل تحديث (F5). وللتجربة السريعة مع التحديث التلقائي، إضافة Live Server في VS Code بتفتح صفحة بتتحدث لوحدها مع كل حفظ.</p>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو عدّلت وحفظت والصفحة زي ما هي، اتأكد إنك حفظت الملف الصح، وإنك بتفتح نفس الملف من نفس المكان. غلطة «نسخة تانية من الملف في مجلد تاني» شائعة جداً.</span></div>
-        <h3>قبل ما تبدأ</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قبل ما تبدأ</span></summary><div class="lsecin">
         <p>خلّي عندك مجلد واحد اسمه <span class="ltr">code</span> فيه مجلد لكل مشروع، وباكب على جوجل درايف أو GitHub من أول يوم. مش محتاج تتعلم Git دلوقتي، بس متخليش شغلك في مكان واحد بس.</p>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -306,6 +312,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

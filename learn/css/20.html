@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 20: padding بالتفصيل: المسافات الداخلية", "description": "الحشو هو المسافة بين المحتوى وحدود العنصر. بيدي المحتوى تنفّس، وبيخلي العناصر القابلة للضغط أكبر وأسهل في الاستخدام، خصوصاً على الموبايل.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/20.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الحشو هو المسافة بين المحتوى وحدود العنصر. بيدي المحتوى تنفّس، وبيخلي العناصر القابلة للضغط أكبر وأسهل في الاستخدام، خصوصاً على الموبايل.</p>
-        <h3>أشكال الكتابة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">أشكال الكتابة</span></summary><div class="lsecin">
         <p>قيمة واحدة للجهات الأربع، أو قيمتين (فوق/تحت ثم يمين/شمال)، أو تلاتة (فوق، أفقي، تحت)، أو أربعة (فوق، يمين، تحت، شمال). الأربعة بتتكتب بالترتيب مع عقارب الساعة بدءًا من فوق.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,7 +102,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الاتجاه بدل يمين وشمال</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الاتجاه بدل يمين وشمال</span></summary><div class="lsecin">
         <p>في صفحة عربية، <span class="ltr">padding-right</span> و<span class="ltr">padding-left</span> مش هيتصرفوا صح لو الصفحة اتقلبت لإنجليزي. الأفضل <span class="ltr">padding-inline-start</span> و<span class="ltr">padding-inline-end</span>، لأنهم بيتبعوا اتجاه الصفحة. وفيه <span class="ltr">padding-block-start</span> و<span class="ltr">padding-block-end</span> للرأسي.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -109,7 +112,8 @@
   border-inline-start: 3px solid #D4AF37;
 }</code></pre>
         </div>
-        <h3>أهداف اللمس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أهداف اللمس</span></summary><div class="lsecin">
         <p>على الموبايل، أي زرار أو لينك محتاج مساحة ضغط ٤٤×٤٤ بكسل على الأقل. الحشو هو أسهل طريقة توصل بيها للحجم ده من غير ما تغيّر حجم الخط.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -118,7 +122,8 @@
   padding: 12px 20px;   /* الارتفاع الناتج ~44px */
 }</code></pre>
         </div>
-        <h3>الحشو مش بيورّث</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الحشو مش بيورّث</span></summary><div class="lsecin">
         <p>لو حطيت حشو على حاوية، الأبناء مش بياخدوه — بيبقى مسافة جوه الحاوية بس. ولو عايز كل عنصر جوه يبقى ليه نفس المسافة، حط القاعدة على الأبناء مباشرة أو استخدم <span class="ltr">gap</span> في Flex/Grid.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -127,7 +132,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو بتعمل زرار أو كارت، ابدأ بحشو ١٢–٢٠ بكسل أفقيًا. ده بيغطي أغلب الحالات، وبتعدّل بعدها حسب الشكل.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> الحشو بيزوّد حجم العنصر مع content-box، وممكن يكسر التخطيط. مع border-box الحساب ثابت — وده سبب تاني إنك تحط border-box من الأول.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -330,6 +335,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

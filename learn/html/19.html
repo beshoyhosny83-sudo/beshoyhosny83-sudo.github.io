@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 37: figure و figcaption: صورة بتعليق", "description": "صورة في صفحة غالباً ليها تعليق: اسم، مصدر، أو شرح. لو حطيت الصورة والتعليق كفقرتين منفصلتين، الربط بينهم مش واضح للمتصفح ولا لقارئ الشاشة. الوسم `figure` بيحل د", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس HTML بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT10M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/html/19.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>صورة في صفحة غالباً ليها تعليق: اسم، مصدر، أو شرح. لو حطيت الصورة والتعليق كفقرتين منفصلتين، الربط بينهم مش واضح للمتصفح ولا لقارئ الشاشة. الوسم <span class="ltr">figure</span> بيحل ده.</p>
-        <h3>الشكل</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الشكل</span></summary><div class="lsecin">
         <p><span class="ltr">figure</span> حاوية للوسيط (صورة، رسم، كود، جدول)، و<span class="ltr">figcaption</span> جواها وبتكون أول عنصر أو آخر عنصر. التعليق ده جزء من الصورة دلالياً.</p>
         <div class="codewrap">
           <div class="cb"><span>article.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -100,9 +102,11 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>الفرق عن alt</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">الفرق عن alt</span></summary><div class="lsecin">
         <p><span class="ltr">alt</span> نص بديل للصورة لما متتحمّلش أو لقارئ الشاشة. <span class="ltr">figcaption</span> تعليق ظاهر لكل الناس. لو الصورة مش محتاجة تعليق ظاهر، متحطش <span class="ltr">figcaption</span>؛ ولو الصورة زخرفية ومش ليها معنى، سيبة <span class="ltr">alt=""</span> فاضي.</p>
-        <h3>أكتر من صورة في figure واحدة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">أكتر من صورة في figure واحدة</span></summary><div class="lsecin">
         <p>ينفع تحط مجموعة صور جوه <span class="ltr">figure</span> واحد وتعليق واحد يشرحهم. مناسب للمقارنات قبل وبعد، أو خطوات مرقّمة بالصور.</p>
         <div class="codewrap">
           <div class="cb"><span>article.html</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -112,7 +116,8 @@
   &lt;figcaption&gt;قبل وبعد تحسين سرعة الصفحة.&lt;/figcaption&gt;
 &lt;/figure&gt;</code></pre>
         </div>
-        <h3>التنسيق</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التنسيق</span></summary><div class="lsecin">
         <p>افتراضيًا <span class="ltr">figure</span> ليها هامش علوي وسفلي. بالـCSS بتتحكم في المسافة والمحاذاة، وممكن تخلي التعليق بخط أصغر ولون أهدى عشان ميزاحمش الصورة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -127,7 +132,7 @@ figcaption {
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> لو الصورة جزء من الشرح (زي رسم بياني)، التعليق مش رفاهية: بيقول الرقم والمعنى. اكتبه كأنه بيوصف الصورة للي مش شايفها.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> متحطش <span class="ltr">figcaption</span> بره <span class="ltr">figure</span>. الوسم ده معناه إنه تعليق على الشكل اللي جواه، ولو حطيته لوحده بيبقى بلا معنى.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -326,6 +331,6 @@ figcaption {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

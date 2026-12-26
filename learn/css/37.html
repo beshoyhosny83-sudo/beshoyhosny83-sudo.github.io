@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 37: المحاذاة في Grid: place-items و gap", "description": "في Grid عندك محاذاة على مستويين: العناصر جوه خاناتها، والشبكة كلها جوه الحاوية. الخواص بتتشابه مع Flex بس الأسماء بتختلف شوية.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس CSS بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT11M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/css/37.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>في Grid عندك محاذاة على مستويين: العناصر جوه خاناتها، والشبكة كلها جوه الحاوية. الخواص بتتشابه مع Flex بس الأسماء بتختلف شوية.</p>
-        <h3>محاذاة العناصر جوه الخانة</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">محاذاة العناصر جوه الخانة</span></summary><div class="lsecin">
         <p><span class="ltr">justify-items</span> أفقية، <span class="ltr">align-items</span> رأسية، و<span class="ltr">place-items</span> الاتنين مع بعض (<span class="ltr">place-items: center</span> = توسيط كامل). الافتراضي <span class="ltr">stretch</span>: العنصر بيملأ الخانة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -104,7 +106,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>محاذاة الشبكة جوه الحاوية</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">محاذاة الشبكة جوه الحاوية</span></summary><div class="lsecin">
         <p><span class="ltr">justify-content</span> و<span class="ltr">align-content</span> بيحركوا الشبكة كلها لما تكون أصغر من الحاوية. مثال: شبكة أعمدة ثابتة <span class="ltr">200px 200px</span> في حاوية أعرض — <span class="ltr">justify-content: center</span> بتوسّط الشبكة.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -115,13 +118,15 @@
   gap: 16px;
 }</code></pre>
         </div>
-        <h3>عنصر واحد بس</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">عنصر واحد بس</span></summary><div class="lsecin">
         <p>تقدر تحاذي عنصر واحد بـ<span class="ltr">justify-self</span> و<span class="ltr">align-self</span>. مفيد لما كل العناصر متوسطة وعنصر واحد عايز يمتد على العرض كله.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>.full { justify-self: stretch; }</code></pre>
         </div>
-        <h3>gap</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">gap</span></summary><div class="lsecin">
         <p><span class="ltr">gap</span> في Grid بتحدد المسافة بين الصفوف والأعمدة مع بعض. <span class="ltr">row-gap</span> و<span class="ltr">column-gap</span> للتحكم المنفصل. المسافات مش بتتحسب على الأطراف، فالتخطيط بيفضل نظيف.</p>
         <div class="codewrap">
           <div class="cb"><span>style.css</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -129,7 +134,7 @@
         </div>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> <span class="ltr">place-items: center</span> على حاوية Grid هي أسرع طريقة توسّط أي حاجة في نص الشاشة، حاجة واحدة أو كتير.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> لو العنصر مش متوسّط رغم <span class="ltr">place-items: center</span>، شوف هل عنده <span class="ltr">width: 100%</span> — العنصر اللي واخد العرض كله مش هيتوسّط.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -333,6 +338,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

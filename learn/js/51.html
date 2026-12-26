@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 51: مشروع: فورم على خطوتين مع تحقق", "description": "الفورم الطويل بيتقسم خطوات عشان المستخدم يشوف جزء صغير كل مرة. الخطوات كلها في نفس الصفحة، والتنقل بينها بتغيير `hidden` بس.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس JavaScript بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT14M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/js/51.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p>الفورم الطويل بيتقسم خطوات عشان المستخدم يشوف جزء صغير كل مرة. الخطوات كلها في نفس الصفحة، والتنقل بينها بتغيير <span class="ltr">hidden</span> بس.</p>
-        <h3>الخطوات</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الخطوات</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>index.html</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>&lt;form id="signup" novalidate&gt;
@@ -113,7 +115,8 @@
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>التحقق قبل الانتقال</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">التحقق قبل الانتقال</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>const form = document.getElementById('signup');
@@ -137,7 +140,8 @@ form.addEventListener('click', (e) =&gt; {
   showStep(step + 1);
 });</code></pre>
         </div>
-        <h3>قراءة كل الحقول مرة واحدة</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">قراءة كل الحقول مرة واحدة</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>app.js</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>form.addEventListener('submit', (e) =&gt; {
@@ -146,11 +150,12 @@ form.addEventListener('click', (e) =&gt; {
   document.getElementById('out').textContent = 'أهلاً ' + data.name + '، هنبعت على ' + data.email;
 });</code></pre>
         </div>
-        <h3>ليه novalidate</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">ليه novalidate</span></summary><div class="lsecin">
         <p>من غير <span class="ltr">novalidate</span> المتصفح بيمنع الإرسال ويظهر رسالته قبل ما الكود بتاعك يشتغل. لما تحطها، انت اللي بتقرر امتى تتحقق وامتى تعرض الرسالة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> خلي كل خطوة <span class="ltr">fieldset</span> فيه حقوله. ساعتها التحقق بيتم على حقول الخطوة الحالية بس، والمستخدم مش هيتفاجئ بحقل في خطوة تانية.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> التحقق في المتصفح للراحة بس. أي بيانات بتوصل السيرفر لازم تتحقق تاني هناك، لأن حد يقدر يبعت الطلب من غير صفحتك.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -371,6 +376,6 @@ form.addEventListener('click', (e) =&gt; {
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>

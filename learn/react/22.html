@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=1c6dedf9">
+<link rel="stylesheet" href="/assets/style.css?v=fdb6c9f9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "الدرس 22: useMemo: احسب مرة واحدة", "description": "`useMemo` بتخزن نتيجة حساب غالي وبتعيده بس لما الاعتماديات تتغير. من غيرها، الحساب بيتنفذ مع كل عرض.", "inLanguage": "ar", "isPartOf": {"@type": "Course", "name": "كورس React بالعربي"}, "provider": {"@type": "Organization", "name": "بيشوي حسني فور بروجرامينج"}, "timeRequired": "PT13M", "learningResourceType": "lesson"}</script>
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/learn/react/22.html">
 <meta property="og:type" content="article">
@@ -83,8 +83,10 @@
       </div>
 
       <div class="body">
+<div class="lsectools"><span class="small">٤ قسم</span><button class="btn ghost sm" id="lsecAll" type="button">افتح كل الأقسام</button></div>
         <p><span class="ltr">useMemo</span> بتخزن نتيجة حساب غالي وبتعيده بس لما الاعتماديات تتغير. من غيرها، الحساب بيتنفذ مع كل عرض.</p>
-        <h3>الاستخدام</h3>
+        
+<details class="lsec" open><summary><span class="lsecT">الاستخدام</span></summary><div class="lsecin">
         <div class="codewrap">
           <div class="cb"><span>Search.jsx</span><span class="copy" data-copy>نسخ الكود</span></div>
           <pre class="code"><code>import { useMemo, useState } from 'react';
@@ -104,13 +106,15 @@ function Search({ lessons }) {
   );
 }</code></pre>
         </div>
-        <h3>إمتى تستخدمها</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى تستخدمها</span></summary><div class="lsecin">
         <ul class="exlist" style="margin:10px 0 16px;display:flex;flex-direction:column;gap:8px">
           <li><span class="lbl">فلترة أو ترتيب مصفوفة كبيرة.</span></li>
           <li><span class="lbl">حساب مجاميع أو إحصائيات.</span></li>
           <li><span class="lbl">بناء كائن أو مصفوفة بتتمرر لمكوّن مغلف بـmemo.</span></li>
         </ul>
-        <h3>إمتى ما تستخدمهاش</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">إمتى ما تستخدمهاش</span></summary><div class="lsecin">
         <p>لو الحساب بسيط (جمع رقمين، قراءة خاصية)، <span class="ltr">useMemo</span> بتضيف تعقيد وذاكرة أكتر من الفايدة. والحساب البسيط بيتنفذ أسرع من مقارنة الاعتماديات نفسها.</p>
         <div class="codewrap">
           <div class="cb"><span>memo.js</span><span class="copy" data-copy>نسخ الكود</span></div>
@@ -130,11 +134,12 @@ const sorted = useMemo(() =&gt; [...items].sort(byScore), [items]);">
           <button class="btn gold trybtn" type="button">&#9654; جرّب الكود</button>
           <span class="small">افتح محرر صغير وشغّل الكود هنا وشوف النتيجة على طول.</span>
         </div>
-        <h3>المصفوفة بتتبني من جديد</h3>
+        </div></details>
+<details class="lsec"><summary><span class="lsecT">المصفوفة بتتبني من جديد</span></summary><div class="lsecin">
         <p>الفايدة الكبيرة في <span class="ltr">useMemo</span> مش الوقت، هي ثبات المرجع. لو بتبني مصفوفة بتتمرر لابن مغلف بـ<span class="ltr">memo</span>، <span class="ltr">useMemo</span> بتمنع الابن من إعادة العرض كل مرة.</p>
         <div class="callout"><span>&#9670;</span><span><b>نصيحة.</b> استخدم useMemo لما تلاقي حساب متكرر بيستهلك وقت في الـprofiler. مش لكل سطر.</span></div>
         <div class="callout" style="border-color:rgba(220,110,110,.35);background:rgba(220,110,110,.07);color:#E8B4B4"><span>&#9888;</span><span><b>خد بالك.</b> <span class="ltr">useMemo</span> مش ضمان دائم: React ممكن ترمي القيمة المخزنة في حالات نادرة. اعتبرها تحسين أداء، مش مكان لتخزين حالة.</span></div>
-
+</div></details>
         <h3>كويز الدرس</h3>
         <p class="small">٣ أسئلة قصيرة، بتتجاوب في ثانية، وبتثبت إنك فهمت.</p>
         <div id="quizResult" data-score="0" data-total="3" style="display:none;margin:14px 0 4px;font-weight:800;color:var(--gold-l)"></div>
@@ -326,6 +331,6 @@ const sorted = useMemo(() =&gt; [...items].sort(byScore), [items]);">
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=f95359af"></script>
+<script src="/assets/app.js?v=3007726c"></script>
 </body>
 </html>
