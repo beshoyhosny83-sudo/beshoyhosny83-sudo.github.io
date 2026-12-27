@@ -1105,6 +1105,9 @@ html[data-theme="light"] .body td,html[data-theme="light"] .body th{border-color
 
 /* ---------- الأقسام الخمسة ---------- */
 .secgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:0 0 30px}
+@media(min-width:1180px){.secgrid{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:820px) and (max-width:1179px){.secgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.secgrid{grid-template-columns:1fr}}
 .seccard{display:flex;flex-direction:column;gap:6px;padding:18px 18px 16px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-decoration:none;color:var(--txt);transition:transform .15s ease,border-color .15s ease}
 .seccard:hover{transform:translateY(-2px);border-color:rgba(212,175,55,.5)}
 .seccard b{font-size:17px;line-height:1.5}
