@@ -10,56 +10,7 @@
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
 <link rel="stylesheet" href="/assets/style.css?v=6fcf9b38">
-<script>
-(function(){
-  var root = document.getElementById('achRoot');
-  if(!root) return;
-  var demo = /[?&]demo=1/.test(location.search);
-  function ar(n){ return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];}); }
-  var badges = [
-    {id:'first', n:'أول درس', need:1, ic:'◆'},
-    {id:'ten', n:'١٠ دروس', need:10, ic:'✦'},
-    {id:'fifty', n:'٥٠ درس', need:50, ic:'✧'},
-    {id:'streak7', n:'ستريك ٧ أيام', need:7, ic:'▲'},
-    {id:'quiz', n:'كويز كامل', need:1, ic:'✓'},
-    {id:'project', n:'أول مشروع', need:1, ic:'⬢'}
-  ];
-  var DEMO = {lessons:62, xp:1240, streak:6, certs:1, skills:14, projects:3, quizzes:38};
-  function paint(s){
-    var lvl = Math.floor(s.xp/500)+1, next = (lvl*500);
-    document.getElementById('aXP').textContent = ar(s.xp);
-    document.getElementById('aLevel').textContent = ar(lvl);
-    document.getElementById('aXPRing').style.background='conic-gradient(var(--gold) 0 '+Math.round((s.xp%500)/5)+'%, rgba(255,255,255,.10) '+Math.round((s.xp%500)/5)+'% 100%)';
-    document.getElementById('aXPNext').textContent = ar(next-s.xp)+' XP للفل التالي';
-    document.getElementById('aLessons').textContent = ar(s.lessons);
-    document.getElementById('aSkills').textContent = ar(s.skills);
-    document.getElementById('aCerts').textContent = ar(s.certs);
-    document.getElementById('aProjects').textContent = ar(s.projects);
-    document.getElementById('aQuizzes').textContent = ar(s.quizzes);
-    document.getElementById('aStreak').textContent = ar(s.streak);
-    var html='';
-    badges.forEach(function(b){
-      var got = (b.id==='first'&&s.lessons>=1)||(b.id==='ten'&&s.lessons>=10)||(b.id==='fifty'&&s.lessons>=50)||
-                (b.id==='streak7'&&s.streak>=7)||(b.id==='quiz'&&s.quizzes>=1)||(b.id==='project'&&s.projects>=1);
-      html += '<div class="badge-card'+(got?' got':'')+'"><span class="bic">'+b.ic+'</span><b>'+b.n+'</b><span>'+(got?'اتفتح':'لسه')+'</span></div>';
-    });
-    document.getElementById('aBadges').innerHTML = html;
-  }
-  function start(){
-    if(demo){ document.getElementById('achNote').style.display='block'; paint(DEMO); return; }
-    if(window.BH && BH.user && BH.user()){
-      BH.dash.load().then(function(d){
-        if(!d){ paint({lessons:0,xp:0,streak:0,certs:0,skills:0,projects:0,quizzes:0}); return; }
-        var lessons=(d.progress||[]).length, quizzes=(d.quiz||[]).length, certs=(d.exams||[]).filter(function(e){return (e.score||0)/(e.total||1)>=0.7;}).length;
-        paint({lessons:lessons, xp:lessons*20+quizzes*10, streak:0, certs:certs, skills:Math.floor(lessons/4), projects:0, quizzes:quizzes});
-      }).catch(function(){ paint({lessons:0,xp:0,streak:0,certs:0,skills:0,projects:0,quizzes:0}); });
-      return;
-    }
-    paint({lessons:0,xp:0,streak:0,certs:0,skills:0,projects:0,quizzes:0});
-  }
-  start();
-})();
-</script><link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/achievements.html">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/achievements.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
 <meta property="og:title" content="إنجازاتي — بيشوي حسني فور بروجرامينج">
@@ -152,7 +103,57 @@
     <p class="libnote">المشاريع اللي بتخلصها في آخر كل كورس بتتسجل في «أعمالي» وبتبقى جزء من بورتفوليو بيتشارك بلينك.</p>
     <div class="apanel"><a class="btn ghost" href="/projects.html">افتح المشاريع</a><a class="btn ghost" href="/works.html">أعمالي</a></div>
   </section>
-</main>
+</main><script>
+function __achBoot(){
+  var root = document.getElementById('achRoot');
+  if(!root) return;
+  var demo = /[?&]demo=1/.test(location.search);
+  function ar(n){ return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];}); }
+  var badges = [
+    {id:'first', n:'أول درس', need:1, ic:'◆'},
+    {id:'ten', n:'١٠ دروس', need:10, ic:'✦'},
+    {id:'fifty', n:'٥٠ درس', need:50, ic:'✧'},
+    {id:'streak7', n:'ستريك ٧ أيام', need:7, ic:'▲'},
+    {id:'quiz', n:'كويز كامل', need:1, ic:'✓'},
+    {id:'project', n:'أول مشروع', need:1, ic:'⬢'}
+  ];
+  var DEMO = {lessons:62, xp:1240, streak:6, certs:1, skills:14, projects:3, quizzes:38};
+  function paint(s){
+    var lvl = Math.floor(s.xp/500)+1, next = (lvl*500);
+    document.getElementById('aXP').textContent = ar(s.xp);
+    document.getElementById('aLevel').textContent = ar(lvl);
+    document.getElementById('aXPRing').style.background='conic-gradient(var(--gold) 0 '+Math.round((s.xp%500)/5)+'%, rgba(255,255,255,.10) '+Math.round((s.xp%500)/5)+'% 100%)';
+    document.getElementById('aXPNext').textContent = ar(next-s.xp)+' XP للفل التالي';
+    document.getElementById('aLessons').textContent = ar(s.lessons);
+    document.getElementById('aSkills').textContent = ar(s.skills);
+    document.getElementById('aCerts').textContent = ar(s.certs);
+    document.getElementById('aProjects').textContent = ar(s.projects);
+    document.getElementById('aQuizzes').textContent = ar(s.quizzes);
+    document.getElementById('aStreak').textContent = ar(s.streak);
+    var html='';
+    badges.forEach(function(b){
+      var got = (b.id==='first'&&s.lessons>=1)||(b.id==='ten'&&s.lessons>=10)||(b.id==='fifty'&&s.lessons>=50)||
+                (b.id==='streak7'&&s.streak>=7)||(b.id==='quiz'&&s.quizzes>=1)||(b.id==='project'&&s.projects>=1);
+      html += '<div class="badge-card'+(got?' got':'')+'"><span class="bic">'+b.ic+'</span><b>'+b.n+'</b><span>'+(got?'اتفتح':'لسه')+'</span></div>';
+    });
+    document.getElementById('aBadges').innerHTML = html;
+  }
+  function start(){
+    if(demo){ document.getElementById('achNote').style.display='block'; paint(DEMO); return; }
+    if(window.BH && BH.user && BH.user()){
+      BH.dash.load().then(function(d){
+        if(!d){ paint({lessons:0,xp:0,streak:0,certs:0,skills:0,projects:0,quizzes:0}); return; }
+        var lessons=(d.progress||[]).length, quizzes=(d.quiz||[]).length, certs=(d.exams||[]).filter(function(e){return (e.score||0)/(e.total||1)>=0.7;}).length;
+        paint({lessons:lessons, xp:lessons*20+quizzes*10, streak:0, certs:certs, skills:Math.floor(lessons/4), projects:0, quizzes:quizzes});
+      }).catch(function(){ paint({lessons:0,xp:0,streak:0,certs:0,skills:0,projects:0,quizzes:0}); });
+      return;
+    }
+    paint({lessons:0,xp:0,streak:0,certs:0,skills:0,projects:0,quizzes:0});
+  }
+  start();
+}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',__achBoot);}else{__achBoot();}
+</script>
 <footer>
   <div class="wrap">
     <div class="fgrid">
