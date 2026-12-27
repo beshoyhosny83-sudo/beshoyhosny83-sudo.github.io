@@ -1128,3 +1128,9 @@ html[data-theme="light"] .secdesc{color:#5F5F6B}
 /* كورس قيد الإعداد */
 .card.soon-card{opacity:.96}
 .soonhero .panel{border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--card)}
+
+/* ---------- فورم «عرّفني لما ينزل» ---------- */
+.notifyform{display:flex;flex-direction:column;gap:10px;max-width:420px;margin:6px 0 0}
+.notifyform .field input{width:100%}
+.notifyform .formmsg{margin-top:2px}
+html[data-theme="light"] .notifyform .field input{background:#FBFAF6;border-color:rgba(0,0,0,.14);color:#1D1D24}

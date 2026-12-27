@@ -1374,6 +1374,55 @@
     });
   }
 
+  /* ---------- عرّفني لما ينزل ---------- */
+  var nf = document.getElementById('notifyForm');
+  if (nf) {
+    nf.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var msg = document.getElementById('notifyMsg');
+      var btn = document.getElementById('notifyBtn');
+      var email = (nf.querySelector('input[name=email]').value || '').trim();
+      var course = nf.getAttribute('data-course') || '';
+      var cfg = window.BH_CONFIG || {};
+      msg.className = 'formmsg';
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+        msg.className = 'formmsg bad';
+        msg.textContent = 'اكتب بريد إلكتروني صحيح.';
+        return;
+      }
+      if (!cfg.supabaseUrl || !cfg.supabaseAnonKey) {
+        msg.className = 'formmsg note';
+        msg.textContent = 'التسجيل لسه بيتجهّز، جرّب تاني بعد شوية.';
+        return;
+      }
+      btn.disabled = true; btn.textContent = 'بنسجّل…';
+      fetch(cfg.supabaseUrl.replace(/\/$/, '') + '/rest/v1/bh_notify', {
+        method: 'POST',
+        headers: {
+          'apikey': cfg.supabaseAnonKey,
+          'Authorization': 'Bearer ' + cfg.supabaseAnonKey,
+          'Content-Type': 'application/json',
+          'Prefer': 'return=minimal'
+        },
+        body: JSON.stringify({ email: email, course: course })
+      }).then(function (r) {
+        if (r.status === 409) {
+          msg.className = 'formmsg good';
+          msg.textContent = 'إنت مسجّل بالفعل على الكورس ده — هنبعتلك أول ما ينزل.';
+          nf.reset();
+          return;
+        }
+        if (!r.ok) throw new Error('bad');
+        msg.className = 'formmsg good';
+        msg.textContent = 'تمام، سجّلناك. هتلاقي إيميل مننا أول ما الكورس ينزل.';
+        nf.reset();
+      }).catch(function () {
+        msg.className = 'formmsg bad';
+        msg.textContent = 'حصلت مشكلة، جرّب تاني بعد شوية.';
+      }).then(function () { btn.disabled = false; btn.textContent = 'عرّفني لما ينزل'; });
+    });
+  }
+
   /* ---------- أقسام الدرس: افتح/اقفل الكل ---------- */
   var lsecAll = document.getElementById('lsecAll');
   if (lsecAll) {
