@@ -1491,3 +1491,26 @@ html[data-theme="light"] .secdesc{color:#5F5F6B}
 .notifyform .field input{width:100%}
 .notifyform .formmsg{margin-top:2px}
 html[data-theme="light"] .notifyform .field input{background:#FBFAF6;border-color:rgba(0,0,0,.14);color:#1D1D24}
+
+/* ---- المتطلبات السابقة + تحديد المستوى ---- */
+.prereq .prrows{margin-top:4px}
+.prrow{display:grid;grid-template-columns:110px 1fr auto;gap:12px;align-items:center;font-size:13px}
+.prname{color:var(--gold-l);font-weight:700}
+.prbar{height:8px;border-radius:99px;background:rgba(255,255,255,.10);overflow:hidden;display:block}
+.prbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-l));border-radius:99px;transition:width .4s}
+.prtxt{color:var(--muted);font-size:12px;white-space:nowrap}
+html[data-theme="light"] .prbar{background:rgba(0,0,0,.10)}
+@media(max-width:520px){.prrow{grid-template-columns:88px 1fr;row-gap:4px}.prtxt{grid-column:1/-1}}
+.plsel{width:100%;padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:var(--txt);font:inherit;margin-top:8px}
+html[data-theme="light"] .plsel{background:#FBFAF6;border-color:rgba(0,0,0,.14);color:#1D1D24}
+.pq{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:16px 18px}
+html[data-theme="light"] .pq{background:#fff;border-color:rgba(0,0,0,.08)}
+.pqq{display:block;font-size:14.5px;margin-bottom:10px}
+.pqopts{display:grid;gap:8px}
+.pqopt{text-align:start;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:var(--txt);font:inherit;font-size:13.5px;cursor:pointer;transition:.15s}
+.pqopt:hover{border-color:var(--gold)}
+.pqopt.on{border-color:var(--gold);background:rgba(216,153,47,.14)}
+.pqopt.ok{border-color:#5FBF8A;background:rgba(95,191,138,.14)}
+.pqopt.no{border-color:#D96A6A;background:rgba(217,106,106,.12)}
+.pqwhy{margin:10px 0 0;color:var(--muted)}
+html[data-theme="light"] .pqopt{background:#FBFAF6;border-color:rgba(0,0,0,.12);color:#1D1D24}

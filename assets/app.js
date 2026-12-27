@@ -2341,3 +2341,28 @@
   if (q) q.addEventListener('input', function () { f.q = (q.value || '').trim().toLowerCase(); apply(); });
   apply();
 })();
+
+/* ---- كارت المتطلبات السابقة في صفحة الكورس ---- */
+(function () {
+  var card = document.getElementById('prereqCard');
+  if (!card || !window.BH || !BH.progress) return;
+  var pre = (card.dataset.pre || '').split(',').filter(Boolean);
+  var idx = window.BH_LESSON_INDEX || {};
+  var st = document.getElementById('prStatus');
+  pre.forEach(function (pid) {
+    var row = card.querySelector('[data-pre="' + pid + '"]');
+    if (!row) return;
+    BH.progress.list(pid).then(function (list) {
+      var done = (list || []).length;
+      var total = (idx[pid] || []).length || 50;
+      var bar = row.querySelector('.prbar i');
+      if (bar) bar.style.width = Math.min(100, Math.round(done / total * 100)) + '%';
+      var tx = row.querySelector('.prtxt');
+      if (tx) tx.textContent = done + ' من ' + total + ' درس';
+    }).catch(function () {});
+  });
+  try {
+    var pl = JSON.parse(localStorage.getItem('bh-placement-' + card.dataset.course) || 'null');
+    if (pl && pl.pass && st) st.innerHTML = '<b style="color:var(--gold-l)">&#10003; التأسيس عدّى</b> — اختبار تحديد المستوى: ' + pl.score + ' من ' + pl.total;
+  } catch (e) {}
+})();
