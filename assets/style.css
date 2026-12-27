@@ -393,6 +393,150 @@ html[data-theme="light"] .libnote{color:#55555F}
 html[data-theme="light"] .codecard pre.code{color:#DCDCE8;background:#0A0A10}
 html[data-theme="light"] .codecard pre.code code{color:#DCDCE8}
 
+/* ================================================================
+   ROYAL PURPLE THEME — هوية غلاف كتاب الترم الثاني
+   بنفسجي ملكي #4C1E8B / #3B1A5E + ذهبي #D8992F + كريمي #FDF2E0
+   ================================================================ */
+:root{
+  --bg:#2A1147; --bg2:#331457; --card:#3B1A5E; --card2:#472170;
+  --gold:#D8992F; --gold-l:#F3D08C; --gold-d:#9C6A1B;
+  --txt:#F8F3FD; --muted:#C9B8DE; --line:rgba(216,153,47,.32);
+  --royal:#4C1E8B; --royal-d:#2A1147; --royal-m:#3B1A5E; --cream:#FDF2E0;
+}
+body{
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(1000px 560px at 85% -12%, rgba(109,47,191,.55), transparent 62%),
+    radial-gradient(760px 440px at 4% 0%, rgba(216,153,47,.13), transparent 62%),
+    radial-gradient(900px 600px at 50% 110%, rgba(76,30,139,.55), transparent 65%);
+  background-attachment:fixed;
+}
+header{background:rgba(36,14,60,.9);border-bottom:1px solid rgba(216,153,47,.18)}
+nav.menu a{color:#D6C8E8}
+nav.menu a:hover{background:rgba(255,255,255,.07);color:#fff}
+nav.menu a.on{color:var(--gold-l);background:rgba(216,153,47,.14)}
+.btn.gold{background:linear-gradient(180deg,#F7D89A,#D8992F 62%,#B2751C);color:#2A1147;box-shadow:0 10px 26px rgba(216,153,47,.22)}
+.btn.ghost{border-color:rgba(216,153,47,.32);color:#F1E7FB;background:rgba(255,255,255,.04)}
+.eyebrow{color:var(--gold-l);border-color:rgba(216,153,47,.38);background:rgba(216,153,47,.10)}
+h1 em{background:linear-gradient(180deg,#FCEBC0,#D8992F 60%,#A86D1A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats{background:rgba(255,255,255,.04);border-color:rgba(216,153,47,.18)}
+.stat{border-inline-start:1px solid rgba(255,255,255,.07)}
+.codepanel{background:linear-gradient(180deg,#3B1A5E,#2A1147);border:1px solid rgba(216,153,47,.30);box-shadow:0 30px 80px rgba(20,5,40,.6)}
+.codepanel .bar{background:rgba(255,255,255,.05);border-bottom-color:rgba(255,255,255,.08)}
+pre.code{background:#241043;color:#EBE2F8}
+.tk-com{color:#A08CC0}
+.chip{color:#D6C8E8;background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.12)}
+.chip.on{background:rgba(216,153,47,.18);border-color:var(--line);color:var(--gold-l)}
+.card{background:linear-gradient(180deg,#4B2474,#3B1A5E);border-color:rgba(216,153,47,.16)}
+.card .num{color:#B79AD6}
+.card .glyph{background:rgba(216,153,47,.14);border-color:rgba(216,153,47,.34);color:var(--gold-l)}
+.meta{color:#CDBDE2}
+.meta i{color:#A992C6}
+.panel{background:linear-gradient(180deg,#4B2474,#3B1A5E);border-color:rgba(216,153,47,.16)}
+.ring .circ span{background:#2A1147}
+.lede{color:#D6C8E8}
+.learn div,.plist li{color:#D6C8E8}
+.crumb{color:#B7A2D2}
+.phase{background:rgba(255,255,255,.03);border-color:rgba(216,153,47,.14)}
+.phase .ph{background:rgba(255,255,255,.05)}
+.lrow{color:#D6C8E8;border-top-color:rgba(255,255,255,.07)}
+.lrow .idx{color:#A992C6}
+.lrow .dur{color:#B7A2D2}
+.lrow.q{background:rgba(216,153,47,.09)}
+.pbar{background:rgba(255,255,255,.10)}
+.pbar i{background:linear-gradient(90deg,#B2751C,#F3D08C)}
+footer{background:rgba(24,9,40,.55);border-top:1px solid rgba(216,153,47,.16)}
+.fgrid a,.fgrid p{color:#C9B8DE}
+.fbot{color:#B7A2D2}
+.hr{background:rgba(255,255,255,.09)}
+.libsec .codecard,.codecard{background:linear-gradient(180deg,#4B2474,#3B1A5E);border-color:rgba(216,153,47,.16)}
+.langcard{background:linear-gradient(180deg,#4B2474,#3B1A5E);border-color:rgba(216,153,47,.16)}
+.langcard:hover{border-color:rgba(216,153,47,.55)}
+.langcard .ct{color:#B7A2D2;border-top-color:rgba(255,255,255,.10)}
+.emptybox{background:rgba(216,153,47,.06);border-color:rgba(216,153,47,.34)}
+.backbtn{background:rgba(255,255,255,.05);border-color:rgba(216,153,47,.30);color:var(--gold-l)}
+.copybtn{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);color:#EBE2F8}
+.wcard{background:linear-gradient(180deg,#4B2474,#3B1A5E);border-color:rgba(216,153,47,.16)}
+.wcard .tags span{border-color:rgba(255,255,255,.14);color:#C9B8DE}
+.search{background:#3B1A5E;border-color:rgba(216,153,47,.22)}
+.search input::placeholder{color:#B49DD0}
+
+/* ---------- الوضع النهاري: بنفسجي ملكي على كريمي ---------- */
+html[data-theme="light"]{
+  --bg:#F7F1FB; --bg2:#FFFFFF; --card:#FFFFFF; --card2:#FBF6FF;
+  --gold:#8A5A0E; --gold-l:#6E4609; --gold-d:#C08A2A;
+  --txt:#2A1147; --muted:#6B5A85; --line:rgba(107,60,160,.28);
+}
+html[data-theme="light"] body{
+  background-color:#F7F1FB;color:var(--txt);
+  background-image:
+    radial-gradient(900px 520px at 85% -10%, rgba(140,80,210,.18), transparent 62%),
+    radial-gradient(760px 440px at 4% 0%, rgba(216,153,47,.14), transparent 62%),
+    radial-gradient(900px 600px at 50% 110%, rgba(253,242,224,.9), transparent 65%);
+  background-attachment:fixed;
+}
+html[data-theme="light"] header{background:rgba(247,241,251,.92);border-bottom:1px solid rgba(74,26,120,.14)}
+html[data-theme="light"] nav.menu a{color:#4A3468}
+html[data-theme="light"] nav.menu a:hover{background:rgba(74,26,120,.07);color:#2A1147}
+html[data-theme="light"] nav.menu a.on{color:#4C1E8B;background:rgba(76,30,139,.10)}
+html[data-theme="light"] .brand .who b{color:#2A1147}
+html[data-theme="light"] h1{color:#2A1147}
+html[data-theme="light"] h1 em{background:linear-gradient(180deg,#8A4FD0,#4C1E8B 62%,#3B1A5E);-webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-theme="light"] .eyebrow{color:#4C1E8B;background:rgba(76,30,139,.09);border-color:rgba(76,30,139,.22)}
+html[data-theme="light"] .btn.gold{background:linear-gradient(180deg,#F7D89A,#D8992F 62%,#B2751C);color:#2A1147}
+html[data-theme="light"] .btn.ghost{color:#3B1A5E;border-color:rgba(76,30,139,.28);background:#fff}
+html[data-theme="light"] .themebtn{color:#3B1A5E;border-color:rgba(76,30,139,.22);background:#fff}
+html[data-theme="light"] .stats{background:#fff;border-color:rgba(76,30,139,.16)}
+html[data-theme="light"] .stat{border-inline-start:1px solid rgba(76,30,139,.12)}
+html[data-theme="light"] .stat b{color:#4C1E8B}
+html[data-theme="light"] .stat span{color:#6B5A85}
+html[data-theme="light"] .codepanel{background:linear-gradient(180deg,#FFFFFF,#FBF6FF);border-color:rgba(76,30,139,.2);box-shadow:0 24px 60px rgba(60,20,110,.12)}
+html[data-theme="light"] .codepanel .bar{background:#FBF6FF;border-bottom-color:rgba(76,30,139,.12)}
+html[data-theme="light"] .codepanel .file{color:#7A6A95}
+html[data-theme="light"] .card,html[data-theme="light"] .panel,html[data-theme="light"] .langcard,html[data-theme="light"] .codecard,html[data-theme="light"] .wcard{background:#fff;border-color:rgba(76,30,139,.14);box-shadow:0 10px 30px rgba(60,20,110,.08)}
+html[data-theme="light"] .card .num{color:#A793C4}
+html[data-theme="light"] .card .glyph{background:rgba(76,30,139,.09);border-color:rgba(76,30,139,.22);color:#4C1E8B}
+html[data-theme="light"] .chip{background:#fff;border-color:rgba(76,30,139,.18);color:#4A3468}
+html[data-theme="light"] .chip.on{background:rgba(76,30,139,.12);border-color:rgba(76,30,139,.3);color:#3B1A5E}
+html[data-theme="light"] .ring .circ{background:conic-gradient(#6B3FA0 0 43%, rgba(76,30,139,.12) 43% 100%)}
+html[data-theme="light"] .ring .circ span{background:#fff;color:#4C1E8B}
+html[data-theme="light"] .lede,html[data-theme="light"] .learn div,html[data-theme="light"] .plist li,html[data-theme="light"] .lrow{color:#3B2560}
+html[data-theme="light"] .crumb{color:#6B5A85}
+html[data-theme="light"] .crumb a{color:#4C1E8B}
+html[data-theme="light"] .phase{background:#fff;border-color:rgba(76,30,139,.14)}
+html[data-theme="light"] .phase .ph{background:#FBF6FF}
+html[data-theme="light"] .lrow{border-top-color:rgba(76,30,139,.10)}
+html[data-theme="light"] .lrow.q{background:rgba(76,30,139,.07)}
+html[data-theme="light"] .lrow.q .ttl{color:#4C1E8B}
+html[data-theme="light"] .pill{color:#4A3468;border-color:rgba(76,30,139,.2)}
+html[data-theme="light"] .pill.req{color:#6E4609;border-color:rgba(138,90,14,.38);background:rgba(216,153,47,.16)}
+html[data-theme="light"] footer{background:#FBF6FF;border-top-color:rgba(76,30,139,.14)}
+html[data-theme="light"] .fgrid a,html[data-theme="light"] .fgrid p{color:#6B5A85}
+html[data-theme="light"] .fgrid h4{color:#4C1E8B}
+html[data-theme="light"] .fbot{color:#7A6A95;border-top-color:rgba(76,30,139,.12)}
+html[data-theme="light"] .libtag{background:rgba(76,30,139,.10);color:#4C1E8B}
+html[data-theme="light"] .langcard .lg{color:#4C1E8B}
+html[data-theme="light"] .langcard .ct{color:#7A6A95;border-color:rgba(76,30,139,.12)}
+html[data-theme="light"] .langcard.on{background:rgba(76,30,139,.07);border-color:rgba(76,30,139,.4)}
+html[data-theme="light"] .emptybox{background:rgba(76,30,139,.05);border-color:rgba(76,30,139,.3)}
+html[data-theme="light"] .cchead{border-color:rgba(76,30,139,.12)}
+html[data-theme="light"] .cchead .lesson{background:rgba(76,30,139,.10);color:#4C1E8B;border-color:rgba(76,30,139,.22)}
+html[data-theme="light"] .backbtn{color:#4C1E8B;background:#fff;border-color:rgba(76,30,139,.2)}
+html[data-theme="light"] .copybtn{color:#3B2560;background:#fff;border-color:rgba(76,30,139,.2)}
+html[data-theme="light"] .expl .k{color:#4C1E8B}
+html[data-theme="light"] .expl p{color:#4A3468}
+html[data-theme="light"] .libnote{color:#5A4878}
+html[data-theme="light"] .search{background:#fff;border-color:rgba(76,30,139,.18)}
+html[data-theme="light"] .search input::placeholder{color:#8A7AA5}
+html[data-theme="light"] .wcard p{color:#4A3468}
+html[data-theme="light"] .wcard .cat{background:rgba(76,30,139,.10);color:#4C1E8B}
+html[data-theme="light"] .wcard .go{color:#4C1E8B}
+html[data-theme="light"] .wcard .tags span{border-color:rgba(76,30,139,.16);color:#5A4878}
+html[data-theme="light"] .tick{color:#8A5A0E}
+html[data-theme="light"] .small{color:#7A6A95}
+html[data-theme="light"] .meta{color:#4A3468}
+html[data-theme="light"] .meta i{color:#8A7AA5}
+
 @font-face{font-family:Playfair;src:url(fonts/Playfair-600.ttf);font-weight:600;font-display:swap}
 @font-face{font-family:'Great Vibes';src:url(fonts/GreatVibes.ttf);font-weight:400;font-display:swap}
 @font-face{font-family:Amiri;src:url(fonts/Amiri-700.ttf);font-weight:700;font-display:swap}
