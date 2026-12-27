@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة Kotlin — كل الأوامر والمفاهيم بالعربي</title>
+<meta name="description" content="مكتبة Kotlin على منصة بيشوي حسني: ١٩ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css?v=cd4bfd29">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/kotlin.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="مكتبة Kotlin — كل الأوامر والمفاهيم بالعربي">
+<meta property="og:description" content="مكتبة Kotlin على منصة بيشوي حسني: ١٩ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/kotlin.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html" class="on">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/skills.html">مهاراتي</a>
+      <a href="/mistakes.html">أخطائي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb" style="padding-top:26px"><a href="/">الرئيسية</a> / <a href="/library.html">المكتبة</a> / <span dir="ltr">Kotlin</span></div>
+  <section class="works-hero">
+    <div>
+      <span class="eyebrow">&#9670; المكتبة &#183; التطبيقات والألعاب</span>
+      <h1 style="unicode-bidi:plaintext">مكتبة <span dir="ltr">Kotlin</span></h1>
+      <p>كورس Kotlin لسه قيد الإعداد، لكن المكتبة دي جاهزة من دلوقتي: أهم الأوامر والمفاهيم بشرحها وكود جاهز تنسخه وتجربه.</p>
+      <p class="small" style="margin-top:8px">أندرويد وnull safety &#183; ١٩ عنصر في ٨ أقسام.</p>
+      <div class="herocta" style="margin-top:18px"><a class="btn gold" href="/courses/kotlin.html">خطة كورس Kotlin</a><a class="btn ghost" href="/courses.html">كل الكورسات</a><a class="btn ghost" href="/library.html">&#8617; كل اللغات</a></div>
+    </div>
+    <div class="wstats">
+      <div><b>١٩</b><span>عنصر</span></div>
+      <div><b>٨</b><span>أقسام</span></div>
+      <div><b style="font-size:17px">قيد الإعداد</b><span>الكورس لسه مبداش</span></div>
+    </div>
+  </section>
+
+  <section class="libsec show" id="libSec">
+    <div class="libhead">
+      <h2>كل عناصر <span dir="ltr">Kotlin</span></h2>
+      <span class="libtag">مرجع</span>
+      <span class="libcount" id="libCount">١٩ عنصر</span>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span style="color:#8A8A99">&#9906;</span><input id="lq" type="search" placeholder="دوّر باسم العنصر أو بأي كلمة في الشرح"></div>
+    </div>
+    <div class="filters" id="libCats"><span class="chip on" data-cat="all">الكل</span><span class="chip" data-cat="الأساسيات">الأساسيات</span><span class="chip" data-cat="التحكم">التحكم</span><span class="chip" data-cat="الدوال">الدوال</span><span class="chip" data-cat="الأنواع">الأنواع</span><span class="chip" data-cat="المجموعات">المجموعات</span><span class="chip" data-cat="المتقدّم">المتقدّم</span><span class="chip" data-cat="التزامن">التزامن</span><span class="chip" data-cat="الأخطاء">الأخطاء</span></div>
+    <div class="codelist">
+      <h3 class="libcat" data-cat="الأساسيات">الأساسيات <span class="small">(٤)</span></h3>
+      <article class="codecard" data-cat="الأساسيات" data-s="val وvar val ثابتة وvar قابلة للتغيير. val افتراضيًا. val name = &quot;beshoy&quot;
+var score = 0 الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">val وvar</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>val name = "Beshoy"
+var score = 0</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>val ثابتة وvar قابلة للتغيير.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>val افتراضيًا.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="أنواع البيانات int وdouble وboolean وstring وchar. لاختيار النوع المناسب. val n: int = 5
+val pi: double = 3.14 الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">أنواع البيانات</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>val n: Int = 5
+val pi: Double = 3.14</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>Int وDouble وBoolean وString وChar.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لاختيار النوع المناسب.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="قالب النص $ بتدخّل متغير جوه نص بعلامة $. لرسائل فيها قيم. val name = &quot;beshoy&quot;
+println(&quot;أهلاً $name&quot;) الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">قالب النص $</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>val name = "Beshoy"
+println("أهلاً $name")</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتدخّل متغير جوه نص بعلامة $.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لرسائل فيها قيم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="null safety ?. و?: ?. بتوصل بأمان، و?: بتدي بديل لو القيمة null. لأي قيمة ممكن تكون null. val len = name?.length ?: 0 الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">null safety ?. و?:</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>val len = name?.length ?: 0</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>?. بتوصل بأمان، و?: بتدي بديل لو القيمة null.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي قيمة ممكن تكون null.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التحكم">التحكم <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="التحكم" data-s="if كتعبير if بترجّع قيمة وبتتستخدم في التعيين. لاختيار قيمة على حسب شرط. val state = if (score &gt;= 50) &quot;ناجح&quot; else &quot;راسب&quot; التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">if كتعبير</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>val state = if (score &gt;= 50) "ناجح" else "راسب"</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>if بترجّع قيمة وبتتستخدم في التعيين.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لاختيار قيمة على حسب شرط.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="when بديل switch وأقوى منه. لاختيار من حالات أو مدى. when (n) {
+    1 -&gt; println(&quot;واحد&quot;)
+    in 2..9 -&gt; println(&quot;رقم&quot;)
+    else -&gt; println(&quot;تاني&quot;)
+} التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">when</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>when (n) {
+    1 -&gt; println("واحد")
+    in 2..9 -&gt; println("رقم")
+    else -&gt; println("تاني")
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بديل switch وأقوى منه.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لاختيار من حالات أو مدى.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="for وwhile for بيلف على مدى أو قايمة، وwhile بشرط. للتكرار. for (i in 1..5) println(i) التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">for وwhile</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>for (i in 1..5) println(i)</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>for بيلف على مدى أو قايمة، وwhile بشرط.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للتكرار.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الدوال">الدوال <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="الدوال" data-s="الدوال fun بتعرّف دالة، والمُرجّع ممكن يتستنتج. لأي منطق متكرر. fun add(a: int, b: int) = a + b الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الدوال</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>fun add(a: Int, b: Int) = a + b</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>fun بتعرّف دالة، والمُرجّع ممكن يتستنتج.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي منطق متكرر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <article class="codecard" data-cat="الدوال" data-s="قيم افتراضية للمعاملات المعامل بياخد قيمة لو مش ممرّر. لدالة تشتغل بأقل مدخلات. fun greet(name: string = &quot;صديقي&quot;) = &quot;أهلاً $name&quot; الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">قيم افتراضية للمعاملات</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>fun greet(name: String = "صديقي") = "أهلاً $name"</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>المعامل بياخد قيمة لو مش ممرّر.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لدالة تشتغل بأقل مدخلات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأنواع">الأنواع <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="الأنواع" data-s="data class كلاس بيانات بيعمل equals وtostring وcopy تلقائي. لتمثيل عنصر بيانات. data class course(val name: string, val lessons: int) الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">data class</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>data class Course(val name: String, val lessons: Int)</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>كلاس بيانات بيعمل equals وtoString وcopy تلقائي.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتمثيل عنصر بيانات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="interface بتحدد دوال لازم الكلاس ينفّذها. لتوحيد سلوك. interface shape {
+    fun area(): double
+} الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">interface</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>interface Shape {
+    fun area(): Double
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحدد دوال لازم الكلاس ينفّذها.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتوحيد سلوك.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="sealed class بتحصر الحالات الممكنة للنوع. لنمذجة حالات واجهة زي تحميل/نجاح/خطأ. sealed class uistate {
+    object loading : uistate()
+    data class done(val data: string) : uistate()
+} الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">sealed class</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>sealed class UiState {
+    object Loading : UiState()
+    data class Done(val data: String) : UiState()
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحصر الحالات الممكنة للنوع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لنمذجة حالات واجهة زي تحميل/نجاح/خطأ.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المجموعات">المجموعات <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="المجموعات" data-s="القوايم listof ثابتة وmutablelistof متغيّرة. لأي مجموعة عناصر. val langs = listof(&quot;html&quot;, &quot;css&quot;)
+val more = mutablelistof(&quot;js&quot;)
+more.add(&quot;ts&quot;) المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">القوايم</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>val langs = listOf("HTML", "CSS")
+val more = mutableListOf("JS")
+more.add("TS")</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>listOf ثابتة وmutableListOf متغيّرة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي مجموعة عناصر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="map وfilter بتحوّل وتفلتر القايمة في سطر. لمعالجة قايمة أرقام أو كائنات. val big = nums.filter { it &gt; 2 }.map { it * 2 } المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">map وfilter</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>val big = nums.filter { it &gt; 2 }.map { it * 2 }</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحوّل وتفلتر القايمة في سطر.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لمعالجة قايمة أرقام أو كائنات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="lambda وit دالة قصيرة، وit بتشير للعنصر الحالي. لكول باك في القوايم. val doubled = nums.map { it * 2 } المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">lambda وit</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>val doubled = nums.map { it * 2 }</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>دالة قصيرة، وit بتشير للعنصر الحالي.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لكول باك في القوايم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المتقدّم">المتقدّم <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="المتقدّم" data-s="extension function بتضيف دالة على نوع موجود من غير تعديله. لدالة مساعدة على string أو int. fun string.isemail() = contains(&quot;@&quot;) المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">extension function</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>fun String.isEmail() = contains("@")</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتضيف دالة على نوع موجود من غير تعديله.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لدالة مساعدة على String أو Int.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <article class="codecard" data-cat="المتقدّم" data-s="let وapply let بتنفّذ كود على القيمة، وapply بتعدّل الكائن وترجّعه. لتهيئة كائن أو فحص قيمة. val c = course(&quot;html&quot;, 50).apply {
+    // تعديل
+} المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">let وapply</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>val c = Course("HTML", 50).apply {
+    // تعديل
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>let بتنفّذ كود على القيمة، وapply بتعدّل الكائن وترجّعه.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتهيئة كائن أو فحص قيمة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التزامن">التزامن <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="التزامن" data-s="coroutines بتشغّل عمليات طويلة من غير ما تجمّد الواجهة. لطلبات الشبكة في أندرويد. suspend fun load() = withcontext(dispatchers.io) {
+    fetchdata()
+} التزامن">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">coroutines</h3>
+          <span class="lesson">&#9670; التزامن</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>suspend fun load() = withContext(Dispatchers.IO) {
+    fetchData()
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتشغّل عمليات طويلة من غير ما تجمّد الواجهة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لطلبات الشبكة في أندرويد.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأخطاء">الأخطاء <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الأخطاء" data-s="try وcatch بتمسك الاستثناءات كتعبير. حوالين أي عملية ممكن تفشل. val n = try {
+    &quot;42&quot;.toint()
+} catch (e: numberformatexception) {
+    0
+} الأخطاء">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">try وcatch</h3>
+          <span class="lesson">&#9670; الأخطاء</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>val n = try {
+    "42".toInt()
+} catch (e: NumberFormatException) {
+    0
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتمسك الاستثناءات كتعبير.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>حوالين أي عملية ممكن تفشل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/kotlin.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Kotlin</a></div>
+      </article>
+    </div>
+    <p class="small" id="lempty" style="display:none;text-align:center;padding:36px 0">مفيش عنصر بالكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/skills.html">مهاراتي</a><a href="/daily.html">تحدي اليوم</a><a href="/offline.html">أوفلاين</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js?v=071b57a5"></script>
+<script src="/assets/lesson-index.js?v=01d7467b"></script>
+<script src="/assets/config.js?v=0b2e8848"></script>
+<script src="/assets/auth.js?v=67a86d06"></script>
+<script src="/assets/app.js?v=056c041a"></script>
+</body>
+</html>

@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة C++ — كل الأوامر والمفاهيم بالعربي</title>
+<meta name="description" content="مكتبة C++ على منصة بيشوي حسني: ٢٤ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css?v=cd4bfd29">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/cpp.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="مكتبة C++ — كل الأوامر والمفاهيم بالعربي">
+<meta property="og:description" content="مكتبة C++ على منصة بيشوي حسني: ٢٤ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/cpp.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html" class="on">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/skills.html">مهاراتي</a>
+      <a href="/mistakes.html">أخطائي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb" style="padding-top:26px"><a href="/">الرئيسية</a> / <a href="/library.html">المكتبة</a> / <span dir="ltr">C++</span></div>
+  <section class="works-hero">
+    <div>
+      <span class="eyebrow">&#9670; المكتبة &#183; أساسيات الأنظمة</span>
+      <h1 style="unicode-bidi:plaintext">مكتبة <span dir="ltr">C++</span></h1>
+      <p>كل عنصر هنا ليه شرح وكود جاهز، وممكن تفتح الدرس اللي بيشرحه.</p>
+      <p class="small" style="margin-top:8px">الكلاسات والـSTL &#183; ٢٤ عنصر في ٩ أقسام.</p>
+      <div class="herocta" style="margin-top:18px"><a class="btn gold" href="/courses/cpp.html">كورس C++</a><a class="btn ghost" href="/learn/cpp/01.html">ابدأ من الدرس الأول</a><a class="btn ghost" href="/library.html">&#8617; كل اللغات</a></div>
+    </div>
+    <div class="wstats">
+      <div><b>٢٤</b><span>عنصر</span></div>
+      <div><b>٩</b><span>أقسام</span></div>
+      <div><b style="font-size:17px">جاهز</b><span>كورس كامل</span></div>
+    </div>
+  </section>
+
+  <section class="libsec show" id="libSec">
+    <div class="libhead">
+      <h2>كل عناصر <span dir="ltr">C++</span></h2>
+      <span class="libtag">مرجع</span>
+      <span class="libcount" id="libCount">٢٤ عنصر</span>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span style="color:#8A8A99">&#9906;</span><input id="lq" type="search" placeholder="دوّر باسم العنصر أو بأي كلمة في الشرح"></div>
+    </div>
+    <div class="filters" id="libCats"><span class="chip on" data-cat="all">الكل</span><span class="chip" data-cat="البداية">البداية</span><span class="chip" data-cat="الإدخال والإخراج">الإدخال والإخراج</span><span class="chip" data-cat="الأساسيات">الأساسيات</span><span class="chip" data-cat="المجموعات">المجموعات</span><span class="chip" data-cat="الكلاسات">الكلاسات</span><span class="chip" data-cat="الذاكرة">الذاكرة</span><span class="chip" data-cat="الخوارزميات">الخوارزميات</span><span class="chip" data-cat="المتقدّم">المتقدّم</span><span class="chip" data-cat="الأخطاء">الأخطاء</span></div>
+    <div class="codelist">
+      <h3 class="libcat" data-cat="البداية">البداية <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="البداية" data-s="#include &lt;iostream&gt; بتضمّ مكتبة الإدخال والإخراج في c++. في أول أي ملف c++. #include &lt;iostream&gt;
+using namespace std; البداية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">#include &lt;iostream&gt;</h3>
+          <span class="lesson">&#9670; البداية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>#include &lt;iostream&gt;
+using namespace std;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتضمّ مكتبة الإدخال والإخراج في C++.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>في أول أي ملف C++.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cpp.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C++</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الإدخال والإخراج">الإدخال والإخراج <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="الإدخال والإخراج" data-s="cout بتطبع قيم على الشاشة بـ&lt;&lt;. لطباعة أي نتيجة. cout &lt;&lt; &quot;النتيجة: &quot; &lt;&lt; 5 &lt;&lt; endl; الإدخال والإخراج">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">cout</h3>
+          <span class="lesson">&#9670; الإدخال والإخراج</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>cout &lt;&lt; "النتيجة: " &lt;&lt; 5 &lt;&lt; endl;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتطبع قيم على الشاشة بـ&lt;&lt;.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لطباعة أي نتيجة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cpp.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C++</a></div>
+      </article>
+      <article class="codecard" data-cat="الإدخال والإخراج" data-s="cin بتقرأ قيمة من المستخدم بـ&gt;&gt;. لأخذ رقم أو كلمة من الكيبورد. int age;
+cin &gt;&gt; age; الإدخال والإخراج">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">cin</h3>
+          <span class="lesson">&#9670; الإدخال والإخراج</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>int age;
+cin &gt;&gt; age;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتقرأ قيمة من المستخدم بـ&gt;&gt;.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأخذ رقم أو كلمة من الكيبورد.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cpp.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C++</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأساسيات">الأساسيات <span class="small">(٤)</span></h3>
+      <article class="codecard" data-cat="الأساسيات" data-s="auto بيستنتج نوع المتغير من القيمة. لأنواع طويلة زي مكرّرات. auto n = 5;        // int
+auto name = string(&quot;beshoy&quot;); الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">auto</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>auto n = 5;        // int
+auto name = string("Beshoy");</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيستنتج نوع المتغير من القيمة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأنواع طويلة زي مكرّرات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cpp/03.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٣</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="std::string نص بيتعامل ككائن فيه دوال جاهزة. بدل مصفوفة الحروف في c. string name = &quot;beshoy&quot;;
+cout &lt;&lt; name.size(); الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">std::string</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>string name = "Beshoy";
+cout &lt;&lt; name.size();</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>نص بيتعامل ككائن فيه دوال جاهزة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>بدل مصفوفة الحروف في C.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cpp.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C++</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="المراجع &amp; اسم بديل لمتغير موجود من غير نسخة. لتمرير متغير لدالة تعدّله. void inc(int &amp;n) {
+    n++;
+} الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المراجع &amp;</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>void inc(int &amp;n) {
+    n++;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>اسم بديل لمتغير موجود من غير نسخة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتمرير متغير لدالة تعدّله.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cpp/04.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٤</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="const بتمنع تعديل القيمة. للمعاملات اللي المفروض متتغيّرش. void show(const string &amp;s); الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">const</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>void show(const string &amp;s);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتمنع تعديل القيمة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للمعاملات اللي المفروض متتغيّرش.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cpp/04.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٤</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المجموعات">المجموعات <span class="small">(٥)</span></h3>
+      <article class="codecard" data-cat="المجموعات" data-s="vector مصفوفة بتكبر وتصغر تلقائيًا. لأي قايمة عناصر عددها متغيّر. vector&lt;int&gt; v = {1, 2, 3};
+v.push_back(4); المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">vector</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>vector&lt;int&gt; v = {1, 2, 3};
+v.push_back(4);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>مصفوفة بتكبر وتصغر تلقائيًا.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي قايمة عناصر عددها متغيّر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cpp/08.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٨</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="range-based for بتلف على عناصر الحاوية بسهولة. لما تحتاج كل عنصر من غير مؤشر. for (int x : v) {
+    cout &lt;&lt; x;
+} المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">range-based for</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>for (int x : v) {
+    cout &lt;&lt; x;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتلف على عناصر الحاوية بسهولة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحتاج كل عنصر من غير مؤشر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cpp.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C++</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="map قاموس مفاتيح وقيم مرتّب. للعدّ أو البحث السريع بالمفتاح. map&lt;string, int&gt; m;
+m[&quot;html&quot;] = 50; المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">map</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>map&lt;string, int&gt; m;
+m["html"] = 50;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>قاموس مفاتيح وقيم مرتّب.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للعدّ أو البحث السريع بالمفتاح.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cpp/09.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٩</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="set مجموعة قيم فريدة مرتّبة. لشيل التكرار من قايمة. set&lt;string&gt; tags = {&quot;html&quot;, &quot;css&quot;, &quot;html&quot;};   // 2 عنصر المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">set</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>set&lt;string&gt; tags = {"html", "css", "html"};   // 2 عنصر</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>مجموعة قيم فريدة مرتّبة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لشيل التكرار من قايمة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cpp/09.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٩</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="pair وtuple بيجمعوا قيمتين أو أكتر في قيمة واحدة. لإرجاع نتيجتين من دالة. pair&lt;int, string&gt; p = {1, &quot;html&quot;};
+cout &lt;&lt; p.second; المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">pair وtuple</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>pair&lt;int, string&gt; p = {1, "HTML"};
+cout &lt;&lt; p.second;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيجمعوا قيمتين أو أكتر في قيمة واحدة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لإرجاع نتيجتين من دالة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cpp.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C++</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الكلاسات">الكلاسات <span class="small">(٥)</span></h3>
+      <article class="codecard" data-cat="الكلاسات" data-s="الكلاس class نوع بيجمّع بيانات ودوال مع تحكم في الوصول. لتمثيل كائن ليه سلوك. class student {
+public:
+    string name;
+    int age;
+}; الكلاسات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الكلاس class</h3>
+          <span class="lesson">&#9670; الكلاسات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>class Student {
+public:
+    string name;
+    int age;
+};</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>نوع بيجمّع بيانات ودوال مع تحكم في الوصول.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتمثيل كائن ليه سلوك.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cpp.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C++</a></div>
+      </article>
+      <article class="codecard" data-cat="الكلاسات" data-s="المُنشئ constructor دالة بتتنفّذ عند إنشاء الكائن. لتهيئة القيم الأولية. class student {
+public:
+    student(string n) : name(n) {}
+    string name;
+}; الكلاسات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المُنشئ constructor</h3>
+          <span class="lesson">&#9670; الكلاسات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>class Student {
+public:
+    Student(string n) : name(n) {}
+    string name;
+};</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>دالة بتتنفّذ عند إنشاء الكائن.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتهيئة القيم الأولية.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cpp.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C++</a></div>
+      </article>
+      <article class="codecard" data-cat="الكلاسات" data-s="الهادم ~ دالة بتتنفّذ عند حذف الكائن. لتحرير موارد زي ذاكرة أو ملف. ~student() {
+    // تنظيف
+} الكلاسات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الهادم ~</h3>
+          <span class="lesson">&#9670; الكلاسات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>~Student() {
+    // تنظيف
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>دالة بتتنفّذ عند حذف الكائن.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتحرير موارد زي ذاكرة أو ملف.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cpp.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C++</a></div>
+      </article>
+      <article class="codecard" data-cat="الكلاسات" data-s="الوراثة كلاس بيورث من كلاس تاني. لما يكون فيه أساس مشترك. class teacher : public student {
+public:
+    using student::student;
+}; الكلاسات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الوراثة</h3>
+          <span class="lesson">&#9670; الكلاسات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>class Teacher : public Student {
+public:
+    using Student::Student;
+};</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>كلاس بيورث من كلاس تاني.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما يكون فيه أساس مشترك.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cpp/16.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٦</a></div>
+      </article>
+      <article class="codecard" data-cat="الكلاسات" data-s="virtual وoverride بيخلّوا الدالة تتغيّر في الكلاس الوارث. لما تستدعي دالة من مرجع للأب. virtual void hi() {}
+void hi() override {} الكلاسات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">virtual وoverride</h3>
+          <span class="lesson">&#9670; الكلاسات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>virtual void hi() {}
+void hi() override {}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيخلّوا الدالة تتغيّر في الكلاس الوارث.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تستدعي دالة من مرجع للأب.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cpp/17.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٧</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الذاكرة">الذاكرة <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الذاكرة" data-s="unique_ptr مؤشر بيملك الذاكرة وبيفرّغها لوحده. بدل new/delete اليدوي. auto p = make_unique&lt;int&gt;(5);
+cout &lt;&lt; *p; الذاكرة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">unique_ptr</h3>
+          <span class="lesson">&#9670; الذاكرة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>auto p = make_unique&lt;int&gt;(5);
+cout &lt;&lt; *p;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>مؤشر بيملك الذاكرة وبيفرّغها لوحده.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>بدل new/delete اليدوي.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cpp.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C++</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الخوارزميات">الخوارزميات <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="الخوارزميات" data-s="std::sort بترتّب عناصر من الأول للآخر. لترتيب مصفوفة أو vector. #include &lt;algorithm&gt;
+sort(v.begin(), v.end()); الخوارزميات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">std::sort</h3>
+          <span class="lesson">&#9670; الخوارزميات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>#include &lt;algorithm&gt;
+sort(v.begin(), v.end());</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بترتّب عناصر من الأول للآخر.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لترتيب مصفوفة أو vector.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cpp.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C++</a></div>
+      </article>
+      <article class="codecard" data-cat="الخوارزميات" data-s="find بتدوّر على قيمة وترجّع مكانها. للتحقق من وجود عنصر. auto it = find(v.begin(), v.end(), 3);
+if (it != v.end()) cout &lt;&lt; &quot;موجود&quot;; الخوارزميات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">find</h3>
+          <span class="lesson">&#9670; الخوارزميات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>auto it = find(v.begin(), v.end(), 3);
+if (it != v.end()) cout &lt;&lt; "موجود";</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتدوّر على قيمة وترجّع مكانها.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للتحقق من وجود عنصر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cpp.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C++</a></div>
+      </article>
+      <article class="codecard" data-cat="الخوارزميات" data-s="الـlambda دالة قصيرة في المكان نفسه. لكول باك أو شرط في sort. sort(v.begin(), v.end(), [](int a, int b) {
+    return a &gt; b;
+}); الخوارزميات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الـlambda</h3>
+          <span class="lesson">&#9670; الخوارزميات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>sort(v.begin(), v.end(), [](int a, int b) {
+    return a &gt; b;
+});</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>دالة قصيرة في المكان نفسه.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لكول باك أو شرط في sort.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cpp.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C++</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المتقدّم">المتقدّم <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="المتقدّم" data-s="templates دالة أو كلاس بيشتغل مع أي نوع. لكود متكرر على أنواع مختلفة. template &lt;typename t&gt;
+t big(t a, t b) {
+    return a &gt; b ? a : b;
+} المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Templates</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>template &lt;typename T&gt;
+T big(T a, T b) {
+    return a &gt; b ? a : b;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>دالة أو كلاس بيشتغل مع أي نوع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لكود متكرر على أنواع مختلفة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cpp.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C++</a></div>
+      </article>
+      <article class="codecard" data-cat="المتقدّم" data-s="namespace بيحط الأسماء في نطاق منعًا للتعارض. لتنظيم كود كبير أو مكتبات. namespace app {
+    int version = 1;
+}
+cout &lt;&lt; app::version; المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">namespace</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>namespace app {
+    int version = 1;
+}
+cout &lt;&lt; app::version;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحط الأسماء في نطاق منعًا للتعارض.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتنظيم كود كبير أو مكتبات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cpp/38.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٣٨</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأخطاء">الأخطاء <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الأخطاء" data-s="try وcatch بتمسك الاستثناءات بدل ما البرنامج يقع. حوالين أي عملية ممكن تفشل. try {
+    throw runtime_error(&quot;خطأ&quot;);
+} catch (const exception &amp;e) {
+    cout &lt;&lt; e.what();
+} الأخطاء">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">try وcatch</h3>
+          <span class="lesson">&#9670; الأخطاء</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>try {
+    throw runtime_error("خطأ");
+} catch (const exception &amp;e) {
+    cout &lt;&lt; e.what();
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتمسك الاستثناءات بدل ما البرنامج يقع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>حوالين أي عملية ممكن تفشل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cpp/29.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٩</a></div>
+      </article>
+    </div>
+    <p class="small" id="lempty" style="display:none;text-align:center;padding:36px 0">مفيش عنصر بالكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/skills.html">مهاراتي</a><a href="/daily.html">تحدي اليوم</a><a href="/offline.html">أوفلاين</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js?v=071b57a5"></script>
+<script src="/assets/lesson-index.js?v=01d7467b"></script>
+<script src="/assets/config.js?v=0b2e8848"></script>
+<script src="/assets/auth.js?v=67a86d06"></script>
+<script src="/assets/app.js?v=056c041a"></script>
+</body>
+</html>

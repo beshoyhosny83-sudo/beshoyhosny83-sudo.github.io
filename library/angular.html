@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة Angular — كل الأوامر والمفاهيم بالعربي</title>
+<meta name="description" content="مكتبة Angular على منصة بيشوي حسني: ١٨ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css?v=cd4bfd29">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/angular.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="مكتبة Angular — كل الأوامر والمفاهيم بالعربي">
+<meta property="og:description" content="مكتبة Angular على منصة بيشوي حسني: ١٨ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/angular.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html" class="on">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/skills.html">مهاراتي</a>
+      <a href="/mistakes.html">أخطائي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb" style="padding-top:26px"><a href="/">الرئيسية</a> / <a href="/library.html">المكتبة</a> / <span dir="ltr">Angular</span></div>
+  <section class="works-hero">
+    <div>
+      <span class="eyebrow">&#9670; المكتبة &#183; الواجهات الحديثة</span>
+      <h1 style="unicode-bidi:plaintext">مكتبة <span dir="ltr">Angular</span></h1>
+      <p>كورس Angular لسه قيد الإعداد، لكن المكتبة دي جاهزة من دلوقتي: أهم الأوامر والمفاهيم بشرحها وكود جاهز تنسخه وتجربه.</p>
+      <p class="small" style="margin-top:8px">تطبيقات كبيرة بمنهج منظم &#183; ١٨ عنصر في ١٠ أقسام.</p>
+      <div class="herocta" style="margin-top:18px"><a class="btn gold" href="/courses/angular.html">خطة كورس Angular</a><a class="btn ghost" href="/courses.html">كل الكورسات</a><a class="btn ghost" href="/library.html">&#8617; كل اللغات</a></div>
+    </div>
+    <div class="wstats">
+      <div><b>١٨</b><span>عنصر</span></div>
+      <div><b>١٠</b><span>أقسام</span></div>
+      <div><b style="font-size:17px">قيد الإعداد</b><span>الكورس لسه مبداش</span></div>
+    </div>
+  </section>
+
+  <section class="libsec show" id="libSec">
+    <div class="libhead">
+      <h2>كل عناصر <span dir="ltr">Angular</span></h2>
+      <span class="libtag">مرجع</span>
+      <span class="libcount" id="libCount">١٨ عنصر</span>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span style="color:#8A8A99">&#9906;</span><input id="lq" type="search" placeholder="دوّر باسم العنصر أو بأي كلمة في الشرح"></div>
+    </div>
+    <div class="filters" id="libCats"><span class="chip on" data-cat="all">الكل</span><span class="chip" data-cat="البداية">البداية</span><span class="chip" data-cat="البيانات">البيانات</span><span class="chip" data-cat="الأحداث">الأحداث</span><span class="chip" data-cat="الفورمات">الفورمات</span><span class="chip" data-cat="التوجيه">التوجيه</span><span class="chip" data-cat="التنسيق">التنسيق</span><span class="chip" data-cat="المكوّنات">المكوّنات</span><span class="chip" data-cat="دورة الحياة">دورة الحياة</span><span class="chip" data-cat="الخدمات">الخدمات</span><span class="chip" data-cat="العرض">العرض</span></div>
+    <div class="codelist">
+      <h3 class="libcat" data-cat="البداية">البداية <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="البداية" data-s="@component ديكوريتر بيعرّف مكوّن بقالبه وستايله. لأي مكوّن في angular. @component({
+  selector: &quot;app-card&quot;,
+  template: `&lt;h3&gt;{{ title }}&lt;/h3&gt;`,
+})
+export class cardcomponent {
+  title = &quot;css&quot;;
+} البداية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">@Component</h3>
+          <span class="lesson">&#9670; البداية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>@Component({
+  selector: "app-card",
+  template: `&lt;h3&gt;{{ title }}&lt;/h3&gt;`,
+})
+export class CardComponent {
+  title = "CSS";
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>ديكوريتر بيعرّف مكوّن بقالبه وستايله.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي مكوّن في Angular.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <h3 class="libcat" data-cat="البيانات">البيانات <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="البيانات" data-s="interpolation بتعرض قيمة من الكلاس جوه القالب. لعرض أي بيانات. &lt;h1&gt;{{ coursename }}&lt;/h1&gt; البيانات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">interpolation</h3>
+          <span class="lesson">&#9670; البيانات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;h1&gt;{{ courseName }}&lt;/h1&gt;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتعرض قيمة من الكلاس جوه القالب.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لعرض أي بيانات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <article class="codecard" data-cat="البيانات" data-s="property binding [ ] بتربط خاصية في العنصر بقيمة من الكلاس. لتعطيل زر أو تغيير صورة. &lt;img [src]=&quot;cover&quot; [alt]=&quot;title&quot; /&gt; البيانات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">property binding [ ]</h3>
+          <span class="lesson">&#9670; البيانات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;img [src]="cover" [alt]="title" /&gt;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتربط خاصية في العنصر بقيمة من الكلاس.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتعطيل زر أو تغيير صورة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <article class="codecard" data-cat="البيانات" data-s="two-way binding ngmodel بيربط الحقل بالمتغير في الاتجاهين. للفورمات. &lt;input [(ngmodel)]=&quot;email&quot; /&gt; البيانات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">two-way binding</h3>
+          <span class="lesson">&#9670; البيانات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;input [(ngModel)]="email" /&gt;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>ngModel بيربط الحقل بالمتغير في الاتجاهين.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للفورمات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأحداث">الأحداث <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الأحداث" data-s="event binding ( ) بتربط حدث بمنهج في الكلاس. لأزرار وأي تفاعل. &lt;button (click)=&quot;save()&quot;&gt;احفظ&lt;/button&gt; الأحداث">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">event binding ( )</h3>
+          <span class="lesson">&#9670; الأحداث</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;button (click)="save()"&gt;احفظ&lt;/button&gt;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتربط حدث بمنهج في الكلاس.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأزرار وأي تفاعل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الفورمات">الفورمات <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="الفورمات" data-s="ngmodel محور الربط الثنائي مع formsmodule. لأي حقل إدخال. import { formsmodule } from &quot;@angular/forms&quot;; الفورمات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">ngModel</h3>
+          <span class="lesson">&#9670; الفورمات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>import { FormsModule } from "@angular/forms";</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>محور الربط الثنائي مع FormsModule.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي حقل إدخال.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <article class="codecard" data-cat="الفورمات" data-s="reactive forms بتعرّف الفورم ككائن وتحقّق من قيمه في الكلاس. لفورم فيه تحقق معقّد. this.form = this.fb.group({
+  email: [&quot;&quot;, [validators.required, validators.email]],
+}); الفورمات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Reactive Forms</h3>
+          <span class="lesson">&#9670; الفورمات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>this.form = this.fb.group({
+  email: ["", [Validators.required, Validators.email]],
+});</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتعرّف الفورم ككائن وتحقّق من قيمه في الكلاس.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لفورم فيه تحقق معقّد.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التوجيه">التوجيه <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="التوجيه" data-s="@if بيعرض بلوك على حسب شرط. لرسالة أو حالة تحميل. @if (loading) {
+  &lt;p&gt;بيحمّل…&lt;/p&gt;
+} @else {
+  &lt;p&gt;{{ data }}&lt;/p&gt;
+} التوجيه">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">@if</h3>
+          <span class="lesson">&#9670; التوجيه</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>@if (loading) {
+  &lt;p&gt;بيحمّل…&lt;/p&gt;
+} @else {
+  &lt;p&gt;{{ data }}&lt;/p&gt;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيعرض بلوك على حسب شرط.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لرسالة أو حالة تحميل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <article class="codecard" data-cat="التوجيه" data-s="@for بيكرر بلوك لكل عنصر في قايمة مع track. لعرض قايمة دروس. @for (item of items; track item.id) {
+  &lt;li&gt;{{ item.name }}&lt;/li&gt;
+} التوجيه">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">@for</h3>
+          <span class="lesson">&#9670; التوجيه</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>@for (item of items; track item.id) {
+  &lt;li&gt;{{ item.name }}&lt;/li&gt;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيكرر بلوك لكل عنصر في قايمة مع track.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لعرض قايمة دروس.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <article class="codecard" data-cat="التوجيه" data-s="routerlink بيتنقّل بين المسارات من غير تحميل كامل. لأي لينك داخلي. &lt;a routerlink=&quot;/courses&quot;&gt;الكورسات&lt;/a&gt; التوجيه">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">routerLink</h3>
+          <span class="lesson">&#9670; التوجيه</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;a routerLink="/courses"&gt;الكورسات&lt;/a&gt;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيتنقّل بين المسارات من غير تحميل كامل.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي لينك داخلي.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التنسيق">التنسيق <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="التنسيق" data-s="class binding بيضيف كلاس على حسب شرط. لحالة نشطة. &lt;li [class.on]=&quot;active&quot;&gt;…&lt;/li&gt; التنسيق">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">class binding</h3>
+          <span class="lesson">&#9670; التنسيق</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;li [class.on]="active"&gt;…&lt;/li&gt;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيضيف كلاس على حسب شرط.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لحالة نشطة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المكوّنات">المكوّنات <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="المكوّنات" data-s="@input بيدخل بيانات من الأب للمكوّن. لكارت بيتكرر. @input() title = &quot;&quot;; المكوّنات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">@Input</h3>
+          <span class="lesson">&#9670; المكوّنات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>@Input() title = "";</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيدخل بيانات من الأب للمكوّن.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لكارت بيتكرر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <article class="codecard" data-cat="المكوّنات" data-s="@output وeventemitter بيبلّغ الأب بحدث من الابن. لزر جوه مكوّن. @output() save = new eventemitter&lt;string&gt;();
+this.save.emit(value); المكوّنات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">@Output وEventEmitter</h3>
+          <span class="lesson">&#9670; المكوّنات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>@Output() save = new EventEmitter&lt;string&gt;();
+this.save.emit(value);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيبلّغ الأب بحدث من الابن.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لزر جوه مكوّن.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <h3 class="libcat" data-cat="دورة الحياة">دورة الحياة <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="دورة الحياة" data-s="ngoninit بينفّذ كود بعد إنشاء المكوّن. لجلب بيانات أول ما الصفحة تفتح. ngoninit() {
+  this.load();
+} دورة الحياة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">ngOnInit</h3>
+          <span class="lesson">&#9670; دورة الحياة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>ngOnInit() {
+  this.load();
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بينفّذ كود بعد إنشاء المكوّن.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لجلب بيانات أول ما الصفحة تفتح.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الخدمات">الخدمات <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="الخدمات" data-s="service و@injectable كلاس فيه منطق مشترك بيتحقن في المكوّنات. لجلب البيانات من api. @injectable({ providedin: &quot;root&quot; })
+export class courseservice {} الخدمات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Service و@Injectable</h3>
+          <span class="lesson">&#9670; الخدمات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>@Injectable({ providedIn: "root" })
+export class CourseService {}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>كلاس فيه منطق مشترك بيتحقن في المكوّنات.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لجلب البيانات من API.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <article class="codecard" data-cat="الخدمات" data-s="dependency injection المكوّن بياخد الخدمة في المُنشئ من غير ما يعملها بنفسه. لاستخدام أي خدمة. constructor(private api: courseservice) {} الخدمات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Dependency Injection</h3>
+          <span class="lesson">&#9670; الخدمات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>constructor(private api: CourseService) {}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>المكوّن بياخد الخدمة في المُنشئ من غير ما يعملها بنفسه.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لاستخدام أي خدمة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <article class="codecard" data-cat="الخدمات" data-s="httpclient بيتعامل مع طلبات http ويرجّع observable. لجلب أو إرسال بيانات للسيرفر. this.http.get&lt;course[]&gt;(&quot;/api/courses&quot;); الخدمات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">HttpClient</h3>
+          <span class="lesson">&#9670; الخدمات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>this.http.get&lt;Course[]&gt;("/api/courses");</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيتعامل مع طلبات HTTP ويرجّع Observable.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لجلب أو إرسال بيانات للسيرفر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+      <h3 class="libcat" data-cat="العرض">العرض <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="العرض" data-s="pipe بيحوّل شكل القيمة وقت العرض. لتنسيق تاريخ أو رقم. {{ today | date }}
+{{ price | currency }} العرض">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">pipe</h3>
+          <span class="lesson">&#9670; العرض</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>{{ today | date }}
+{{ price | currency }}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحوّل شكل القيمة وقت العرض.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتنسيق تاريخ أو رقم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/angular.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Angular</a></div>
+      </article>
+    </div>
+    <p class="small" id="lempty" style="display:none;text-align:center;padding:36px 0">مفيش عنصر بالكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/skills.html">مهاراتي</a><a href="/daily.html">تحدي اليوم</a><a href="/offline.html">أوفلاين</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js?v=071b57a5"></script>
+<script src="/assets/lesson-index.js?v=01d7467b"></script>
+<script src="/assets/config.js?v=0b2e8848"></script>
+<script src="/assets/auth.js?v=67a86d06"></script>
+<script src="/assets/app.js?v=056c041a"></script>
+</body>
+</html>

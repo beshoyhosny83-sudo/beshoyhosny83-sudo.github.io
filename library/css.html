@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة CSS — كل الأوامر والمفاهيم بالعربي</title>
+<meta name="description" content="مكتبة CSS على منصة بيشوي حسني: ٤١ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css?v=cd4bfd29">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/css.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="مكتبة CSS — كل الأوامر والمفاهيم بالعربي">
+<meta property="og:description" content="مكتبة CSS على منصة بيشوي حسني: ٤١ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/css.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html" class="on">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/skills.html">مهاراتي</a>
+      <a href="/mistakes.html">أخطائي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb" style="padding-top:26px"><a href="/">الرئيسية</a> / <a href="/library.html">المكتبة</a> / <span dir="ltr">CSS</span></div>
+  <section class="works-hero">
+    <div>
+      <span class="eyebrow">&#9670; المكتبة &#183; أساسيات الويب</span>
+      <h1 style="unicode-bidi:plaintext">مكتبة <span dir="ltr">CSS</span></h1>
+      <p>كل عنصر هنا ليه شرح وكود جاهز، وممكن تفتح الدرس اللي بيشرحه.</p>
+      <p class="small" style="margin-top:8px">التنسيق والتصميم &#183; ٤١ عنصر في ٦ أقسام.</p>
+      <div class="herocta" style="margin-top:18px"><a class="btn gold" href="/courses/css.html">كورس CSS</a><a class="btn ghost" href="/learn/css/01.html">ابدأ من الدرس الأول</a><a class="btn ghost" href="/library.html">&#8617; كل اللغات</a></div>
+    </div>
+    <div class="wstats">
+      <div><b>٤١</b><span>عنصر</span></div>
+      <div><b>٦</b><span>أقسام</span></div>
+      <div><b style="font-size:17px">جاهز</b><span>كورس كامل</span></div>
+    </div>
+  </section>
+
+  <section class="libsec show" id="libSec">
+    <div class="libhead">
+      <h2>كل عناصر <span dir="ltr">CSS</span></h2>
+      <span class="libtag">مرجع</span>
+      <span class="libcount" id="libCount">٤١ عنصر</span>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span style="color:#8A8A99">&#9906;</span><input id="lq" type="search" placeholder="دوّر باسم العنصر أو بأي كلمة في الشرح"></div>
+    </div>
+    <div class="filters" id="libCats"><span class="chip on" data-cat="all">الكل</span><span class="chip" data-cat="المحددات">المحددات</span><span class="chip" data-cat="النصوص والألوان">النصوص والألوان</span><span class="chip" data-cat="الصندوق والمسافات">الصندوق والمسافات</span><span class="chip" data-cat="الترتيب">الترتيب</span><span class="chip" data-cat="الحركة">الحركة</span><span class="chip" data-cat="الموبايل">الموبايل</span></div>
+    <div class="codelist">
+      <h3 class="libcat" data-cat="المحددات">المحددات <span class="small">(١٠)</span></h3>
+      <article class="codecard" data-cat="المحددات" data-s="محدد النوع بيختار كل العناصر اللي من نفس النوع زي h1 أو p. لما تحب تنسّق كل عناصر نوع معين مرة واحدة. h1 {
+  color: #4c1e8b;
+} المحددات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">محدد النوع</h3>
+          <span class="lesson">&#9670; المحددات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>h1 {
+  color: #4C1E8B;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيختار كل العناصر اللي من نفس النوع زي h1 أو p.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحب تنسّق كل عناصر نوع معين مرة واحدة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/03.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٣</a></div>
+      </article>
+      <article class="codecard" data-cat="المحددات" data-s="محدد الكلاس .name بيختار كل العناصر اللي شايلة نفس الكلاس. لما نفس الشكل هيتكرر في أكتر من مكان. .card {
+  padding: 16px;
+} المحددات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">محدد الكلاس .name</h3>
+          <span class="lesson">&#9670; المحددات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.card {
+  padding: 16px;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيختار كل العناصر اللي شايلة نفس الكلاس.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما نفس الشكل هيتكرر في أكتر من مكان.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/03.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٣</a></div>
+      </article>
+      <article class="codecard" data-cat="المحددات" data-s="محدد الهوية #id بيختار عنصر واحد بس اللي ليه الـid ده. لعنصر فريد في الصفحة زي الهيدر أو زر معيّن. #hero {
+  background: #2a1147;
+} المحددات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">محدد الهوية #id</h3>
+          <span class="lesson">&#9670; المحددات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>#hero {
+  background: #2A1147;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيختار عنصر واحد بس اللي ليه الـid ده.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لعنصر فريد في الصفحة زي الهيدر أو زر معيّن.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/03.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٣</a></div>
+      </article>
+      <article class="codecard" data-cat="المحددات" data-s="المحدد الفرعي (مسافة) بيختار عنصر جوه عنصر تاني في أي مستوى تحتيه. لما تنسّق الروابط اللي جوه الفوتر بس. .footer a {
+  color: #d8992f;
+} المحددات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المحدد الفرعي (مسافة)</h3>
+          <span class="lesson">&#9670; المحددات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.footer a {
+  color: #D8992F;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيختار عنصر جوه عنصر تاني في أي مستوى تحتيه.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تنسّق الروابط اللي جوه الفوتر بس.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/03.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٣</a></div>
+      </article>
+      <article class="codecard" data-cat="المحددات" data-s="الابن المباشر &gt; بيختار الأبناء المباشرين بس، مش اللي جوه أعمق. لما تحب تمنع التنسيق من إنه ينزل لمستويات تحت. .menu &gt; li {
+  display: inline-block;
+} المحددات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الابن المباشر &gt;</h3>
+          <span class="lesson">&#9670; المحددات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.menu &gt; li {
+  display: inline-block;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيختار الأبناء المباشرين بس، مش اللي جوه أعمق.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحب تمنع التنسيق من إنه ينزل لمستويات تحت.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="المحددات" data-s="الحالة :hover و:focus بتنسّق العنصر وقت المرور بالماوس أو وقت التركيز بالكيبورد. لأزرار ولينكات محتاجة رد فعل بصري. .btn:hover {
+  background: #d8992f;
+} المحددات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الحالة :hover و:focus</h3>
+          <span class="lesson">&#9670; المحددات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.btn:hover {
+  background: #D8992F;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتنسّق العنصر وقت المرور بالماوس أو وقت التركيز بالكيبورد.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأزرار ولينكات محتاجة رد فعل بصري.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/05.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٥</a></div>
+      </article>
+      <article class="codecard" data-cat="المحددات" data-s="الترتيب :nth-child بيختار العنصر حسب ترتيبه بين إخوته. لما تعمل صفوف جدول أو كروت بالتناوب لونها. li:nth-child(odd) {
+  background: #fdf2e0;
+} المحددات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الترتيب :nth-child</h3>
+          <span class="lesson">&#9670; المحددات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>li:nth-child(odd) {
+  background: #FDF2E0;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيختار العنصر حسب ترتيبه بين إخوته.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تعمل صفوف جدول أو كروت بالتناوب لونها.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="المحددات" data-s="العنصر الوهمي ::before بيضيف محتوى قبل العنصر من غير ما تعدّل الـhtml. لأيقونة أو شرطة أو رقم قبل عنوان. .note::before {
+  content: &quot;◆ &quot;;
+  color: #d8992f;
+} المحددات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">العنصر الوهمي ::before</h3>
+          <span class="lesson">&#9670; المحددات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.note::before {
+  content: "◆ ";
+  color: #D8992F;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيضيف محتوى قبل العنصر من غير ما تعدّل الـHTML.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأيقونة أو شرطة أو رقم قبل عنوان.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/18.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٨</a></div>
+      </article>
+      <article class="codecard" data-cat="المحددات" data-s="المتغيرات var() بتعرّف قيمة مرة واحدة وتستخدمها في كل مكان. للألوان والمسافات اللي بتتكرر كتير. :root {
+  --brand: #4c1e8b;
+}
+h1 {
+  color: var(--brand);
+} المحددات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المتغيرات var()</h3>
+          <span class="lesson">&#9670; المحددات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>:root {
+  --brand: #4C1E8B;
+}
+h1 {
+  color: var(--brand);
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتعرّف قيمة مرة واحدة وتستخدمها في كل مكان.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للألوان والمسافات اللي بتتكرر كتير.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="المحددات" data-s="!important بيخلّي القاعدة تكسب على أي قاعدة تانية. لحل تعارض قواعد جاهزة، وبأقل استخدام ممكن. .hidden {
+  display: none !important;
+} المحددات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">!important</h3>
+          <span class="lesson">&#9670; المحددات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.hidden {
+  display: none !important;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيخلّي القاعدة تكسب على أي قاعدة تانية.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لحل تعارض قواعد جاهزة، وبأقل استخدام ممكن.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <h3 class="libcat" data-cat="النصوص والألوان">النصوص والألوان <span class="small">(١٠)</span></h3>
+      <article class="codecard" data-cat="النصوص والألوان" data-s="color بيغيّر لون النص. للعناوين والفقرات واللينكات. p {
+  color: #3b1a5e;
+} النصوص والألوان">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">color</h3>
+          <span class="lesson">&#9670; النصوص والألوان</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>p {
+  color: #3B1A5E;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيغيّر لون النص.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للعناوين والفقرات واللينكات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="النصوص والألوان" data-s="background-color بيحط لون خلفية للعنصر. لكروت وأزرار وأقسام. .hero {
+  background-color: #2a1147;
+} النصوص والألوان">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">background-color</h3>
+          <span class="lesson">&#9670; النصوص والألوان</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.hero {
+  background-color: #2A1147;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحط لون خلفية للعنصر.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لكروت وأزرار وأقسام.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="النصوص والألوان" data-s="linear-gradient بيعمل تدرّج لوني بين لونين أو أكتر. لخلفيات الأزرار الذهبية والبانلات. .btn {
+  background: linear-gradient(180deg, #f3d08c, #d8992f);
+} النصوص والألوان">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">linear-gradient</h3>
+          <span class="lesson">&#9670; النصوص والألوان</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.btn {
+  background: linear-gradient(180deg, #F3D08C, #D8992F);
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيعمل تدرّج لوني بين لونين أو أكتر.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لخلفيات الأزرار الذهبية والبانلات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="النصوص والألوان" data-s="font-family بيحدد نوع الخط، وبيكون فيه خط احتياطي. لما تحب خط عربي مخصص مع بديل آمن. body {
+  font-family: cairo, system-ui, sans-serif;
+} النصوص والألوان">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">font-family</h3>
+          <span class="lesson">&#9670; النصوص والألوان</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>body {
+  font-family: Cairo, system-ui, sans-serif;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحدد نوع الخط، وبيكون فيه خط احتياطي.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحب خط عربي مخصص مع بديل آمن.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="النصوص والألوان" data-s="font-size وrem بيحدد حجم النص، وrem بتتحدد على حجم جذر الصفحة. لأحجام متناسقة وتكبر مع إعدادات المتصفح. h2 {
+  font-size: 1.75rem;
+} النصوص والألوان">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">font-size وrem</h3>
+          <span class="lesson">&#9670; النصوص والألوان</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>h2 {
+  font-size: 1.75rem;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحدد حجم النص، وrem بتتحدد على حجم جذر الصفحة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأحجام متناسقة وتكبر مع إعدادات المتصفح.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="النصوص والألوان" data-s="font-weight بيحدد تخانة الخط من 100 لـ900. لتمييز العناوين عن النص العادي. b {
+  font-weight: 800;
+} النصوص والألوان">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">font-weight</h3>
+          <span class="lesson">&#9670; النصوص والألوان</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>b {
+  font-weight: 800;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحدد تخانة الخط من 100 لـ900.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتمييز العناوين عن النص العادي.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="النصوص والألوان" data-s="line-height بيحدد المسافة بين السطور. لقراءة مريحة في الفقرات الطويلة. p {
+  line-height: 1.9;
+} النصوص والألوان">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">line-height</h3>
+          <span class="lesson">&#9670; النصوص والألوان</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>p {
+  line-height: 1.9;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحدد المسافة بين السطور.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لقراءة مريحة في الفقرات الطويلة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="النصوص والألوان" data-s="text-align بيحاذي النص يمين أو شمال أو في النص. للعناوين والفقرات في التصميم العربي. .title {
+  text-align: center;
+} النصوص والألوان">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">text-align</h3>
+          <span class="lesson">&#9670; النصوص والألوان</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.title {
+  text-align: center;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحاذي النص يمين أو شمال أو في النص.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للعناوين والفقرات في التصميم العربي.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="النصوص والألوان" data-s="text-decoration بيشيل أو يضيف الخط تحت اللينك. لتنضيف اللينكات في القوايم والمنيو. a {
+  text-decoration: none;
+} النصوص والألوان">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">text-decoration</h3>
+          <span class="lesson">&#9670; النصوص والألوان</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>a {
+  text-decoration: none;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيشيل أو يضيف الخط تحت اللينك.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتنضيف اللينكات في القوايم والمنيو.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="النصوص والألوان" data-s="letter-spacing بيوسّع أو يقرّب المسافة بين الحروف. للنصوص اللاتينية الصغيرة اللي فوق العناوين. .brand span {
+  letter-spacing: .2em;
+} النصوص والألوان">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">letter-spacing</h3>
+          <span class="lesson">&#9670; النصوص والألوان</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.brand span {
+  letter-spacing: .2em;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيوسّع أو يقرّب المسافة بين الحروف.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للنصوص اللاتينية الصغيرة اللي فوق العناوين.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الصندوق والمسافات">الصندوق والمسافات <span class="small">(٧)</span></h3>
+      <article class="codecard" data-cat="الصندوق والمسافات" data-s="box-sizing بيخلي العرض والارتفاع يشملوا البوردر والبادينج. أول قاعدة في أي ملف css عشان الحسابات تظبط. *, *::before, *::after {
+  box-sizing: border-box;
+} الصندوق والمسافات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">box-sizing</h3>
+          <span class="lesson">&#9670; الصندوق والمسافات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>*, *::before, *::after {
+  box-sizing: border-box;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيخلي العرض والارتفاع يشملوا البوردر والبادينج.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>أول قاعدة في أي ملف CSS عشان الحسابات تظبط.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="الصندوق والمسافات" data-s="padding مسافة جوه العنصر بين المحتوى والحواف. لما المحتوى لازق في البوردر. .card {
+  padding: 20px 24px;
+} الصندوق والمسافات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">padding</h3>
+          <span class="lesson">&#9670; الصندوق والمسافات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.card {
+  padding: 20px 24px;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>مسافة جوه العنصر بين المحتوى والحواف.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما المحتوى لازق في البوردر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/20.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٠</a></div>
+      </article>
+      <article class="codecard" data-cat="الصندوق والمسافات" data-s="margin مسافة برّه العنصر بينه وبين اللي حواليه. لتوسيط عنصر أو تفريقه عن اللي بعده. .box {
+  margin: 0 auto;
+  max-width: 1100px;
+} الصندوق والمسافات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">margin</h3>
+          <span class="lesson">&#9670; الصندوق والمسافات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.box {
+  margin: 0 auto;
+  max-width: 1100px;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>مسافة برّه العنصر بينه وبين اللي حواليه.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتوسيط عنصر أو تفريقه عن اللي بعده.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/21.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢١</a></div>
+      </article>
+      <article class="codecard" data-cat="الصندوق والمسافات" data-s="border وborder-radius بوردر حوالين العنصر، وradius بيدوّر الحواف. للكروت والأزرار اللي شكلها مودرن. .chip {
+  border: 1px solid #d8992f;
+  border-radius: 999px;
+} الصندوق والمسافات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">border وborder-radius</h3>
+          <span class="lesson">&#9670; الصندوق والمسافات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.chip {
+  border: 1px solid #D8992F;
+  border-radius: 999px;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بوردر حوالين العنصر، وradius بيدوّر الحواف.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للكروت والأزرار اللي شكلها مودرن.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/16.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٦</a></div>
+      </article>
+      <article class="codecard" data-cat="الصندوق والمسافات" data-s="box-shadow ظل تحت العنصر بيعمل إحساس إنه طالع فوق الصفحة. للكروت اللي محتاجة عمق من غير بوردر تقيل. .card {
+  box-shadow: 0 10px 30px rgba(42, 17, 71, .25);
+} الصندوق والمسافات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">box-shadow</h3>
+          <span class="lesson">&#9670; الصندوق والمسافات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.card {
+  box-shadow: 0 10px 30px rgba(42, 17, 71, .25);
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>ظل تحت العنصر بيعمل إحساس إنه طالع فوق الصفحة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للكروت اللي محتاجة عمق من غير بوردر تقيل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="الصندوق والمسافات" data-s="width وmax-width بتحدد عرض العنصر والحد الأقصى ليه. لما تحب التصميم يفضل مقروء على الشاشات الكبيرة. .wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+} الصندوق والمسافات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">width وmax-width</h3>
+          <span class="lesson">&#9670; الصندوق والمسافات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحدد عرض العنصر والحد الأقصى ليه.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحب التصميم يفضل مقروء على الشاشات الكبيرة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/43.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٤٣</a></div>
+      </article>
+      <article class="codecard" data-cat="الصندوق والمسافات" data-s="overflow بيتحكم في المحتوى اللي بيخرج برّه الصندوق. لجداول وكود طويل عايز سكرول جوه الصندوق بس. .scroll {
+  overflow-x: auto;
+} الصندوق والمسافات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">overflow</h3>
+          <span class="lesson">&#9670; الصندوق والمسافات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.scroll {
+  overflow-x: auto;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيتحكم في المحتوى اللي بيخرج برّه الصندوق.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لجداول وكود طويل عايز سكرول جوه الصندوق بس.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/26.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٦</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الترتيب">الترتيب <span class="small">(٧)</span></h3>
+      <article class="codecard" data-cat="الترتيب" data-s="display: flex بيحوّل العنصر لحاوية مرنة ترتّب أبناءها في صف أو عمود. لأي شريط أو صف كروت أو هيدر. .row {
+  display: flex;
+  gap: 16px;
+} الترتيب">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">display: flex</h3>
+          <span class="lesson">&#9670; الترتيب</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.row {
+  display: flex;
+  gap: 16px;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحوّل العنصر لحاوية مرنة ترتّب أبناءها في صف أو عمود.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي شريط أو صف كروت أو هيدر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/22.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٢</a></div>
+      </article>
+      <article class="codecard" data-cat="الترتيب" data-s="justify-content وalign-items بيوزّعوا العناصر على المحور الأفقي والرأسي في الفليكس. لتوسيط عنصر أو تفريق عناصر على الطرفين. .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+} الترتيب">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">justify-content وalign-items</h3>
+          <span class="lesson">&#9670; الترتيب</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيوزّعوا العناصر على المحور الأفقي والرأسي في الفليكس.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتوسيط عنصر أو تفريق عناصر على الطرفين.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="الترتيب" data-s="flex-direction وflex-wrap بيحددوا اتجاه الفليكس وهل يلتف لسطر جديد. لما الكروت تبقى كتير على الموبايل. .row {
+  display: flex;
+  flex-wrap: wrap;
+} الترتيب">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">flex-direction وflex-wrap</h3>
+          <span class="lesson">&#9670; الترتيب</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.row {
+  display: flex;
+  flex-wrap: wrap;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحددوا اتجاه الفليكس وهل يلتف لسطر جديد.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما الكروت تبقى كتير على الموبايل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="الترتيب" data-s="display: grid شبكة صفوف وأعمدة بتحدد شكلها مرة واحدة. للكروت والأقسام اللي على شكل شبكة. .grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+} الترتيب">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">display: grid</h3>
+          <span class="lesson">&#9670; الترتيب</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>شبكة صفوف وأعمدة بتحدد شكلها مرة واحدة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للكروت والأقسام اللي على شكل شبكة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/22.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٢</a></div>
+      </article>
+      <article class="codecard" data-cat="الترتيب" data-s="position: relative وabsolute الأب بيبقى نقطة مرجع، والابن بيتحرك بالنسبة له. لشارة أو أيقونة فوق كارت. .card {
+  position: relative;
+}
+.card .num {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+} الترتيب">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">position: relative وabsolute</h3>
+          <span class="lesson">&#9670; الترتيب</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.card {
+  position: relative;
+}
+.card .num {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>الأب بيبقى نقطة مرجع، والابن بيتحرك بالنسبة له.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لشارة أو أيقونة فوق كارت.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/23.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٣</a></div>
+      </article>
+      <article class="codecard" data-cat="الترتيب" data-s="position: sticky العنصر بيلتصق أعلى الشاشة وانت بتنزل بالسكرول. لهيدر ثابت أو شريط فلاتر. header {
+  position: sticky;
+  top: 0;
+} الترتيب">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">position: sticky</h3>
+          <span class="lesson">&#9670; الترتيب</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>header {
+  position: sticky;
+  top: 0;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>العنصر بيلتصق أعلى الشاشة وانت بتنزل بالسكرول.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لهيدر ثابت أو شريط فلاتر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/23.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٣</a></div>
+      </article>
+      <article class="codecard" data-cat="الترتيب" data-s="z-index بيرتب العناصر فوق بعض لما تتراكب. للقوايم المنسدلة والهيدر الثابت. .menu {
+  position: absolute;
+  z-index: 50;
+} الترتيب">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">z-index</h3>
+          <span class="lesson">&#9670; الترتيب</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.menu {
+  position: absolute;
+  z-index: 50;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيرتب العناصر فوق بعض لما تتراكب.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للقوايم المنسدلة والهيدر الثابت.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الحركة">الحركة <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="الحركة" data-s="transition بيعمل تنقّل ناعم بين حالتين للعنصر. لأزرار وكروت بتتغيّر عند المرور. .btn {
+  transition: background .2s ease;
+} الحركة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">transition</h3>
+          <span class="lesson">&#9670; الحركة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.btn {
+  transition: background .2s ease;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيعمل تنقّل ناعم بين حالتين للعنصر.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأزرار وكروت بتتغيّر عند المرور.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/46.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٤٦</a></div>
+      </article>
+      <article class="codecard" data-cat="الحركة" data-s="transform بيحرّك أو يكبّر أو يلفّ العنصر من غير ما يغيّر مكانه في التخطيط. لرفعة بسيطة للكارت عند المرور. .card:hover {
+  transform: translatey(-3px);
+} الحركة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">transform</h3>
+          <span class="lesson">&#9670; الحركة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.card:hover {
+  transform: translateY(-3px);
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحرّك أو يكبّر أو يلفّ العنصر من غير ما يغيّر مكانه في التخطيط.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لرفعة بسيطة للكارت عند المرور.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="الحركة" data-s="@keyframes وanimation بيعمل حركة مكررة أو متتابعة بخطوات معرّفة. لمؤشر تحميل أو حركة ناعمة في الهيرو. @keyframes spin {
+  to { transform: rotate(360deg); }
+}
+.loader {
+  animation: spin 1s linear infinite;
+} الحركة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">@keyframes وanimation</h3>
+          <span class="lesson">&#9670; الحركة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+.loader {
+  animation: spin 1s linear infinite;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيعمل حركة مكررة أو متتابعة بخطوات معرّفة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لمؤشر تحميل أو حركة ناعمة في الهيرو.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/47.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٤٧</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الموبايل">الموبايل <span class="small">(٤)</span></h3>
+      <article class="codecard" data-cat="الموبايل" data-s="media query بتطبّق تنسيق معيّن لما عرض الشاشة يبقى في مدى معين. لتحويل الشبكة لعمود واحد على الموبايل. @media (max-width: 760px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+} الموبايل">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">media query</h3>
+          <span class="lesson">&#9670; الموبايل</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتطبّق تنسيق معيّن لما عرض الشاشة يبقى في مدى معين.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتحويل الشبكة لعمود واحد على الموبايل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/41.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٤١</a></div>
+      </article>
+      <article class="codecard" data-cat="الموبايل" data-s="clamp() بتحدد قيمة بتكبر مع الشاشة بين حد أدنى وأقصى. لأحجام الخط اللي تظبط على الموبايل والديسكتوب. h1 {
+  font-size: clamp(26px, 5vw, 46px);
+} الموبايل">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">clamp()</h3>
+          <span class="lesson">&#9670; الموبايل</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>h1 {
+  font-size: clamp(26px, 5vw, 46px);
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحدد قيمة بتكبر مع الشاشة بين حد أدنى وأقصى.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأحجام الخط اللي تظبط على الموبايل والديسكتوب.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/css/42.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٤٢</a></div>
+      </article>
+      <article class="codecard" data-cat="الموبايل" data-s="aspect-ratio بيحفظ نسبة العرض للارتفاع تلقائيًا. لصور وفيديوهات تفضل بنفس الشكل على أي شاشة. .thumb {
+  aspect-ratio: 16 / 9;
+} الموبايل">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">aspect-ratio</h3>
+          <span class="lesson">&#9670; الموبايل</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.thumb {
+  aspect-ratio: 16 / 9;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحفظ نسبة العرض للارتفاع تلقائيًا.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لصور وفيديوهات تفضل بنفس الشكل على أي شاشة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+      <article class="codecard" data-cat="الموبايل" data-s="object-fit بيحدد إزاي الصورة تتملى الصندوق من غير ما تتشوّه. لصور الكروت اللي مقاسها ثابت. .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+} الموبايل">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">object-fit</h3>
+          <span class="lesson">&#9670; الموبايل</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحدد إزاي الصورة تتملى الصندوق من غير ما تتشوّه.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لصور الكروت اللي مقاسها ثابت.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/css.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس CSS</a></div>
+      </article>
+    </div>
+    <p class="small" id="lempty" style="display:none;text-align:center;padding:36px 0">مفيش عنصر بالكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/skills.html">مهاراتي</a><a href="/daily.html">تحدي اليوم</a><a href="/offline.html">أوفلاين</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js?v=071b57a5"></script>
+<script src="/assets/lesson-index.js?v=01d7467b"></script>
+<script src="/assets/config.js?v=0b2e8848"></script>
+<script src="/assets/auth.js?v=67a86d06"></script>
+<script src="/assets/app.js?v=056c041a"></script>
+</body>
+</html>

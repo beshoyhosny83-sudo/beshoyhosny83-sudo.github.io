@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة Go — كل الأوامر والمفاهيم بالعربي</title>
+<meta name="description" content="مكتبة Go على منصة بيشوي حسني: ١٩ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css?v=cd4bfd29">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/go.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="مكتبة Go — كل الأوامر والمفاهيم بالعربي">
+<meta property="og:description" content="مكتبة Go على منصة بيشوي حسني: ١٩ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/go.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html" class="on">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/skills.html">مهاراتي</a>
+      <a href="/mistakes.html">أخطائي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb" style="padding-top:26px"><a href="/">الرئيسية</a> / <a href="/library.html">المكتبة</a> / <span dir="ltr">Go</span></div>
+  <section class="works-hero">
+    <div>
+      <span class="eyebrow">&#9670; المكتبة &#183; أساسيات الأنظمة</span>
+      <h1 style="unicode-bidi:plaintext">مكتبة <span dir="ltr">Go</span></h1>
+      <p>كورس Go لسه قيد الإعداد، لكن المكتبة دي جاهزة من دلوقتي: أهم الأوامر والمفاهيم بشرحها وكود جاهز تنسخه وتجربه.</p>
+      <p class="small" style="margin-top:8px">الخدمات والتزامن &#183; ١٩ عنصر في ١١ أقسام.</p>
+      <div class="herocta" style="margin-top:18px"><a class="btn gold" href="/courses/go.html">خطة كورس Go</a><a class="btn ghost" href="/courses.html">كل الكورسات</a><a class="btn ghost" href="/library.html">&#8617; كل اللغات</a></div>
+    </div>
+    <div class="wstats">
+      <div><b>١٩</b><span>عنصر</span></div>
+      <div><b>١١</b><span>أقسام</span></div>
+      <div><b style="font-size:17px">قيد الإعداد</b><span>الكورس لسه مبداش</span></div>
+    </div>
+  </section>
+
+  <section class="libsec show" id="libSec">
+    <div class="libhead">
+      <h2>كل عناصر <span dir="ltr">Go</span></h2>
+      <span class="libtag">مرجع</span>
+      <span class="libcount" id="libCount">١٩ عنصر</span>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span style="color:#8A8A99">&#9906;</span><input id="lq" type="search" placeholder="دوّر باسم العنصر أو بأي كلمة في الشرح"></div>
+    </div>
+    <div class="filters" id="libCats"><span class="chip on" data-cat="all">الكل</span><span class="chip" data-cat="البداية">البداية</span><span class="chip" data-cat="الأساسيات">الأساسيات</span><span class="chip" data-cat="الإدخال والإخراج">الإدخال والإخراج</span><span class="chip" data-cat="التحكم">التحكم</span><span class="chip" data-cat="الدوال">الدوال</span><span class="chip" data-cat="الأخطاء">الأخطاء</span><span class="chip" data-cat="المجموعات">المجموعات</span><span class="chip" data-cat="الأنواع">الأنواع</span><span class="chip" data-cat="المتقدّم">المتقدّم</span><span class="chip" data-cat="التزامن">التزامن</span><span class="chip" data-cat="الاختبار">الاختبار</span></div>
+    <div class="codelist">
+      <h3 class="libcat" data-cat="البداية">البداية <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="البداية" data-s="package main كل ملف go بيبدأ باسم الحزمة، وmain نقطة التشغيل. في أي برنامج مستقل. package main
+
+func main() {
+} البداية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">package main</h3>
+          <span class="lesson">&#9670; البداية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>package main
+
+func main() {
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>كل ملف Go بيبدأ باسم الحزمة، وmain نقطة التشغيل.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>في أي برنامج مستقل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <article class="codecard" data-cat="البداية" data-s="import بيستورد الحزم اللي هتستخدمها. لأي مكتبة قياسية أو خارجية. import (
+    &quot;fmt&quot;
+    &quot;strings&quot;
+) البداية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">import</h3>
+          <span class="lesson">&#9670; البداية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>import (
+    "fmt"
+    "strings"
+)</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيستورد الحزم اللي هتستخدمها.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي مكتبة قياسية أو خارجية.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأساسيات">الأساسيات <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الأساسيات" data-s="var و:= var بتعرّف بمتغير بنوعه، و:= بتستنتج النوع. لتعريف أي متغير. var name string = &quot;beshoy&quot;
+age := 22 الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">var و:=</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>var name string = "Beshoy"
+age := 22</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>var بتعرّف بمتغير بنوعه، و:= بتستنتج النوع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتعريف أي متغير.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الإدخال والإخراج">الإدخال والإخراج <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الإدخال والإخراج" data-s="fmt.println وprintf بيطبعوا قيم على الشاشة. لأي مخرجات. fmt.println(&quot;أهلاً&quot;)
+fmt.printf(&quot;%d\n&quot;, 5) الإدخال والإخراج">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">fmt.Println وPrintf</h3>
+          <span class="lesson">&#9670; الإدخال والإخراج</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>fmt.Println("أهلاً")
+fmt.Printf("%d\n", 5)</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيطبعوا قيم على الشاشة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي مخرجات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التحكم">التحكم <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="التحكم" data-s="if وfor if بشرط من غير أقواس، وfor هي الحلقة الوحيدة في go. لأي تكرار أو قرار. for i := 0; i &lt; 3; i++ {
+    fmt.println(i)
+} التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">if وfor</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>for i := 0; i &lt; 3; i++ {
+    fmt.Println(i)
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>if بشرط من غير أقواس، وfor هي الحلقة الوحيدة في Go.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي تكرار أو قرار.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الدوال">الدوال <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="الدوال" data-s="الدوال بترجّع قيمة أو أكتر. لأي منطق متكرر. func add(a, b int) int {
+    return a + b
+} الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الدوال</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>func add(a, b int) int {
+    return a + b
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بترجّع قيمة أو أكتر.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي منطق متكرر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <article class="codecard" data-cat="الدوال" data-s="أكتر من قيمة رجوع الدالة ممكن ترجّع نتيجة وخطأ مع بعض. للعمليات اللي ممكن تفشل. func div(a, b int) (int, error) {
+    if b == 0 {
+        return 0, fmt.errorf(&quot;قسمة على صفر&quot;)
+    }
+    return a / b, nil
+} الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">أكتر من قيمة رجوع</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>func div(a, b int) (int, error) {
+    if b == 0 {
+        return 0, fmt.Errorf("قسمة على صفر")
+    }
+    return a / b, nil
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>الدالة ممكن ترجّع نتيجة وخطأ مع بعض.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للعمليات اللي ممكن تفشل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأخطاء">الأخطاء <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الأخطاء" data-s="معالجة الأخطاء الخطأ قيمة بترجعها وتفحصها صريح. بعد أي دالة بترجّع error. res, err := div(10, 2)
+if err != nil {
+    fmt.println(err)
+} الأخطاء">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">معالجة الأخطاء</h3>
+          <span class="lesson">&#9670; الأخطاء</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>res, err := div(10, 2)
+if err != nil {
+    fmt.Println(err)
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>الخطأ قيمة بترجعها وتفحصها صريح.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>بعد أي دالة بترجّع error.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المجموعات">المجموعات <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="المجموعات" data-s="slices قايمة مرنة بتكبر بـappend. لأي مجموعة عناصر. nums := []int{1, 2}
+nums = append(nums, 3) المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">slices</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>nums := []int{1, 2}
+nums = append(nums, 3)</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>قايمة مرنة بتكبر بـappend.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي مجموعة عناصر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="map قاموس مفاتيح وقيم. للعدّ والبحث بالمفتاح. m := map[string]int{&quot;html&quot;: 50}
+m[&quot;css&quot;] = 50 المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">map</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>m := map[string]int{"html": 50}
+m["css"] = 50</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>قاموس مفاتيح وقيم.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للعدّ والبحث بالمفتاح.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأنواع">الأنواع <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="الأنواع" data-s="struct بيجمّع حقول تحت نوع. لتمثيل كائن. type course struct {
+    name    string
+    lessons int
+} الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">struct</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>type Course struct {
+    Name    string
+    Lessons int
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيجمّع حقول تحت نوع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتمثيل كائن.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="methods دالة مرتبطة بنوع. لسلوك على الـstruct. func (c course) label() string {
+    return c.name
+} الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">methods</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>func (c Course) Label() string {
+    return c.Name
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>دالة مرتبطة بنوع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لسلوك على الـstruct.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="interface بتحّدد دوال أي نوع لازم ينفّذها. للتعامل مع أكتر من نوع بنفس الواجهة. type shape interface {
+    area() float64
+} الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">interface</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>type Shape interface {
+    Area() float64
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحّدد دوال أي نوع لازم ينفّذها.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للتعامل مع أكتر من نوع بنفس الواجهة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المتقدّم">المتقدّم <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="المتقدّم" data-s="defer بتأجّل تنفيذ سطر لآخر الدالة. لقفل ملف أو تحرير مورد. f, _ := os.open(&quot;a.txt&quot;)
+defer f.close() المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">defer</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>f, _ := os.Open("a.txt")
+defer f.Close()</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتأجّل تنفيذ سطر لآخر الدالة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لقفل ملف أو تحرير مورد.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <article class="codecard" data-cat="المتقدّم" data-s="json encoding/json بيحوّل بين الكائن والنص. لـapi أو ملفات إعداد. data, _ := json.marshal(course)
+json.unmarshal(data, &amp;course) المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">JSON</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>data, _ := json.Marshal(course)
+json.Unmarshal(data, &amp;course)</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>encoding/json بيحوّل بين الكائن والنص.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لـAPI أو ملفات إعداد.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <article class="codecard" data-cat="المتقدّم" data-s="strings حزمة فيها دوال النصوص الجاهزة. للتحقق أو التقسيم أو التنضيف. strings.contains(&quot;html&quot;, &quot;tm&quot;)
+strings.split(&quot;a,b&quot;, &quot;,&quot;) المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">strings</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>strings.Contains("html", "tm")
+strings.Split("a,b", ",")</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>حزمة فيها دوال النصوص الجاهزة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للتحقق أو التقسيم أو التنضيف.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التزامن">التزامن <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="التزامن" data-s="goroutine بتشغّل دالة في الخلفية بجملة go. لعمل أكتر من حاجة في نفس الوقت. go dowork() التزامن">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">goroutine</h3>
+          <span class="lesson">&#9670; التزامن</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>go doWork()</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتشغّل دالة في الخلفية بجملة go.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لعمل أكتر من حاجة في نفس الوقت.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <article class="codecard" data-cat="التزامن" data-s="channel قناة لتبادل البيانات بين الـgoroutines. لتنسيق شغل متزامن. ch := make(chan int)
+go func() { ch &lt;- 1 }()
+fmt.println(&lt;-ch) التزامن">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">channel</h3>
+          <span class="lesson">&#9670; التزامن</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>ch := make(chan int)
+go func() { ch &lt;- 1 }()
+fmt.Println(&lt;-ch)</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>قناة لتبادل البيانات بين الـgoroutines.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتنسيق شغل متزامن.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الاختبار">الاختبار <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الاختبار" data-s="اختبار go test ملفات _test.go بتتعرّف كاختبارات. للتأكد إن الدوال شغالة. func testadd(t *testing.t) {
+    if add(1, 2) != 3 {
+        t.fail()
+    }
+} الاختبار">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">اختبار go test</h3>
+          <span class="lesson">&#9670; الاختبار</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>func TestAdd(t *testing.T) {
+    if add(1, 2) != 3 {
+        t.Fail()
+    }
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>ملفات _test.go بتتعرّف كاختبارات.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للتأكد إن الدوال شغالة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/go.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Go</a></div>
+      </article>
+    </div>
+    <p class="small" id="lempty" style="display:none;text-align:center;padding:36px 0">مفيش عنصر بالكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/skills.html">مهاراتي</a><a href="/daily.html">تحدي اليوم</a><a href="/offline.html">أوفلاين</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js?v=071b57a5"></script>
+<script src="/assets/lesson-index.js?v=01d7467b"></script>
+<script src="/assets/config.js?v=0b2e8848"></script>
+<script src="/assets/auth.js?v=67a86d06"></script>
+<script src="/assets/app.js?v=056c041a"></script>
+</body>
+</html>

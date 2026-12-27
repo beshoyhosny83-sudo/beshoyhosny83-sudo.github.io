@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة Next.js — كل الأوامر والمفاهيم بالعربي</title>
+<meta name="description" content="مكتبة Next.js على منصة بيشوي حسني: ١٧ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css?v=cd4bfd29">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/nextjs.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="مكتبة Next.js — كل الأوامر والمفاهيم بالعربي">
+<meta property="og:description" content="مكتبة Next.js على منصة بيشوي حسني: ١٧ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/nextjs.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html" class="on">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/skills.html">مهاراتي</a>
+      <a href="/mistakes.html">أخطائي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb" style="padding-top:26px"><a href="/">الرئيسية</a> / <a href="/library.html">المكتبة</a> / <span dir="ltr">Next.js</span></div>
+  <section class="works-hero">
+    <div>
+      <span class="eyebrow">&#9670; المكتبة &#183; الواجهات الحديثة</span>
+      <h1 style="unicode-bidi:plaintext">مكتبة <span dir="ltr">Next.js</span></h1>
+      <p>كورس Next.js لسه قيد الإعداد، لكن المكتبة دي جاهزة من دلوقتي: أهم الأوامر والمفاهيم بشرحها وكود جاهز تنسخه وتجربه.</p>
+      <p class="small" style="margin-top:8px">React بإطار كامل &#183; ١٧ عنصر في ١٠ أقسام.</p>
+      <div class="herocta" style="margin-top:18px"><a class="btn gold" href="/courses/nextjs.html">خطة كورس Next.js</a><a class="btn ghost" href="/courses.html">كل الكورسات</a><a class="btn ghost" href="/library.html">&#8617; كل اللغات</a></div>
+    </div>
+    <div class="wstats">
+      <div><b>١٧</b><span>عنصر</span></div>
+      <div><b>١٠</b><span>أقسام</span></div>
+      <div><b style="font-size:17px">قيد الإعداد</b><span>الكورس لسه مبداش</span></div>
+    </div>
+  </section>
+
+  <section class="libsec show" id="libSec">
+    <div class="libhead">
+      <h2>كل عناصر <span dir="ltr">Next.js</span></h2>
+      <span class="libtag">مرجع</span>
+      <span class="libcount" id="libCount">١٧ عنصر</span>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span style="color:#8A8A99">&#9906;</span><input id="lq" type="search" placeholder="دوّر باسم العنصر أو بأي كلمة في الشرح"></div>
+    </div>
+    <div class="filters" id="libCats"><span class="chip on" data-cat="all">الكل</span><span class="chip" data-cat="الهيكل">الهيكل</span><span class="chip" data-cat="التنقل">التنقل</span><span class="chip" data-cat="المكوّنات">المكوّنات</span><span class="chip" data-cat="التوجيه">التوجيه</span><span class="chip" data-cat="SEO">SEO</span><span class="chip" data-cat="الحالات">الحالات</span><span class="chip" data-cat="الأداء">الأداء</span><span class="chip" data-cat="الـAPI">الـAPI</span><span class="chip" data-cat="البيانات">البيانات</span><span class="chip" data-cat="الإعداد">الإعداد</span></div>
+    <div class="codelist">
+      <h3 class="libcat" data-cat="الهيكل">الهيكل <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="الهيكل" data-s="صفحة page.tsx كل ملف page.tsx جوه app بيمثل مسار في الموقع. لإنشاء أي صفحة جديدة. // app/about/page.tsx
+export default function about() {
+  return &lt;h1&gt;عن المنصة&lt;/h1&gt;;
+} الهيكل">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">صفحة page.tsx</h3>
+          <span class="lesson">&#9670; الهيكل</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>// app/about/page.tsx
+export default function About() {
+  return &lt;h1&gt;عن المنصة&lt;/h1&gt;;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>كل ملف page.tsx جوه app بيمثل مسار في الموقع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لإنشاء أي صفحة جديدة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <article class="codecard" data-cat="الهيكل" data-s="الملف layout.tsx غلاف ثابت بيلفّ الصفحات كلها أو جزء منها. للهيدر والفوتر والقوايم. // app/layout.tsx
+export default function rootlayout({ children }) {
+  return &lt;html lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;&lt;body&gt;{children}&lt;/body&gt;&lt;/html&gt;;
+} الهيكل">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الملف layout.tsx</h3>
+          <span class="lesson">&#9670; الهيكل</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>// app/layout.tsx
+export default function RootLayout({ children }) {
+  return &lt;html lang="ar" dir="rtl"&gt;&lt;body&gt;{children}&lt;/body&gt;&lt;/html&gt;;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>غلاف ثابت بيلفّ الصفحات كلها أو جزء منها.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للهيدر والفوتر والقوايم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التنقل">التنقل <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="التنقل" data-s="link بيتنقّل بين الصفحات من غير تحميل كامل. لأي لينك جوه الموقع. import link from &quot;next/link&quot;;
+&lt;link href=&quot;/courses&quot;&gt;الكورسات&lt;/link&gt; التنقل">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Link</h3>
+          <span class="lesson">&#9670; التنقل</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>import Link from "next/link";
+&lt;Link href="/courses"&gt;الكورسات&lt;/Link&gt;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيتنقّل بين الصفحات من غير تحميل كامل.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي لينك جوه الموقع.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المكوّنات">المكوّنات <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="المكوّنات" data-s="use client بيعلّم الملف إنه مكوّن عميل فيه تفاعل وحالة. لأي مكوّن بيستخدم usestate أو أحداث. &quot;use client&quot;;
+import { usestate } from &quot;react&quot;; المكوّنات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">use client</h3>
+          <span class="lesson">&#9670; المكوّنات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>"use client";
+import { useState } from "react";</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيعلّم الملف إنه مكوّن عميل فيه تفاعل وحالة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي مكوّن بيستخدم useState أو أحداث.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <article class="codecard" data-cat="المكوّنات" data-s="مكوّن سيرفر (الافتراضي) بيشتغل على السيرفر وبيقدر يقرأ البيانات مباشرة. لجلب بيانات أو حماية أسرار. export default async function page() {
+  const res = await fetch(&quot;https://api.example.com/items&quot;);
+  const items = await res.json();
+  return &lt;ul&gt;{items.map(i =&gt; &lt;li key={i.id}&gt;{i.name}&lt;/li&gt;)}&lt;/ul&gt;;
+} المكوّنات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">مكوّن سيرفر (الافتراضي)</h3>
+          <span class="lesson">&#9670; المكوّنات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>export default async function Page() {
+  const res = await fetch("https://api.example.com/items");
+  const items = await res.json();
+  return &lt;ul&gt;{items.map(i =&gt; &lt;li key={i.id}&gt;{i.name}&lt;/li&gt;)}&lt;/ul&gt;;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيشتغل على السيرفر وبيقدر يقرأ البيانات مباشرة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لجلب بيانات أو حماية أسرار.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التوجيه">التوجيه <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="التوجيه" data-s="المسار الديناميكي [id] فولدر بين أقواس بيمثل قيمة متغيّرة في اللينك. لصفحة كورس أو درس. // app/courses/[id]/page.tsx
+export default function course({ params }) {
+  return &lt;h1&gt;{params.id}&lt;/h1&gt;;
+} التوجيه">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المسار الديناميكي [id]</h3>
+          <span class="lesson">&#9670; التوجيه</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>// app/courses/[id]/page.tsx
+export default function Course({ params }) {
+  return &lt;h1&gt;{params.id}&lt;/h1&gt;;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>فولدر بين أقواس بيمثل قيمة متغيّرة في اللينك.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لصفحة كورس أو درس.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <article class="codecard" data-cat="التوجيه" data-s="redirect وnotfound بتحوّل المستخدم لصفحة تانية أو صفحة 404. لحماية صفحة أو مسار قديم. import { redirect, notfound } from &quot;next/navigation&quot;;
+if (!user) redirect(&quot;/login&quot;); التوجيه">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">redirect وnotFound</h3>
+          <span class="lesson">&#9670; التوجيه</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>import { redirect, notFound } from "next/navigation";
+if (!user) redirect("/login");</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحوّل المستخدم لصفحة تانية أو صفحة 404.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لحماية صفحة أو مسار قديم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <h3 class="libcat" data-cat="SEO">SEO <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="SEO" data-s="metadata بتحدد عنوان الصفحة ووصفها لمحركات البحث. لأي صفحة عايزها تظهر صح. export const metadata = {
+  title: &quot;المكتبة — بيشوي حسني&quot;,
+  description: &quot;مرجع أكواد كل اللغات&quot;,
+}; seo">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">metadata</h3>
+          <span class="lesson">&#9670; SEO</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>export const metadata = {
+  title: "المكتبة — بيشوي حسني",
+  description: "مرجع أكواد كل اللغات",
+};</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحدد عنوان الصفحة ووصفها لمحركات البحث.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي صفحة عايزها تظهر صح.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الحالات">الحالات <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="الحالات" data-s="loading.tsx بيظهر تلقائيًا وقت تحميل الصفحة. لصفحة بتجيب بيانات بتاخد وقت. export default function loading() {
+  return &lt;p&gt;بيحمّل…&lt;/p&gt;;
+} الحالات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">loading.tsx</h3>
+          <span class="lesson">&#9670; الحالات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>export default function Loading() {
+  return &lt;p&gt;بيحمّل…&lt;/p&gt;;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيظهر تلقائيًا وقت تحميل الصفحة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لصفحة بتجيب بيانات بتاخد وقت.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <article class="codecard" data-cat="الحالات" data-s="error.tsx بيمسك أي خطأ في الصفحة ويعرض بديل. لما تحب الصفحة متقعش بالكامل. &quot;use client&quot;;
+export default function error({ reset }) {
+  return &lt;button onclick={reset}&gt;حاول تاني&lt;/button&gt;;
+} الحالات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">error.tsx</h3>
+          <span class="lesson">&#9670; الحالات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>"use client";
+export default function Error({ reset }) {
+  return &lt;button onClick={reset}&gt;حاول تاني&lt;/button&gt;;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيمسك أي خطأ في الصفحة ويعرض بديل.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحب الصفحة متقعش بالكامل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأداء">الأداء <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="الأداء" data-s="next/image بسّط الصور بتحسين تلقائي للحجم والصيغة. لأي صورة في الواجهة. import image from &quot;next/image&quot;;
+&lt;image src=&quot;/hero.png&quot; alt=&quot;المنصة&quot; width={800} height={450} /&gt; الأداء">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">next/image</h3>
+          <span class="lesson">&#9670; الأداء</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>import Image from "next/image";
+&lt;Image src="/hero.png" alt="المنصة" width={800} height={450} /&gt;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بسّط الصور بتحسين تلقائي للحجم والصيغة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي صورة في الواجهة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <article class="codecard" data-cat="الأداء" data-s="next/font بيحمّل الخطوط مع الصفحة من غير طلب خارجي. لخط عربي مخصص زي cairo. import { cairo } from &quot;next/font/google&quot;;
+const cairo = cairo({ subsets: [&quot;arabic&quot;] }); الأداء">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">next/font</h3>
+          <span class="lesson">&#9670; الأداء</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>import { Cairo } from "next/font/google";
+const cairo = Cairo({ subsets: ["arabic"] });</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحمّل الخطوط مع الصفحة من غير طلب خارجي.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لخط عربي مخصص زي Cairo.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <article class="codecard" data-cat="الأداء" data-s="generatestaticparams بتولّد الصفحات الديناميكية وقت البناء. لمدونة أو كورسات ثابتة المحتوى. export async function generatestaticparams() {
+  return [{ id: &quot;html&quot; }, { id: &quot;css&quot; }];
+} الأداء">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">generateStaticParams</h3>
+          <span class="lesson">&#9670; الأداء</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>export async function generateStaticParams() {
+  return [{ id: "html" }, { id: "css" }];
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتولّد الصفحات الديناميكية وقت البناء.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لمدونة أو كورسات ثابتة المحتوى.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الـAPI">الـAPI <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الـAPI" data-s="route handler ملف route.ts بيعمل endpoint في نفس المشروع. لـapi صغير أو webhook. // app/api/health/route.ts
+export async function get() {
+  return response.json({ ok: true });
+} الـapi">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">route handler</h3>
+          <span class="lesson">&#9670; الـAPI</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>// app/api/health/route.ts
+export async function GET() {
+  return Response.json({ ok: true });
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>ملف route.ts بيعمل endpoint في نفس المشروع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لـAPI صغير أو webhook.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <h3 class="libcat" data-cat="البيانات">البيانات <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="البيانات" data-s="server action دالة بتشتغل على السيرفر وتتنادى من الفورم مباشرة. لحفظ فورم من غير api منفصل. &quot;use server&quot;;
+export async function save(formdata) {
+  const email = formdata.get(&quot;email&quot;);
+} البيانات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">server action</h3>
+          <span class="lesson">&#9670; البيانات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>"use server";
+export async function save(formData) {
+  const email = formData.get("email");
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>دالة بتشتغل على السيرفر وتتنادى من الفورم مباشرة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لحفظ فورم من غير API منفصل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <article class="codecard" data-cat="البيانات" data-s="revalidate بيحدد كل قد إيه البيانات تتحدّث في الصفحة. لصفحة محتواها بيتغيّر كل فترة. export const revalidate = 60; البيانات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">revalidate</h3>
+          <span class="lesson">&#9670; البيانات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>export const revalidate = 60;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحدد كل قد إيه البيانات تتحدّث في الصفحة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لصفحة محتواها بيتغيّر كل فترة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الإعداد">الإعداد <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الإعداد" data-s="متغيرات البيئة بتقرأ إعدادات من ملف .env من غير ما تكشفها. لمفاتيح الـapi وروابط الخدمات. const key = process.env.supabase_key; الإعداد">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">متغيرات البيئة</h3>
+          <span class="lesson">&#9670; الإعداد</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const key = process.env.SUPABASE_KEY;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتقرأ إعدادات من ملف .env من غير ما تكشفها.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لمفاتيح الـAPI وروابط الخدمات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/nextjs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Next.js</a></div>
+      </article>
+    </div>
+    <p class="small" id="lempty" style="display:none;text-align:center;padding:36px 0">مفيش عنصر بالكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/skills.html">مهاراتي</a><a href="/daily.html">تحدي اليوم</a><a href="/offline.html">أوفلاين</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js?v=071b57a5"></script>
+<script src="/assets/lesson-index.js?v=01d7467b"></script>
+<script src="/assets/config.js?v=0b2e8848"></script>
+<script src="/assets/auth.js?v=67a86d06"></script>
+<script src="/assets/app.js?v=056c041a"></script>
+</body>
+</html>

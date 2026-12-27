@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة SQL — كل الأوامر والمفاهيم بالعربي</title>
+<meta name="description" content="مكتبة SQL على منصة بيشوي حسني: ٢٤ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css?v=cd4bfd29">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/sql.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="مكتبة SQL — كل الأوامر والمفاهيم بالعربي">
+<meta property="og:description" content="مكتبة SQL على منصة بيشوي حسني: ٢٤ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/sql.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html" class="on">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/skills.html">مهاراتي</a>
+      <a href="/mistakes.html">أخطائي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb" style="padding-top:26px"><a href="/">الرئيسية</a> / <a href="/library.html">المكتبة</a> / <span dir="ltr">SQL</span></div>
+  <section class="works-hero">
+    <div>
+      <span class="eyebrow">&#9670; المكتبة &#183; أساسيات الويب</span>
+      <h1 style="unicode-bidi:plaintext">مكتبة <span dir="ltr">SQL</span></h1>
+      <p>كورس SQL لسه قيد الإعداد، لكن المكتبة دي جاهزة من دلوقتي: أهم الأوامر والمفاهيم بشرحها وكود جاهز تنسخه وتجربه.</p>
+      <p class="small" style="margin-top:8px">قواعد البيانات والاستعلامات &#183; ٢٤ عنصر في ٧ أقسام.</p>
+      <div class="herocta" style="margin-top:18px"><a class="btn gold" href="/courses/sql.html">خطة كورس SQL</a><a class="btn ghost" href="/courses.html">كل الكورسات</a><a class="btn ghost" href="/library.html">&#8617; كل اللغات</a></div>
+    </div>
+    <div class="wstats">
+      <div><b>٢٤</b><span>عنصر</span></div>
+      <div><b>٧</b><span>أقسام</span></div>
+      <div><b style="font-size:17px">قيد الإعداد</b><span>الكورس لسه مبداش</span></div>
+    </div>
+  </section>
+
+  <section class="libsec show" id="libSec">
+    <div class="libhead">
+      <h2>كل عناصر <span dir="ltr">SQL</span></h2>
+      <span class="libtag">مرجع</span>
+      <span class="libcount" id="libCount">٢٤ عنصر</span>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span style="color:#8A8A99">&#9906;</span><input id="lq" type="search" placeholder="دوّر باسم العنصر أو بأي كلمة في الشرح"></div>
+    </div>
+    <div class="filters" id="libCats"><span class="chip on" data-cat="all">الكل</span><span class="chip" data-cat="القراءة">القراءة</span><span class="chip" data-cat="التجميع">التجميع</span><span class="chip" data-cat="الربط">الربط</span><span class="chip" data-cat="الكتابة">الكتابة</span><span class="chip" data-cat="التعريف">التعريف</span><span class="chip" data-cat="الأداء">الأداء</span><span class="chip" data-cat="المتقدّم">المتقدّم</span></div>
+    <div class="codelist">
+      <h3 class="libcat" data-cat="القراءة">القراءة <span class="small">(٥)</span></h3>
+      <article class="codecard" data-cat="القراءة" data-s="select بتختار الأعمدة اللي عايزها من جدول. لأي استعلام قراءة. select name, lessons from courses; القراءة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">SELECT</h3>
+          <span class="lesson">&#9670; القراءة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>SELECT name, lessons FROM courses;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتختار الأعمدة اللي عايزها من جدول.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي استعلام قراءة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="القراءة" data-s="where بتحط شرط على الصفوف اللي ترجع. لفلترة النتائج. select * from courses where lessons &gt; 40; القراءة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">WHERE</h3>
+          <span class="lesson">&#9670; القراءة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>SELECT * FROM courses WHERE lessons &gt; 40;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحط شرط على الصفوف اللي ترجع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لفلترة النتائج.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="القراءة" data-s="order by بترتّب النتائج بترتيب تصاعدي أو تنازلي. لعرض الأحدث أو الأكبر الأول. select * from courses order by lessons desc; القراءة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">ORDER BY</h3>
+          <span class="lesson">&#9670; القراءة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>SELECT * FROM courses ORDER BY lessons DESC;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بترتّب النتائج بترتيب تصاعدي أو تنازلي.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لعرض الأحدث أو الأكبر الأول.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="القراءة" data-s="limit بتحدد أقصى عدد صفوف ترجع. لأول 10 نتائج بس. select * from courses order by lessons desc limit 10; القراءة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">LIMIT</h3>
+          <span class="lesson">&#9670; القراءة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>SELECT * FROM courses ORDER BY lessons DESC LIMIT 10;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحدد أقصى عدد صفوف ترجع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأول 10 نتائج بس.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="القراءة" data-s="distinct بتشيل الصفوف المكررة من النتيجة. لقايمة مستويات فريدة. select distinct level from courses; القراءة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">DISTINCT</h3>
+          <span class="lesson">&#9670; القراءة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>SELECT DISTINCT level FROM courses;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتشيل الصفوف المكررة من النتيجة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لقايمة مستويات فريدة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التجميع">التجميع <span class="small">(٤)</span></h3>
+      <article class="codecard" data-cat="التجميع" data-s="count بتعدّ الصفوف. لمعرفة عدد الكورسات أو الدروس. select count(*) from courses; التجميع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">COUNT</h3>
+          <span class="lesson">&#9670; التجميع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>SELECT COUNT(*) FROM courses;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتعدّ الصفوف.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لمعرفة عدد الكورسات أو الدروس.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="التجميع" data-s="sum وavg بتحسب المجموع والمتوسط لعمود رقمي. لإجمالي الدرجات أو متوسطها. select sum(lessons), avg(lessons) from courses; التجميع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">SUM وAVG</h3>
+          <span class="lesson">&#9670; التجميع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>SELECT SUM(lessons), AVG(lessons) FROM courses;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحسب المجموع والمتوسط لعمود رقمي.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لإجمالي الدرجات أو متوسطها.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="التجميع" data-s="group by بتجمّع الصفوف المتشابهة في صف واحد لكل مجموعة. لعدّ الكورسات لكل مستوى. select level, count(*) from courses group by level; التجميع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">GROUP BY</h3>
+          <span class="lesson">&#9670; التجميع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>SELECT level, COUNT(*) FROM courses GROUP BY level;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتجمّع الصفوف المتشابهة في صف واحد لكل مجموعة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لعدّ الكورسات لكل مستوى.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="التجميع" data-s="having شرط على نتيجة التجميع بعد group by. لما تفلتر مجموعات مش صفوف. select level, count(*) c from courses
+group by level
+having count(*) &gt; 2; التجميع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">HAVING</h3>
+          <span class="lesson">&#9670; التجميع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>SELECT level, COUNT(*) c FROM courses
+GROUP BY level
+HAVING COUNT(*) &gt; 2;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>شرط على نتيجة التجميع بعد GROUP BY.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تفلتر مجموعات مش صفوف.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الربط">الربط <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="الربط" data-s="inner join بيرجّع الصفوف اللي ليها تطابق في الجدولين بس. لربط الدروس بكورساتها. select l.title, c.name
+from lessons l
+join courses c on c.id = l.course_id; الربط">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">INNER JOIN</h3>
+          <span class="lesson">&#9670; الربط</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>SELECT l.title, c.name
+FROM lessons l
+JOIN courses c ON c.id = l.course_id;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيرجّع الصفوف اللي ليها تطابق في الجدولين بس.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لربط الدروس بكورساتها.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="الربط" data-s="left join بيرجّع كل صفوف الجدول الأول حتى لو مفيش تطابق. لما تحتاج الكورسات اللي ممكن ملهاش دروس. select c.name, count(l.id) as lessons
+from courses c
+left join lessons l on l.course_id = c.id
+group by c.name; الربط">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">LEFT JOIN</h3>
+          <span class="lesson">&#9670; الربط</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>SELECT c.name, COUNT(l.id) AS lessons
+FROM courses c
+LEFT JOIN lessons l ON l.course_id = c.id
+GROUP BY c.name;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيرجّع كل صفوف الجدول الأول حتى لو مفيش تطابق.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحتاج الكورسات اللي ممكن ملهاش دروس.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الكتابة">الكتابة <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="الكتابة" data-s="insert into بتضيف صف جديد. لإضافة كورس أو درس. insert into courses (name, lessons)
+values (&#x27;html&#x27;, 50); الكتابة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">INSERT INTO</h3>
+          <span class="lesson">&#9670; الكتابة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>INSERT INTO courses (name, lessons)
+VALUES ('HTML', 50);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتضيف صف جديد.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لإضافة كورس أو درس.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="الكتابة" data-s="update بتعدّل صفوف موجودة. لتحديث قيمة في صف معيّن. update courses
+set lessons = 51
+where id = 1; الكتابة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">UPDATE</h3>
+          <span class="lesson">&#9670; الكتابة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>UPDATE courses
+SET lessons = 51
+WHERE id = 1;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتعدّل صفوف موجودة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتحديث قيمة في صف معيّن.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="الكتابة" data-s="delete بتحذف صفوف مطابقة للشرط. لحذف سجل واحد أو مجموعة. delete from courses where id = 1; الكتابة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">DELETE</h3>
+          <span class="lesson">&#9670; الكتابة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>DELETE FROM courses WHERE id = 1;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحذف صفوف مطابقة للشرط.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لحذف سجل واحد أو مجموعة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التعريف">التعريف <span class="small">(٦)</span></h3>
+      <article class="codecard" data-cat="التعريف" data-s="create table بتعرّف جدول جديد بأعمدته وأنواعها. لإنشاء جدول في قاعدة البيانات. create table courses (
+  id serial primary key,
+  name text not null
+); التعريف">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">CREATE TABLE</h3>
+          <span class="lesson">&#9670; التعريف</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>CREATE TABLE courses (
+  id serial PRIMARY KEY,
+  name text NOT NULL
+);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتعرّف جدول جديد بأعمدته وأنواعها.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لإنشاء جدول في قاعدة البيانات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="التعريف" data-s="primary key عمود فريد بيميّز كل صف. في أي جدول محتاج معرّف. id bigserial primary key التعريف">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">PRIMARY KEY</h3>
+          <span class="lesson">&#9670; التعريف</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>id bigserial PRIMARY KEY</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>عمود فريد بيميّز كل صف.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>في أي جدول محتاج معرّف.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="التعريف" data-s="foreign key بيربط عمود بجدول تاني ويحمي العلاقة. لربط الدروس بالكورس. course_id bigint references courses(id) on delete cascade التعريف">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">FOREIGN KEY</h3>
+          <span class="lesson">&#9670; التعريف</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>course_id bigint REFERENCES courses(id) ON DELETE CASCADE</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيربط عمود بجدول تاني ويحمي العلاقة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لربط الدروس بالكورس.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="التعريف" data-s="not null وunique not null بيمنع الفراغ، وunique بيمنع التكرار. لحقول لازم تكون موجودة وفريدة. email text not null unique التعريف">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">NOT NULL وUNIQUE</h3>
+          <span class="lesson">&#9670; التعريف</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>email text NOT NULL UNIQUE</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>NOT NULL بيمنع الفراغ، وUNIQUE بيمنع التكرار.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لحقول لازم تكون موجودة وفريدة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="التعريف" data-s="default بيدي قيمة افتراضية للعمود. لتاريخ الإنشاء أو حالة مبدئية. created_at timestamptz default now() التعريف">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">DEFAULT</h3>
+          <span class="lesson">&#9670; التعريف</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>created_at timestamptz DEFAULT now()</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيدي قيمة افتراضية للعمود.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتاريخ الإنشاء أو حالة مبدئية.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="التعريف" data-s="alter table بتضيف أو تعدّل أو تحذف عمود. لتطوير جدول موجود. alter table courses add column level text; التعريف">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">ALTER TABLE</h3>
+          <span class="lesson">&#9670; التعريف</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>ALTER TABLE courses ADD COLUMN level text;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتضيف أو تعدّل أو تحذف عمود.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتطوير جدول موجود.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأداء">الأداء <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الأداء" data-s="create index بيسرّع البحث على عمود. على الأعمدة اللي بتتفلتر بيها كتير. create index courses_level_idx on courses (level); الأداء">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">CREATE INDEX</h3>
+          <span class="lesson">&#9670; الأداء</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>CREATE INDEX courses_level_idx ON courses (level);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيسرّع البحث على عمود.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>على الأعمدة اللي بتتفلتر بيها كتير.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المتقدّم">المتقدّم <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="المتقدّم" data-s="case when بترجّع قيمة على حسب شروط جوه الاستعلام. لتصنيف صفوف إلى فئات. select name,
+  case when lessons &gt; 40 then &#x27;طويل&#x27; else &#x27;قصير&#x27; end as size
+from courses; المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">CASE WHEN</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>SELECT name,
+  CASE WHEN lessons &gt; 40 THEN 'طويل' ELSE 'قصير' END AS size
+FROM courses;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بترجّع قيمة على حسب شروط جوه الاستعلام.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتصنيف صفوف إلى فئات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="المتقدّم" data-s="with (cte) بتعرّف استعلام مؤقت بتستخدمه بعدين. لتقسيم استعلام معقّد لخطوات. with big as (
+  select * from courses where lessons &gt; 40
+)
+select count(*) from big; المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">WITH (CTE)</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>WITH big AS (
+  SELECT * FROM courses WHERE lessons &gt; 40
+)
+SELECT COUNT(*) FROM big;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتعرّف استعلام مؤقت بتستخدمه بعدين.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتقسيم استعلام معقّد لخطوات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+      <article class="codecard" data-cat="المتقدّم" data-s="begin وcommit بتحوّل أكتر من أمر لوحدة واحدة تنجح كلها أو ترجع كلها. لعمليات مالية أو تعديلات مترابطة. begin;
+update accounts set balance = balance - 100 where id = 1;
+commit; المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">BEGIN وCOMMIT</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>BEGIN;
+UPDATE accounts SET balance = balance - 100 WHERE id = 1;
+COMMIT;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحوّل أكتر من أمر لوحدة واحدة تنجح كلها أو ترجع كلها.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لعمليات مالية أو تعديلات مترابطة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/sql.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس SQL</a></div>
+      </article>
+    </div>
+    <p class="small" id="lempty" style="display:none;text-align:center;padding:36px 0">مفيش عنصر بالكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/skills.html">مهاراتي</a><a href="/daily.html">تحدي اليوم</a><a href="/offline.html">أوفلاين</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js?v=071b57a5"></script>
+<script src="/assets/lesson-index.js?v=01d7467b"></script>
+<script src="/assets/config.js?v=0b2e8848"></script>
+<script src="/assets/auth.js?v=67a86d06"></script>
+<script src="/assets/app.js?v=056c041a"></script>
+</body>
+</html>

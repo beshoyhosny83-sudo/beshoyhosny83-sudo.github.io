@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة Python — كل الأوامر والمفاهيم بالعربي</title>
+<meta name="description" content="مكتبة Python على منصة بيشوي حسني: ٣٢ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css?v=cd4bfd29">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/python.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="مكتبة Python — كل الأوامر والمفاهيم بالعربي">
+<meta property="og:description" content="مكتبة Python على منصة بيشوي حسني: ٣٢ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/python.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html" class="on">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/skills.html">مهاراتي</a>
+      <a href="/mistakes.html">أخطائي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb" style="padding-top:26px"><a href="/">الرئيسية</a> / <a href="/library.html">المكتبة</a> / <span dir="ltr">Python</span></div>
+  <section class="works-hero">
+    <div>
+      <span class="eyebrow">&#9670; المكتبة &#183; بايثون والذكاء الاصطناعي</span>
+      <h1 style="unicode-bidi:plaintext">مكتبة <span dir="ltr">Python</span></h1>
+      <p>كل عنصر هنا ليه شرح وكود جاهز، وممكن تفتح الدرس اللي بيشرحه.</p>
+      <p class="small" style="margin-top:8px">الأوامر والمكتبات &#183; ٣٢ عنصر في ٩ أقسام.</p>
+      <div class="herocta" style="margin-top:18px"><a class="btn gold" href="/courses/python.html">كورس Python</a><a class="btn ghost" href="/learn/python/01.html">ابدأ من الدرس الأول</a><a class="btn ghost" href="/library.html">&#8617; كل اللغات</a></div>
+    </div>
+    <div class="wstats">
+      <div><b>٣٢</b><span>عنصر</span></div>
+      <div><b>٩</b><span>أقسام</span></div>
+      <div><b style="font-size:17px">جاهز</b><span>كورس كامل</span></div>
+    </div>
+  </section>
+
+  <section class="libsec show" id="libSec">
+    <div class="libhead">
+      <h2>كل عناصر <span dir="ltr">Python</span></h2>
+      <span class="libtag">مرجع</span>
+      <span class="libcount" id="libCount">٣٢ عنصر</span>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span style="color:#8A8A99">&#9906;</span><input id="lq" type="search" placeholder="دوّر باسم العنصر أو بأي كلمة في الشرح"></div>
+    </div>
+    <div class="filters" id="libCats"><span class="chip on" data-cat="all">الكل</span><span class="chip" data-cat="الأساسيات">الأساسيات</span><span class="chip" data-cat="التحكم">التحكم</span><span class="chip" data-cat="الدوال">الدوال</span><span class="chip" data-cat="المجموعات">المجموعات</span><span class="chip" data-cat="الوحدات">الوحدات</span><span class="chip" data-cat="الأخطاء">الأخطاء</span><span class="chip" data-cat="الملفات">الملفات</span><span class="chip" data-cat="الكلاسات">الكلاسات</span><span class="chip" data-cat="المتقدّم">المتقدّم</span></div>
+    <div class="codelist">
+      <h3 class="libcat" data-cat="الأساسيات">الأساسيات <span class="small">(٦)</span></h3>
+      <article class="codecard" data-cat="الأساسيات" data-s="print بيطبع قيمة على الشاشة. للتأكد من قيمة أو نتيجة في أي نقطة. print(&quot;أهلاً&quot;) الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">print</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>print("أهلاً")</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيطبع قيمة على الشاشة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للتأكد من قيمة أو نتيجة في أي نقطة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="المتغيرات الاسم بيربط بقيمة من غير ما تكتب نوعها. لأي قيمة هتستخدمها أكتر من مرة. name = &quot;beshoy&quot;
+age = 22 الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المتغيرات</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>name = "Beshoy"
+age = 22</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>الاسم بيربط بقيمة من غير ما تكتب نوعها.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي قيمة هتستخدمها أكتر من مرة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/python/02.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="أنواع البيانات int وfloat وstr وbool وnone هي الأنواع الأساسية. لما تحتاج تعرف نوع قيمة. type(42)      # int
+type(&quot;hi&quot;)    # str
+type(none)    # nonetype الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">أنواع البيانات</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>type(42)      # int
+type("hi")    # str
+type(None)    # NoneType</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>int وfloat وstr وbool وNone هي الأنواع الأساسية.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحتاج تعرف نوع قيمة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/python/02.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="f-string نص فيه متغيرات جوه أقواس معرّجة. لتركيب رسالة فيها قيم. name = &quot;beshoy&quot;
+print(f&quot;أهلاً {name}&quot;) الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">f-string</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>name = "Beshoy"
+print(f"أهلاً {name}")</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>نص فيه متغيرات جوه أقواس معرّجة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتركيب رسالة فيها قيم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="input بيقرأ سطر من المستخدم كنص. لسؤال المستخدم عن قيمة. name = input(&quot;اسمك: &quot;) الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">input</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>name = input("اسمك: ")</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيقرأ سطر من المستخدم كنص.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لسؤال المستخدم عن قيمة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="int وstr للتحويل بتحوّل بين الأنواع صريحًا. لما تقرأ رقم من input (بيرجع نص). n = int(&quot;42&quot;)      # 42
+s = str(42)       # &quot;42&quot; الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">int وstr للتحويل</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>n = int("42")      # 42
+s = str(42)       # "42"</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحوّل بين الأنواع صريحًا.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تقرأ رقم من input (بيرجع نص).</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التحكم">التحكم <span class="small">(٥)</span></h3>
+      <article class="codecard" data-cat="التحكم" data-s="if وelif وelse بتفرّع التنفيذ على حسب شرط. لأي قرار في البرنامج. if score &gt;= 50:
+    print(&quot;نجحت&quot;)
+else:
+    print(&quot;حاول تاني&quot;) التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">if وelif وelse</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>if score &gt;= 50:
+    print("نجحت")
+else:
+    print("حاول تاني")</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتفرّع التنفيذ على حسب شرط.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي قرار في البرنامج.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/python/06.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٦</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="for in range بتكرر عدد مرات معروف. لما تحتاج تعدّ من 1 لـ10. for i in range(1, 6):
+    print(i) التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">for in range</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>for i in range(1, 6):
+    print(i)</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتكرر عدد مرات معروف.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحتاج تعدّ من 1 لـ10.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="for on list بتلف على عناصر قايمة أو نص. لمعالجة كل عنصر في مجموعة. for lang in [&quot;html&quot;, &quot;css&quot;]:
+    print(lang) التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">for on list</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>for lang in ["HTML", "CSS"]:
+    print(lang)</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتلف على عناصر قايمة أو نص.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لمعالجة كل عنصر في مجموعة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="while بتفضل تكرر طول ما الشرط صح. لما التكرار يعتمد على حالة مش عدد. n = 3
+while n &gt; 0:
+    n -= 1 التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">while</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>n = 3
+while n &gt; 0:
+    n -= 1</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتفضل تكرر طول ما الشرط صح.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما التكرار يعتمد على حالة مش عدد.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/python/08.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٨</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="break وcontinue break بتوقف الحلقة، وcontinue بتتخطى الدورة الحالية. للتوقف عند شرط أو تخطي عنصر. for i in range(10):
+    if i == 3:
+        break التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">break وcontinue</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>for i in range(10):
+    if i == 3:
+        break</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>break بتوقف الحلقة، وcontinue بتتخطى الدورة الحالية.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للتوقف عند شرط أو تخطي عنصر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/python/08.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٨</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الدوال">الدوال <span class="small">(٤)</span></h3>
+      <article class="codecard" data-cat="الدوال" data-s="الدالة def بتعرّف دالة بمعاملات وترجّع قيمة بـreturn. لأي خطوة هتتكرر في أكتر من مكان. def add(a, b):
+    return a + b
+
+add(2, 3)   # 5 الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الدالة def</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>def add(a, b):
+    return a + b
+
+add(2, 3)   # 5</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتعرّف دالة بمعاملات وترجّع قيمة بـreturn.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي خطوة هتتكرر في أكتر من مكان.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="الدوال" data-s="قيم افتراضية للمعاملات لو المعامل مش ممرّر بياخد قيمته الافتراضية. لدالة تشتغل حتى لو ناقصها مدخل. def greet(name=&quot;صديقي&quot;):
+    return f&quot;أهلاً {name}&quot; الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">قيم افتراضية للمعاملات</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>def greet(name="صديقي"):
+    return f"أهلاً {name}"</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>لو المعامل مش ممرّر بياخد قيمته الافتراضية.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لدالة تشتغل حتى لو ناقصها مدخل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="الدوال" data-s="args* وkwargs** بتمسك أي عدد من المدخلات المرتبة أو المسمّاة. لدالة عامة بتاخد عدد متغيّر من القيم. def total(*nums):
+    return sum(nums)
+
+total(1, 2, 3)   # 6 الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">args* وkwargs**</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>def total(*nums):
+    return sum(nums)
+
+total(1, 2, 3)   # 6</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتمسك أي عدد من المدخلات المرتبة أو المسمّاة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لدالة عامة بتاخد عدد متغيّر من القيم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/python/18.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٨</a></div>
+      </article>
+      <article class="codecard" data-cat="الدوال" data-s="lambda دالة قصيرة في سطر واحد من غير اسم. لما تحتاج دالة صغيرة تمرّرها لدالة تانية. square = lambda x: x * x
+square(4)   # 16 الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">lambda</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>square = lambda x: x * x
+square(4)   # 16</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>دالة قصيرة في سطر واحد من غير اسم.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحتاج دالة صغيرة تمرّرها لدالة تانية.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/python/20.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٠</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المجموعات">المجموعات <span class="small">(٨)</span></h3>
+      <article class="codecard" data-cat="المجموعات" data-s="القوايم list قايمة مرتّبة قابلة للتعديل. لأي مجموعة عناصر بتتغيّر. langs = [&quot;html&quot;, &quot;css&quot;]
+langs.append(&quot;js&quot;) المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">القوايم list</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>langs = ["HTML", "CSS"]
+langs.append("JS")</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>قايمة مرتّبة قابلة للتعديل.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي مجموعة عناصر بتتغيّر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/python/09.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٩</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="القاموس dict مفاتيح وقيم للوصول السريع. لتمثيل عنصر ليه خصائص. course = {&quot;name&quot;: &quot;html&quot;, &quot;lessons&quot;: 50}
+course[&quot;name&quot;] المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">القاموس dict</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>course = {"name": "HTML", "lessons": 50}
+course["name"]</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>مفاتيح وقيم للوصول السريع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتمثيل عنصر ليه خصائص.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="المجموعة set قايمة من غير تكرار ومن غير ترتيب. لشيل التكرار أو التحقق من وجود عنصر. tags = {&quot;html&quot;, &quot;css&quot;, &quot;html&quot;}
+len(tags)   # 2 المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المجموعة set</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>tags = {"html", "css", "html"}
+len(tags)   # 2</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>قايمة من غير تكرار ومن غير ترتيب.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لشيل التكرار أو التحقق من وجود عنصر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="التقسيم slicing بتاخد جزء من قايمة أو نص بالمدى. لأول 3 عناصر أو آخر عنصرين. nums = [1, 2, 3, 4]
+nums[1:3]    # [2, 3]
+nums[::-1]   # [4, 3, 2, 1] المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">التقسيم slicing</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>nums = [1, 2, 3, 4]
+nums[1:3]    # [2, 3]
+nums[::-1]   # [4, 3, 2, 1]</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتاخد جزء من قايمة أو نص بالمدى.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأول 3 عناصر أو آخر عنصرين.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="list comprehension بتعمل قايمة جديدة في سطر واحد بشرط أو تحويل. لتحويل أو فلترة قايمة بسرعة. evens = [n for n in range(10) if n % 2 == 0] المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">list comprehension</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>evens = [n for n in range(10) if n % 2 == 0]</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتعمل قايمة جديدة في سطر واحد بشرط أو تحويل.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتحويل أو فلترة قايمة بسرعة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="len وsum وmax دوال جاهزة للطول والجمع وأكبر قيمة. لحسابات سريعة على قايمة. len([1, 2, 3])   # 3
+sum([1, 2, 3])   # 6
+max([1, 9, 3])   # 9 المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">len وsum وmax</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>len([1, 2, 3])   # 3
+sum([1, 2, 3])   # 6
+max([1, 9, 3])   # 9</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>دوال جاهزة للطول والجمع وأكبر قيمة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لحسابات سريعة على قايمة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="sorted وsort sorted بترجّع قايمة جديدة مرتّبة، وsort بترتّب مكانها. لترتيب أسماء أو درجات. sorted([3, 1, 2])          # [1, 2, 3]
+names.sort(reverse=true) المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">sorted وsort</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>sorted([3, 1, 2])          # [1, 2, 3]
+names.sort(reverse=True)</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>sorted بترجّع قايمة جديدة مرتّبة، وsort بترتّب مكانها.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لترتيب أسماء أو درجات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="enumerate وzip enumerate بيدي الترتيب مع العنصر، وzip بيمشي على قايمتين مع بعض. لما تحتاج المؤشر أو تدمج قايمتين. for i, name in enumerate(langs, 1):
+    print(i, name) المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">enumerate وzip</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>for i, name in enumerate(langs, 1):
+    print(i, name)</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>enumerate بيدي الترتيب مع العنصر، وzip بيمشي على قايمتين مع بعض.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحتاج المؤشر أو تدمج قايمتين.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الوحدات">الوحدات <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الوحدات" data-s="المكتبات import بتجيب مكتبة أو دالة من مكتبة. لاستخدام أدوات جاهزة زي math أو random. import math
+from random import randint
+math.sqrt(16)   # 4.0 الوحدات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المكتبات import</h3>
+          <span class="lesson">&#9670; الوحدات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>import math
+from random import randint
+math.sqrt(16)   # 4.0</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتجيب مكتبة أو دالة من مكتبة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لاستخدام أدوات جاهزة زي math أو random.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/python/36.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٣٦</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأخطاء">الأخطاء <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الأخطاء" data-s="معالجة الأخطاء try/except بتحاول تنفّذ كود وتمسك الخطأ بنوعه. حوالين أي عملية ممكن تفشل زي تحويل أو ملف. try:
+    n = int(&quot;abc&quot;)
+except valueerror:
+    print(&quot;مش رقم&quot;) الأخطاء">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">معالجة الأخطاء try/except</h3>
+          <span class="lesson">&#9670; الأخطاء</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>try:
+    n = int("abc")
+except ValueError:
+    print("مش رقم")</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحاول تنفّذ كود وتمسك الخطأ بنوعه.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>حوالين أي عملية ممكن تفشل زي تحويل أو ملف.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الملفات">الملفات <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="الملفات" data-s="فتح الملفات with open بتفتح ملف وتقفله تلقائي بعد البلوك. لقراءة أو كتابة نص في ملف. with open(&quot;data.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;) as f:
+    f.write(&quot;أهلاً&quot;) الملفات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">فتح الملفات with open</h3>
+          <span class="lesson">&#9670; الملفات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>with open("data.txt", "w", encoding="utf-8") as f:
+    f.write("أهلاً")</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتفتح ملف وتقفله تلقائي بعد البلوك.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لقراءة أو كتابة نص في ملف.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="الملفات" data-s="قراءة وكتابة json json بتحوّل بين الكائن والنص. لحفظ إعدادات أو استقبال بيانات api. import json
+json.dumps({&quot;a&quot;: 1})      # &#x27;{&quot;a&quot;: 1}&#x27;
+json.loads(&#x27;{&quot;a&quot;: 1}&#x27;)    # {&#x27;a&#x27;: 1} الملفات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">قراءة وكتابة JSON</h3>
+          <span class="lesson">&#9670; الملفات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>import json
+json.dumps({"a": 1})      # '{"a": 1}'
+json.loads('{"a": 1}')    # {'a': 1}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>json بتحوّل بين الكائن والنص.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لحفظ إعدادات أو استقبال بيانات API.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/python/22.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٢</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الكلاسات">الكلاسات <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="الكلاسات" data-s="الكلاس class بتعرّف نوع جديد ليه خصائص ودوال. لما تحتاج تجمّع بيانات وسلوك مع بعض. class student:
+    def __init__(self, name):
+        self.name = name
+
+    def hi(self):
+        return f&quot;أهلاً {self.name}&quot; الكلاسات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الكلاس class</h3>
+          <span class="lesson">&#9670; الكلاسات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>class Student:
+    def __init__(self, name):
+        self.name = name
+
+    def hi(self):
+        return f"أهلاً {self.name}"</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتعرّف نوع جديد ليه خصائص ودوال.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحتاج تجمّع بيانات وسلوك مع بعض.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="الكلاسات" data-s="الوراثة كلاس بيورث خصائص ودوال كلاس تاني. لما يكون فيه أساس مشترك وأكثر من نوع. class teacher(student):
+    def subject(self):
+        return &quot;البرمجة&quot; الكلاسات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الوراثة</h3>
+          <span class="lesson">&#9670; الكلاسات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>class Teacher(Student):
+    def subject(self):
+        return "البرمجة"</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>كلاس بيورث خصائص ودوال كلاس تاني.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما يكون فيه أساس مشترك وأكثر من نوع.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/python/33.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٣٣</a></div>
+      </article>
+      <article class="codecard" data-cat="الكلاسات" data-s="دالة __str__ بتحدد شكل الكائن لما يتحوّل لنص. لطباعة الكائن بشكل مفهوم. def __str__(self):
+    return f&quot;طالب: {self.name}&quot; الكلاسات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">دالة __str__</h3>
+          <span class="lesson">&#9670; الكلاسات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>def __str__(self):
+    return f"طالب: {self.name}"</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحدد شكل الكائن لما يتحوّل لنص.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لطباعة الكائن بشكل مفهوم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/python/43.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٤٣</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المتقدّم">المتقدّم <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="المتقدّم" data-s="المولّدات yield دالة بترجّع قيم واحدة واحدة بدل قايمة كاملة. لمعالجة بيانات كبيرة من غير تحميلها كلها. def count(n):
+    for i in range(n):
+        yield i المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المولّدات yield</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>def count(n):
+    for i in range(n):
+        yield i</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>دالة بترجّع قيم واحدة واحدة بدل قايمة كاملة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لمعالجة بيانات كبيرة من غير تحميلها كلها.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/python.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Python</a></div>
+      </article>
+      <article class="codecard" data-cat="المتقدّم" data-s="any وall any بترجّع true لو شرط واحد صح، وall لو كلهم صح. للتحقق من مجموعة شروط على قايمة. any([false, true])   # true
+all([true, true])    # true المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">any وall</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>any([False, True])   # True
+all([True, True])    # True</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>any بترجّع True لو شرط واحد صح، وall لو كلهم صح.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للتحقق من مجموعة شروط على قايمة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/python/41.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٤١</a></div>
+      </article>
+    </div>
+    <p class="small" id="lempty" style="display:none;text-align:center;padding:36px 0">مفيش عنصر بالكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/skills.html">مهاراتي</a><a href="/daily.html">تحدي اليوم</a><a href="/offline.html">أوفلاين</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js?v=071b57a5"></script>
+<script src="/assets/lesson-index.js?v=01d7467b"></script>
+<script src="/assets/config.js?v=0b2e8848"></script>
+<script src="/assets/auth.js?v=67a86d06"></script>
+<script src="/assets/app.js?v=056c041a"></script>
+</body>
+</html>

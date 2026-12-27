@@ -412,10 +412,10 @@
   }
 
   /* ---------- المكتبة ---------- */
-  var libRoot = document.getElementById('libraryRoot');
+  var libRoot = document.getElementById('libraryRoot') || document.getElementById('libSec');
   if (libRoot) {
     var pick = document.getElementById('pick');
-    var sec = document.getElementById('sec-html');
+    var sec = document.getElementById('libSec') || document.getElementById('sec-html');
     var lq = document.getElementById('lq');
     var lempty = document.getElementById('lempty');
     var libCount = document.getElementById('libCount');

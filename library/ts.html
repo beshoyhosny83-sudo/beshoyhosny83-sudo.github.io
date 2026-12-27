@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة TypeScript — كل الأوامر والمفاهيم بالعربي</title>
+<meta name="description" content="مكتبة TypeScript على منصة بيشوي حسني: ٢٢ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css?v=cd4bfd29">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/ts.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="مكتبة TypeScript — كل الأوامر والمفاهيم بالعربي">
+<meta property="og:description" content="مكتبة TypeScript على منصة بيشوي حسني: ٢٢ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/ts.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html" class="on">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/skills.html">مهاراتي</a>
+      <a href="/mistakes.html">أخطائي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb" style="padding-top:26px"><a href="/">الرئيسية</a> / <a href="/library.html">المكتبة</a> / <span dir="ltr">TypeScript</span></div>
+  <section class="works-hero">
+    <div>
+      <span class="eyebrow">&#9670; المكتبة &#183; أساسيات الويب</span>
+      <h1 style="unicode-bidi:plaintext">مكتبة <span dir="ltr">TypeScript</span></h1>
+      <p>كورس TypeScript لسه قيد الإعداد، لكن المكتبة دي جاهزة من دلوقتي: أهم الأوامر والمفاهيم بشرحها وكود جاهز تنسخه وتجربه.</p>
+      <p class="small" style="margin-top:8px">JavaScript بأنواع آمنة &#183; ٢٢ عنصر في ٥ أقسام.</p>
+      <div class="herocta" style="margin-top:18px"><a class="btn gold" href="/courses/ts.html">خطة كورس TypeScript</a><a class="btn ghost" href="/courses.html">كل الكورسات</a><a class="btn ghost" href="/library.html">&#8617; كل اللغات</a></div>
+    </div>
+    <div class="wstats">
+      <div><b>٢٢</b><span>عنصر</span></div>
+      <div><b>٥</b><span>أقسام</span></div>
+      <div><b style="font-size:17px">قيد الإعداد</b><span>الكورس لسه مبداش</span></div>
+    </div>
+  </section>
+
+  <section class="libsec show" id="libSec">
+    <div class="libhead">
+      <h2>كل عناصر <span dir="ltr">TypeScript</span></h2>
+      <span class="libtag">مرجع</span>
+      <span class="libcount" id="libCount">٢٢ عنصر</span>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span style="color:#8A8A99">&#9906;</span><input id="lq" type="search" placeholder="دوّر باسم العنصر أو بأي كلمة في الشرح"></div>
+    </div>
+    <div class="filters" id="libCats"><span class="chip on" data-cat="all">الكل</span><span class="chip" data-cat="الأساسيات">الأساسيات</span><span class="chip" data-cat="الأنواع">الأنواع</span><span class="chip" data-cat="الدوال">الدوال</span><span class="chip" data-cat="الكلاسات">الكلاسات</span><span class="chip" data-cat="المتقدّم">المتقدّم</span></div>
+    <div class="codelist">
+      <h3 class="libcat" data-cat="الأساسيات">الأساسيات <span class="small">(٥)</span></h3>
+      <article class="codecard" data-cat="الأساسيات" data-s="تحديد نوع المتغير بتكتب نوع المتغير بعد اسمه بنقطتين. لما تحب المترجم يمسك الغلط قبل التشغيل. let name: string = &quot;beshoy&quot;;
+let age: number = 22; الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">تحديد نوع المتغير</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>let name: string = "Beshoy";
+let age: number = 22;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتكتب نوع المتغير بعد اسمه بنقطتين.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحب المترجم يمسك الغلط قبل التشغيل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="الاستنتاج (inference) لو مش كتبت النوع، typescript بيستنتجه من القيمة. في أغلب الحالات مش محتاج تكتب النوع. let count = 0;      // number
+let ok = true;       // boolean الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الاستنتاج (inference)</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>let count = 0;      // number
+let ok = true;       // boolean</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>لو مش كتبت النوع، TypeScript بيستنتجه من القيمة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>في أغلب الحالات مش محتاج تكتب النوع.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="unknown وany unknown آمن ولازم تتحقق قبل الاستخدام، وany بيوقف الفحص. استخدم unknown للبيانات الجاية من برّه، وابتعد عن any. let data: unknown = json.parse(&quot;1&quot;);
+if (typeof data === &quot;number&quot;) data.tofixed(); الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">unknown وany</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>let data: unknown = JSON.parse("1");
+if (typeof data === "number") data.toFixed();</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>unknown آمن ولازم تتحقق قبل الاستخدام، وany بيوقف الفحص.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>استخدم unknown للبيانات الجاية من برّه، وابتعد عن any.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="تضييق النوع narrowing بعد الفحص بـtypeof، typescript بيعرف النوع الأضيق. لما تتعامل مع اتحاد أنواع. function len(x: string | string[]) {
+  if (array.isarray(x)) return x.length;
+  return x.length;
+} الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">تضييق النوع narrowing</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>function len(x: string | string[]) {
+  if (Array.isArray(x)) return x.length;
+  return x.length;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بعد الفحص بـtypeof، TypeScript بيعرف النوع الأضيق.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تتعامل مع اتحاد أنواع.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="! غير الفارغ بتقول للمترجم القيمة مش null وقت التشغيل. لما متأكد إن العنصر موجود، وبحذر. const el = document.queryselector(&quot;h1&quot;)!; الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">! غير الفارغ</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const el = document.querySelector("h1")!;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتقول للمترجم القيمة مش null وقت التشغيل.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما متأكد إن العنصر موجود، وبحذر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأنواع">الأنواع <span class="small">(١٣)</span></h3>
+      <article class="codecard" data-cat="الأنواع" data-s="الواجهة interface بتصف شكل الكائن وحقوله وأنواعها. لبيانات جاية من api أو props. interface course {
+  id: string;
+  name: string;
+  lessons: number;
+} الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الواجهة interface</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>interface Course {
+  id: string;
+  name: string;
+  lessons: number;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتصف شكل الكائن وحقوله وأنواعها.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لبيانات جاية من API أو props.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="type alias بيدي اسم لنوع، وممكن يوصف اتحاد أو دالة. لأنواع مركبة أو اتحادات. type id = string | number;
+type point = { x: number; y: number }; الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">type alias</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>type ID = string | number;
+type Point = { x: number; y: number };</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيدي اسم لنوع، وممكن يوصف اتحاد أو دالة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأنواع مركبة أو اتحادات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="الاتحاد | القيمة ممكن تكون واحدة من أكتر من نوع. لحالة ممكن تكون نص أو رقم. let id: string | number = 5; الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الاتحاد |</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>let id: string | number = 5;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>القيمة ممكن تكون واحدة من أكتر من نوع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لحالة ممكن تكون نص أو رقم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="الحقول الاختيارية ? الحقل ممكن يكون موجود أو لا. لبيانات مش دايمًا بتيجي. interface user {
+  name: string;
+  phone?: string;
+} الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الحقول الاختيارية ?</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>interface User {
+  name: string;
+  phone?: string;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>الحقل ممكن يكون موجود أو لا.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لبيانات مش دايمًا بتيجي.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="readonly بتمنع تعديل الحقل بعد الإنشاء. لبيانات المفروض تفضل ثابتة. interface config {
+  readonly api: string;
+} الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">readonly</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>interface Config {
+  readonly api: string;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتمنع تعديل الحقل بعد الإنشاء.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لبيانات المفروض تفضل ثابتة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="generics دالة أو نوع بيشتغل مع أي نوع بشكل آمن. لدالة بترجّع نفس نوع المدخل. function first&lt;t&gt;(list: t[]): t | undefined {
+  return list[0];
+} الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Generics</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>function first&lt;T&gt;(list: T[]): T | undefined {
+  return list[0];
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>دالة أو نوع بيشتغل مع أي نوع بشكل آمن.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لدالة بترجّع نفس نوع المدخل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="enum مجموعة قيم ثابتة بأسماء. لحالات معروفة زي مستوى أو حالة. enum level {
+  low = &quot;low&quot;,
+  high = &quot;high&quot;,
+} الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Enum</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>enum Level {
+  Low = "low",
+  High = "high",
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>مجموعة قيم ثابتة بأسماء.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لحالات معروفة زي مستوى أو حالة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="as const بيخلّي القيم حرفية وثابتة بدل أنواع عامة. لثوابت زي قايمة أقسام. const sections = [&quot;web&quot;, &quot;frontend&quot;] as const; الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">as const</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const SECTIONS = ["web", "frontend"] as const;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيخلّي القيم حرفية وثابتة بدل أنواع عامة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لثوابت زي قايمة أقسام.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="partial وrequired partial بتخلّي كل الحقول اختيارية، وrequired بتخلّيها إلزامية. لتحديث جزئي لكائن. type patch = partial&lt;course&gt;; الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Partial وRequired</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>type Patch = Partial&lt;Course&gt;;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>Partial بتخلّي كل الحقول اختيارية، وRequired بتخلّيها إلزامية.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتحديث جزئي لكائن.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="pick وomit بتختار حقول معينة أو تشيل حقول من نوع. لأنواع مشتقة من نوع كبير. type card = pick&lt;course, &quot;id&quot; | &quot;name&quot;&gt;;
+type noid = omit&lt;course, &quot;id&quot;&gt;; الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Pick وOmit</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>type Card = Pick&lt;Course, "id" | "name"&gt;;
+type NoId = Omit&lt;Course, "id"&gt;;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتختار حقول معينة أو تشيل حقول من نوع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأنواع مشتقة من نوع كبير.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="record بيعمل نوع لكائن مفاتيحه محددة وقيمه نوع واحد. لخرايط وقوايم مفاتيح. type counts = record&lt;string, number&gt;; الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Record</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>type Counts = Record&lt;string, number&gt;;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيعمل نوع لكائن مفاتيحه محددة وقيمه نوع واحد.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لخرايط وقوايم مفاتيح.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="المصفوفات المحددة النوع بتكتب نوع العنصر وبعده [] أو array&lt;t&gt;. لقوايم أرقام أو كائنات. const ids: string[] = [&quot;a&quot;, &quot;b&quot;]; الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المصفوفات المحددة النوع</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const ids: string[] = ["a", "b"];</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتكتب نوع العنصر وبعده [] أو Array&lt;T&gt;.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لقوايم أرقام أو كائنات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأنواع" data-s="tuple مصفوفة بعدد وأنواع ثابتة لكل موضع. لزوج قيم زي [اسم, عدد]. let pair: [string, number] = [&quot;html&quot;, 50]; الأنواع">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Tuple</h3>
+          <span class="lesson">&#9670; الأنواع</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>let pair: [string, number] = ["HTML", 50];</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>مصفوفة بعدد وأنواع ثابتة لكل موضع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لزوج قيم زي [اسم, عدد].</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الدوال">الدوال <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="الدوال" data-s="دالة بأنواع بتحدد أنواع المعاملات ونوع الرجوع. لأي دالة عايز عقد واضح لها. function add(a: number, b: number): number {
+  return a + b;
+} الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">دالة بأنواع</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>function add(a: number, b: number): number {
+  return a + b;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحدد أنواع المعاملات ونوع الرجوع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي دالة عايز عقد واضح لها.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الدوال" data-s="void وnever void لدالة مش بترجّع قيمة، وnever لدالة مبتخلصش أبدًا. لمعالج حدث أو دالة بترمي خطأ دايمًا. function log(msg: string): void {
+  console.log(msg);
+} الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">void وnever</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>function log(msg: string): void {
+  console.log(msg);
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>void لدالة مش بترجّع قيمة، وnever لدالة مبتخلصش أبدًا.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لمعالج حدث أو دالة بترمي خطأ دايمًا.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الكلاسات">الكلاسات <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الكلاسات" data-s="الكلاس ومحددات الوصول public وprivate وprotected بتتحكم في الوصول. لكلاس فيه بيانات داخلية محمية. class student {
+  constructor(private name: string) {}
+  hi() { return this.name; }
+} الكلاسات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الكلاس ومحددات الوصول</h3>
+          <span class="lesson">&#9670; الكلاسات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>class Student {
+  constructor(private name: string) {}
+  hi() { return this.name; }
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>public وprivate وprotected بتتحكم في الوصول.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لكلاس فيه بيانات داخلية محمية.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المتقدّم">المتقدّم <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="المتقدّم" data-s="تحديد نوع async الدالة async بترجّع promise بالنوع المحدد. لطلبات الشبكة. async function load(): promise&lt;course[]&gt; {
+  const res = await fetch(&quot;/api&quot;);
+  return res.json();
+} المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">تحديد نوع async</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>async function load(): Promise&lt;Course[]&gt; {
+  const res = await fetch("/api");
+  return res.json();
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>الدالة async بترجّع Promise بالنوع المحدد.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لطلبات الشبكة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/ts.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس TypeScript</a></div>
+      </article>
+    </div>
+    <p class="small" id="lempty" style="display:none;text-align:center;padding:36px 0">مفيش عنصر بالكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/skills.html">مهاراتي</a><a href="/daily.html">تحدي اليوم</a><a href="/offline.html">أوفلاين</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js?v=071b57a5"></script>
+<script src="/assets/lesson-index.js?v=01d7467b"></script>
+<script src="/assets/config.js?v=0b2e8848"></script>
+<script src="/assets/auth.js?v=67a86d06"></script>
+<script src="/assets/app.js?v=056c041a"></script>
+</body>
+</html>

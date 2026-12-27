@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة C# — كل الأوامر والمفاهيم بالعربي</title>
+<meta name="description" content="مكتبة C# على منصة بيشوي حسني: ٢٥ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css?v=cd4bfd29">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/cs.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="مكتبة C# — كل الأوامر والمفاهيم بالعربي">
+<meta property="og:description" content="مكتبة C# على منصة بيشوي حسني: ٢٥ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/cs.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html" class="on">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/skills.html">مهاراتي</a>
+      <a href="/mistakes.html">أخطائي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb" style="padding-top:26px"><a href="/">الرئيسية</a> / <a href="/library.html">المكتبة</a> / <span dir="ltr">C#</span></div>
+  <section class="works-hero">
+    <div>
+      <span class="eyebrow">&#9670; المكتبة &#183; التطبيقات والألعاب</span>
+      <h1 style="unicode-bidi:plaintext">مكتبة <span dir="ltr">C#</span></h1>
+      <p>كل عنصر هنا ليه شرح وكود جاهز، وممكن تفتح الدرس اللي بيشرحه.</p>
+      <p class="small" style="margin-top:8px">الأساسيات وLINQ &#183; ٢٥ عنصر في ١٠ أقسام.</p>
+      <div class="herocta" style="margin-top:18px"><a class="btn gold" href="/courses/cs.html">كورس C#</a><a class="btn ghost" href="/learn/cs/01.html">ابدأ من الدرس الأول</a><a class="btn ghost" href="/library.html">&#8617; كل اللغات</a></div>
+    </div>
+    <div class="wstats">
+      <div><b>٢٥</b><span>عنصر</span></div>
+      <div><b>١٠</b><span>أقسام</span></div>
+      <div><b style="font-size:17px">جاهز</b><span>كورس كامل</span></div>
+    </div>
+  </section>
+
+  <section class="libsec show" id="libSec">
+    <div class="libhead">
+      <h2>كل عناصر <span dir="ltr">C#</span></h2>
+      <span class="libtag">مرجع</span>
+      <span class="libcount" id="libCount">٢٥ عنصر</span>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span style="color:#8A8A99">&#9906;</span><input id="lq" type="search" placeholder="دوّر باسم العنصر أو بأي كلمة في الشرح"></div>
+    </div>
+    <div class="filters" id="libCats"><span class="chip on" data-cat="all">الكل</span><span class="chip" data-cat="البداية">البداية</span><span class="chip" data-cat="الإدخال والإخراج">الإدخال والإخراج</span><span class="chip" data-cat="الأساسيات">الأساسيات</span><span class="chip" data-cat="التحكم">التحكم</span><span class="chip" data-cat="الدوال">الدوال</span><span class="chip" data-cat="المجموعات">المجموعات</span><span class="chip" data-cat="LINQ">LINQ</span><span class="chip" data-cat="الكلاسات">الكلاسات</span><span class="chip" data-cat="الأخطاء">الأخطاء</span><span class="chip" data-cat="المتقدّم">المتقدّم</span></div>
+    <div class="codelist">
+      <h3 class="libcat" data-cat="البداية">البداية <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="البداية" data-s="using وnamespace بتستورد نطاقات أسماء جاهزة. في أول أي ملف c#. using system;
+using system.collections.generic; البداية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">using وnamespace</h3>
+          <span class="lesson">&#9670; البداية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>using System;
+using System.Collections.Generic;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتستورد نطاقات أسماء جاهزة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>في أول أي ملف C#.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/30.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٣٠</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الإدخال والإخراج">الإدخال والإخراج <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="الإدخال والإخراج" data-s="console.writeline بتطبع سطر على الشاشة. لأي مخرجات في تطبيق كونسول. console.writeline(&quot;أهلاً&quot;); الإدخال والإخراج">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Console.WriteLine</h3>
+          <span class="lesson">&#9670; الإدخال والإخراج</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>Console.WriteLine("أهلاً");</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتطبع سطر على الشاشة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي مخرجات في تطبيق كونسول.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C#</a></div>
+      </article>
+      <article class="codecard" data-cat="الإدخال والإخراج" data-s="console.readline بتقرأ سطر من المستخدم كنص. لأخذ قيمة من الكيبورد. string name = console.readline(); الإدخال والإخراج">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Console.ReadLine</h3>
+          <span class="lesson">&#9670; الإدخال والإخراج</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>string name = Console.ReadLine();</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتقرأ سطر من المستخدم كنص.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأخذ قيمة من الكيبورد.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C#</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأساسيات">الأساسيات <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="الأساسيات" data-s="var بيستنتج نوع المتغير من القيمة. لكود أقصر من غير تكرار النوع. var n = 5;        // int
+var s = &quot;beshoy&quot;; // string الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">var</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>var n = 5;        // int
+var s = "Beshoy"; // string</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيستنتج نوع المتغير من القيمة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لكود أقصر من غير تكرار النوع.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/02.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="أنواع البيانات int وdouble وbool وstring وchar هي الأساسية. لاختيار النوع المناسب للقيمة. int n = 5;
+double pi = 3.14;
+bool ok = true; الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">أنواع البيانات</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>int n = 5;
+double pi = 3.14;
+bool ok = true;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>int وdouble وbool وstring وchar هي الأساسية.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لاختيار النوع المناسب للقيمة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/02.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="تركيب النصوص $ بتحط متغيرات جوه نص بعلامة $. لرسائل فيها قيم. string name = &quot;beshoy&quot;;
+console.writeline($&quot;أهلاً {name}&quot;); الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">تركيب النصوص $</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>string name = "Beshoy";
+Console.WriteLine($"أهلاً {name}");</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحط متغيرات جوه نص بعلامة $.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لرسائل فيها قيم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C#</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التحكم">التحكم <span class="small">(٥)</span></h3>
+      <article class="codecard" data-cat="التحكم" data-s="if وelse بتفرّع التنفيذ على حسب شرط. لأي قرار في البرنامج. if (n &gt; 0)
+    console.writeline(&quot;موجب&quot;);
+else
+    console.writeline(&quot;سالب&quot;); التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">if وelse</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>if (n &gt; 0)
+    Console.WriteLine("موجب");
+else
+    Console.WriteLine("سالب");</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتفرّع التنفيذ على حسب شرط.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي قرار في البرنامج.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C#</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="switch expression بترجّع قيمة على حسب الحالة في شكل مختصر. لتحويل حالة لقيمة. var label = n switch {
+    1 =&gt; &quot;واحد&quot;,
+    _ =&gt; &quot;تاني&quot;
+}; التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">switch expression</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>var label = n switch {
+    1 =&gt; "واحد",
+    _ =&gt; "تاني"
+};</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بترجّع قيمة على حسب الحالة في شكل مختصر.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتحويل حالة لقيمة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/05.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٥</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="for حلقة بعدّاد. لما تعرف عدد التكرار. for (int i = 1; i &lt;= 5; i++)
+    console.writeline(i); التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">for</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>for (int i = 1; i &lt;= 5; i++)
+    Console.WriteLine(i);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>حلقة بعدّاد.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تعرف عدد التكرار.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/06.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٦</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="foreach بتلف على كل عنصر في مجموعة. لقراءة قايمة أو قاموس. foreach (var x in list)
+    console.writeline(x); التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">foreach</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>foreach (var x in list)
+    Console.WriteLine(x);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتلف على كل عنصر في مجموعة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لقراءة قايمة أو قاموس.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/06.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٦</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="while بتكرر طول ما الشرط صح. لما التكرار يعتمد على حالة. int n = 3;
+while (n &gt; 0) n--; التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">while</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>int n = 3;
+while (n &gt; 0) n--;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتكرر طول ما الشرط صح.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما التكرار يعتمد على حالة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/06.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٦</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الدوال">الدوال <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="الدوال" data-s="الدوال بلوك ليه نوع رجوع ومعاملات. لأي خطوة هتتكرر. int add(int a, int b)
+{
+    return a + b;
+} الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الدوال</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>int Add(int a, int b)
+{
+    return a + b;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بلوك ليه نوع رجوع ومعاملات.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي خطوة هتتكرر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/09.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٩</a></div>
+      </article>
+      <article class="codecard" data-cat="الدوال" data-s="params بيسمح تمرّر عدد متغيّر من القيم. لدالة بتاخد أي عدد من الأرقام. int sum(params int[] nums)
+{
+    int t = 0;
+    foreach (var n in nums) t += n;
+    return t;
+} الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">params</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>int Sum(params int[] nums)
+{
+    int t = 0;
+    foreach (var n in nums) t += n;
+    return t;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيسمح تمرّر عدد متغيّر من القيم.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لدالة بتاخد أي عدد من الأرقام.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/09.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٩</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المجموعات">المجموعات <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="المجموعات" data-s="المصفوفة int[] مجموعة قيم من نفس النوع بحجم ثابت. لتخزين عدد معروف من القيم. int[] nums = { 1, 2, 3 };
+console.writeline(nums[0]); المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المصفوفة int[]</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>int[] nums = { 1, 2, 3 };
+Console.WriteLine(nums[0]);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>مجموعة قيم من نفس النوع بحجم ثابت.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتخزين عدد معروف من القيم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C#</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="list&lt;t&gt; قايمة بتكبر وتصغر تلقائيًا. لعناصر عددها متغيّر. var list = new list&lt;string&gt; { &quot;html&quot; };
+list.add(&quot;css&quot;); المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">List&lt;T&gt;</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>var list = new List&lt;string&gt; { "HTML" };
+list.Add("CSS");</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>قايمة بتكبر وتصغر تلقائيًا.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لعناصر عددها متغيّر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C#</a></div>
+      </article>
+      <article class="codecard" data-cat="المجموعات" data-s="dictionary&lt;tkey,tvalue&gt; قاموس مفاتيح وقيم. للبحث السريع بالمفتاح أو العدّ. var d = new dictionary&lt;string, int&gt;();
+d[&quot;html&quot;] = 50; المجموعات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Dictionary&lt;TKey,TValue&gt;</h3>
+          <span class="lesson">&#9670; المجموعات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>var d = new Dictionary&lt;string, int&gt;();
+d["html"] = 50;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>قاموس مفاتيح وقيم.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للبحث السريع بالمفتاح أو العدّ.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C#</a></div>
+      </article>
+      <h3 class="libcat" data-cat="LINQ">LINQ <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="LINQ" data-s="linq where وselect where بيفلتر وselect بيحوّل، في سطر واحد. لمعالجة قايمة من غير حلقات. var big = list.where(x =&gt; x &gt; 2).select(x =&gt; x * 2).tolist(); linq">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">LINQ Where وSelect</h3>
+          <span class="lesson">&#9670; LINQ</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>var big = list.Where(x =&gt; x &gt; 2).Select(x =&gt; x * 2).ToList();</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>Where بيفلتر وSelect بيحوّل، في سطر واحد.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لمعالجة قايمة من غير حلقات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/19.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٩</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الكلاسات">الكلاسات <span class="small">(٥)</span></h3>
+      <article class="codecard" data-cat="الكلاسات" data-s="الكلاس نوع بيجمّع بيانات ودوال. لتمثيل كائن ليه خصائص وسلوك. class student
+{
+    public string name { get; set; }
+} الكلاسات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الكلاس</h3>
+          <span class="lesson">&#9670; الكلاسات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>class Student
+{
+    public string Name { get; set; }
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>نوع بيجمّع بيانات ودوال.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتمثيل كائن ليه خصائص وسلوك.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C#</a></div>
+      </article>
+      <article class="codecard" data-cat="الكلاسات" data-s="الخصائص get/set بتحمي الوصول للحقول وتتحكم فيه. بدل الحقول العامة المكشوفة. public int age { get; set; } الكلاسات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الخصائص get/set</h3>
+          <span class="lesson">&#9670; الكلاسات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>public int Age { get; set; }</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحمي الوصول للحقول وتتحكم فيه.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>بدل الحقول العامة المكشوفة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/11.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١١</a></div>
+      </article>
+      <article class="codecard" data-cat="الكلاسات" data-s="المُنشئ constructor دالة بتتنفّذ عند إنشاء الكائن. لتهيئة القيم الأولية. public student(string name)
+{
+    name = name;
+} الكلاسات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المُنشئ constructor</h3>
+          <span class="lesson">&#9670; الكلاسات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>public Student(string name)
+{
+    Name = name;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>دالة بتتنفّذ عند إنشاء الكائن.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتهيئة القيم الأولية.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C#</a></div>
+      </article>
+      <article class="codecard" data-cat="الكلاسات" data-s="الوراثة وoverride كلاس بيورث من تاني ويغيّر دوال بـvirtual/override. لما يكون فيه أساس مشترك. class teacher : student
+{
+    public override string tostring() =&gt; name;
+} الكلاسات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الوراثة وoverride</h3>
+          <span class="lesson">&#9670; الكلاسات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>class Teacher : Student
+{
+    public override string ToString() =&gt; Name;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>كلاس بيورث من تاني ويغيّر دوال بـvirtual/override.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما يكون فيه أساس مشترك.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/13.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٣</a></div>
+      </article>
+      <article class="codecard" data-cat="الكلاسات" data-s="interface عقد بيحدد دوال لازم الكلاس ينفّذها. لتوحيد أكتر من تنفيذ لنفس السلوك. interface ishape
+{
+    double area();
+} الكلاسات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">interface</h3>
+          <span class="lesson">&#9670; الكلاسات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>interface IShape
+{
+    double Area();
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>عقد بيحدد دوال لازم الكلاس ينفّذها.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتوحيد أكتر من تنفيذ لنفس السلوك.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/cs.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس C#</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأخطاء">الأخطاء <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الأخطاء" data-s="try وcatch بتمسك الاستثناءات بدل ما البرنامج يقع. حوالين أي عملية ممكن تفشل. try
+{
+    int n = int.parse(&quot;abc&quot;);
+}
+catch (formatexception)
+{
+    console.writeline(&quot;مش رقم&quot;);
+} الأخطاء">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">try وcatch</h3>
+          <span class="lesson">&#9670; الأخطاء</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>try
+{
+    int n = int.Parse("abc");
+}
+catch (FormatException)
+{
+    Console.WriteLine("مش رقم");
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتمسك الاستثناءات بدل ما البرنامج يقع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>حوالين أي عملية ممكن تفشل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/18.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٨</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المتقدّم">المتقدّم <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="المتقدّم" data-s="async وawait بتخلّي عملية طويلة تشتغل من غير ما تجمّد الواجهة. لطلبات الشبكة والملفات. async task&lt;string&gt; loadasync()
+{
+    await task.delay(100);
+    return &quot;تم&quot;;
+} المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">async وawait</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>async Task&lt;string&gt; LoadAsync()
+{
+    await Task.Delay(100);
+    return "تم";
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتخلّي عملية طويلة تشتغل من غير ما تجمّد الواجهة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لطلبات الشبكة والملفات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/23.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٣</a></div>
+      </article>
+      <article class="codecard" data-cat="المتقدّم" data-s="datetime نوع للتاريخ والوقت مع دوال جاهزة. لحساب مدة أو تاريخ النهارده. var now = datetime.now;
+console.writeline(now.year); المتقدّم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">DateTime</h3>
+          <span class="lesson">&#9670; المتقدّم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>var now = DateTime.Now;
+Console.WriteLine(now.Year);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>نوع للتاريخ والوقت مع دوال جاهزة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لحساب مدة أو تاريخ النهارده.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/cs/31.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٣١</a></div>
+      </article>
+    </div>
+    <p class="small" id="lempty" style="display:none;text-align:center;padding:36px 0">مفيش عنصر بالكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/skills.html">مهاراتي</a><a href="/daily.html">تحدي اليوم</a><a href="/offline.html">أوفلاين</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js?v=071b57a5"></script>
+<script src="/assets/lesson-index.js?v=01d7467b"></script>
+<script src="/assets/config.js?v=0b2e8848"></script>
+<script src="/assets/auth.js?v=67a86d06"></script>
+<script src="/assets/app.js?v=056c041a"></script>
+</body>
+</html>

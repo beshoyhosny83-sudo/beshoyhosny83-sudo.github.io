@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة JavaScript — كل الأوامر والمفاهيم بالعربي</title>
+<meta name="description" content="مكتبة JavaScript على منصة بيشوي حسني: ٣٩ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css?v=cd4bfd29">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/js.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="مكتبة JavaScript — كل الأوامر والمفاهيم بالعربي">
+<meta property="og:description" content="مكتبة JavaScript على منصة بيشوي حسني: ٣٩ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/library/js.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html" class="on">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/skills.html">مهاراتي</a>
+      <a href="/mistakes.html">أخطائي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb" style="padding-top:26px"><a href="/">الرئيسية</a> / <a href="/library.html">المكتبة</a> / <span dir="ltr">JavaScript</span></div>
+  <section class="works-hero">
+    <div>
+      <span class="eyebrow">&#9670; المكتبة &#183; أساسيات الويب</span>
+      <h1 style="unicode-bidi:plaintext">مكتبة <span dir="ltr">JavaScript</span></h1>
+      <p>كل عنصر هنا ليه شرح وكود جاهز، وممكن تفتح الدرس اللي بيشرحه.</p>
+      <p class="small" style="margin-top:8px">المنطق والتفاعل &#183; ٣٩ عنصر في ١٠ أقسام.</p>
+      <div class="herocta" style="margin-top:18px"><a class="btn gold" href="/courses/js.html">كورس JavaScript</a><a class="btn ghost" href="/learn/js/01.html">ابدأ من الدرس الأول</a><a class="btn ghost" href="/library.html">&#8617; كل اللغات</a></div>
+    </div>
+    <div class="wstats">
+      <div><b>٣٩</b><span>عنصر</span></div>
+      <div><b>١٠</b><span>أقسام</span></div>
+      <div><b style="font-size:17px">جاهز</b><span>كورس كامل</span></div>
+    </div>
+  </section>
+
+  <section class="libsec show" id="libSec">
+    <div class="libhead">
+      <h2>كل عناصر <span dir="ltr">JavaScript</span></h2>
+      <span class="libtag">مرجع</span>
+      <span class="libcount" id="libCount">٣٩ عنصر</span>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span style="color:#8A8A99">&#9906;</span><input id="lq" type="search" placeholder="دوّر باسم العنصر أو بأي كلمة في الشرح"></div>
+    </div>
+    <div class="filters" id="libCats"><span class="chip on" data-cat="all">الكل</span><span class="chip" data-cat="الأساسيات">الأساسيات</span><span class="chip" data-cat="التحكم">التحكم</span><span class="chip" data-cat="الدوال">الدوال</span><span class="chip" data-cat="الكائنات">الكائنات</span><span class="chip" data-cat="المصفوفات">المصفوفات</span><span class="chip" data-cat="النصوص">النصوص</span><span class="chip" data-cat="الأخطاء">الأخطاء</span><span class="chip" data-cat="البرمجة غير المتزامنة">البرمجة غير المتزامنة</span><span class="chip" data-cat="الصفحة DOM">الصفحة DOM</span><span class="chip" data-cat="المتصفح">المتصفح</span></div>
+    <div class="codelist">
+      <h3 class="libcat" data-cat="الأساسيات">الأساسيات <span class="small">(٥)</span></h3>
+      <article class="codecard" data-cat="الأساسيات" data-s="let وconst let لمتغير بيتغيّر، وconst لقيمة ثابتة مش هتتغيّر. استخدم const افتراضيًا، وlet لو القيمة هتتعدّل. const name = &quot;beshoy&quot;;
+let score = 0;
+score = score + 1; الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">let وconst</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const name = "Beshoy";
+let score = 0;
+score = score + 1;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>let لمتغير بيتغيّر، وconst لقيمة ثابتة مش هتتغيّر.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>استخدم const افتراضيًا، وlet لو القيمة هتتعدّل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/03.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٣</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="console.log بيطبع قيمة في كونسول المتصفح. للتأكد إن الكود وصل للنقطة اللي متوقعها. console.log(&quot;النتيجة:&quot;, 5 + 3); الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">console.log</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>console.log("النتيجة:", 5 + 3);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيطبع قيمة في كونسول المتصفح.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للتأكد إن الكود وصل للنقطة اللي متوقعها.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="أنواع البيانات النص string، الرقم number، الصح والغلط boolean، وnull وundefined. لما تحتاج تعرف القيمة اللي معاك نوعها إيه. typeof &quot;hi&quot;    // &quot;string&quot;
+typeof 42       // &quot;number&quot;
+typeof true     // &quot;boolean&quot; الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">أنواع البيانات</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>typeof "Hi"    // "string"
+typeof 42       // "number"
+typeof true     // "boolean"</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>النص string، الرقم number، الصح والغلط boolean، وnull وundefined.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحتاج تعرف القيمة اللي معاك نوعها إيه.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/04.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٤</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="النص (template literal) بيسمح تكتب نص فيه متغيرات بعلامة ${} بين backticks. لتركيب رسالة فيها قيم من غير + كتير. const n = &quot;beshoy&quot;;
+console.log(`أهلاً ${n}!`); الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">النص (template literal)</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const n = "Beshoy";
+console.log(`أهلاً ${n}!`);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيسمح تكتب نص فيه متغيرات بعلامة ${} بين backticks.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتركيب رسالة فيها قيم من غير + كتير.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/15.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٥</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="المقارنة === و!== بتقارن القيمة والنوع مع بعض. دايمًا استخدم === بدل == لتجنّب تحويلات غريبة. 1 === &quot;1&quot;   // false
+1 === 1     // true الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المقارنة === و!==</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>1 === "1"   // false
+1 === 1     // true</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتقارن القيمة والنوع مع بعض.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>دايمًا استخدم === بدل == لتجنّب تحويلات غريبة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التحكم">التحكم <span class="small">(٦)</span></h3>
+      <article class="codecard" data-cat="التحكم" data-s="if وelse بتنفّذ كود لو الشرط صح، وكود تاني لو غلط. لأي قرار في الكود. if (score &gt;= 50) {
+  console.log(&quot;نجحت&quot;);
+} else {
+  console.log(&quot;حاول تاني&quot;);
+} التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">if وelse</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>if (score &gt;= 50) {
+  console.log("نجحت");
+} else {
+  console.log("حاول تاني");
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتنفّذ كود لو الشرط صح، وكود تاني لو غلط.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي قرار في الكود.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="العامل الثلاثي ? : طريقة قصيرة لاختيار قيمة واحدة من اتنين. لاختيار نص أو كلاس على حسب شرط. const state = score &gt;= 50 ? &quot;ناجح&quot; : &quot;راسب&quot;; التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">العامل الثلاثي ? :</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const state = score &gt;= 50 ? "ناجح" : "راسب";</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>طريقة قصيرة لاختيار قيمة واحدة من اتنين.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لاختيار نص أو كلاس على حسب شرط.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="switch بتقارن قيمة واحدة بحالات محددة وتنفّذ الحالة المطابقة. لما عندك اختيارات كتير معروفة. switch (day) {
+  case &quot;sat&quot;:
+    console.log(&quot;إجازة&quot;);
+    break;
+  default:
+    console.log(&quot;شغل&quot;);
+} التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">switch</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>switch (day) {
+  case "sat":
+    console.log("إجازة");
+    break;
+  default:
+    console.log("شغل");
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتقارن قيمة واحدة بحالات محددة وتنفّذ الحالة المطابقة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما عندك اختيارات كتير معروفة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="حلقة for بتكرر كود عدد مرات معروف. لما تعرف عدد التكرار من الأول. for (let i = 1; i &lt;= 5; i++) {
+  console.log(i);
+} التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">حلقة for</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>for (let i = 1; i &lt;= 5; i++) {
+  console.log(i);
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتكرر كود عدد مرات معروف.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تعرف عدد التكرار من الأول.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/07.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٧</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="for...of بتلف على عناصر مصفوفة أو نص واحد واحد. لما تحتاج كل عنصر من غير مؤشر. for (const lang of [&quot;html&quot;, &quot;css&quot;]) {
+  console.log(lang);
+} التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">for...of</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>for (const lang of ["HTML", "CSS"]) {
+  console.log(lang);
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتلف على عناصر مصفوفة أو نص واحد واحد.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحتاج كل عنصر من غير مؤشر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="التحكم" data-s="while بتفضل تكرر طول ما الشرط صح. لما عدد التكرار مش معروف من الأول. let n = 3;
+while (n &gt; 0) {
+  n--;
+} التحكم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">while</h3>
+          <span class="lesson">&#9670; التحكم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>let n = 3;
+while (n &gt; 0) {
+  n--;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتفضل تكرر طول ما الشرط صح.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما عدد التكرار مش معروف من الأول.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/08.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٨</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الدوال">الدوال <span class="small">(٤)</span></h3>
+      <article class="codecard" data-cat="الدوال" data-s="الدالة function بلوك كود ليه اسم وبياخد مدخلات ويرجّع نتيجة. لأي خطوة هتتكرر في أكتر من مكان. function add(a, b) {
+  return a + b;
+}
+add(2, 3); // 5 الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الدالة function</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>function add(a, b) {
+  return a + b;
+}
+add(2, 3); // 5</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بلوك كود ليه اسم وبياخد مدخلات ويرجّع نتيجة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي خطوة هتتكرر في أكتر من مكان.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الدوال" data-s="دالة السهم =&gt; كتابة مختصرة للدوال، وبتحافظ على this من المكان اللي اتكتبت فيه. للدوال القصيرة والكول باك. const add = (a, b) =&gt; a + b; الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">دالة السهم =&gt;</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const add = (a, b) =&gt; a + b;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>كتابة مختصرة للدوال، وبتحافظ على this من المكان اللي اتكتبت فيه.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للدوال القصيرة والكول باك.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/43.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٤٣</a></div>
+      </article>
+      <article class="codecard" data-cat="الدوال" data-s="قيم افتراضية للمعاملات لو المدخل مش موجود، بتاخد القيمة الافتراضية. لما الدالة تشتغل حتى لو ناقصها مدخل. function greet(name = &quot;صديقي&quot;) {
+  return `أهلاً ${name}`;
+} الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">قيم افتراضية للمعاملات</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>function greet(name = "صديقي") {
+  return `أهلاً ${name}`;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>لو المدخل مش موجود، بتاخد القيمة الافتراضية.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما الدالة تشتغل حتى لو ناقصها مدخل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الدوال" data-s="الـspread ... بيفك عناصر مصفوفة أو كائن جوه مكان تاني. لدمج مصفوفتين أو نسخ كائن. const a = [1, 2];
+const b = [...a, 3]; // [1, 2, 3] الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الـspread ...</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const a = [1, 2];
+const b = [...a, 3]; // [1, 2, 3]</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيفك عناصر مصفوفة أو كائن جوه مكان تاني.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لدمج مصفوفتين أو نسخ كائن.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الكائنات">الكائنات <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="الكائنات" data-s="الكائن object بيجمّع بيانات في شكل مفتاح وقيمة. لتمثيل عنصر ليه خصائص زي اسم وسعر. const course = {
+  name: &quot;html&quot;,
+  lessons: 50,
+};
+course.name; // &quot;html&quot; الكائنات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الكائن object</h3>
+          <span class="lesson">&#9670; الكائنات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const course = {
+  name: "HTML",
+  lessons: 50,
+};
+course.name; // "HTML"</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيجمّع بيانات في شكل مفتاح وقيمة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتمثيل عنصر ليه خصائص زي اسم وسعر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/13.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٣</a></div>
+      </article>
+      <article class="codecard" data-cat="الكائنات" data-s="تفكيك الكائن بتاخد قيم من كائن لمتغيرات في سطر واحد. لما تحتاج قيمتين أو تلاتة من كائن كبير. const { name, lessons } = course; الكائنات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">تفكيك الكائن</h3>
+          <span class="lesson">&#9670; الكائنات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const { name, lessons } = course;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتاخد قيم من كائن لمتغيرات في سطر واحد.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحتاج قيمتين أو تلاتة من كائن كبير.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/28.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٨</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المصفوفات">المصفوفات <span class="small">(٩)</span></h3>
+      <article class="codecard" data-cat="المصفوفات" data-s="المصفوفة array قايمة مرتّبة من القيم بتبدأ من مؤشر 0. لأي مجموعة عناصر زي دروس أو درجات. const list = [&quot;html&quot;, &quot;css&quot;, &quot;js&quot;];
+list[0]; // &quot;html&quot; المصفوفات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المصفوفة array</h3>
+          <span class="lesson">&#9670; المصفوفات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const list = ["HTML", "CSS", "JS"];
+list[0]; // "HTML"</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>قايمة مرتّبة من القيم بتبدأ من مؤشر 0.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي مجموعة عناصر زي دروس أو درجات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="المصفوفات" data-s="push وpop push بتضيف في الآخر، وpop بتشيل من الآخر. لإضافة عنصر أو سحبه من قايمة. list.push(&quot;react&quot;);
+const last = list.pop(); المصفوفات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">push وpop</h3>
+          <span class="lesson">&#9670; المصفوفات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>list.push("React");
+const last = list.pop();</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>push بتضيف في الآخر، وpop بتشيل من الآخر.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لإضافة عنصر أو سحبه من قايمة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="المصفوفات" data-s="map بتعمل مصفوفة جديدة بعد تحويل كل عنصر. لتحويل قايمة أسعار أو أسماء. const nums = [1, 2, 3];
+const doubled = nums.map(n =&gt; n * 2); المصفوفات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">map</h3>
+          <span class="lesson">&#9670; المصفوفات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const nums = [1, 2, 3];
+const doubled = nums.map(n =&gt; n * 2);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتعمل مصفوفة جديدة بعد تحويل كل عنصر.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتحويل قايمة أسعار أو أسماء.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/14.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٤</a></div>
+      </article>
+      <article class="codecard" data-cat="المصفوفات" data-s="filter بترجّع مصفوفة بالعناصر اللي عدّت الشرط بس. لفلترة قايمة على حسب قيمة. const big = nums.filter(n =&gt; n &gt; 1); // [2, 3] المصفوفات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">filter</h3>
+          <span class="lesson">&#9670; المصفوفات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const big = nums.filter(n =&gt; n &gt; 1); // [2, 3]</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بترجّع مصفوفة بالعناصر اللي عدّت الشرط بس.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لفلترة قايمة على حسب قيمة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/14.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٤</a></div>
+      </article>
+      <article class="codecard" data-cat="المصفوفات" data-s="reduce بتجمع المصفوفة كلها في قيمة واحدة. لجمع الأرقام أو عدّ العناصر. const total = [10, 20].reduce((s, n) =&gt; s + n, 0); // 30 المصفوفات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">reduce</h3>
+          <span class="lesson">&#9670; المصفوفات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const total = [10, 20].reduce((s, n) =&gt; s + n, 0); // 30</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتجمع المصفوفة كلها في قيمة واحدة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لجمع الأرقام أو عدّ العناصر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/14.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٤</a></div>
+      </article>
+      <article class="codecard" data-cat="المصفوفات" data-s="find بترجّع أول عنصر مطابق للشرط أو undefined. لما تدوّر على عنصر واحد بالـid. const item = list.find(x =&gt; x === &quot;css&quot;); المصفوفات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">find</h3>
+          <span class="lesson">&#9670; المصفوفات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const item = list.find(x =&gt; x === "CSS");</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بترجّع أول عنصر مطابق للشرط أو undefined.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تدوّر على عنصر واحد بالـid.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="المصفوفات" data-s="sort بترتّب المصفوفة، وبتاخد دالة مقارنة للأرقام. لترتيب قايمة أبجديًا أو بالأرقام. [3, 1, 2].sort((a, b) =&gt; a - b); // [1, 2, 3] المصفوفات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">sort</h3>
+          <span class="lesson">&#9670; المصفوفات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>[3, 1, 2].sort((a, b) =&gt; a - b); // [1, 2, 3]</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بترتّب المصفوفة، وبتاخد دالة مقارنة للأرقام.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لترتيب قايمة أبجديًا أو بالأرقام.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/26.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٦</a></div>
+      </article>
+      <article class="codecard" data-cat="المصفوفات" data-s="includes بتقول هل القيمة موجودة في المصفوفة ولا لأ. للتحقق السريع من وجود عنصر. list.includes(&quot;css&quot;); // true المصفوفات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">includes</h3>
+          <span class="lesson">&#9670; المصفوفات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>list.includes("CSS"); // true</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتقول هل القيمة موجودة في المصفوفة ولا لأ.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للتحقق السريع من وجود عنصر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="المصفوفات" data-s="slice وsplice slice بتنسخ جزء، وsplice بتعدّل المصفوفة نفسها. لأخذ جزء من قايمة أو حذف عنصر منها. nums.slice(0, 2);   // [1, 2]
+nums.splice(0, 1);   // بيشيل أول عنصر المصفوفات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">slice وsplice</h3>
+          <span class="lesson">&#9670; المصفوفات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>nums.slice(0, 2);   // [1, 2]
+nums.splice(0, 1);   // بيشيل أول عنصر</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>slice بتنسخ جزء، وsplice بتعدّل المصفوفة نفسها.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأخذ جزء من قايمة أو حذف عنصر منها.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <h3 class="libcat" data-cat="النصوص">النصوص <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="النصوص" data-s="join وsplit join بتحوّل مصفوفة لنص، وsplit بتحوّل نص لمصفوفة. لتحويل قايمة لكلام مفصول بفاصلة. &quot;a,b&quot;.split(&quot;,&quot;);      // [&quot;a&quot;, &quot;b&quot;]
+[&quot;a&quot;, &quot;b&quot;].join(&quot; - &quot;); // &quot;a - b&quot; النصوص">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">join وsplit</h3>
+          <span class="lesson">&#9670; النصوص</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>"a,b".split(",");      // ["a", "b"]
+["a", "b"].join(" - "); // "a - b"</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>join بتحوّل مصفوفة لنص، وsplit بتحوّل نص لمصفوفة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتحويل قايمة لكلام مفصول بفاصلة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="النصوص" data-s="trim وtouppercase trim بتشيل المسافات الزايدة، وtouppercase بتكبّر الحروف. لتنضيف مدخلات المستخدم قبل المقارنة. &quot;  hi  &quot;.trim().touppercase(); // &quot;hi&quot; النصوص">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">trim وtoUpperCase</h3>
+          <span class="lesson">&#9670; النصوص</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>"  hi  ".trim().toUpperCase(); // "HI"</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>trim بتشيل المسافات الزايدة، وtoUpperCase بتكبّر الحروف.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتنضيف مدخلات المستخدم قبل المقارنة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="النصوص" data-s="json.parse وjson.stringify بتحوّل نص json لكائن، والكائن لنص json. لحفظ بيانات أو استقبالها من سيرفر. const obj = json.parse(&#x27;{&quot;a&quot;:1}&#x27;);
+const txt = json.stringify(obj); النصوص">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">JSON.parse وJSON.stringify</h3>
+          <span class="lesson">&#9670; النصوص</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const obj = JSON.parse('{"a":1}');
+const txt = JSON.stringify(obj);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحوّل نص JSON لكائن، والكائن لنص JSON.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لحفظ بيانات أو استقبالها من سيرفر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأخطاء">الأخطاء <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="الأخطاء" data-s="try وcatch بتحاول تنفّذ كود وتمسك أي خطأ بدل ما الصفحة تقف. حوالين أي كود ممكن يفشل زي fetch أو json. try {
+  json.parse(&quot;غلط&quot;);
+} catch (err) {
+  console.log(&quot;فيه خطأ:&quot;, err.message);
+} الأخطاء">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">try وcatch</h3>
+          <span class="lesson">&#9670; الأخطاء</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>try {
+  JSON.parse("غلط");
+} catch (err) {
+  console.log("فيه خطأ:", err.message);
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتحاول تنفّذ كود وتمسك أي خطأ بدل ما الصفحة تقف.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>حوالين أي كود ممكن يفشل زي fetch أو JSON.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/21.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢١</a></div>
+      </article>
+      <article class="codecard" data-cat="الأخطاء" data-s="throw بيرمي خطأ بإيدك لما شرط معيّن يتحقق. لما تمنع قيمة غير صالحة تكمل في الكود. if (!email.includes(&quot;@&quot;)) {
+  throw new error(&quot;إيميل غير صالح&quot;);
+} الأخطاء">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">throw</h3>
+          <span class="lesson">&#9670; الأخطاء</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>if (!email.includes("@")) {
+  throw new Error("إيميل غير صالح");
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيرمي خطأ بإيدك لما شرط معيّن يتحقق.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تمنع قيمة غير صالحة تكمل في الكود.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <h3 class="libcat" data-cat="البرمجة غير المتزامنة">البرمجة غير المتزامنة <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="البرمجة غير المتزامنة" data-s="promise وasync/await async بتخلّي الدالة ترجّع promise، وawait بتستنى النتيجة. لأي طلب شبكة أو عملية بتاخد وقت. async function load() {
+  const res = await fetch(&quot;/api/lessons&quot;);
+  return res.json();
+} البرمجة غير المتزامنة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Promise وasync/await</h3>
+          <span class="lesson">&#9670; البرمجة غير المتزامنة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>async function load() {
+  const res = await fetch("/api/lessons");
+  return res.json();
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>async بتخلّي الدالة ترجّع Promise، وawait بتستنى النتيجة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي طلب شبكة أو عملية بتاخد وقت.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/33.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٣٣</a></div>
+      </article>
+      <article class="codecard" data-cat="البرمجة غير المتزامنة" data-s="fetch بتبعت طلب http وترجّع promise بالرد. لجلب بيانات من api أو إرسال فورم. const res = await fetch(&quot;https://api.example.com/items&quot;);
+const data = await res.json(); البرمجة غير المتزامنة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">fetch</h3>
+          <span class="lesson">&#9670; البرمجة غير المتزامنة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const res = await fetch("https://api.example.com/items");
+const data = await res.json();</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتبعت طلب HTTP وترجّع Promise بالرد.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لجلب بيانات من API أو إرسال فورم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/24.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٤</a></div>
+      </article>
+      <article class="codecard" data-cat="البرمجة غير المتزامنة" data-s="settimeout بتنفّذ كود بعد مدة زمنية بالملي ثانية. لتأخير خطوة أو إخفاء رسالة بعد شوية. settimeout(() =&gt; {
+  console.log(&quot;بعد ثانية&quot;);
+}, 1000); البرمجة غير المتزامنة">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">setTimeout</h3>
+          <span class="lesson">&#9670; البرمجة غير المتزامنة</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>setTimeout(() =&gt; {
+  console.log("بعد ثانية");
+}, 1000);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتنفّذ كود بعد مدة زمنية بالملي ثانية.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتأخير خطوة أو إخفاء رسالة بعد شوية.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/23.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٣</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الصفحة DOM">الصفحة DOM <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="الصفحة DOM" data-s="queryselector بيجيب أول عنصر مطابق لمحدد css. للوصول لعنصر عايز تغيّره أو تقرأ منه. const title = document.queryselector(&quot;h1&quot;);
+title.textcontent = &quot;عنوان جديد&quot;; الصفحة dom">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">querySelector</h3>
+          <span class="lesson">&#9670; الصفحة DOM</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const title = document.querySelector("h1");
+title.textContent = "عنوان جديد";</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيجيب أول عنصر مطابق لمحدد CSS.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للوصول لعنصر عايز تغيّره أو تقرأ منه.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الصفحة DOM" data-s="addeventlistener بيربط حدث زي ضغطة أو كتابة بدالة. لأي تفاعل من المستخدم. const btn = document.queryselector(&quot;.btn&quot;);
+btn.addeventlistener(&quot;click&quot;, () =&gt; {
+  console.log(&quot;اتضغط&quot;);
+}); الصفحة dom">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">addEventListener</h3>
+          <span class="lesson">&#9670; الصفحة DOM</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const btn = document.querySelector(".btn");
+btn.addEventListener("click", () =&gt; {
+  console.log("اتضغط");
+});</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيربط حدث زي ضغطة أو كتابة بدالة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي تفاعل من المستخدم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <article class="codecard" data-cat="الصفحة DOM" data-s="classlist بيضيف أو يشيل أو يبدّل كلاس على عنصر. لتغيير الشكل من غير ما تكتب css في الجافاسكربت. box.classlist.add(&quot;on&quot;);
+box.classlist.toggle(&quot;open&quot;); الصفحة dom">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">classList</h3>
+          <span class="lesson">&#9670; الصفحة DOM</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>box.classList.add("on");
+box.classList.toggle("open");</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيضيف أو يشيل أو يبدّل كلاس على عنصر.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتغيير الشكل من غير ما تكتب CSS في الجافاسكربت.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/courses/js.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس JavaScript</a></div>
+      </article>
+      <h3 class="libcat" data-cat="المتصفح">المتصفح <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="المتصفح" data-s="localstorage بيحفظ بيانات في المتصفح تفضل بعد ما تقفل الصفحة. لحفظ تفضيلات زي الوضع الليلي. localstorage.setitem(&quot;theme&quot;, &quot;dark&quot;);
+const t = localstorage.getitem(&quot;theme&quot;); المتصفح">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">localStorage</h3>
+          <span class="lesson">&#9670; المتصفح</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>localStorage.setItem("theme", "dark");
+const t = localStorage.getItem("theme");</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيحفظ بيانات في المتصفح تفضل بعد ما تقفل الصفحة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لحفظ تفضيلات زي الوضع الليلي.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/19.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٩</a></div>
+      </article>
+      <article class="codecard" data-cat="المتصفح" data-s="math وdate math فيها دوال حسابية، وdate للتاريخ والوقت. لحساب نسبة أو قراءة تاريخ النهارده. math.round(4.6);      // 5
+new date().getfullyear(); المتصفح">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Math وDate</h3>
+          <span class="lesson">&#9670; المتصفح</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>Math.round(4.6);      // 5
+new Date().getFullYear();</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>Math فيها دوال حسابية، وDate للتاريخ والوقت.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لحساب نسبة أو قراءة تاريخ النهارده.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/learn/js/22.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٢</a></div>
+      </article>
+    </div>
+    <p class="small" id="lempty" style="display:none;text-align:center;padding:36px 0">مفيش عنصر بالكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/skills.html">مهاراتي</a><a href="/daily.html">تحدي اليوم</a><a href="/offline.html">أوفلاين</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js?v=071b57a5"></script>
+<script src="/assets/lesson-index.js?v=01d7467b"></script>
+<script src="/assets/config.js?v=0b2e8848"></script>
+<script src="/assets/auth.js?v=67a86d06"></script>
+<script src="/assets/app.js?v=056c041a"></script>
+</body>
+</html>
