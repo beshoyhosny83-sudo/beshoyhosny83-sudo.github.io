@@ -555,8 +555,8 @@ body>*{position:relative;z-index:1}
 
 /* تايبوغرافي */
 h1,h2,h3,h4{letter-spacing:-.2px;text-wrap:balance}
-h1{font-size:clamp(30px,4.2vw,52px);line-height:1.22}
-.hero{padding:74px 0 46px}
+h1{font-size:clamp(28px,3.3vw,46px);line-height:1.26}
+.hero{padding:64px 0 44px}
 .hero p{font-size:16.5px;line-height:1.95}
 .eyebrow{letter-spacing:.02em;box-shadow:0 0 0 1px rgba(216,153,47,.06) inset,0 6px 20px rgba(0,0,0,.18)}
 .sec-head{margin:64px 0 24px;position:relative}
@@ -564,7 +564,7 @@ h1{font-size:clamp(30px,4.2vw,52px);line-height:1.22}
 .sec-head h2::before{content:"";width:26px;height:2px;border-radius:2px;
   background:linear-gradient(90deg,var(--gold),transparent)}
 .sec-head p{max-width:62ch}
-.works-hero h1{font-size:clamp(28px,3.4vw,42px)}
+.works-hero h1{font-size:clamp(26px,2.9vw,38px)}
 .works-hero p{line-height:1.95}
 
 /* أزرار بلمسة ذهبية */
