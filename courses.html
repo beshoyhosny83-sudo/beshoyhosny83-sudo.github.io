@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=7eb3cbb4">
+<link rel="stylesheet" href="/assets/style.css?v=6fcf9b38">
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
@@ -35,7 +35,9 @@
       <a href="/library.html">المكتبة</a>
       <a href="/challenges.html">التحديات</a>
       <a href="/projects.html">المشاريع</a>
+      <a href="/dashboard.html">لوحتي</a>
       <a href="/progress.html">تقدّمي</a>
+      <a href="/achievements.html">إنجازاتي</a>
       <a href="/skills.html">مهاراتي</a>
       <a href="/mistakes.html">أخطائي</a>
       <a href="/works.html">أعمالي</a>
@@ -60,6 +62,29 @@
     <h1 style="font-size:34px;margin:12px 0 10px">خريطة الكورسات كاملة</h1>
     <p style="color:var(--muted);font-size:15.5px;line-height:2">الكورسات متقسمة بالترتيب الصح للتعلم: أساسيات الأول، وبعدها الويب، وبعدها لغات البرمجة العامة، وبعدها المتقدمة. الجاهز بيفتح على طول، واللي عليه «قريبًا» بيتفتح لما يخلص. كل كورس فيه شرح مكتوب وكود جاهز وكويز لكل درس، وفي آخره اختبار نهائي وشهادة إتمام.</p>
   </section>
+  <section class="cfilters" id="cFilters">
+    <div class="cfrow">
+      <span class="cflabel">المستوى</span>
+      <span class="chip on" data-flevel="all">الكل</span>
+      <span class="chip" data-flevel="مبتدئ">مبتدئ</span>
+      <span class="chip" data-flevel="متوسط">متوسط</span>
+      <span class="chip" data-flevel="متقدم">متقدم</span>
+    </div>
+    <div class="cfrow">
+      <span class="cflabel">الحالة</span>
+      <span class="chip on" data-fstate="all">الكل</span>
+      <span class="chip" data-fstate="live">جاهز</span>
+      <span class="chip" data-fstate="soon">قيد الإعداد</span>
+    </div>
+    <div class="cfrow">
+      <span class="cflabel">الترتيب</span>
+      <span class="chip on" data-fsort="none">الافتراضي</span>
+      <span class="chip" data-fsort="lessons-desc">أكتر دروس</span>
+      <span class="chip" data-fsort="lessons-asc">أقل دروس</span>
+    </div>
+    <div class="cfrow cfsearch"><input id="cSearch" type="search" placeholder="دوّر على كورس بالاسم"></div>
+    <span class="cfcount" id="cCount"></span>
+  </section>
   <section class="catsec">
     <div class="cathead">
       <h2>أساسيات الويب</h2>
@@ -67,7 +92,7 @@
       <span class="catcount">3 من 5 جاهز</span>
     </div>
     <div class="grid">
-    <a class="card" href="/courses/html.html">
+    <a class="card" href="/courses/html.html" data-cid="html" data-level="مبتدئ" data-lessons="50" data-live="1">
       <span class="num">01</span>
       <span class="glyph"><img src="/assets/lang/html.svg" alt="HTML" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">HTML</h3>
@@ -76,7 +101,7 @@
       <div class="meta"><span>50 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><div class="pbar"><i id="cbar-html" style="width:0%"></i></div><div style="display:flex;justify-content:space-between"><span class="small" id="ctext-html">0 من 50 درس</span><span class="small" style="color:var(--gold-l)">ابدأ</span></div></div>
     </a>
-    <a class="card" href="/courses/css.html">
+    <a class="card" href="/courses/css.html" data-cid="css" data-level="مبتدئ" data-lessons="50" data-live="1">
       <span class="num">02</span>
       <span class="glyph"><img src="/assets/lang/css.svg" alt="CSS" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">CSS</h3>
@@ -85,7 +110,7 @@
       <div class="meta"><span>50 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><div class="pbar"><i id="cbar-css" style="width:0%"></i></div><div style="display:flex;justify-content:space-between"><span class="small" id="ctext-css">0 من 50 درس</span><span class="small" style="color:var(--gold-l)">ابدأ</span></div></div>
     </a>
-    <a class="card" href="/courses/js.html">
+    <a class="card" href="/courses/js.html" data-cid="js" data-level="متوسط" data-lessons="60" data-live="1">
       <span class="num">03</span>
       <span class="glyph"><img src="/assets/lang/js.png" alt="JavaScript" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">JavaScript</h3>
@@ -94,7 +119,7 @@
       <div class="meta"><span>60 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><div class="pbar"><i id="cbar-js" style="width:0%"></i></div><div style="display:flex;justify-content:space-between"><span class="small" id="ctext-js">0 من 60 درس</span><span class="small" style="color:var(--gold-l)">ابدأ</span></div></div>
     </a>
-    <a class="card soon-card" href="/courses/ts.html">
+    <a class="card soon-card" href="/courses/ts.html" data-cid="ts" data-level="متوسط" data-lessons="40" data-live="0">
       <span class="num">04</span>
       <span class="glyph"><img src="/assets/lang/typescript-orig.svg" alt="TypeScript" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">TypeScript</h3>
@@ -103,7 +128,7 @@
       <div class="meta"><span>40 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><span class="small">40 درس مخطط · شرح مكتوب وكود وتمارين ومشروع</span></div>
     </a>
-    <a class="card soon-card" href="/courses/sql.html">
+    <a class="card soon-card" href="/courses/sql.html" data-cid="sql" data-level="مبتدئ" data-lessons="40" data-live="0">
       <span class="num">05</span>
       <span class="glyph"><img src="/assets/lang/postgresql-orig.svg" alt="SQL" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">SQL</h3>
@@ -121,7 +146,7 @@
       <span class="catcount">1 من 4 جاهز</span>
     </div>
     <div class="grid">
-    <a class="card" href="/courses/react.html">
+    <a class="card" href="/courses/react.html" data-cid="react" data-level="متقدم" data-lessons="40" data-live="1">
       <span class="num">01</span>
       <span class="glyph"><img src="/assets/lang/react.svg" alt="React" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">React</h3>
@@ -130,7 +155,7 @@
       <div class="meta"><span>40 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><div class="pbar"><i id="cbar-react" style="width:0%"></i></div><div style="display:flex;justify-content:space-between"><span class="small" id="ctext-react">0 من 40 درس</span><span class="small" style="color:var(--gold-l)">ابدأ</span></div></div>
     </a>
-    <a class="card soon-card" href="/courses/nextjs.html">
+    <a class="card soon-card" href="/courses/nextjs.html" data-cid="nextjs" data-level="متقدم" data-lessons="40" data-live="0">
       <span class="num">02</span>
       <span class="glyph"><b class="glyph-t">NX</b></span>
       <h3 dir="ltr" style="text-align:right">Next.js</h3>
@@ -139,7 +164,7 @@
       <div class="meta"><span>40 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><span class="small">40 درس مخطط · شرح مكتوب وكود وتمارين ومشروع</span></div>
     </a>
-    <a class="card soon-card" href="/courses/vue.html">
+    <a class="card soon-card" href="/courses/vue.html" data-cid="vue" data-level="متوسط" data-lessons="35" data-live="0">
       <span class="num">03</span>
       <span class="glyph"><b class="glyph-t">VU</b></span>
       <h3 dir="ltr" style="text-align:right">Vue</h3>
@@ -148,7 +173,7 @@
       <div class="meta"><span>35 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><span class="small">35 درس مخطط · شرح مكتوب وكود وتمارين ومشروع</span></div>
     </a>
-    <a class="card soon-card" href="/courses/angular.html">
+    <a class="card soon-card" href="/courses/angular.html" data-cid="angular" data-level="متقدم" data-lessons="40" data-live="0">
       <span class="num">04</span>
       <span class="glyph"><b class="glyph-t">NG</b></span>
       <h3 dir="ltr" style="text-align:right">Angular</h3>
@@ -166,7 +191,7 @@
       <span class="catcount">1 من 3 جاهز</span>
     </div>
     <div class="grid">
-    <a class="card" href="/courses/python.html">
+    <a class="card" href="/courses/python.html" data-cid="python" data-level="مبتدئ" data-lessons="50" data-live="1">
       <span class="num">01</span>
       <span class="glyph"><img src="/assets/lang/python.svg" alt="Python" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">Python</h3>
@@ -175,7 +200,7 @@
       <div class="meta"><span>50 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><div class="pbar"><i id="cbar-python" style="width:0%"></i></div><div style="display:flex;justify-content:space-between"><span class="small" id="ctext-python">0 من 50 درس</span><span class="small" style="color:var(--gold-l)">ابدأ</span></div></div>
     </a>
-    <a class="card soon-card" href="/courses/numpy.html">
+    <a class="card soon-card" href="/courses/numpy.html" data-cid="numpy" data-level="متوسط" data-lessons="30" data-live="0">
       <span class="num">02</span>
       <span class="glyph"><b class="glyph-t">NP</b></span>
       <h3 dir="ltr" style="text-align:right">NumPy و Pandas</h3>
@@ -184,7 +209,7 @@
       <div class="meta"><span>30 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><span class="small">30 درس مخطط · شرح مكتوب وكود وتمارين ومشروع</span></div>
     </a>
-    <a class="card soon-card" href="/courses/ai.html">
+    <a class="card soon-card" href="/courses/ai.html" data-cid="ai" data-level="متقدم" data-lessons="40" data-live="0">
       <span class="num">03</span>
       <span class="glyph"><b class="glyph-t">AI</b></span>
       <h3 dir="ltr" style="text-align:right">الذكاء الاصطناعي وتعلّم الآلة</h3>
@@ -202,7 +227,7 @@
       <span class="catcount">2 من 4 جاهز</span>
     </div>
     <div class="grid">
-    <a class="card" href="/courses/c.html">
+    <a class="card" href="/courses/c.html" data-cid="c" data-level="متوسط" data-lessons="40" data-live="1">
       <span class="num">01</span>
       <span class="glyph"><img src="/assets/lang/c.png" alt="C" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">C</h3>
@@ -211,7 +236,7 @@
       <div class="meta"><span>40 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><div class="pbar"><i id="cbar-c" style="width:0%"></i></div><div style="display:flex;justify-content:space-between"><span class="small" id="ctext-c">0 من 40 درس</span><span class="small" style="color:var(--gold-l)">ابدأ</span></div></div>
     </a>
-    <a class="card" href="/courses/cpp.html">
+    <a class="card" href="/courses/cpp.html" data-cid="cpp" data-level="متقدم" data-lessons="40" data-live="1">
       <span class="num">02</span>
       <span class="glyph"><img src="/assets/lang/cpp.svg" alt="C++" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">C++</h3>
@@ -220,7 +245,7 @@
       <div class="meta"><span>40 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><div class="pbar"><i id="cbar-cpp" style="width:0%"></i></div><div style="display:flex;justify-content:space-between"><span class="small" id="ctext-cpp">0 من 40 درس</span><span class="small" style="color:var(--gold-l)">ابدأ</span></div></div>
     </a>
-    <a class="card soon-card" href="/courses/rust.html">
+    <a class="card soon-card" href="/courses/rust.html" data-cid="rust" data-level="متقدم" data-lessons="30" data-live="0">
       <span class="num">03</span>
       <span class="glyph"><img src="/assets/lang/rust-orig.svg" alt="Rust" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">Rust</h3>
@@ -229,7 +254,7 @@
       <div class="meta"><span>30 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><span class="small">30 درس مخطط · شرح مكتوب وكود وتمارين ومشروع</span></div>
     </a>
-    <a class="card soon-card" href="/courses/go.html">
+    <a class="card soon-card" href="/courses/go.html" data-cid="go" data-level="متقدم" data-lessons="30" data-live="0">
       <span class="num">04</span>
       <span class="glyph"><img src="/assets/lang/go-orig.svg" alt="Go" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">Go</h3>
@@ -247,7 +272,7 @@
       <span class="catcount">1 من 5 جاهز</span>
     </div>
     <div class="grid">
-    <a class="card" href="/courses/cs.html">
+    <a class="card" href="/courses/cs.html" data-cid="cs" data-level="متوسط" data-lessons="40" data-live="1">
       <span class="num">01</span>
       <span class="glyph"><img src="/assets/lang/cs.png" alt="C#" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">C#</h3>
@@ -256,7 +281,7 @@
       <div class="meta"><span>40 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><div class="pbar"><i id="cbar-cs" style="width:0%"></i></div><div style="display:flex;justify-content:space-between"><span class="small" id="ctext-cs">0 من 40 درس</span><span class="small" style="color:var(--gold-l)">ابدأ</span></div></div>
     </a>
-    <a class="card soon-card" href="/courses/java.html">
+    <a class="card soon-card" href="/courses/java.html" data-cid="java" data-level="متوسط" data-lessons="40" data-live="0">
       <span class="num">02</span>
       <span class="glyph"><img src="/assets/lang/java-orig.svg" alt="Java" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">Java</h3>
@@ -265,7 +290,7 @@
       <div class="meta"><span>40 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><span class="small">40 درس مخطط · شرح مكتوب وكود وتمارين ومشروع</span></div>
     </a>
-    <a class="card soon-card" href="/courses/kotlin.html">
+    <a class="card soon-card" href="/courses/kotlin.html" data-cid="kotlin" data-level="متقدم" data-lessons="30" data-live="0">
       <span class="num">03</span>
       <span class="glyph"><img src="/assets/lang/kotlin-orig.svg" alt="Kotlin" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">Kotlin</h3>
@@ -274,7 +299,7 @@
       <div class="meta"><span>30 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><span class="small">30 درس مخطط · شرح مكتوب وكود وتمارين ومشروع</span></div>
     </a>
-    <a class="card soon-card" href="/courses/unity.html">
+    <a class="card soon-card" href="/courses/unity.html" data-cid="unity" data-level="متقدم" data-lessons="35" data-live="0">
       <span class="num">04</span>
       <span class="glyph"><b class="glyph-t">U3</b></span>
       <h3 dir="ltr" style="text-align:right">Unity</h3>
@@ -283,7 +308,7 @@
       <div class="meta"><span>35 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><span class="small">35 درس مخطط · شرح مكتوب وكود وتمارين ومشروع</span></div>
     </a>
-    <a class="card soon-card" href="/courses/swift.html">
+    <a class="card soon-card" href="/courses/swift.html" data-cid="swift" data-level="متقدم" data-lessons="30" data-live="0">
       <span class="num">05</span>
       <span class="glyph"><img src="/assets/lang/swift-orig.svg" alt="Swift" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">Swift</h3>
@@ -323,6 +348,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=056c041a"></script>
+<script src="/assets/app.js?v=313b26a8"></script>
 </body>
 </html>

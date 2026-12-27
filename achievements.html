@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إنجازاتي — بيشوي حسني فور بروجرامينج</title>
+<meta name="description" content="إنجازاتك على المنصة: الشهادات، المهارات المكتسبة، نقاط الخبرة، الشارات، وسجل التعلّم.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css?v=6fcf9b38">
+<script>
+(function(){
+  var root = document.getElementById('achRoot');
+  if(!root) return;
+  var demo = /[?&]demo=1/.test(location.search);
+  function ar(n){ return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];}); }
+  var badges = [
+    {id:'first', n:'أول درس', need:1, ic:'◆'},
+    {id:'ten', n:'١٠ دروس', need:10, ic:'✦'},
+    {id:'fifty', n:'٥٠ درس', need:50, ic:'✧'},
+    {id:'streak7', n:'ستريك ٧ أيام', need:7, ic:'▲'},
+    {id:'quiz', n:'كويز كامل', need:1, ic:'✓'},
+    {id:'project', n:'أول مشروع', need:1, ic:'⬢'}
+  ];
+  var DEMO = {lessons:62, xp:1240, streak:6, certs:1, skills:14, projects:3, quizzes:38};
+  function paint(s){
+    var lvl = Math.floor(s.xp/500)+1, next = (lvl*500);
+    document.getElementById('aXP').textContent = ar(s.xp);
+    document.getElementById('aLevel').textContent = ar(lvl);
+    document.getElementById('aXPRing').style.background='conic-gradient(var(--gold) 0 '+Math.round((s.xp%500)/5)+'%, rgba(255,255,255,.10) '+Math.round((s.xp%500)/5)+'% 100%)';
+    document.getElementById('aXPNext').textContent = ar(next-s.xp)+' XP للفل التالي';
+    document.getElementById('aLessons').textContent = ar(s.lessons);
+    document.getElementById('aSkills').textContent = ar(s.skills);
+    document.getElementById('aCerts').textContent = ar(s.certs);
+    document.getElementById('aProjects').textContent = ar(s.projects);
+    document.getElementById('aQuizzes').textContent = ar(s.quizzes);
+    document.getElementById('aStreak').textContent = ar(s.streak);
+    var html='';
+    badges.forEach(function(b){
+      var got = (b.id==='first'&&s.lessons>=1)||(b.id==='ten'&&s.lessons>=10)||(b.id==='fifty'&&s.lessons>=50)||
+                (b.id==='streak7'&&s.streak>=7)||(b.id==='quiz'&&s.quizzes>=1)||(b.id==='project'&&s.projects>=1);
+      html += '<div class="badge-card'+(got?' got':'')+'"><span class="bic">'+b.ic+'</span><b>'+b.n+'</b><span>'+(got?'اتفتح':'لسه')+'</span></div>';
+    });
+    document.getElementById('aBadges').innerHTML = html;
+  }
+  function start(){
+    if(demo){ document.getElementById('achNote').style.display='block'; paint(DEMO); return; }
+    if(window.BH && BH.user && BH.user()){
+      BH.dash.load().then(function(d){
+        if(!d){ paint({lessons:0,xp:0,streak:0,certs:0,skills:0,projects:0,quizzes:0}); return; }
+        var lessons=(d.progress||[]).length, quizzes=(d.quiz||[]).length, certs=(d.exams||[]).filter(function(e){return (e.score||0)/(e.total||1)>=0.7;}).length;
+        paint({lessons:lessons, xp:lessons*20+quizzes*10, streak:0, certs:certs, skills:Math.floor(lessons/4), projects:0, quizzes:quizzes});
+      }).catch(function(){ paint({lessons:0,xp:0,streak:0,certs:0,skills:0,projects:0,quizzes:0}); });
+      return;
+    }
+    paint({lessons:0,xp:0,streak:0,certs:0,skills:0,projects:0,quizzes:0});
+  }
+  start();
+})();
+</script><link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/achievements.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="إنجازاتي — بيشوي حسني فور بروجرامينج">
+<meta property="og:description" content="إنجازاتك على المنصة: الشهادات، المهارات المكتسبة، نقاط الخبرة، الشارات، وسجل التعلّم.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/achievements.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/dashboard.html">لوحتي</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/achievements.html" class="on">إنجازاتي</a>
+      <a href="/skills.html">مهاراتي</a>
+      <a href="/mistakes.html">أخطائي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="achRoot">
+  <div class="crumb"><a href="/">الرئيسية</a> / <span>إنجازاتي</span></div>
+  <section class="dhead">
+    <div>
+      <span class="eyebrow">&#9670; إنجازاتي</span>
+      <h1>اللي <em>وصلت له</em> لحد دلوقتي</h1>
+      <p>الشهادات، المهارات، نقاط الخبرة، والشارات — كلها بتتحسب من شغلك الحقيقي على المنصة.</p>
+    </div>
+    <div class="dherostats">
+      <div class="dringbox">
+        <div class="dring" id="aXPRing"><span id="aLevel">١</span></div>
+        <div><b>المستوى</b><span class="small"><span id="aXP">٠</span> XP &#183; <span id="aXPNext">—</span></span></div>
+      </div>
+    </div>
+  </section>
+  <p class="small" id="achNote" style="display:none;margin-top:10px;color:var(--gold-l)">&#9670; معاينة ببيانات تجريبية (لينك <span dir="ltr">?demo=1</span>) — الأرقام الحقيقية بتظهر لما تسجّل دخول.</p>
+
+  <section class="astats">
+    <div class="astat"><b id="aLessons">٠</b><span>درس خلصته</span></div>
+    <div class="astat"><b id="aSkills">٠</b><span>مهارة مكتسبة</span></div>
+    <div class="astat"><b id="aCerts">٠</b><span>شهادة</span></div>
+    <div class="astat"><b id="aProjects">٠</b><span>مشروع منجز</span></div>
+    <div class="astat"><b id="aQuizzes">٠</b><span>كويز مخلص</span></div>
+    <div class="astat"><b id="aStreak">٠</b><span>ستريك (يوم)</span></div>
+  </section>
+
+  <section class="ablock">
+    <div class="libhead"><h2>الشارات</h2><span class="libtag">بتتفتح بالتقدّم</span></div>
+    <div class="badgegrid" id="aBadges"></div>
+  </section>
+
+  <section class="ablock">
+    <div class="libhead"><h2>الشهادات</h2><a class="backbtn" href="/verify.html">تحقّق من شهادة</a></div>
+    <p class="libnote">شهادة كل كورس بتتفتح لما تنجح في الامتحان النهائي (٧٠٪ أو أكتر). كل شهادة ليها رقم وQR وصفحة تحقق.</p>
+    <div class="apanel"><a class="btn gold" href="/courses.html">شوف الكورسات اللي تقدر تاخد فيها شهادة</a><a class="btn ghost" href="/progress.html">درجاتي</a></div>
+  </section>
+
+  <section class="ablock">
+    <div class="libhead"><h2>سجل التعلّم</h2><a class="backbtn" href="/progress.html">التفاصيل</a></div>
+    <p class="libnote">كل درس خلصته، وكل كويز، وكل تمرين — بيتسجل هنا بالتاريخ. سجلك الكامل موجود في صفحة «تقدّمي».</p>
+    <div class="apanel"><a class="btn ghost" href="/progress.html">افتح سجل التعلّم</a><a class="btn ghost" href="/mistakes.html">أخطائي للمراجعة</a></div>
+  </section>
+
+  <section class="ablock">
+    <div class="libhead"><h2>المشاريع المنجزة</h2><a class="backbtn" href="/projects.html">كل المشاريع</a></div>
+    <p class="libnote">المشاريع اللي بتخلصها في آخر كل كورس بتتسجل في «أعمالي» وبتبقى جزء من بورتفوليو بيتشارك بلينك.</p>
+    <div class="apanel"><a class="btn ghost" href="/projects.html">افتح المشاريع</a><a class="btn ghost" href="/works.html">أعمالي</a></div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/skills.html">مهاراتي</a><a href="/daily.html">تحدي اليوم</a><a href="/offline.html">أوفلاين</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js?v=071b57a5"></script>
+<script src="/assets/lesson-index.js?v=01d7467b"></script>
+<script src="/assets/config.js?v=0b2e8848"></script>
+<script src="/assets/auth.js?v=67a86d06"></script>
+<script src="/assets/app.js?v=313b26a8"></script>
+</body>
+</html>

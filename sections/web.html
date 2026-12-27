@@ -9,7 +9,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=7eb3cbb4">
+<link rel="stylesheet" href="/assets/style.css?v=6fcf9b38">
 <link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/sections/web.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
@@ -35,7 +35,9 @@
       <a href="/library.html">المكتبة</a>
       <a href="/challenges.html">التحديات</a>
       <a href="/projects.html">المشاريع</a>
+      <a href="/dashboard.html">لوحتي</a>
       <a href="/progress.html">تقدّمي</a>
+      <a href="/achievements.html">إنجازاتي</a>
       <a href="/skills.html">مهاراتي</a>
       <a href="/mistakes.html">أخطائي</a>
       <a href="/works.html">أعمالي</a>
@@ -67,7 +69,7 @@
   </section>
   <div class="sec-head"><div><h2>كورسات القسم</h2><p>الجاهز بيفتح على طول، واللي قيد الإعداد بتشوف خطته.</p></div></div>
   <div class="grid">
-    <a class="card" href="/courses/html.html">
+    <a class="card" href="/courses/html.html" data-cid="html" data-level="مبتدئ" data-lessons="50" data-live="1">
       <span class="num">01</span>
       <span class="glyph"><img src="/assets/lang/html.svg" alt="HTML" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">HTML</h3>
@@ -76,7 +78,7 @@
       <div class="meta"><span>50 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><div class="pbar"><i id="cbar-html" style="width:0%"></i></div><div style="display:flex;justify-content:space-between"><span class="small" id="ctext-html">0 من 50 درس</span><span class="small" style="color:var(--gold-l)">ابدأ</span></div></div>
     </a>
-    <a class="card" href="/courses/css.html">
+    <a class="card" href="/courses/css.html" data-cid="css" data-level="مبتدئ" data-lessons="50" data-live="1">
       <span class="num">02</span>
       <span class="glyph"><img src="/assets/lang/css.svg" alt="CSS" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">CSS</h3>
@@ -85,7 +87,7 @@
       <div class="meta"><span>50 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><div class="pbar"><i id="cbar-css" style="width:0%"></i></div><div style="display:flex;justify-content:space-between"><span class="small" id="ctext-css">0 من 50 درس</span><span class="small" style="color:var(--gold-l)">ابدأ</span></div></div>
     </a>
-    <a class="card" href="/courses/js.html">
+    <a class="card" href="/courses/js.html" data-cid="js" data-level="متوسط" data-lessons="60" data-live="1">
       <span class="num">03</span>
       <span class="glyph"><img src="/assets/lang/js.png" alt="JavaScript" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">JavaScript</h3>
@@ -94,7 +96,7 @@
       <div class="meta"><span>60 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><div class="pbar"><i id="cbar-js" style="width:0%"></i></div><div style="display:flex;justify-content:space-between"><span class="small" id="ctext-js">0 من 60 درس</span><span class="small" style="color:var(--gold-l)">ابدأ</span></div></div>
     </a>
-    <a class="card soon-card" href="/courses/ts.html">
+    <a class="card soon-card" href="/courses/ts.html" data-cid="ts" data-level="متوسط" data-lessons="40" data-live="0">
       <span class="num">04</span>
       <span class="glyph"><img src="/assets/lang/typescript-orig.svg" alt="TypeScript" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">TypeScript</h3>
@@ -103,7 +105,7 @@
       <div class="meta"><span>40 درس</span><i>&#183;</i><span>كويز لكل درس + اختبار نهائي</span></div>
       <div class="foot" style="flex-direction:column;align-items:stretch;gap:8px"><span class="small">40 درس مخطط · شرح مكتوب وكود وتمارين ومشروع</span></div>
     </a>
-    <a class="card soon-card" href="/courses/sql.html">
+    <a class="card soon-card" href="/courses/sql.html" data-cid="sql" data-level="مبتدئ" data-lessons="40" data-live="0">
       <span class="num">05</span>
       <span class="glyph"><img src="/assets/lang/postgresql-orig.svg" alt="SQL" loading="lazy" decoding="async" width="44" height="44"></span>
       <h3 dir="ltr" style="text-align:right">SQL</h3>
@@ -130,6 +132,6 @@
 <script src="/assets/lesson-index.js?v=01d7467b"></script>
 <script src="/assets/config.js?v=0b2e8848"></script>
 <script src="/assets/auth.js?v=67a86d06"></script>
-<script src="/assets/app.js?v=056c041a"></script>
+<script src="/assets/app.js?v=313b26a8"></script>
 </body>
 </html>

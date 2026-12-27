@@ -2283,3 +2283,61 @@
     }
   }
 
+
+/* ---------- فلاتر صفحة الكورسات ---------- */
+(function () {
+  var bar = document.getElementById('cFilters');
+  if (!bar) return;
+  var cards = [].slice.call(document.querySelectorAll('.catsec .grid .card'));
+  var secs = [].slice.call(document.querySelectorAll('.catsec'));
+  var count = document.getElementById('cCount');
+  var q = document.getElementById('cSearch');
+  var f = { level: 'all', state: 'all', sort: 'none', q: '' };
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function apply() {
+    var shown = 0;
+    cards.forEach(function (c) {
+      var okLevel = f.level === 'all' || c.getAttribute('data-level') === f.level;
+      var okState = f.state === 'all' || (f.state === 'live' ? c.getAttribute('data-live') === '1' : c.getAttribute('data-live') !== '1');
+      var okQ = !f.q || (c.textContent || '').toLowerCase().indexOf(f.q) > -1;
+      var ok = okLevel && okState && okQ;
+      c.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    secs.forEach(function (s) {
+      var any = [].slice.call(s.querySelectorAll('.grid .card')).some(function (c) { return c.style.display !== 'none'; });
+      s.style.display = any ? '' : 'none';
+      if (!any) return;
+      var grid = s.querySelector('.grid');
+      if (f.sort !== 'none') {
+        var list = [].slice.call(grid.children);
+        list.sort(function (a, b) {
+          var la = parseInt(a.getAttribute('data-lessons') || '0', 10), lb = parseInt(b.getAttribute('data-lessons') || '0', 10);
+          return f.sort === 'lessons-desc' ? lb - la : la - lb;
+        });
+        list.forEach(function (el) { grid.appendChild(el); });
+      }
+    });
+    if (count) count.textContent = ar(shown) + ' كورس ظاهر';
+  }
+  bar.querySelectorAll('[data-flevel]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      bar.querySelectorAll('[data-flevel]').forEach(function (x) { x.classList.remove('on'); });
+      b.classList.add('on'); f.level = b.getAttribute('data-flevel'); apply();
+    });
+  });
+  bar.querySelectorAll('[data-fstate]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      bar.querySelectorAll('[data-fstate]').forEach(function (x) { x.classList.remove('on'); });
+      b.classList.add('on'); f.state = b.getAttribute('data-fstate'); apply();
+    });
+  });
+  bar.querySelectorAll('[data-fsort]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      bar.querySelectorAll('[data-fsort]').forEach(function (x) { x.classList.remove('on'); });
+      b.classList.add('on'); f.sort = b.getAttribute('data-fsort'); apply();
+    });
+  });
+  if (q) q.addEventListener('input', function () { f.q = (q.value || '').trim().toLowerCase(); apply(); });
+  apply();
+})();
