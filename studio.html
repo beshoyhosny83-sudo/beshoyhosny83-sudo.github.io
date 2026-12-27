@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معمل البرمجة — بيشوي حسني فور بروجرامينج</title>
+<meta name="description" content="معمل برمجة في المتصفح: ملفات HTML وCSS وJS، معاينة معزولة، كونسول، واختبارات آلية.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/assets/style.css?v=7f74858e">
+<link rel="canonical" href="https://beshoy-platform-beshoyhosny83-4121.vercel.app/studio.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بيشوي حسني فور بروجرامينج">
+<meta property="og:title" content="معمل البرمجة — بيشوي حسني فور بروجرامينج">
+<meta property="og:description" content="معمل برمجة في المتصفح: ملفات HTML وCSS وJS، معاينة معزولة، كونسول، واختبارات آلية.">
+<meta property="og:url" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/studio.html">
+<meta property="og:image" content="https://beshoy-platform-beshoyhosny83-4121.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="script">Beshoy</span>
+      <span class="bar"></span>
+      <span class="who"><b>BESHOY HOSNY</b><span>FOR PROGRAMMING</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/">الرئيسية</a>
+      <a href="/courses.html">الكورسات</a>
+      <a href="/paths.html">المسارات</a>
+      <a href="/roadmap.html">المسار</a>
+      <a href="/library.html">المكتبة</a>
+      <a href="/challenges.html">التحديات</a>
+      <a href="/projects.html">المشاريع</a>
+      <a href="/dashboard.html">لوحتي</a>
+      <a href="/progress.html">تقدّمي</a>
+      <a href="/achievements.html">إنجازاتي</a>
+      <a href="/skills.html">مهاراتي</a>
+      <a href="/mistakes.html">أخطائي</a>
+      <a href="/works.html">أعمالي</a>
+      <a href="/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/register.html">اعمل حساب</a><a class="btn ghost sec" href="/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb"><a href="/">الرئيسية</a> / <span>معمل البرمجة</span></div>
+  <section class="hero" style="padding:24px 0 4px">
+    <div>
+      <span class="eyebrow">&#9670; معمل البرمجة</span>
+      <h1>اكتب، شغّل، <em>اختبر</em> — كله في المتصفح</h1>
+      <p class="small" style="max-width:64ch">مساحة عمل بثلاث ملفات (HTML / CSS / JS) مع معاينة حيّة في بيئة معزولة، ومخرجات الكونسول، واختبارات آلية بتقولك إيه اللي عدّى وإيه اللي لأ. شغلك بيتحفظ تلقائيًا في متصفحك، وتقدر ترجع لأي إصدار سابق.</p>
+    </div>
+    <div class="panel">
+      <b style="font-size:14px">الأمان</b>
+      <p class="small" style="margin:6px 0 0;line-height:1.9">الكود بيشتغل في <span dir="ltr">iframe</span> معزول (<span dir="ltr">sandbox</span>) جوه متصفحك — مفيش أي تنفيذ على السيرفر، ومفيش وصول لبيانات حد تاني.</p>
+    </div>
+  </section>
+
+  <div class="studio" id="studio">
+    <div class="stpane">
+      <div class="sthead">
+        <b>الملفات</b>
+        <div class="sttabs" id="stTabs"></div>
+        <span class="small" id="stLines" style="margin-inline-start:auto">—</span>
+      </div>
+      <textarea id="stCode" spellcheck="false" autocomplete="off"></textarea>
+      <div class="stbar">
+        <span class="small" id="stFile" dir="ltr">index.html</span>
+        <span class="small" id="stSaved">بيتحفظ تلقائي</span>
+        <select id="stVersions" class="plsel" style="width:auto;margin:0;padding:6px 10px;font-size:12px"></select>
+      </div>
+    </div>
+    <div class="stpane">
+      <div class="sthead">
+        <b>المعاينة</b>
+        <div class="strow" style="margin:0">
+          <button class="btn gold" id="stRun" type="button" style="padding:6px 14px;font-size:12.5px">شغّل</button>
+          <button class="btn ghost" id="stSave" type="button" style="padding:6px 12px;font-size:12.5px">احفظ إصدار</button>
+          <button class="btn ghost" id="stReset" type="button" style="padding:6px 12px;font-size:12.5px">الأصلي</button>
+        </div>
+      </div>
+      <iframe id="stFrame" sandbox="allow-scripts allow-modals" title="معاينة المشروع"></iframe>
+      <div class="sthead" style="border-top:1px solid rgba(255,255,255,.08);border-bottom:0">
+        <b>الكونسول</b>
+        <button class="btn ghost" id="stClear" type="button" style="padding:4px 10px;font-size:11.5px;margin-inline-start:auto">امسح</button>
+      </div>
+      <div id="stOut"></div>
+      <div class="sthead" style="border-top:1px solid rgba(255,255,255,.08);border-bottom:0"><b>الاختبارات</b></div>
+      <div id="stTests"></div>
+    </div>
+  </div>
+</main>
+<script>window.BH_STUDIO_STARTER = {"index.html": "<!DOCTYPE html>\n<html lang=\"ar\" dir=\"rtl\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>مشروعي</title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n  <h1 id=\"title\">أهلاً بيك</h1>\n  <p class=\"lead\">عدّل الكود وشوف النتيجة على طول.</p>\n  <button id=\"go\" type=\"button\">اضغط</button>\n  <p id=\"out\"></p>\n  <script src=\"script.js\"></script>\n</body>\n</html>\n", "style.css": "body{font-family:system-ui,sans-serif;margin:0;padding:28px;background:#1d1030;color:#F8F3FD}\nh1{color:#F3D08C;margin:0 0 10px}\n.lead{color:#C9B8E0;margin:0 0 18px}\nbutton{background:#D8992F;color:#2A1147;border:0;border-radius:10px;padding:10px 18px;font:inherit;cursor:pointer}\n", "script.js": "var btn = document.getElementById('go');\nvar out = document.getElementById('out');\nvar n = 0;\nbtn.addEventListener('click', function () {\n  n = n + 1;\n  out.textContent = 'ضغطت ' + n + ' مرة';\n  console.log('ضغطة رقم', n);\n});\nconsole.log('السكربت اشتغل');\n", "tests.js": "// كل دالة بترجع true لو الاختبار عدّى. المتغير doc هو مستند المعاينة.\ntest('العنوان الرئيسي موجود', function (doc) {\n  return !!doc.getElementById('title');\n});\ntest('العنوان نصه مش فاضي', function (doc) {\n  var h = doc.getElementById('title');\n  return !!h && h.textContent.trim().length > 0;\n});\ntest('فيه زرار واحد على الأقل', function (doc) {\n  return doc.querySelectorAll('button').length >= 1;\n});\ntest('الستايل اتطبق (لون العنوان ذهبي)', function (doc) {\n  var h = doc.getElementById('title');\n  if (!h) return false;\n  var c = getComputedStyle(h).color;\n  return c === 'rgb(243, 208, 140)';\n});\n"};</script>
+<script>
+(function () {
+  var root = document.getElementById('studio');
+  if (!root) return;
+  var KEY = 'bh-studio-v1';
+  var files = {}, versions = [], active = 'index.html';
+  var base = window.BH_STUDIO_STARTER || {};
+
+  function load() {
+    try {
+      var s = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (s && s.files) { files = s.files; versions = s.versions || []; return; }
+    } catch (e) {}
+    files = JSON.parse(JSON.stringify(base));
+  }
+  function persist() {
+    try { localStorage.setItem(KEY, JSON.stringify({ files: files, versions: versions.slice(-10), at: Date.now() })); } catch (e) {}
+    var st = document.getElementById('stSaved');
+    if (st) { st.textContent = 'اتحفظ ✓'; setTimeout(function () { st.textContent = 'بيتحفظ تلقائي'; }, 1200); }
+  }
+  function snapshot() {
+    versions.push({ at: Date.now(), files: JSON.parse(JSON.stringify(files)) });
+    if (versions.length > 10) versions = versions.slice(-10);
+    renderVersions();
+  }
+  function renderVersions() {
+    var sel = document.getElementById('stVersions');
+    if (!sel) return;
+    sel.innerHTML = '<option value="">الإصدارات (' + versions.length + ')</option>' +
+      versions.map(function (v, i) {
+        var d = new Date(v.at);
+        var t = ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2) + ':' + ('0' + d.getSeconds()).slice(-2);
+        return '<option value="' + i + '">إصدار ' + (i + 1) + ' — ' + t + '</option>';
+      }).join('');
+  }
+  function tabs() {
+    var bar = document.getElementById('stTabs');
+    bar.innerHTML = Object.keys(files).map(function (f) {
+      return '<button type="button" class="sttab' + (f === active ? ' on' : '') + '" data-f="' + f + '" dir="ltr">' + f + '</button>';
+    }).join('');
+    [].forEach.call(bar.querySelectorAll('.sttab'), function (b) {
+      b.addEventListener('click', function () { active = b.dataset.f; tabs(); paint(); });
+    });
+  }
+  function paint() {
+    var ta = document.getElementById('stCode');
+    ta.value = files[active] || '';
+    ta.setAttribute('dir', active === 'index.html' || active === 'style.css' ? 'ltr' : 'ltr');
+    document.getElementById('stFile').textContent = active;
+    document.getElementById('stLines').textContent = String((files[active] || '').split('\n').length) + ' سطر';
+  }
+  function buildDoc() {
+    var html = files['index.html'] || '';
+    var css = files['style.css'] || '';
+    var js = files['script.js'] || '';
+    var bridge = "<scr" + "ipt>(function(){var send=function(k,a){try{parent.postMessage({bh:k,args:a},'*')}catch(e){}};" +
+      "['log','info','warn','error'].forEach(function(k){var f=console[k];console[k]=function(){send('console-'+k,[].slice.call(arguments).map(function(x){try{return typeof x==='object'?JSON.stringify(x):String(x)}catch(e){return String(x)}}));f.apply(console,arguments)}});" +
+      "window.onerror=function(m,s,l){send('console-error',[m+' (سطر '+l+')']);};" +
+      "window.addEventListener('load',function(){send('ready',[])});})();</scr" + "ipt>";
+    var testHarness = "<scr" + "ipt>window.__bhTests=[];window.test=function(n,f){window.__bhTests.push({n:n,f:f})};</scr" + "ipt>" +
+      "<scr" + "ipt>" + (files['tests.js'] || '') + "</scr" + "ipt>" +
+      "<scr" + "ipt>window.addEventListener('load',function(){setTimeout(function(){var r=[];" +
+      "window.__bhTests.forEach(function(t){var ok=false,msg='';try{ok=!!t.f(document)}catch(e){msg=String(e&&e.message||e)}" +
+      "r.push({n:t.n,ok:ok,msg:msg})});parent.postMessage({bh:'tests',rows:r},'*')},60)});</scr" + "ipt>";
+    var inject = bridge + testHarness;
+    if (html.indexOf('</body>') > -1) {
+      html = html.replace(/<link[^>]+style\.css[^>]*>/i, '<style>\n' + css + '\n</style>');
+      html = html.replace(/<script[^>]+script\.js[^>]*><\/script>/i, '<scr' + 'ipt>\n' + js + '\n</scr' + 'ipt>');
+      return html.replace('</body>', inject + '</body>');
+    }
+    return '<!DOCTYPE html><html dir="rtl"><head><meta charset="utf-8"><style>' + css + '</style></head><body>' + html + inject + '</body></html>';
+  }
+  function run() {
+    var f = document.getElementById('stFrame');
+    var out = document.getElementById('stOut');
+    if (out) out.innerHTML = '';
+    f.srcdoc = buildDoc();
+    var r = document.getElementById('stTests');
+    if (r) r.innerHTML = '<span class="small">بيشتغل الاختبارات…</span>';
+  }
+  function logLine(kind, text) {
+    var out = document.getElementById('stOut');
+    if (!out) return;
+    var d = document.createElement('div');
+    d.className = 'stline ' + kind;
+    d.textContent = text;
+    out.appendChild(d);
+    out.scrollTop = out.scrollHeight;
+  }
+  window.addEventListener('message', function (ev) {
+    var d = ev.data || {};
+    if (d.bh === 'console-log' || d.bh === 'console-info') logLine('ok', d.args.join(' '));
+    else if (d.bh === 'console-warn') logLine('warn', d.args.join(' '));
+    else if (d.bh === 'console-error') logLine('err', d.args.join(' '));
+    else if (d.bh === 'tests') {
+      var box = document.getElementById('stTests');
+      if (!box) return;
+      var pass = d.rows.filter(function (r) { return r.ok; }).length;
+      box.innerHTML = '<div class="stscore">' + pass + ' من ' + d.rows.length + ' اختبار عدّى</div>' +
+        d.rows.map(function (r) {
+          return '<div class="stt ' + (r.ok ? 'ok' : 'bad') + '"><span>' + (r.ok ? '✓' : '✕') + '</span> ' + r.n +
+            (r.ok ? '' : '<i>' + (r.msg || 'الشرط مش متحقق') + '</i>') + '</div>';
+        }).join('');
+    }
+  });
+
+  load(); tabs(); paint(); renderVersions(); run();
+
+  var ta = document.getElementById('stCode');
+  ta.addEventListener('input', function () {
+    files[active] = ta.value;
+    document.getElementById('stLines').textContent = String(ta.value.split('\n').length) + ' سطر';
+    clearTimeout(ta._t);
+    ta._t = setTimeout(function () { persist(); }, 700);
+  });
+  ta.addEventListener('keydown', function (e) {
+    if (e.key === 'Tab') {
+      e.preventDefault();
+      var s = ta.selectionStart, en = ta.selectionEnd;
+      ta.value = ta.value.slice(0, s) + '  ' + ta.value.slice(en);
+      ta.selectionStart = ta.selectionEnd = s + 2;
+      files[active] = ta.value;
+    }
+  });
+  document.getElementById('stRun').addEventListener('click', function () { persist(); run(); });
+  document.getElementById('stSave').addEventListener('click', function () { persist(); snapshot(); });
+  document.getElementById('stClear').addEventListener('click', function () {
+    document.getElementById('stOut').innerHTML = '';
+  });
+  document.getElementById('stReset').addEventListener('click', function () {
+    if (!confirm('ترجّع المشروع للنسخة الأصلية؟')) return;
+    files = JSON.parse(JSON.stringify(base)); active = 'index.html'; tabs(); paint(); persist(); run();
+  });
+  document.getElementById('stVersions').addEventListener('change', function () {
+    var i = this.value;
+    if (i === '') return;
+    var v = versions[+i];
+    if (!v) return;
+    if (!confirm('ترجّع إصدار ' + (+i + 1) + '؟ الشغل الحالي هيتحفظ كإصدار قبل الرجوع.')) return;
+    snapshot();
+    files = JSON.parse(JSON.stringify(v.files));
+    tabs(); paint(); persist(); run();
+    this.value = '';
+  });
+})();
+</script>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/courses/html.html">الكورسات</a><a href="/roadmap.html">المسار</a><a href="/library.html">المكتبة</a><a href="/challenges.html">التحديات</a><a href="/projects.html">المشاريع</a><a href="/skills.html">مهاراتي</a><a href="/daily.html">تحدي اليوم</a><a href="/offline.html">أوفلاين</a><a href="/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/ask-code.html">اسأل عن كودك</a><a href="/newsletter.html">النشرة الأسبوعية</a><a href="/login.html">تسجيل الدخول</a><a href="/register.html">إنشاء حساب</a><a href="/account.html">شهاداتي</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 بيشوي حسني فور بروجرامينج، كل الحقوق محفوظة.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<script src="/assets/course-lessons.js?v=071b57a5"></script>
+<script src="/assets/lesson-index.js?v=01d7467b"></script>
+<script src="/assets/config.js?v=0b2e8848"></script>
+<script src="/assets/auth.js?v=67a86d06"></script>
+<script src="/assets/app.js?v=1554e6fa"></script>
+</body>
+</html>

@@ -1514,3 +1514,29 @@ html[data-theme="light"] .pq{background:#fff;border-color:rgba(0,0,0,.08)}
 .pqopt.no{border-color:#D96A6A;background:rgba(217,106,106,.12)}
 .pqwhy{margin:10px 0 0;color:var(--muted)}
 html[data-theme="light"] .pqopt{background:#FBFAF6;border-color:rgba(0,0,0,.12);color:#1D1D24}
+
+/* ---- معمل البرمجة ---- */
+
+.studio{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0 60px}
+@media(max-width:960px){.studio{grid-template-columns:1fr}}
+.stpane{background:var(--card);border:1px solid rgba(255,255,255,.09);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-height:460px}
+.sthead{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08);flex-wrap:wrap}
+.sthead b{font-size:13px;color:var(--gold-l)}
+.sttabs{display:flex;gap:6px;flex-wrap:wrap}
+.sttab{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);color:var(--txt);border-radius:9px;padding:5px 10px;font:inherit;font-size:12px;cursor:pointer}
+.sttab.on{background:rgba(216,153,47,.18);border-color:var(--gold);color:var(--gold-l)}
+#stCode{flex:1;width:100%;border:0;outline:0;resize:none;background:#180A2B;color:#EDE4FA;font:13px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace;padding:14px;direction:ltr;text-align:left;min-height:380px}
+html[data-theme="light"] #stCode{background:#FBFAF6;color:#1D1D24}
+.stbar{display:flex;align-items:center;gap:8px;padding:8px 12px;border-top:1px solid rgba(255,255,255,.08);flex-wrap:wrap}
+.stbar .small{color:var(--muted)}
+#stFrame{flex:1;width:100%;border:0;background:#fff;min-height:300px}
+#stOut{max-height:150px;overflow:auto;padding:10px 12px;border-top:1px solid rgba(255,255,255,.08);font:12px/1.6 ui-monospace,monospace;direction:ltr;text-align:left}
+.stline{padding:2px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.stline.ok{color:#BFE6CF}.stline.warn{color:#F3D08C}.stline.err{color:#F0A0A0}
+#stTests{padding:10px 12px;border-top:1px solid rgba(255,255,255,.08);font-size:12.5px;max-height:190px;overflow:auto}
+.stscore{color:var(--gold-l);font-weight:700;margin-bottom:6px}
+.stt{padding:3px 0}
+.stt.ok span{color:#5FBF8A}.stt.bad span{color:#D96A6A}
+.stt i{display:block;color:var(--muted);font-size:11.5px;font-style:normal}
+.strow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 0}
+
