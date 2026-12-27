@@ -101,10 +101,10 @@
 (function(){
   var main=document.getElementById('placementMain');
   if(!main) return;
-  var pass=parseInt(main.dataset.pass,10), course=main.dataset.course||'';
+  var pass=parseInt(main.dataset.pass,10), course=main.dataset.course||(new URLSearchParams(location.search).get('c')||'');
   var qs=[].slice.call(document.querySelectorAll('.pq'));
   var sel=document.getElementById('plCourse');
-  if(sel){ sel.addEventListener('change',function(){ var u='/placement.html'+(sel.value?'?c='+sel.value:''); location.href=u; }); }
+  if(sel){ if(course) sel.value=course; sel.addEventListener('change',function(){ var u='/placement.html'+(sel.value?'?c='+sel.value:''); location.href=u; }); }
   var answered=0;
   qs.forEach(function(q){
     q.querySelectorAll('.pqopt').forEach(function(b){
