@@ -537,6 +537,132 @@ html[data-theme="light"] .small{color:#7A6A95}
 html[data-theme="light"] .meta{color:#4A3468}
 html[data-theme="light"] .meta i{color:#8A7AA5}
 
+/* ================================================================
+   ROYAL POLISH — تفاصيل التصميم: تايبوغرافي، عمق، حركة، ولمسات ذهبية
+   ================================================================ */
+::selection{background:rgba(216,153,47,.32);color:#FFF7E6}
+html{scrollbar-color:#5A3183 #2A1147;scrollbar-width:thin}
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-track{background:#2A1147}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#6B3FA0,#4C1E8B);border-radius:99px;border:2px solid #2A1147}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#D8992F,#9C6A1B)}
+
+/* طبقة نسيج خفيفة فوق الخلفية */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background-image:radial-gradient(rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size:3px 3px;mix-blend-mode:overlay}
+body>*{position:relative;z-index:1}
+
+/* تايبوغرافي */
+h1,h2,h3,h4{letter-spacing:-.2px;text-wrap:balance}
+h1{font-size:clamp(30px,4.2vw,52px);line-height:1.22}
+.hero{padding:74px 0 46px}
+.hero p{font-size:16.5px;line-height:1.95}
+.eyebrow{letter-spacing:.02em;box-shadow:0 0 0 1px rgba(216,153,47,.06) inset,0 6px 20px rgba(0,0,0,.18)}
+.sec-head{margin:64px 0 24px;position:relative}
+.sec-head h2{display:flex;align-items:center;gap:12px}
+.sec-head h2::before{content:"";width:26px;height:2px;border-radius:2px;
+  background:linear-gradient(90deg,var(--gold),transparent)}
+.sec-head p{max-width:62ch}
+.works-hero h1{font-size:clamp(28px,3.4vw,42px)}
+.works-hero p{line-height:1.95}
+
+/* أزرار بلمسة ذهبية */
+.btn{transition:transform .18s ease,box-shadow .22s ease,background .22s ease,border-color .22s ease;position:relative}
+.btn.gold{box-shadow:0 10px 26px rgba(216,153,47,.22),0 1px 0 rgba(255,255,255,.35) inset}
+.btn.gold:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(216,153,47,.34),0 1px 0 rgba(255,255,255,.45) inset}
+.btn.ghost:hover{transform:translateY(-2px);border-color:rgba(216,153,47,.6);background:rgba(216,153,47,.10)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:10px}
+
+/* كروت: عمق + حد ذهبي رفيع عند المرور */
+.card,.seccard,.langcard,.wcard,.panel,.codecard{transition:transform .2s ease,box-shadow .25s ease,border-color .25s ease}
+.card:hover,.seccard:hover,.langcard:hover,.wcard:hover{transform:translateY(-4px);
+  border-color:rgba(216,153,47,.55);
+  box-shadow:0 22px 48px rgba(18,4,36,.45),0 0 0 1px rgba(216,153,47,.18) inset}
+.card::after,.seccard::after{content:"";position:absolute;inset-inline:18px;top:0;height:2px;border-radius:0 0 2px 2px;
+  background:linear-gradient(90deg,transparent,rgba(216,153,47,.85),transparent);
+  opacity:0;transition:opacity .25s ease}
+.card:hover::after,.seccard:hover::after{opacity:1}
+.stats{border-radius:18px;box-shadow:0 18px 44px rgba(18,4,36,.30)}
+.stat b{font-variant-numeric:tabular-nums}
+.codepanel{position:relative}
+.codepanel::after{content:"";position:absolute;inset:0;border-radius:20px;pointer-events:none;
+  background:radial-gradient(600px 200px at 80% -10%,rgba(216,153,47,.14),transparent 60%)}
+
+/* كود */
+pre.code{border-inline-start:2px solid rgba(216,153,47,.45)}
+.codecard pre.code{border-inline-start:2px solid rgba(216,153,47,.55)}
+.cchead h3{letter-spacing:0}
+.copybtn{transition:background .2s ease,border-color .2s ease,color .2s ease}
+
+/* المكتبة */
+.langgrid{gap:16px}
+.langcard{position:relative;overflow:hidden}
+.langcard .lg{font-size:20px;opacity:.95}
+.langcard::before{content:"";position:absolute;inset-inline-start:0;top:14px;bottom:14px;width:2px;border-radius:2px;
+  background:linear-gradient(180deg,transparent,var(--gold),transparent);opacity:.5}
+.search input{font-size:14px}
+.search input::placeholder{color:#C7B3E0}
+.libhead h2{letter-spacing:-.3px}
+.libcat{margin-top:30px;padding-bottom:10px;border-bottom:1px solid rgba(216,153,47,.18);letter-spacing:0}
+.chip{transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease}
+.chip:hover{transform:translateY(-1px);border-color:rgba(216,153,47,.45)}
+
+/* الهيدر */
+header{box-shadow:0 12px 34px rgba(16,3,32,.42)}
+header::after{content:"";position:absolute;inset-inline:0;bottom:-1px;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(216,153,47,.55),transparent)}
+nav.menu a{transition:background .18s ease,color .18s ease}
+
+/* الدروس */
+.body{max-width:none}
+.body h2{margin-top:34px}
+.body h2::before{content:"◆ ";color:var(--gold);font-size:.62em;vertical-align:middle;margin-inline-end:6px}
+.callout{border-radius:14px;border-width:1px}
+.codewrap{border-radius:16px;overflow:hidden}
+.quizcard{border-radius:18px}
+.opt{transition:background .18s ease,border-color .18s ease,transform .15s ease}
+.opt:hover{transform:translateX(-2px);border-color:rgba(216,153,47,.45)}
+
+/* الفوتر */
+footer{position:relative}
+footer::before{content:"";position:absolute;inset-inline:0;top:0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(216,153,47,.5),transparent)}
+.sig{filter:drop-shadow(0 6px 18px rgba(216,153,47,.25))}
+
+/* حركة دخول ناعمة */
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero>div,.works-hero>div{animation:rise .55s cubic-bezier(.2,.7,.3,1) both}
+.hero>div:nth-child(2),.works-hero>div:nth-child(2){animation-delay:.08s}
+.secgrid .seccard{animation:rise .5s cubic-bezier(.2,.7,.3,1) both}
+.secgrid .seccard:nth-child(1){animation-delay:.04s}
+.secgrid .seccard:nth-child(2){animation-delay:.09s}
+.secgrid .seccard:nth-child(3){animation-delay:.14s}
+.secgrid .seccard:nth-child(4){animation-delay:.19s}
+.secgrid .seccard:nth-child(5){animation-delay:.24s}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+
+/* الوضع النهاري */
+html[data-theme="light"] ::selection{background:rgba(76,30,139,.18);color:#2A1147}
+html[data-theme="light"] ::-webkit-scrollbar-track{background:#F1E8F9}
+html[data-theme="light"] ::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#B79AD6,#8A5FBE);border-color:#F1E8F9}
+html[data-theme="light"] body::before{opacity:.35;
+  background-image:radial-gradient(rgba(76,30,139,.10) 1px, transparent 1px)}
+html[data-theme="light"] header{box-shadow:0 10px 28px rgba(76,30,139,.10)}
+html[data-theme="light"] .card:hover,html[data-theme="light"] .seccard:hover,
+html[data-theme="light"] .langcard:hover,html[data-theme="light"] .wcard:hover{
+  border-color:rgba(76,30,139,.42);box-shadow:0 22px 44px rgba(76,30,139,.16)}
+html[data-theme="light"] .btn.gold{box-shadow:0 10px 24px rgba(216,153,47,.30),0 1px 0 rgba(255,255,255,.6) inset}
+html[data-theme="light"] .btn.ghost:hover{background:rgba(76,30,139,.06);border-color:rgba(76,30,139,.45)}
+html[data-theme="light"] .stats{box-shadow:0 16px 36px rgba(76,30,139,.10)}
+html[data-theme="light"] .codepanel::after{background:radial-gradient(600px 200px at 80% -10%,rgba(76,30,139,.08),transparent 60%)}
+html[data-theme="light"] .search input::placeholder{color:#7E6A9C}
+html[data-theme="light"] pre.code{border-inline-start:2px solid rgba(76,30,139,.35)}
+html[data-theme="light"] .libcat{border-bottom-color:rgba(76,30,139,.16)}
+html[data-theme="light"] .langcard::before{background:linear-gradient(180deg,transparent,#4C1E8B,transparent);opacity:.35}
+
 @font-face{font-family:Playfair;src:url(fonts/Playfair-600.ttf);font-weight:600;font-display:swap}
 @font-face{font-family:'Great Vibes';src:url(fonts/GreatVibes.ttf);font-weight:400;font-display:swap}
 @font-face{font-family:Amiri;src:url(fonts/Amiri-700.ttf);font-weight:700;font-display:swap}
