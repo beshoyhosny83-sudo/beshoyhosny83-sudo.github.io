@@ -120,7 +120,7 @@ function __dashBoot(){
     if(!o[key(d)]) d.setDate(d.getDate()-1);
     while(o[key(d)]){n++; d.setDate(d.getDate()-1);} return n; }
   function mistakes(){ try{ return Object.keys(JSON.parse(localStorage.getItem('bh-mistakes')||'{}')).length; }catch(e){ return 0; } }
-  var DEMO_DONE = {html:32,css:21,js:9};
+  var DEMO_DONE = {html:44,css:33,js:24,python:16,react:9};
   function render(done){
     var totalDone=0,totalLessons=0,active=null,cards='';
     C.forEach(function(c){
@@ -155,7 +155,10 @@ function __dashBoot(){
   }
   var gate = document.getElementById('dash2Gate');
   function start(){
-    if(demo){ gate.style.display='none'; render(DEMO_DONE); return; }
+    if(demo){
+      try{ for(var k=0;k<6;k++){var dd=new Date(); dd.setDate(dd.getDate()-k); localStorage.setItem('bh-daily-'+dd.toISOString().slice(0,10),'1');}
+        localStorage.setItem('bh-mistakes', JSON.stringify({a:1,b:1,c:1})); }catch(e){}
+      gate.style.display='none'; render(DEMO_DONE); return; }
     if(window.BH && BH.user && BH.user()){
       BH.dash.load().then(function(d){
         if(!d){ gate.style.display='block'; render({}); return; }
